@@ -1,5 +1,5 @@
 # Segunda prueba de ZitsPriorArt
-30-12-2026 · [[Guía de ZitsPriorArt]] · Antes de abrir las soluciones de la segunda serie.
+30-12-2026 · [[Antecedentes de patentes en PATROLL|ZitsPriorArt]] · Antes de abrir las soluciones de la segunda serie.
 
 ## Condición de entrada
 El archivo de [USPTO en Zenodo](https://zenodo.org/records/15783125), cerrado en diciembre de 2024, permite aplicar la misma fecha de publicación a millones de títulos de ambas vías. Una lectura preliminar de los veinte casos antiguos encontró en 13 al menos un número estadounidense premiado o una publicación de la misma solicitud anterior al corte. Es una comprobación de disponibilidad por identificador conocido, sin ordenación, con la tabla de correspondencia y un filtro inicial de tipo utility demasiado estricto para solicitudes antiguas. Por ejemplo US20030080878 está marcado new. Para la prueba incluir todas las A1 y concesiones de utilidad sin retirar del archivo. Verificar de nuevo el techo. No sumar esta comprobación como acierto. Los miembros del mismo grupo de [Patent Mechanics](https://huggingface.co/datasets/patentmechanics/prior-art-bench-v1) ayudan a evitar redundancia, sin conceder aciertos por pertenencia a una familia.

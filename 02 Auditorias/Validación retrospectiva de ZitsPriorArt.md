@@ -1,5 +1,5 @@
 # Validación retrospectiva de ZitsPriorArt
-30-12-2026 · H44 · [[Guía de ZitsPriorArt]] · [[Contraste de premios por investigador]] · [[Catálogo de evidencia]]
+30-12-2026 · H44 · [[Antecedentes de patentes en PATROLL|ZitsPriorArt]] · [[Contraste de premios por investigador]] · [[Catálogo de evidencia]]
 
 **Detener la ampliación de esta versión.** De veinte casos, cero referencias premiadas en los cinco primeros puestos y una en el octavo. Aun con un clasificador perfecto, el conjunto filtrado solo permitiría acertar un caso. El umbral fijado era cuatro y dos de ventaja sobre la consulta convencional. No hay motivo para comprar datos, programar un modelo más complejo o entrar en concursos con este resultado.
 

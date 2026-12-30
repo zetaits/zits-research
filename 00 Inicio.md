@@ -11,7 +11,7 @@
 > [[Búsqueda en millones de títulos y decisiones de inversión]] · 84 fichas y 21 descartes. Pausar ZitsPriorArt y Apify. Ninguna vía nueva acredita 800 € mensuales sostenibles. Esperar las ventas de AWS y abrir H49 y H50 en [[Banco de hipótesis]].
 
 > [!info] Decisión anterior del 30 de diciembre
-> [[ZitsPriorArt y productos con demanda]] · 82 fichas. Arrancó [[Guía de ZitsPriorArt]] con 0/20 entre cinco. Comprobar cobertura antes de continuar. En paralelo, comprobar demanda pagada de conciliación de contratos británicos y datos contables por fecha. Siguiente familia, H47 y H48. Ninguna vía nueva acredita 800 € sostenibles.
+> [[ZitsPriorArt y productos con demanda]] · 82 fichas. Arrancó [[Antecedentes de patentes en PATROLL|ZitsPriorArt]] con 0/20 entre cinco. Comprobar cobertura antes de continuar. En paralelo, comprobar demanda pagada de conciliación de contratos británicos y datos contables por fecha. Siguiente familia, H47 y H48. Ninguna vía nueva acredita 800 € sostenibles.
 
 > [!info] Decisión anterior del 30 de diciembre
 > [[Premios y capital inmovilizado]] · 80 fichas. Ninguna acredita aún los 800 € con todos los filtros. Comprobar primero [[Contraste de premios por investigador]], después H45 y H46. Mantener los controles manuales de AWS y Canva sin gasto.
@@ -70,7 +70,7 @@
 Gestión desde el ordenador, sin captar clientes ni manipular mercancía. Se admite negociar con proveedores y atender incidencias puntuales. Se admite ejecución manual siguiendo instrucciones o automatización autorizada. Evitar depender de predicciones personales. Priorizar márgenes verificables y liquidez frecuente.
 
 ## Proyectos
-- [[Guía de ZitsPriorArt]] · Desarrollo cerrado tras [[Viabilidad técnica y económica de ZitsPriorArt]]. Se conserva la reproducción local.
+- [[Antecedentes de patentes en PATROLL|ZitsPriorArt]] · Descartado y prototipo retirado. Ver [[Viabilidad técnica y económica de ZitsPriorArt]].
 - [[ZitsArbitrage]] · Cuatro semanas de uso declaradas. Vigilar la duración y las limitaciones.
 - [[ZitsRecompras]] · Acciones y ofertas de adquisición. Simulación histórica.
 - [[ZitsKeepers - Cartera de protocolos]] · [[Liquity V2]], [[Compound III]] y seis protocolos adicionales. En pausa.

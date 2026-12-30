@@ -14,7 +14,7 @@ El usuario pidió decidir si seguir mejorando el buscador. Revisión externa aco
 Una revisión y una ficha nueva. De 90 a 91 fichas, de 26 a 28 descartes. Cinco comprobaciones condicionadas. Ningún servicio, inscripción o seguimiento automático.
 
 ## Evidencia y decisión
-- [[Viabilidad técnica y económica de ZitsPriorArt]] · En 624 procedimientos PTAB, las listas externas mejoran de 149 a 207 aciertos entre cinco. Dos premios a Jake Winter atribuidos por su empresa a AutoPat. Ningún nombre del corte económico cumple simultáneamente media, mediana y media sin mejor mes de 800 €, incluso con coste fijo cero. No hay series de abonos, tiempo y rechazos. Cerrar [[Antecedentes de patentes en PATROLL]] y conservar el código. Sin tercera fase.
+- [[Viabilidad técnica y económica de ZitsPriorArt]] · En 624 procedimientos PTAB, las listas externas mejoran de 149 a 207 aciertos entre cinco. Dos premios a Jake Winter atribuidos por su empresa a AutoPat. Ningún nombre del corte económico cumple simultáneamente media, mediana y media sin mejor mes de 800 €, incluso con coste fijo cero. No hay series de abonos, tiempo y rechazos. Cerrar [[Antecedentes de patentes en PATROLL]] y retirar el prototipo de la rama principal a petición del usuario. Sin tercera fase. Se conservan el registro del descarte y la evidencia.
 - [[Gestión remota de básculas públicas]] · Las instalaciones con cifras observables quedan por debajo de 150 € mensuales de media antes de costes. Sin contrato de gestión remota verificado.
 - Ambas bancas de 1.250 y 2.000 € quedan sin oportunidad nueva validada. Gasto incremental directo, capital expuesto e ingresos propios de esta sesión, 0 €.
 
