@@ -33,6 +33,7 @@ Cada ficha indica el nivel de evidencia y cuándo cambiar la decisión. Las menc
 - [[ZitsArbitrage]]
 
 ## Descartado para el objetivo
+- [[Recompra de objetivos fotográficos]] · Tasación previa sin compromiso
 - [[Excedentes de automatización]]
 - [[Recompensas de software abierto]]
 - [[Subastas de botellas en depósito]]
@@ -53,6 +54,7 @@ Cada ficha indica el nivel de evidencia y cuándo cambiar la decisión. Las menc
 - [[Skins de CS2]]
 
 ## En validación
+- [[Utilidades por uso en Apify]] · Conversor genérico archivado
 - [[Amazon FBA mayorista]]
 - [[Generadores para Blender]]
 
@@ -73,6 +75,7 @@ Cada ficha indica el nivel de evidencia y cuándo cambiar la decisión. Las menc
 - [[Economías virtuales]]
 
 ## Baja prioridad
+- [[Compra de aplicaciones Android]]
 - [[Fusiones]]
 - [[Promociones con cobertura]]
 - [[Tarjetas regalo]]

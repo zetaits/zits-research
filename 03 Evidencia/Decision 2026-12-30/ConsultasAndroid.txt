@@ -1,0 +1,29 @@
+30-12-2026 · H20 · España · lectura pública sin cuenta
+Consultas
+site:support.google.com/googleplay/android-developer transfer apps developer account payment reports transfer reviews
+site:support.google.com/googleplay/android-developer developer registration Spain merchant USD supported locations
+site:flippa.com Android App for sale $500 $1,000 App Android App monthly profit Google Play
+site:support.google.com/googleplay/android-developer payout 15th EFT payments Google Play merchant developers minimum payout EUR Spain
+site:support.google.com/admob payment thresholds EUR payment 70 euro bank transfer Spain
+
+Fuentes
+https://support.google.com/googleplay/android-developer/answer/6230247?rd=1
+Google Play permite el traspaso entre cuentas activas conformes. 25 USD para alta nueva. Perfil de pago activo para apps de pago o productos integrados. Viajan usuarios, valoraciones, ficha y suscripciones. Pedidos anteriores y registros de abono quedan en origen. Exportar antes. Si cambia la moneda, la app con solo compras integradas queda sin publicar hasta revisar precios y republicar. Migrar servicios y verificar titularidad por separado.
+https://support.google.com/googleplay/android-developer/answer/9306917?hl=en-GB
+España admite registro de desarrollador y comercio, EUR.
+https://support.google.com/paymentscenter/answer/7159355
+Google Play inicia pago de ventas el día 15 del mes siguiente, sujeto a umbrales y datos bancarios. EFT puede tardar 2-3 días hábiles.
+https://support.google.com/admob/answer/2772208?hl=es
+El umbral de pago para AdMob en EUR es 70, distinto del canal de ventas Play.
+https://flippa.com/buy/apps/android
+Primera página pública en orden por defecto, posiciones 1–50 de 137, sin pretensión de representar el mercado ni de validar derechos. Transcripción de campos numéricos en OfertasAndroid.csv. K se expande ×1000 conservando el redondeo de origen. Cuando hay descuento se toma el importe rebajado. Las denominaciones genéricas corresponden a títulos visibles, no a identificación de paquete. No inferir una liquidación de los beneficios declarados. La etiqueta de verificación del portal no sustituye doce informes mensuales conciliados. Tres subastas y una participación del 50 % se separan de los 46 anuncios con precio pedido. Sin verificación de disponibilidad para un comprador concreto.
+https://flippa.com/15334751-multi-card-keno
+La lista muestra 205 USD y 18 pujas. El detalle muestra 200 USD, 17 pujas, reserva 100 USD y compra inmediata 1.800 USD. Diferencia entre capturas. No hay remate conocido. El detalle financiero requiere registro. La cifra de beneficio de 166 USD/mes solo es declaración del anuncio.
+https://flippa.com/14621111-scratch-the-date
+https://flippa.com/15114425-ps-remote-play
+Precios rebajados de 199 y 525 USD. Beneficio declarado mensual de 5 y 73 USD. No atribuir el total a Google Play, sobre todo si incluye iOS.
+https://flippa.com/11279180-digital-compass
+Ejemplo marcado vendido, precio no público. Beneficio anunciado de 546 USD/mes sin conciliación.
+
+Método
+FiltroAndroid.py prueba pérdida de precio más una sola alta ante retirada inmediata sin rescate. Sin incluir gastos de transacción ni mantenimiento. Los cambios de 0,80 / 0,90 / 1,00 EUR por USD son supuestos. El filtro no pretende estimar probabilidad ni valorar una empresa. Se excluyen pujas sin remate y ventas parciales. La hipótesis de coste completo perdido difiere de una mera retención de pago. Falta serie de devoluciones, tráfico orgánico, horas de soporte y acceso personal. No se verificaron abonos o cobros propios.

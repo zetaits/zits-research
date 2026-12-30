@@ -3,6 +3,8 @@
 
 | Caso | Periodo y hecho verificable | Límite | Evidencia |
 |---|---|---|---|
+| automation-lab · extractor PDF | 30-12-2026 · 191 usuarios de 30 días y 10.828 ejecuciones acumuladas | Sin volumen pagado ni ingresos | [[Uso y facturación de utilidades]] |
+| Scratch The Date | 30-12-2026 · 199 USD pedidos y 5 USD de beneficio mensual declarado | Sin precio de cierre ni informes de pago | [[Compra de aplicaciones Android]] |
 | danlopes18-ctrl | 21-12-2026 · 250 USD declarados pagados vía Upwork | Sin segundo mes verificado | [[SeguimientoEncargos.json]] |
 | tscircuit/3d-viewer | Octubre 2025 · 250 USD adjudicados, 175 marcados pagados | Varios participantes, sin extractos | [[Premios de mantenimiento]] |
 | DecorationX Christmas | 29-12-2026 · 34.742 descargas acumuladas, cuenta de siete días en la creación | Se desconoce la atribución publicitaria | [[Reparto diario y autores recientes]] |

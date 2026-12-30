@@ -24,8 +24,11 @@ Pistas para explorar. Ninguna acredita ingresos. Al promover una pista enlaza su
 | H17 | Encargos de interfaz con precio público | Separar adjudicación, revisión y repetición de pago | [[Encargos de interfaz en Expensify]] |
 | H18 | Reventa de botellas en depósito | Cruzar remates tras costes y exigir reventa interna | [[Subastas de botellas en depósito]] |
 | H19 | Retirada de entradas MTGO | Verificar permiso del operador | [[Economías virtuales]] · variante excluida |
-| H20 | Compra de pequeños catálogos digitales con ventas previas | Comprobar cesión de derechos y continuidad de ventas en el canal, doce meses liquidados y pérdida al retirarse el catálogo | Nueva |
-| H21 | Recompra de objetivos fotográficos usados por estado | Exigir precio vinculante por grado y tercero que gestione inspección, rechazo y devolución | Nueva |
+| H20 | Compra de pequeños catálogos digitales con ventas previas | Comprobar cesión de derechos y continuidad de ventas en el canal, doce meses liquidados y pérdida al retirarse el catálogo | [[Compra de aplicaciones Android]] · muestra archivada |
+| H21 | Recompra de objetivos fotográficos usados por estado | Exigir precio vinculante por grado y tercero que gestione inspección, rechazo y devolución | [[Recompra de objetivos fotográficos]] · descartada la tasación inicial |
 | H22 | Filtro de compras FBA con límites propios de caja y caída | Validar primero un lote y comparar con herramienta comercial sobre los mismos catálogos y costes | [[Amazon FBA mayorista]] |
+| H23 | Herramientas alojadas con cobro por ejecución | Separar ejecuciones pagadas, rendimiento por lote y coste de proceso. Detenerse ante uso sin facturas | [[Utilidades por uso en Apify]] · PDF genérico archivado |
+| H24 | Utilidades de pago recurrente en el catálogo de Atlassian | Buscar dos autores con liquidaciones, altas de pago, renovaciones y horas de soporte. Separar instalaciones de pruebas gratuitas y venta consultiva. Si no se distingue el canal, parar | Nueva · siguiente exploración |
+| H25 | Licencia recurrente de datos agregados originales en un mercado de datos empresariales | Comprobar venta autoservicio desde España, permiso de redistribución, cobros de pequeños proveedores y horas de actualización. Parar ante captación comercial o venta privada obligatoria | Nueva · alternativa a H24 |
 
 Las referencias FBA y WFS aportadas por el usuario inspiran H01. Sin acceso personal ni rendimiento verificado. AHC074 de AtCoder exige residencia japonesa para la final presencial. Buscar otras convocatorias H04. Ver [[ConsultasCanales.txt]]. Las posibilidades condicionadas a una futura residencia no integran la caja actual.

@@ -1,7 +1,10 @@
 # Zits Research
-**29 de diciembre de 2026** · Ingresos digitales · Banca de 1.250–2.000 €
+**30 de diciembre de 2026** · Ingresos digitales · Banca de 1.250–2.000 €
 
 > [!summary] Última decisión
+> [[Explorar o profundizar]] · Seguir explorando sin comprometer capital. Ninguna de 58 fichas acredita todos los filtros. Siguiente paso, H24 en [[Banco de hipótesis]]. Buscar liquidaciones recurrentes por operador. [[Lotes pequeños y salida en FBA]] cierra la muestra actual.
+
+> [!info] Revisión anterior de FBA
 > [[Amazon FBA y ventaja competitiva]] · FBA pendiente en ambas bancas. Buscar condiciones de compra, demanda capturable y salida antes de desarrollar. Cambio de método para contrastar alternativas desde la criba.
 
 > [!info] Revisión de estrategias
@@ -48,6 +51,7 @@ Gestión desde el ordenador, sin captar clientes ni manipular mercancía. Se adm
 - [[ZitsKeepers - Cartera de protocolos]] · [[Liquity V2]], [[Compound III]] y seis protocolos adicionales. En pausa.
 
 ## Historial de decisiones
+- 30-12-2026 · [[Explorar o profundizar]]
 - 29-12-2026 · [[Amazon FBA y ventaja competitiva]]
 - 29-12-2026 · [[Selección y salidas verificables]] · Tres descartes y un canal fuera de foco.
 - [[Repartos y licencias de catálogo]] · [[Reparto diario y autores recientes]]

@@ -8,7 +8,6 @@ Este orden refleja qué conviene comprobar primero. No estima beneficios.
 
 | Orden | Ficha | Prueba decisiva |
 | --- | --- | --- |
-| 2 | [[Comercio con logística delegada]] | Verificar lote y salida con condiciones accesibles según Amazon FBA mayorista o buscar otro canal |
 | 3 | [[Contrasplits]] | Verificar abono por beneficiario en un intermediario español o europeo antes del censo anual |
 | 4 | [[Derechos de suscripción]] | Exigir préstamo confirmado, hora límite de ejercicio y precios cruzables por lote completo |
 

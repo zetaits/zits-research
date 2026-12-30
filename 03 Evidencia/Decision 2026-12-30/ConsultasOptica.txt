@@ -1,0 +1,22 @@
+H21 · 30-12-2026 · EUR · España peninsular · Consulta web pública manual de fichas y contratos, sin solicitar cotizaciones ni aportar datos.
+Consultas:
+site:mpb.com/es-es términos condiciones vender equipo oferta revisión venta profesional precio rechazado envío objetivos España
+venta objetivos fotográficos usados tienda España compramos revisar tasación objetivos devolución transferencia Fotocasión Casanova Foto Dinasa
+site:kamera-express.es vende equipo oferta inspección envío rechazo objetivos tasación España
+site:mpb.com/es-es/producto/canon-ef-50mm-f-1-8-stm SKU estado excelente Precio €
+site:esphoto.eu/es objetivo canon ef 50mm f/1.8 STM ocasión producto €
+site:es.webuy.com Canon EF 50mm f/1.8 STM pagamos efectivo España CeX
+
+Datos extraídos por lectura. Los operadores explican sus procedimientos. No hay observación de ventas cerradas, de la demanda mensual, de pagos de terceros ni de cobros propios.
+https://www.mpb.com/es-es/ayuda/terminos-y-condiciones-generales
+1.2 admite comerciantes en general. 7.1.2 exige propiedad legítima y procedencia admisible. 7.1.3 permite rechazar tras el envío. 7.3.3 cotización no vinculante. 7.4.1 recogida a dirección elegida dentro de UE, excluye Canarias. 7.4.4 y 7.4.11 etiquetado y embalaje exigidos. 7.4.6 cuesta 10 € repetir recogida fallida por causa del vendedor. 7.5.5 devolución sin cargo al rechazar valoración modificada salvo devolución fallida imputable al vendedor. 7.5.7 revisión o cancelación, p. ej. por hongos. 7.5.9 orienta a 2–5 días hábiles de revisión y pago normalmente en tres hábiles tras comprobaciones. No incluye transporte desde España ni disponibilidad bancaria. 7.5.10 oferta con IVA si procede. 14.1 transferencia bancaria.
+https://www.esphoto.eu/es/sobre-comprar-vender-online
+Vender tu equipo. Aceptan casi todos los Canon EF y RF como categoría. Ofertan por correo, entregan etiquetas, permiten UPS o recogida y pueden revisar precio al inspeccionar. Retorno a su cargo si se rechaza ajuste. Transferencia normalmente al llegar y documento de identidad. Sin circuito B2B español integral verificado.
+https://www.cashconverters.es/es/es/venta/fotografia/objetivos-fotograficos/
+Pasos 2–5. Tasación previa por internet, finalización en tienda. Sin delegación acreditada.
+https://www.mpb.com/es-es/producto/canon-ef-50mm-f-1-8-stm
+En página abierta, Canon EF 50 mm f/1.8 STM, 131 unidades anunciadas a 92–120 €, SKU 4341640 excelente a 105 €. La ficha indexada mostraba 134 unidades a 92–105 €. Inventario variable, no ofertas de recompra. No confundir con EF 50 mm f/1.8 II.
+https://www.esphoto.eu/en/lenses/canon-ef-50mm-f1.8-stm
+El índice mostraba FLGLK A 80 €. Al abrir la página solo había alerta de disponibilidad. No usar ese precio como compra ejecutable ni deducir una venta.
+
+Sensibilidad sin operación real, margen en EUR por unidad. Hipótesis de 92 de compra + 8 de variables anticipados (sin tarifa contrastada) y salida a 110, fijos cero. No se asigna esta recompra a ningún operador. Requeriría vender por encima de varios PVP ofertados, sin evidencia. Unidades necesarias = techo(objetivo / 10) = 10 / 80 para 100 / 800. Caja máxima teórica por vuelta a 100 = suelo(banca / 100) = 12 / 20, o 7 / 4 vueltas para 800 si siempre se repone. Simular descuento del 20 % sobre 110 y aceptar 88 da −12 por unidad, −144 / −240 en lote completo, supera 125 / 200. Si se rechaza la revisión, aún hay inventario y se desconoce valor de realización. Pérdida total sin recuperación de dos / tres unidades = 200 / 300. Un fallo de recogida de 10 € imputable al vendedor en MPB consumiría el margen de una unidad. Sin coste empresarial, régimen fiscal, rotación ni horas demostradas.

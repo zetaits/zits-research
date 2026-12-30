@@ -2,6 +2,8 @@
 [[Panel de investigación]] · [[00 Inicio]]
 
 ## Para continuar
+[[Explorar o profundizar]] · H24 y, si falta evidencia de pagos, H25. La cola de fichas existentes solo se reactiva con los datos indicados en cada prueba.
+
 1. [[Como continuar]] da la última decisión y la siguiente prueba.
 2. [[Mapa de familias económicas]] y [[Banco de hipótesis]] guían el descubrimiento.
 3. [[Método de selección]] define los filtros y el orden de comparación.

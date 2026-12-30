@@ -3,6 +3,10 @@
 
 | Fuente y corte | Utilidad | Límite y enlace local |
 |---|---|---|
+| [PixelQuality](https://pixelquality.pt/condicoes-gerais-de-venda-b2b.html) y [Territorio FBA](https://territoriofba.com/logistica/) · 30-12-2026 | Preparación, coste y plazos | [[Lotes pequeños y salida en FBA]] · sin recompra ni demanda confirmadas |
+| [Google Play](https://support.google.com/googleplay/android-developer/answer/6230247?hl=en) · 30-12-2026 | Continuidad del canal | [[Compra de aplicaciones Android]] · informes anteriores en origen |
+| [MPB](https://www.mpb.com/es-es/ayuda/terminos-y-condiciones-generales) · 30-12-2026 | Alcance de la tasación | [[Recompra de objetivos fotográficos]] · revisión posible |
+| [Apify Store](https://docs.apify.com/api/v2/store-get) · 30-12-2026 | Contadores de uso | [[Uso y facturación de utilidades]] · sin pagos individuales |
 | [Tarjeta FBA España](https://m.media-amazon.com/images/G/02/sell/images/261014-FBA-Rate-Card-ES.pdf) · 29-12-2026 | Tramos de gestión, retirada y almacén | [[Caja y ventaja en Amazon FBA]] · Revalidar 2027 |
 | [Seller Assistant](https://www.sellerassistant.app/es/tools/price-list-analyzer/) · 29-12-2026 | Funciones declaradas del analizador comercial | Sin prueba en cuenta · [[Caja y ventaja en Amazon FBA]] |
 | [Expensify](https://github.com/Expensify/App/issues/106940#issuecomment-7928581332) · 29-12-2026 | Pago declarado por el proyecto | [[Encargos de interfaz en Expensify]] · sin extracto |

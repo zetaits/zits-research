@@ -1,6 +1,6 @@
 ---
 estado: En validación
-revision: 2026-12-29
+revision: 2026-12-30
 tags: [estrategia]
 aliases: [FBA Wholesale, Amazon Wholesale, Reventa mayorista en Amazon]
 confianza: baja
@@ -32,3 +32,4 @@ No incorporar a cartera ni construir sistema de escaneo. Reabrir tras condicione
 
 ## Registro
 - 29-12-2026 · Revisión a petición del usuario. A 45 días el favorable exige 3.195 € en la simulación para 800 €. No se abrieron cuentas ni se compró inventario.
+- 30-12-2026 · [[Lotes pequeños y salida en FBA]] acredita condiciones públicas de proveedores y un centro de preparación. Se cierra la muestra de 50 referencias. En las seis ligeras con precio externo y porte, incluso el mejor margen parcial repetido al tamaño máximo del estrés queda bajo 100 €/mes. La devolución a 14 días en crédito no cubre el ciclo simulado de 45. Reabrir con ventas capturables y otra oferta que supere el estrés. Sin desarrollo ni compras.

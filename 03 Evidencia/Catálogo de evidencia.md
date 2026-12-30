@@ -1,6 +1,14 @@
 # Catálogo de evidencia
 [[00 Inicio]] · [[Liquity - Auditoria del operador]]
 
+## Decisión de cartera · 30-12-2026
+[[Explorar o profundizar]] · Carpeta `Decision 2026-12-30`. Desde ella ejecutar `python PruebasDecision.py` y `python FiltroAndroid.py` sin red. Las capturas PowerShell son opcionales, de lectura pública y guardan nuevos cortes, sin programación.
+
+- [[Lotes pequeños y salida en FBA]] · [[CondicionesH01.csv]] · [[ConsultasH01.txt]] · [[PixelMuestra.csv]] · [[CapturaAft.ps1]] · [[Aft-20261230135439.csv]] · [[OfertasH01.csv]] · [[UmbralesLote.csv]].
+- [[Compra de aplicaciones Android]] · [[ConsultasAndroid.txt]] · [[OfertasAndroid.csv]] · [[FiltroAndroid.py]].
+- [[Recompra de objetivos fotográficos]] · [[ConsultasOptica.txt]] · [[PruebasDecision.py]].
+- [[Uso y facturación de utilidades]] · [[ConsultasUtilidades.txt]] · [[CapturaActores.ps1]] · [[MuestraActores.json]] · [[VolumenActores.csv]].
+
 ## Liquity
 - [[Pagos27.csv]] · Una fila por ejecución del operador, 2025 y 2026.
 - [[Meses.csv]] · Actividad, flujo después del gas y devoluciones posibles de 2026.

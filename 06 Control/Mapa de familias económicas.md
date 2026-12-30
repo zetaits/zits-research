@@ -19,6 +19,9 @@
 | Herramientas descargables | [[Generadores para Blender]] y [[Complementos de JetBrains]] | ¿Hay demanda sin cupones ni audiencia previa? |
 | Reparto publicitario del catálogo | [[Recompensas de Modrinth]] | ¿Qué cuota liberada llega a autores recientes? |
 | Mantenimiento de software abierto remunerado | [[Recompensas de software abierto]] · [[Encargos de interfaz en Expensify]] | ¿Qué parte del pago depende de aprobación discrecional y competencia? |
+| Compra de catálogos digitales | [[Compra de aplicaciones Android]] | ¿Sobreviven distribución y cobros al traspaso dentro del riesgo admisible? |
+| Software alojado por uso | [[Utilidades por uso en Apify]] | ¿Cuántas ejecuciones de pago y documentos por lote se liquidan realmente? |
+| Recompra sujeta a inspección | [[Recompra de objetivos fotográficos]] | ¿Puede asegurarse la salida antes de comprometer caja? |
 
 ## Métodos independientes
 - Sigue pagos a terceros cuando existan registros, midiendo concentración, tamaño del participante pequeño y meses sin premio. La ausencia de pagos públicos no elimina una idea.

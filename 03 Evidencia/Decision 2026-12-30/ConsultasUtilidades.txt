@@ -1,0 +1,17 @@
+30-12-2026 · Investigación documental pública. Consultas de descubrimiento:
+site:docs.apify.com payouts monetization profits
+site:apify.com PDF converter pay per
+site:apify.com developer income results
+site:apify.com pdf to markdown pricing monthly active users pdf converter Apify store pdf text extractor
+GET https://api.apify.com/v2/store?search=pdf%20to%20markdown&limit=1 prueba de esquema excluida.
+CapturaActores.ps1 reproduce las 20 consultas, cada URL y fecha UTC están en MuestraActores.json. Sin autenticación. Campos seleccionados de la respuesta pública: id, título, URL, estado, stats y modelo. Límites de 15 por búsqueda. El campo total se guarda tal como se recibe y no se interpreta como tamaño de mercado. Los programas de captura opcionales escriben nombres nuevos para conservar el corte. No se ejecutó ningún Actor.
+Validación: https://docs.apify.com/api/v2/store-get
+https://docs.apify.com/actors/monetize/pay-per-event 80 % menos uso, planes pagados.
+https://docs.apify.com/actors/monetize/monthly-payouts 11, 21–25 y umbrales de 20 o 100 USD.
+https://docs.apify.com/legal/store-publishing-terms-and-conditions §§7,9,10 estimaciones y KYC.
+https://apify.com/automation-lab/pdf-text-extractor precio de arranque 0,005 USD. Por archivo 0,003 Bronze, 0,0027 Silver y 0,0024 Gold. Suplemento por páginas por encima de 50 anunciado para 31-12-2026 a las 13 UTC. No modelado.
+https://apify.com/lergassy/pdf-text-extractor anuncia 0,003 USD por PDF y 0,0001 por página.
+https://apify.com/memo23/pdf-text-extractor cobro por evento.
+https://apify.com/gochujang/pdf-text-extractor no accesible en el visor. Datos numéricos de la API.
+https://github.com/microsoft/markitdown MIT. No se instaló software.
+Sin facturas, liquidaciones ni horas de operador verificadas. No atribuir ingresos de otras categorías a esta muestra.

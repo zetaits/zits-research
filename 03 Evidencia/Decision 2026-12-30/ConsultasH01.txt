@@ -1,0 +1,25 @@
+30-12-2026. Consultas públicas en web, sin cuentas ni presupuestos.
+proveedores Amazon fba mayorista España pedido mínimo EAN catálogo IVA Amazon proveedores venta mayorista marcas reventa
+prep center España FBA retirada de inventario Amazon precios devoluciones por unidad etiquetas centros de preparación FBA España
+site:puckator.es pedido mínimo IVA lista de precios archivo producto csv precios envío España mayorista
+site:qogita.com Amazon FBA mínimo compra España 2026 precio factura distribuidores csv envío España
+site:help.qogita.com 'minimum order value' Spain catalog price list buyer 500 CSV delivery Amazon FBA prep center
+site:help.qogita.com Spain shipping delivery buyers costs prep centers shipment EU continental wholesale returns
+"Amazon FBA" mayorista "sin pedido mínimo" España vender Amazon entregas directamente España productos al mayor etiquetas Amazon FBA distribución -puckator -curso
+"Amazon FBA" al por mayor mayorista sin mínimo pedido "España" proveedor "etiquetado" amazon sin mínimo EAN marca
+"8412595202509" Amazon.es paellera 50 cm paellera precio España amazon ASIN
+"8435450469022" Amazon.es burlete 6 m marrón España ASIN precio
+"8435450480997" Amazon.es precio ASIN Linterna Wolfpack 800
+"8435450464652" Amazon.es precio ASIN 25mm 10
+"8435450479854" amazon.es precio 500 W amoladora precio España amazon ASIN
+"8435450407765" Amazon.es precio sartén precio 22 España
+site:latiendadeelectricidad.com gastos de envío Península portes 50 4,95 España península gastos de envío transporte
+https://www.latiendadeelectricidad.com/es/content/7-gastos-de-envio indica 4,50 EUR estándar peninsular por debajo de 50 EUR salvo voluminosos. Se usa una unidad por envío. Las cifras de OfertasH01.csv son ofertas alternativas, sin identificación de ASIN ni ventas cerradas. Selección dirigida de tres cruces por EAN y referencia con precios legibles. Visor falló en Precium y Bricoset para linterna. El CSV público sí se descargó directamente tras fallar en el visor. No repetir descripciones ni imágenes comerciales del catálogo.
+
+Contraste posterior al filtro, misma fecha. Consultas "8435450462115" precio wolfpack amazon hoja calar 07120100, "8435231924931" pincel brico Amazon precio "12012675", "8435450469022" burlete amazon.es 05190138 wolfpack precio, "8000071911214" precio tamiz 12x60 wolfpack 13130560 IVA y "13130560" tamiz nylon anclajes químicos 12x60. Acceso directo de búsqueda a Amazon.es bloqueado. Sin ASIN ni ventas utilizables.
+Cuarto cruce añadido tras identificar la referencia con menor umbral simulado. Carrefour Marketplace, 8000071911214, 4,11 EUR con envío gratis anunciado, referencia anterior de 6,17 EUR. Vista indexada hace ocho meses, fechas de entrega de abril a mayo. Es un contraste histórico externo. Sin garantía de vigencia, equivalencia de lote o aplicabilidad a Amazon. VicHome https://vichome.es/products/tamiz-nylon-para-anclajes-quimicos-12-x-60-mm confirma SKU y EAN, una unidad, pero 0,26 EUR indexados y 0,69 en página antigua. No utilizar. La oferta del estuche es también una vista antigua (siete meses).
+Otro indicio aparte, sin porte contrastado. https://tiendadelnegocio.es/producto/hoja-sierra-calar-metal-grueso-5-piezas-hss-21-tpi/ 9,95 EUR por 8435450462115, cinco piezas. Menos de diez en la muestra de proveedor. Se excluye del cruce con transporte.
+Contraste dimensional. La herramienta web solo pudo abrir 1 de 15 fichas AFT en lote. Consultado https://www.aftgrupo.com/robots.txt y GET públicos de /productos/ref- + referencia en PowerShell. CapturaAft.ps1 conserva URLs, hora UTC y campos de las 15 fichas en el CSV Aft. Se recuperaron todas. Las clases tarifarias son hipotéticas hasta medir producto empaquetado. No se asigna a un artículo una tarifa real.
+Otros términos: site:sell.amazon.es 2027 cambios tarifas logística amazon España FBA sobre estándar 2026 210. Sin tarifa específica de 2027 confirmada. https://sell.amazon.es/precios se verificaron los planes. Para logística y eliminación se mantienen exclusivamente sensibilidades del estudio del 29.
+
+Extensión a las otras cinco referencias compatibles por dimensión. Búsqueda individual por EAN + site:carrefour.es "Envío" precio y, si falta, EAN + precio España envío site:latiendadeelectricidad.com OR site:bricoset.com OR site:carrefour.es. Las cuatro últimas filas proceden de índices de 3, 1, 7 y 5 meses de antigüedad respectivamente. Vistas FR y GB de la tienda española de Granada, se supone IVA y tarifa peninsular de una unidad. Ficha directa de Carrefour del pincel no accesible, resultado indexado con entrega en mayo. En el tapón la consulta abierta dio precio menor que el índice de 4,85. Tomar en cada caso la primera oferta con transporte. La única referencia sin total es 06200510. Consulta "8435231918534" 06200510 precio alcayatas 7 uds envío España y site:modosat.com envíos península. https://modosat.com/tienda/producto/alcayatas-punta-acero-17x50-mm-brico-self-7-unidades/ marca 4,13 EUR IVA incluido sin porte conocido, https://vichome.es/products/alcayatas-punta-acero-17x50-mm-brico-self-7-unidades exige cinco paquetes. No imputar cero al transporte.

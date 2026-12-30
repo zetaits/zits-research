@@ -1,0 +1,4962 @@
+[
+  {
+    "query": "pdf to markdown",
+    "utc": "2026-12-30T12:51:53.2607761Z",
+    "url": "https://api.apify.com/v2/store?search=pdf%20to%20markdown&limit=15",
+    "total": 15,
+    "items": [
+      {
+        "id": "yLH9HFNd8bpZjF2At",
+        "title": "PDF to Text Extractor - PDF Parser, PDF to Markdown & OCR",
+        "url": "https://apify.com/gochujang/pdf-text-extractor",
+        "notice": "NONE",
+        "stats": {
+          "totalUsers": 363,
+          "totalRuns": 2530,
+          "totalUsers7Days": 14,
+          "totalUsers30Days": 36,
+          "totalUsers90Days": 109,
+          "actorReviewRating": 0,
+          "actorReviewCount": 0
+        },
+        "model": "PAY_PER_EVENT"
+      },
+      {
+        "id": "5Z6nOka1yB74YDPyI",
+        "title": "PDF Text Extractor — PDF to Text, Markdown, Pages & Metadata",
+        "url": "https://apify.com/automation-lab/pdf-text-extractor",
+        "notice": "NONE",
+        "stats": {
+          "totalUsers": 942,
+          "totalRuns": 10828,
+          "totalUsers7Days": 66,
+          "totalUsers30Days": 191,
+          "totalUsers90Days": 409,
+          "actorReviewRating": 0,
+          "actorReviewCount": 0
+        },
+        "model": "PAY_PER_EVENT"
+      },
+      {
+        "id": "cpzVqHJdUZNVVcHyl",
+        "title": "X(Twitter) Article to Markdown",
+        "url": "https://apify.com/fastcrawler/x-twitter-article-to-markdown",
+        "notice": "NONE",
+        "stats": {
+          "totalUsers": 391,
+          "totalRuns": 7617,
+          "totalUsers7Days": 19,
+          "totalUsers30Days": 55,
+          "totalUsers90Days": 127,
+          "actorReviewRating": 0,
+          "actorReviewCount": 0
+        },
+        "model": "PAY_PER_EVENT"
+      },
+      {
+        "id": "MyxRKaOCbfJ6m5WKX",
+        "title": "Web Unblocker & URL to Markdown: Cloudflare Bypass, PDF & Bulk",
+        "url": "https://apify.com/epctex/web-fetch",
+        "notice": "NONE",
+        "stats": {
+          "totalUsers": 69,
+          "totalRuns": 29496,
+          "totalUsers7Days": 12,
+          "totalUsers30Days": 40,
+          "totalUsers90Days": 53,
+          "actorReviewRating": 0,
+          "actorReviewCount": 0
+        },
+        "model": "PAY_PER_EVENT"
+      },
+      {
+        "id": "9PSGnlSJfR2MtJVat",
+        "title": "Fetch URL, Web Page & Website Content to Markdown, HTML, Text",
+        "url": "https://apify.com/shelvick/smart-page-fetcher",
+        "notice": "NONE",
+        "stats": {
+          "totalUsers": 231,
+          "totalRuns": 11898,
+          "totalUsers7Days": 21,
+          "totalUsers30Days": 40,
+          "totalUsers90Days": 92,
+          "actorReviewRating": 0,
+          "actorReviewCount": 0
+        },
+        "model": "PAY_PER_EVENT"
+      },
+      {
+        "id": "CHKsxediii7qy8dJT",
+        "title": "X (Twitter) Articles to Markdown Scraper",
+        "url": "https://apify.com/automation-lab/x-articles-scraper",
+        "notice": "NONE",
+        "stats": {
+          "totalUsers": 108,
+          "totalRuns": 674,
+          "totalUsers7Days": 25,
+          "totalUsers30Days": 33,
+          "totalUsers90Days": 63,
+          "actorReviewRating": 0,
+          "actorReviewCount": 0
+        },
+        "model": "PAY_PER_EVENT"
+      },
+      {
+        "id": "VDomxt0zSakAhxtdU",
+        "title": "X (Twitter) Article Scraper | $0.00015/Article | Pay-Per-Result",
+        "url": "https://apify.com/xquik/x-article-scraper",
+        "notice": "NONE",
+        "stats": {
+          "totalUsers": 368,
+          "totalRuns": 4898,
+          "totalUsers7Days": 62,
+          "totalUsers30Days": 179,
+          "totalUsers90Days": 302,
+          "actorReviewRating": 4.999999999999999,
+          "actorReviewCount": 3
+        },
+        "model": "PAY_PER_EVENT"
+      },
+      {
+        "id": "9f4xxNlF6tJ1O9kKZ",
+        "title": "Website Content Crawler - Clean Text, Markdown & RAG Chunks",
+        "url": "https://apify.com/topapi/website-content-crawler",
+        "notice": "NONE",
+        "stats": {
+          "totalUsers": 162,
+          "totalRuns": 9295,
+          "totalUsers7Days": 29,
+          "totalUsers30Days": 83,
+          "totalUsers90Days": 114,
+          "actorReviewRating": 0,
+          "actorReviewCount": 0
+        },
+        "model": "PAY_PER_EVENT"
+      },
+      {
+        "id": "6QnE4O82N1arpUo9k",
+        "title": "Stealth Web to Markdown API - HTML, CSS & Contacts",
+        "url": "https://apify.com/lentic_clockss/stealth-web-scraper",
+        "notice": "NONE",
+        "stats": {
+          "totalUsers": 335,
+          "totalRuns": 4428,
+          "totalUsers7Days": 2,
+          "totalUsers30Days": 8,
+          "totalUsers90Days": 34,
+          "actorReviewRating": 0,
+          "actorReviewCount": 0
+        },
+        "model": "PAY_PER_EVENT"
+      },
+      {
+        "id": "Hma37xmYdCFGVTWTh",
+        "title": "PDF Text Extractor — Markdown, OCR & Metadata",
+        "url": "https://apify.com/memo23/pdf-text-extractor",
+        "notice": "NONE",
+        "stats": {
+          "totalUsers": 747,
+          "totalRuns": 30239,
+          "totalUsers7Days": 29,
+          "totalUsers30Days": 112,
+          "totalUsers90Days": 416,
+          "actorReviewRating": 5,
+          "actorReviewCount": 2
+        },
+        "model": "PAY_PER_EVENT"
+      },
+      {
+        "id": "kzp5Q8SUwTlVMTk12",
+        "title": "Image to Text OCR - Extract Text from Images & PDFs",
+        "url": "https://apify.com/zenomastro/image-ocr-text-extractor",
+        "notice": "NONE",
+        "stats": {
+          "totalUsers": 653,
+          "totalRuns": 2661,
+          "totalUsers7Days": 81,
+          "totalUsers30Days": 240,
+          "totalUsers90Days": 434,
+          "actorReviewRating": 0,
+          "actorReviewCount": 0
+        },
+        "model": "PAY_PER_EVENT"
+      },
+      {
+        "id": "oswTfkC2bDo3rWgOi",
+        "title": "PDF Text Extractor — PDF to Text, Markdown, Tables & OCR",
+        "url": "https://apify.com/lergassy/pdf-text-extractor",
+        "notice": "NONE",
+        "stats": {
+          "totalUsers": 70,
+          "totalRuns": 875,
+          "totalUsers7Days": 7,
+          "totalUsers30Days": 21,
+          "totalUsers90Days": 36,
+          "actorReviewRating": 0,
+          "actorReviewCount": 0
+        },
+        "model": "PAY_PER_EVENT"
+      },
+      {
+        "id": "bk0Hsjd7K1wQcH6Vs",
+        "title": "Website to Markdown for RAG: Crawl & Changed Pages",
+        "url": "https://apify.com/cliqtomedia/website-to-markdown",
+        "notice": "NONE",
+        "stats": {
+          "totalUsers": 87,
+          "totalRuns": 2848,
+          "totalUsers7Days": 19,
+          "totalUsers30Days": 22,
+          "totalUsers90Days": 23,
+          "actorReviewRating": 0,
+          "actorReviewCount": 0
+        },
+        "model": "PAY_PER_EVENT"
+      },
+      {
+        "id": "ZiFqTUcnQrJce42OE",
+        "title": "HTTP Request & Bulk API Calls: Extract JSON, URL to Markdown",
+        "url": "https://apify.com/tinplatelabs/agent-http",
+        "notice": "NONE",
+        "stats": {
+          "totalUsers": 30,
+          "totalRuns": 476,
+          "totalUsers7Days": 2,
+          "totalUsers30Days": 8,
+          "totalUsers90Days": 23,
+          "actorReviewRating": 0,
+          "actorReviewCount": 0
+        },
+        "model": "PAY_PER_EVENT"
+      },
+      {
+        "id": "54UKu9FllzMfPeEFO",
+        "title": "DOCX to Markdown & Word to Text: XLSX PPTX ODT ODP RTF",
+        "url": "https://apify.com/gochujang/docx-text-extractor",
+        "notice": "NONE",
+        "stats": {
+          "totalUsers": 32,
+          "totalRuns": 178,
+          "totalUsers7Days": 3,
+          "totalUsers30Days": 8,
+          "totalUsers90Days": 22,
+          "actorReviewRating": 0,
+          "actorReviewCount": 0
+        },
+        "model": "PAY_PER_EVENT"
+      }
+    ]
+  },
+  {
+    "query": "invoice parser",
+    "utc": "2026-12-30T12:51:54.8410169Z",
+    "url": "https://api.apify.com/v2/store?search=invoice%20parser&limit=15",
+    "total": 15,
+    "items": [
+      {
+        "id": "lLnKDJXM395nSyWXi",
+        "title": "Image to Text OCR API: Receipt & Invoice OCR, QR & Barcode",
+        "url": "https://apify.com/gochujang/image-ocr-extractor",
+        "notice": "NONE",
+        "stats": {
+          "totalUsers": 261,
+          "totalRuns": 1493,
+          "totalUsers7Days": 31,
+          "totalUsers30Days": 85,
+          "totalUsers90Days": 180,
+          "actorReviewRating": 0,
+          "actorReviewCount": 0
+        },
+        "model": "PAY_PER_EVENT"
+      },
+      {
+        "id": "mGV26EnaVDY2s8E1g",
+        "title": "YouTube Video Downloader — MP4/MP3, Subtitles, Bulk",
+        "url": "https://apify.com/memo23/youtube-video-downloader",
+        "notice": "NONE",
+        "stats": {
+          "totalUsers": 1042,
+          "totalRuns": 28179,
+          "totalUsers7Days": 203,
+          "totalUsers30Days": 425,
+          "totalUsers90Days": 786,
+          "actorReviewRating": 0,
+          "actorReviewCount": 0
+        },
+        "model": "PAY_PER_EVENT"
+      },
+      {
+        "id": "yLH9HFNd8bpZjF2At",
+        "title": "PDF to Text Extractor - PDF Parser, PDF to Markdown & OCR",
+        "url": "https://apify.com/gochujang/pdf-text-extractor",
+        "notice": "NONE",
+        "stats": {
+          "totalUsers": 363,
+          "totalRuns": 2530,
+          "totalUsers7Days": 14,
+          "totalUsers30Days": 36,
+          "totalUsers90Days": 109,
+          "actorReviewRating": 0,
+          "actorReviewCount": 0
+        },
+        "model": "PAY_PER_EVENT"
+      },
+      {
+        "id": "Hma37xmYdCFGVTWTh",
+        "title": "PDF Text Extractor — Markdown, OCR & Metadata",
+        "url": "https://apify.com/memo23/pdf-text-extractor",
+        "notice": "NONE",
+        "stats": {
+          "totalUsers": 747,
+          "totalRuns": 30239,
+          "totalUsers7Days": 29,
+          "totalUsers30Days": 112,
+          "totalUsers90Days": 416,
+          "actorReviewRating": 5,
+          "actorReviewCount": 2
+        },
+        "model": "PAY_PER_EVENT"
+      },
+      {
+        "id": "OYmaEgBLPCE3cDiCQ",
+        "title": "Earnings Call Transcript API - SEC 8-K Filings Parser & Monitor",
+        "url": "https://apify.com/johnvc/earnings-call-transcript-api",
+        "notice": "NONE",
+        "stats": {
+          "totalUsers": 57,
+          "totalRuns": 2683,
+          "totalUsers7Days": 3,
+          "totalUsers30Days": 18,
+          "totalUsers90Days": 35,
+          "actorReviewRating": 5,
+          "actorReviewCount": 1
+        },
+        "model": "PAY_PER_EVENT"
+      },
+      {
+        "id": "6uYLn3ySYBEa7YCzV",
+        "title": "AI Invoice Parser - Extract Receipt & Bill Data",
+        "url": "https://apify.com/ntriqpro/invoice-extraction-mcp",
+        "notice": "NONE",
+        "stats": {
+          "totalUsers": 3,
+          "totalRuns": 98,
+          "totalUsers7Days": 0,
+          "totalUsers30Days": 0,
+          "totalUsers90Days": 1,
+          "actorReviewRating": 0,
+          "actorReviewCount": 0
+        },
+        "model": "PAY_PER_EVENT"
+      },
+      {
+        "id": "yuL9OdjwYohfSypaz",
+        "title": "PDF Text Extractor & Invoice Parser · SiteVerdict",
+        "url": "https://apify.com/siteverdict/siteverdict-pdf-invoice-extractor",
+        "notice": "NONE",
+        "stats": {
+          "totalUsers": 2,
+          "totalRuns": 67,
+          "totalUsers7Days": 1,
+          "totalUsers30Days": 1,
+          "totalUsers90Days": 1,
+          "actorReviewRating": 0,
+          "actorReviewCount": 0
+        },
+        "model": "PAY_PER_EVENT"
+      },
+      {
+        "id": "E5MjN9GowX6maWUAz",
+        "title": "ZUGFeRD & Factur-X PDF to JSON - Invoice Parser & Extractor",
+        "url": "https://apify.com/kamerozkan/zugferd-facturx-pdf-to-json",
+        "notice": "NONE",
+        "stats": {
+          "totalUsers": 1,
+          "totalRuns": 132,
+          "totalUsers7Days": 0,
+          "totalUsers30Days": 0,
+          "totalUsers90Days": 1,
+          "actorReviewRating": 0,
+          "actorReviewCount": 0
+        },
+        "model": "PAY_PER_EVENT"
+      },
+      {
+        "id": "jwXw9BnyUbxPaRedF",
+        "title": "Invoice Parser & Extractor: PDF, Scan to JSON (EU, Bulgaria)",
+        "url": "https://apify.com/praised_tumbler/invoice-data-extractor-bulgaria-eu",
+        "notice": "NONE",
+        "stats": {
+          "totalUsers": 2,
+          "totalRuns": 75,
+          "totalUsers7Days": 1,
+          "totalUsers30Days": 1,
+          "totalUsers90Days": 1,
+          "actorReviewRating": 0,
+          "actorReviewCount": 0
+        },
+        "model": "PAY_PER_EVENT"
+      },
+      {
+        "id": "Au4UT5NhtCrsl9gLe",
+        "title": "LatAm E-Invoice Parser: DIAN, CFDI 4.0 and NF-e to JSON",
+        "url": "https://apify.com/ceibadata/latam-einvoice-parser",
+        "notice": "NONE",
+        "stats": {
+          "totalUsers": 2,
+          "totalRuns": 39,
+          "totalUsers7Days": 1,
+          "totalUsers30Days": 1,
+          "totalUsers90Days": 1,
+          "actorReviewRating": 0,
+          "actorReviewCount": 0
+        },
+        "model": "PAY_PER_EVENT"
+      },
+      {
+        "id": "elgFHBqucQCH68fLb",
+        "title": "Invoice Parser & OCR: PDF to JSON, CSV, Excel (No LLM)",
+        "url": "https://apify.com/steady_kahikatea/document-data-extractor",
+        "notice": "NONE",
+        "stats": {
+          "totalUsers": 2,
+          "totalRuns": 77,
+          "totalUsers7Days": 1,
+          "totalUsers30Days": 1,
+          "totalUsers90Days": 1,
+          "actorReviewRating": 0,
+          "actorReviewCount": 0
+        },
+        "model": "PAY_PER_EVENT"
+      },
+      {
+        "id": "9Y4g5WvWTocF5OLgN",
+        "title": "E-Invoice Parser · XRechnung, ZUGFeRD, Factur-X, UBL",
+        "url": "https://apify.com/siccscha/e-invoice-parser",
+        "notice": "NONE",
+        "stats": {
+          "totalUsers": 2,
+          "totalRuns": 117,
+          "totalUsers7Days": 1,
+          "totalUsers30Days": 1,
+          "totalUsers90Days": 1,
+          "actorReviewRating": 0,
+          "actorReviewCount": 0
+        },
+        "model": "PAY_PER_EVENT"
+      },
+      {
+        "id": "WGtrUPjV1h4sqvABl",
+        "title": "NF-e XML to JSON: Brazil Invoice Parser (NF-e, NFC-e)",
+        "url": "https://apify.com/br_data_hub/br-nfe-xml-parser",
+        "notice": "NONE",
+        "stats": {
+          "totalUsers": 2,
+          "totalRuns": 54,
+          "totalUsers7Days": 1,
+          "totalUsers30Days": 1,
+          "totalUsers90Days": 1,
+          "actorReviewRating": 0,
+          "actorReviewCount": 0
+        },
+        "model": "PAY_PER_EVENT"
+      },
+      {
+        "id": "A4WVo9jEHc1jetN0P",
+        "title": "Czech ISDOC Invoice Parser, VAT Checks and CNB Rates",
+        "url": "https://apify.com/alertviz/isdoc-invoice-adis-audit",
+        "notice": "NONE",
+        "stats": {
+          "totalUsers": 2,
+          "totalRuns": 14,
+          "totalUsers7Days": 1,
+          "totalUsers30Days": 1,
+          "totalUsers90Days": 1,
+          "actorReviewRating": 0,
+          "actorReviewCount": 0
+        },
+        "model": "PAY_PER_EVENT"
+      },
+      {
+        "id": "TKpbMcS6XYeXHVaKk",
+        "title": "Invoice Parser API: Receipts & PDF Invoices to JSON (OCR)",
+        "url": "https://apify.com/tudorlane/invoice-receipt-parse",
+        "notice": "NONE",
+        "stats": {
+          "totalUsers": 2,
+          "totalRuns": 35,
+          "totalUsers7Days": 1,
+          "totalUsers30Days": 1,
+          "totalUsers90Days": 1,
+          "actorReviewRating": 0,
+          "actorReviewCount": 0
+        },
+        "model": "PAY_PER_EVENT"
+      }
+    ]
+  },
+  {
+    "query": "pdf table",
+    "utc": "2026-12-30T12:51:56.1760639Z",
+    "url": "https://api.apify.com/v2/store?search=pdf%20table&limit=15",
+    "total": 15,
+    "items": [
+      {
+        "id": "yLH9HFNd8bpZjF2At",
+        "title": "PDF to Text Extractor - PDF Parser, PDF to Markdown & OCR",
+        "url": "https://apify.com/gochujang/pdf-text-extractor",
+        "notice": "NONE",
+        "stats": {
+          "totalUsers": 363,
+          "totalRuns": 2530,
+          "totalUsers7Days": 14,
+          "totalUsers30Days": 36,
+          "totalUsers90Days": 109,
+          "actorReviewRating": 0,
+          "actorReviewCount": 0
+        },
+        "model": "PAY_PER_EVENT"
+      },
+      {
+        "id": "wfjpX6F6cc9FxBogf",
+        "title": "Website Screenshot API — Full-Page, Element & Device Capture",
+        "url": "https://apify.com/cheapapi/website-screenshot-api",
+        "notice": "NONE",
+        "stats": {
+          "totalUsers": 1263,
+          "totalRuns": 35305,
+          "totalUsers7Days": 225,
+          "totalUsers30Days": 533,
+          "totalUsers90Days": 1000,
+          "actorReviewRating": 5,
+          "actorReviewCount": 1
+        },
+        "model": "PAY_PER_EVENT"
+      },
+      {
+        "id": "oswTfkC2bDo3rWgOi",
+        "title": "PDF Text Extractor — PDF to Text, Markdown, Tables & OCR",
+        "url": "https://apify.com/lergassy/pdf-text-extractor",
+        "notice": "NONE",
+        "stats": {
+          "totalUsers": 70,
+          "totalRuns": 875,
+          "totalUsers7Days": 7,
+          "totalUsers30Days": 21,
+          "totalUsers90Days": 36,
+          "actorReviewRating": 0,
+          "actorReviewCount": 0
+        },
+        "model": "PAY_PER_EVENT"
+      },
+      {
+        "id": "8ptlAAbheQERGA8rx",
+        "title": "PDF Table Extractor: Cross-Page Tables to CSV & JSON",
+        "url": "https://apify.com/aiqlabs/pdf-table-extractor",
+        "notice": "NONE",
+        "stats": {
+          "totalUsers": 3,
+          "totalRuns": 124,
+          "totalUsers7Days": 0,
+          "totalUsers30Days": 0,
+          "totalUsers90Days": 2,
+          "actorReviewRating": 0,
+          "actorReviewCount": 0
+        },
+        "model": "PAY_PER_EVENT"
+      },
+      {
+        "id": "8X6YnxLlhmRrOuwzX",
+        "title": "PDF to Excel – PDF Table Extractor & Bank Statement Converter",
+        "url": "https://apify.com/rowfeed/pdf-table-extractor",
+        "notice": "NONE",
+        "stats": {
+          "totalUsers": 3,
+          "totalRuns": 54,
+          "totalUsers7Days": 2,
+          "totalUsers30Days": 2,
+          "totalUsers90Days": 2,
+          "actorReviewRating": 0,
+          "actorReviewCount": 0
+        },
+        "model": "PAY_PER_EVENT"
+      },
+      {
+        "id": "xPZz7Tcz54hD2b1up",
+        "title": "Website Screenshot API — Full-Page PNG, JPEG, PDF, WebP",
+        "url": "https://apify.com/fetchbase/web-screenshot-pro",
+        "notice": "NONE",
+        "stats": {
+          "totalUsers": 43,
+          "totalRuns": 672,
+          "totalUsers7Days": 7,
+          "totalUsers30Days": 14,
+          "totalUsers90Days": 37,
+          "actorReviewRating": 0,
+          "actorReviewCount": 0
+        },
+        "model": "PAY_PER_EVENT"
+      },
+      {
+        "id": "R8WeJwLuzLZ6g4Bkk",
+        "title": "Amazon Reviews Scraper",
+        "url": "https://apify.com/junglee/amazon-reviews-scraper",
+        "notice": "NONE",
+        "stats": {
+          "totalUsers": 21836,
+          "totalRuns": 1666297,
+          "totalUsers7Days": 1289,
+          "totalUsers30Days": 3736,
+          "totalUsers90Days": 6412,
+          "actorReviewRating": 3.007884062573961,
+          "actorReviewCount": 47
+        },
+        "model": "PAY_PER_EVENT"
+      },
+      {
+        "id": "ARK3lVdXNvzD8PBUV",
+        "title": "Document OCR | PDF to Markdown | Invoice, Table & Image to Text",
+        "url": "https://apify.com/nidamindllc/doc-ocr",
+        "notice": "UNDER_MAINTENANCE",
+        "stats": {
+          "totalUsers": 22,
+          "totalRuns": 150,
+          "totalUsers7Days": 0,
+          "totalUsers30Days": 1,
+          "totalUsers90Days": 11,
+          "actorReviewRating": 0,
+          "actorReviewCount": 0
+        },
+        "model": "PAY_PER_EVENT"
+      },
+      {
+        "id": "jaQMQ5UkyB5wNpwtT",
+        "title": "Invoice, Receipt & PDF Table to JSON/Markdown OCR",
+        "url": "https://apify.com/panix/invoice-table-json-extractor",
+        "notice": "NONE",
+        "stats": {
+          "totalUsers": 2,
+          "totalRuns": 63,
+          "totalUsers7Days": 1,
+          "totalUsers30Days": 1,
+          "totalUsers90Days": 1,
+          "actorReviewRating": 0,
+          "actorReviewCount": 0
+        },
+        "model": "PAY_PER_EVENT"
+      },
+      {
+        "id": "WLr5Usx5BkiTaChLv",
+        "title": "PDF Table Extractor - PDF Tables to CSV, Excel, JSON & Markdown",
+        "url": "https://apify.com/practical_ophthalmologist_iuq/pdf-table-extractor",
+        "notice": "NONE",
+        "stats": {
+          "totalUsers": 1,
+          "totalRuns": 125,
+          "totalUsers7Days": 0,
+          "totalUsers30Days": 0,
+          "totalUsers90Days": 1,
+          "actorReviewRating": 0,
+          "actorReviewCount": 0
+        },
+        "model": "PAY_PER_EVENT"
+      },
+      {
+        "id": "hp6gHbt5Y5dZWHuna",
+        "title": "PDF Table Extractor",
+        "url": "https://apify.com/ely_source/pdf-table-extractor",
+        "notice": "NONE",
+        "stats": {
+          "totalUsers": 1,
+          "totalRuns": 135,
+          "totalUsers7Days": 0,
+          "totalUsers30Days": 0,
+          "totalUsers90Days": 1,
+          "actorReviewRating": 0,
+          "actorReviewCount": 0
+        },
+        "model": "PAY_PER_EVENT"
+      },
+      {
+        "id": "y22h85dzQDV3FJlld",
+        "title": "PDF Table Extractor: PDF to CSV, Excel & JSON",
+        "url": "https://apify.com/kitbench/pdf-tables-to-json",
+        "notice": "NONE",
+        "stats": {
+          "totalUsers": 2,
+          "totalRuns": 39,
+          "totalUsers7Days": 1,
+          "totalUsers30Days": 1,
+          "totalUsers90Days": 1,
+          "actorReviewRating": 0,
+          "actorReviewCount": 0
+        },
+        "model": "PAY_PER_EVENT"
+      },
+      {
+        "id": "oyH45h6NBr1gEDN0u",
+        "title": "PDF Table Extraction & PDF to Markdown OCR | API, DOCX",
+        "url": "https://apify.com/aurelix/pdf-to-markdown",
+        "notice": "NONE",
+        "stats": {
+          "totalUsers": 2,
+          "totalRuns": 128,
+          "totalUsers7Days": 1,
+          "totalUsers30Days": 1,
+          "totalUsers90Days": 1,
+          "actorReviewRating": 0,
+          "actorReviewCount": 0
+        },
+        "model": "PAY_PER_EVENT"
+      },
+      {
+        "id": "czRubDaVf6uVdTl6J",
+        "title": "HTML and PDF Table Extractor",
+        "url": "https://apify.com/zentrafoundry/pdf-table-docling-extractor",
+        "notice": "NONE",
+        "stats": {
+          "totalUsers": 2,
+          "totalRuns": 179,
+          "totalUsers7Days": 1,
+          "totalUsers30Days": 1,
+          "totalUsers90Days": 1,
+          "actorReviewRating": 0,
+          "actorReviewCount": 0
+        },
+        "model": "PAY_PER_EVENT"
+      },
+      {
+        "id": "vB1hqqP9QqDC8AEOd",
+        "title": "PDF Table Extractor & PDF to JSON API: text, tables, metadata",
+        "url": "https://apify.com/bosco_labs/pdf-to-data",
+        "notice": "NONE",
+        "stats": {
+          "totalUsers": 2,
+          "totalRuns": 68,
+          "totalUsers7Days": 1,
+          "totalUsers30Days": 1,
+          "totalUsers90Days": 1,
+          "actorReviewRating": 0,
+          "actorReviewCount": 0
+        },
+        "model": "PAY_PER_EVENT"
+      }
+    ]
+  },
+  {
+    "query": "data deduplication",
+    "utc": "2026-12-30T12:51:57.7994682Z",
+    "url": "https://api.apify.com/v2/store?search=data%20deduplication&limit=15",
+    "total": 15,
+    "items": [
+      {
+        "id": "hcPo0mbyQuWE4agKO",
+        "title": "Threads Scraper — Posts, Profiles, Search & Replies, No Login",
+        "url": "https://apify.com/lergassy/threads-scraper",
+        "notice": "NONE",
+        "stats": {
+          "totalUsers": 2685,
+          "totalRuns": 90104,
+          "totalUsers7Days": 622,
+          "totalUsers30Days": 1446,
+          "totalUsers90Days": 1931,
+          "actorReviewRating": 5,
+          "actorReviewCount": 12
+        },
+        "model": "PAY_PER_EVENT"
+      },
+      {
+        "id": "QXGNR9uobVenxNVNV",
+        "title": "Merge, Dedup & Transform Datasets - Limited permissions",
+        "url": "https://apify.com/lukaskrivka/dedup-datasets-limited-permissions",
+        "notice": "NONE",
+        "stats": {
+          "totalUsers": 1831,
+          "totalRuns": 4633,
+          "totalUsers7Days": 48,
+          "totalUsers30Days": 467,
+          "totalUsers90Days": 1263,
+          "actorReviewRating": 0,
+          "actorReviewCount": 0
+        },
+        "model": "FREE"
+      },
+      {
+        "id": "D15iJFBNZ9wgeWAhw",
+        "title": "Search Threads By Keywords",
+        "url": "https://apify.com/watcher.data/search-threads-by-keywords",
+        "notice": "NONE",
+        "stats": {
+          "totalUsers": 38993,
+          "totalRuns": 436032,
+          "totalUsers7Days": 191,
+          "totalUsers30Days": 474,
+          "totalUsers90Days": 1140,
+          "actorReviewRating": 3.441158357200875,
+          "actorReviewCount": 10
+        },
+        "model": "PAY_PER_EVENT"
+      },
+      {
+        "id": "GSzgBJtXDiCTgyrc1",
+        "title": "Tweet Scraper: X (Twitter) Search, Profiles, Lists & Replies",
+        "url": "https://apify.com/winterlock/x-tweet-scraper",
+        "notice": "NONE",
+        "stats": {
+          "totalUsers": 981,
+          "totalRuns": 12210,
+          "totalUsers7Days": 563,
+          "totalUsers30Days": 738,
+          "totalUsers90Days": 755,
+          "actorReviewRating": 0,
+          "actorReviewCount": 0
+        },
+        "model": "PAY_PER_EVENT"
+      },
+      {
+        "id": "XdmhliX4pINUagGlf",
+        "title": "Himalayas Remote Jobs Scraper",
+        "url": "https://apify.com/inlifeprojects/himalayas-jobs-scraper",
+        "notice": "NONE",
+        "stats": {
+          "totalUsers": 1364,
+          "totalRuns": 7289,
+          "totalUsers7Days": 53,
+          "totalUsers30Days": 166,
+          "totalUsers90Days": 456,
+          "actorReviewRating": 0,
+          "actorReviewCount": 0
+        },
+        "model": "PAY_PER_EVENT"
+      },
+      {
+        "id": "Kv60SmyhkBOf9Yae7",
+        "title": "Naukri Jobs Scraper | 21 Fields, 7 Filters, New-Job Monitor",
+        "url": "https://apify.com/themineworks/naukri-jobs",
+        "notice": "NONE",
+        "stats": {
+          "totalUsers": 810,
+          "totalRuns": 5236,
+          "totalUsers7Days": 32,
+          "totalUsers30Days": 170,
+          "totalUsers90Days": 413,
+          "actorReviewRating": 0,
+          "actorReviewCount": 0
+        },
+        "model": "PAY_PER_EVENT"
+      },
+      {
+        "id": "WbPoRw096YjcMrAVS",
+        "title": "Google Maps Scraper",
+        "url": "https://apify.com/poidata/google-maps-scraper",
+        "notice": "NONE",
+        "stats": {
+          "totalUsers": 3305,
+          "totalRuns": 52318,
+          "totalUsers7Days": 16,
+          "totalUsers30Days": 143,
+          "totalUsers90Days": 276,
+          "actorReviewRating": 4.814541736583724,
+          "actorReviewCount": 14
+        },
+        "model": "PAY_PER_EVENT"
+      },
+      {
+        "id": "vFDBqKNXeGllTgOLz",
+        "title": "Fast Website Content Crawler",
+        "url": "https://apify.com/6sigmag/fast-website-content-crawler",
+        "notice": "NONE",
+        "stats": {
+          "totalUsers": 4886,
+          "totalRuns": 1222446,
+          "totalUsers7Days": 39,
+          "totalUsers30Days": 107,
+          "totalUsers90Days": 269,
+          "actorReviewRating": 4.901418590329143,
+          "actorReviewCount": 7
+        },
+        "model": "PAY_PER_EVENT"
+      },
+      {
+        "id": "EFbXr2V6eVE1AhFSc",
+        "title": "Reverse Phone Lookup & Phone Number Validator",
+        "url": "https://apify.com/memo23/phone-enrichment",
+        "notice": "NONE",
+        "stats": {
+          "totalUsers": 796,
+          "totalRuns": 23953,
+          "totalUsers7Days": 41,
+          "totalUsers30Days": 108,
+          "totalUsers90Days": 191,
+          "actorReviewRating": 0,
+          "actorReviewCount": 0
+        },
+        "model": "PAY_PER_EVENT"
+      },
+      {
+        "id": "zjec57U2EHqmfIIGI",
+        "title": "Email Verifier | $0.9 / 1k | Enterprise Grade",
+        "url": "https://apify.com/fatihtahta/email-verifier-validator-pro",
+        "notice": "NONE",
+        "stats": {
+          "totalUsers": 1284,
+          "totalRuns": 235316,
+          "totalUsers7Days": 30,
+          "totalUsers30Days": 39,
+          "totalUsers90Days": 181,
+          "actorReviewRating": 4.139258014107418,
+          "actorReviewCount": 3
+        },
+        "model": "PAY_PER_EVENT"
+      },
+      {
+        "id": "B4kw6bIB0k4Xffgnu",
+        "title": "Kleinanzeigen Scraper",
+        "url": "https://apify.com/beatanalytics/kleinanzeigen-scraper",
+        "notice": "NONE",
+        "stats": {
+          "totalUsers": 347,
+          "totalRuns": 17847,
+          "totalUsers7Days": 31,
+          "totalUsers30Days": 71,
+          "totalUsers90Days": 181,
+          "actorReviewRating": 5,
+          "actorReviewCount": 1
+        },
+        "model": "PAY_PER_EVENT"
+      },
+      {
+        "id": "mZixPySXDNXbUThsE",
+        "title": "SEEK Scraper — Australia & NZ Jobs with Salary Data",
+        "url": "https://apify.com/unfenced-group/seek-com-au-scraper",
+        "notice": null,
+        "stats": {
+          "totalUsers": 163,
+          "totalRuns": 11452,
+          "totalUsers7Days": 4,
+          "totalUsers30Days": 21,
+          "totalUsers90Days": 37,
+          "actorReviewRating": 0,
+          "actorReviewCount": 0
+        },
+        "model": "PAY_PER_EVENT"
+      },
+      {
+        "id": "F2U7PLjMC8XdfhbAj",
+        "title": "App Reviews Scraper: Google Play & App Store Review Extractor",
+        "url": "https://apify.com/code-node-tools/app-reviews-scraper",
+        "notice": "NONE",
+        "stats": {
+          "totalUsers": 314,
+          "totalRuns": 2023,
+          "totalUsers7Days": 9,
+          "totalUsers30Days": 28,
+          "totalUsers90Days": 134,
+          "actorReviewRating": 0,
+          "actorReviewCount": 0
+        },
+        "model": "PAY_PER_EVENT"
+      },
+      {
+        "id": "JhJM9VZbCS5Tq6RfD",
+        "title": "LinkedIn Company Jobs Scraper | LinkedIn Jobs Scraper API",
+        "url": "https://apify.com/piotrv1001/linkedin-company-jobs-scraper",
+        "notice": "NONE",
+        "stats": {
+          "totalUsers": 154,
+          "totalRuns": 45981,
+          "totalUsers7Days": 39,
+          "totalUsers30Days": 56,
+          "totalUsers90Days": 107,
+          "actorReviewRating": 0,
+          "actorReviewCount": 0
+        },
+        "model": "PAY_PER_EVENT"
+      },
+      {
+        "id": "kAfwX4fIlo8tCttay",
+        "title": "LinkedIn Company Scraper",
+        "url": "https://apify.com/crawlworks/linkedin-company-scraper",
+        "notice": "NONE",
+        "stats": {
+          "totalUsers": 172,
+          "totalRuns": 676,
+          "totalUsers7Days": 12,
+          "totalUsers30Days": 30,
+          "totalUsers90Days": 103,
+          "actorReviewRating": 5,
+          "actorReviewCount": 1
+        },
+        "model": "PAY_PER_EVENT"
+      }
+    ]
+  },
+  {
+    "query": "csv to json",
+    "utc": "2026-12-30T12:51:59.2912017Z",
+    "url": "https://api.apify.com/v2/store?search=csv%20to%20json&limit=15",
+    "total": 15,
+    "items": [
+      {
+        "id": "hPoDPuM4tQIRqkAj0",
+        "title": "Dataset Transformer: Merge, Filter, Dedupe, JSON to CSV",
+        "url": "https://apify.com/humble-echidna/dataset-transform",
+        "notice": "NONE",
+        "stats": {
+          "totalUsers": 282,
+          "totalRuns": 2028,
+          "totalUsers7Days": 10,
+          "totalUsers30Days": 70,
+          "totalUsers90Days": 211,
+          "actorReviewRating": 0,
+          "actorReviewCount": 0
+        },
+        "model": "PAY_PER_EVENT"
+      },
+      {
+        "id": "2rJKkhh7vjpX7pvjg",
+        "title": "LinkedIn Jobs Scraper | Remove Duplicate Jobs | Pay Per Result",
+        "url": "https://apify.com/cheap_scraper/linkedin-job-scraper",
+        "notice": "NONE",
+        "stats": {
+          "totalUsers": 61465,
+          "totalRuns": 754512,
+          "totalUsers7Days": 1644,
+          "totalUsers30Days": 3905,
+          "totalUsers90Days": 9432,
+          "actorReviewRating": 4.365011063452536,
+          "actorReviewCount": 42
+        },
+        "model": "PAY_PER_EVENT"
+      },
+      {
+        "id": "jWD4G57HhqYY0mFhd",
+        "title": "Instagram Followers/Following Scraper | No Login | No Cookies",
+        "url": "https://apify.com/scraping_solutions/instagram-scraper-followers-following-no-cookies",
+        "notice": "NONE",
+        "stats": {
+          "totalUsers": 26086,
+          "totalRuns": 1133559,
+          "totalUsers7Days": 703,
+          "totalUsers30Days": 1897,
+          "totalUsers90Days": 4889,
+          "actorReviewRating": 4.857327790963549,
+          "actorReviewCount": 18
+        },
+        "model": "PAY_PER_EVENT"
+      },
+      {
+        "id": "wVJo1lJBw0WIxslPI",
+        "title": "TikTok Posts Scraper",
+        "url": "https://apify.com/scrapeforge/tiktok-posts",
+        "notice": "NONE",
+        "stats": {
+          "totalUsers": 2586,
+          "totalRuns": 4542102,
+          "totalUsers7Days": 71,
+          "totalUsers30Days": 177,
+          "totalUsers90Days": 553,
+          "actorReviewRating": 5.000000000000001,
+          "actorReviewCount": 3
+        },
+        "model": "PAY_PER_EVENT"
+      },
+      {
+        "id": "MdJIadsWKRaguareT",
+        "title": "Welcome to the Jungle Scraper - WTTJ Jobs Fast Export",
+        "url": "https://apify.com/clearpath/welcome-to-the-jungle-jobs-api",
+        "notice": "NONE",
+        "stats": {
+          "totalUsers": 1209,
+          "totalRuns": 64642,
+          "totalUsers7Days": 101,
+          "totalUsers30Days": 207,
+          "totalUsers90Days": 456,
+          "actorReviewRating": 0,
+          "actorReviewCount": 0
+        },
+        "model": "PAY_PER_EVENT"
+      },
+      {
+        "id": "Y5mzw9TLFReI0d6gQ",
+        "title": "Instagram Posts Scraper: Posts & Reels, No Login, $0.30/1K",
+        "url": "https://apify.com/sones/instagram-posts-scraper-lowcost",
+        "notice": "NONE",
+        "stats": {
+          "totalUsers": 14097,
+          "totalRuns": 409468,
+          "totalUsers7Days": 639,
+          "totalUsers30Days": 1357,
+          "totalUsers90Days": 2533,
+          "actorReviewRating": 4.975474271696011,
+          "actorReviewCount": 9
+        },
+        "model": "PAY_PER_EVENT"
+      },
+      {
+        "id": "0hS9yNh3RU8DC6puG",
+        "title": "Coupang Review Scraper - Reviews, Photos, Ratings to JSON",
+        "url": "https://apify.com/zen-studio/coupang-review-scraper",
+        "notice": "NONE",
+        "stats": {
+          "totalUsers": 244,
+          "totalRuns": 4265,
+          "totalUsers7Days": 12,
+          "totalUsers30Days": 53,
+          "totalUsers90Days": 104,
+          "actorReviewRating": 0,
+          "actorReviewCount": 0
+        },
+        "model": "PAY_PER_EVENT"
+      },
+      {
+        "id": "GGRZKQuor7EwBGqVo",
+        "title": "Youtube Channel Video Scraper",
+        "url": "https://apify.com/grow_media/youtube-channel-video-scraper",
+        "notice": "NONE",
+        "stats": {
+          "totalUsers": 9568,
+          "totalRuns": 714638,
+          "totalUsers7Days": 409,
+          "totalUsers30Days": 844,
+          "totalUsers90Days": 1986,
+          "actorReviewRating": 0,
+          "actorReviewCount": 0
+        },
+        "model": "PAY_PER_EVENT"
+      },
+      {
+        "id": "499mNnuVGkU2S5rh1",
+        "title": "Instagram Comments Scraper",
+        "url": "https://apify.com/scrapesmith/instagram-comments-scraper",
+        "notice": "NONE",
+        "stats": {
+          "totalUsers": 4586,
+          "totalRuns": 871292,
+          "totalUsers7Days": 213,
+          "totalUsers30Days": 611,
+          "totalUsers90Days": 1640,
+          "actorReviewRating": 3.5414420942973037,
+          "actorReviewCount": 20
+        },
+        "model": "PAY_PER_EVENT"
+      },
+      {
+        "id": "OFZVXeeKVlKMMXsJk",
+        "title": "AliExpress Product Scraper - Prices, Variants & Reviews",
+        "url": "https://apify.com/zen-studio/aliexpress-scraper",
+        "notice": "NONE",
+        "stats": {
+          "totalUsers": 2141,
+          "totalRuns": 30241,
+          "totalUsers7Days": 227,
+          "totalUsers30Days": 635,
+          "totalUsers90Days": 1361,
+          "actorReviewRating": 0,
+          "actorReviewCount": 0
+        },
+        "model": "PAY_PER_EVENT"
+      },
+      {
+        "id": "cVXhGt23mAe8FX2ae",
+        "title": "TikTok Profile Posts Scraper | No Login, No Cookies, Bulk",
+        "url": "https://apify.com/scraping_solutions/tiktok-profile-scraper-posts",
+        "notice": "NONE",
+        "stats": {
+          "totalUsers": 856,
+          "totalRuns": 233450,
+          "totalUsers7Days": 43,
+          "totalUsers30Days": 98,
+          "totalUsers90Days": 228,
+          "actorReviewRating": 5,
+          "actorReviewCount": 1
+        },
+        "model": "PAY_PER_EVENT"
+      },
+      {
+        "id": "3hbiY2nfMGfbNdh1w",
+        "title": "X (Twitter) Tweet Scraper | $0.12/1K | No Login",
+        "url": "https://apify.com/feedminer/x-tweet-scraper",
+        "notice": "NONE",
+        "stats": {
+          "totalUsers": 1753,
+          "totalRuns": 251823,
+          "totalUsers7Days": 701,
+          "totalUsers30Days": 1015,
+          "totalUsers90Days": 1162,
+          "actorReviewRating": 0,
+          "actorReviewCount": 0
+        },
+        "model": "PAY_PER_EVENT"
+      },
+      {
+        "id": "3Z6SK7F2WoPU3t2sg",
+        "title": "Google News Scraper",
+        "url": "https://apify.com/data_xplorer/google-news-scraper-fast",
+        "notice": "NONE",
+        "stats": {
+          "totalUsers": 3254,
+          "totalRuns": 408170,
+          "totalUsers7Days": 320,
+          "totalUsers30Days": 598,
+          "totalUsers90Days": 1109,
+          "actorReviewRating": 4.895620430613032,
+          "actorReviewCount": 5
+        },
+        "model": "PAY_PER_EVENT"
+      },
+      {
+        "id": "eWT8czb4kT3gH1OWt",
+        "title": "Email Finder & Verifier - B2B Email Lookup API",
+        "url": "https://apify.com/clearpath/email-finder-api",
+        "notice": "NONE",
+        "stats": {
+          "totalUsers": 3382,
+          "totalRuns": 156700,
+          "totalUsers7Days": 55,
+          "totalUsers30Days": 317,
+          "totalUsers90Days": 1054,
+          "actorReviewRating": 3.8413887236436377,
+          "actorReviewCount": 4
+        },
+        "model": "PAY_PER_EVENT"
+      },
+      {
+        "id": "7qfcupe7huVsrg6ug",
+        "title": "Google Autocomplete Scraper: Keyword Suggestions",
+        "url": "https://apify.com/automation-lab/google-autocomplete-scraper",
+        "notice": "NONE",
+        "stats": {
+          "totalUsers": 1725,
+          "totalRuns": 21220,
+          "totalUsers7Days": 205,
+          "totalUsers30Days": 597,
+          "totalUsers90Days": 1037,
+          "actorReviewRating": 4.847936362807627,
+          "actorReviewCount": 3
+        },
+        "model": "PAY_PER_EVENT"
+      }
+    ]
+  },
+  {
+    "query": "pdf to excel",
+    "utc": "2026-12-30T12:52:00.8029779Z",
+    "url": "https://api.apify.com/v2/store?search=pdf%20to%20excel&limit=15",
+    "total": 15,
+    "items": [
+      {
+        "id": "5Z6nOka1yB74YDPyI",
+        "title": "PDF Text Extractor — PDF to Text, Markdown, Pages & Metadata",
+        "url": "https://apify.com/automation-lab/pdf-text-extractor",
+        "notice": "NONE",
+        "stats": {
+          "totalUsers": 942,
+          "totalRuns": 10828,
+          "totalUsers7Days": 66,
+          "totalUsers30Days": 191,
+          "totalUsers90Days": 409,
+          "actorReviewRating": 0,
+          "actorReviewCount": 0
+        },
+        "model": "PAY_PER_EVENT"
+      },
+      {
+        "id": "uGmHQl91MwNvDNjIi",
+        "title": "Instagram Followers Export to Excel (cookieless)",
+        "url": "https://apify.com/monumental_world/instagram-followers-scraper---no-login",
+        "notice": "NONE",
+        "stats": {
+          "totalUsers": 1811,
+          "totalRuns": 9685,
+          "totalUsers7Days": 8,
+          "totalUsers30Days": 18,
+          "totalUsers90Days": 62,
+          "actorReviewRating": 1,
+          "actorReviewCount": 1
+        },
+        "model": "PAY_PER_EVENT"
+      },
+      {
+        "id": "I4F3OfghlbcbwlsgT",
+        "title": "2GIS Scraper | Парсер 2ГИС",
+        "url": "https://apify.com/m_mamaev/2gis-places-scraper",
+        "notice": "NONE",
+        "stats": {
+          "totalUsers": 1911,
+          "totalRuns": 46899,
+          "totalUsers7Days": 48,
+          "totalUsers30Days": 161,
+          "totalUsers90Days": 383,
+          "actorReviewRating": 5.000000000000001,
+          "actorReviewCount": 14
+        },
+        "model": "PAY_PER_EVENT"
+      },
+      {
+        "id": "fRSgBvgbsRB4o7t30",
+        "title": "Yandex Maps Scraper | Парсер Яндекс Карт - Leads & Reviews",
+        "url": "https://apify.com/zen-studio/yandex-maps-scraper",
+        "notice": "NONE",
+        "stats": {
+          "totalUsers": 1675,
+          "totalRuns": 133926,
+          "totalUsers7Days": 23,
+          "totalUsers30Days": 99,
+          "totalUsers90Days": 265,
+          "actorReviewRating": 3.591302699617084,
+          "actorReviewCount": 6
+        },
+        "model": "PAY_PER_EVENT"
+      },
+      {
+        "id": "gzzNKKyLzA7Z0ZSMc",
+        "title": "Bulk OCR: Image to Text & PDF to Text from CSV or Google Sheet",
+        "url": "https://apify.com/nerolabs/bulk-ocr-image-pdf-to-text",
+        "notice": "NONE",
+        "stats": {
+          "totalUsers": 88,
+          "totalRuns": 446,
+          "totalUsers7Days": 1,
+          "totalUsers30Days": 3,
+          "totalUsers90Days": 66,
+          "actorReviewRating": 0,
+          "actorReviewCount": 0
+        },
+        "model": "PAY_PER_EVENT"
+      },
+      {
+        "id": "PSCXgHmlrrRaoXgRx",
+        "title": "Yandex Maps Scraper | Яндекс Карты",
+        "url": "https://apify.com/m_mamaev/yandex-maps-places-scraper",
+        "notice": "NONE",
+        "stats": {
+          "totalUsers": 1816,
+          "totalRuns": 34994,
+          "totalUsers7Days": 26,
+          "totalUsers30Days": 77,
+          "totalUsers90Days": 199,
+          "actorReviewRating": 4.633451231041172,
+          "actorReviewCount": 13
+        },
+        "model": "PAY_PER_EVENT"
+      },
+      {
+        "id": "yLH9HFNd8bpZjF2At",
+        "title": "PDF to Text Extractor - PDF Parser, PDF to Markdown & OCR",
+        "url": "https://apify.com/gochujang/pdf-text-extractor",
+        "notice": "NONE",
+        "stats": {
+          "totalUsers": 363,
+          "totalRuns": 2530,
+          "totalUsers7Days": 14,
+          "totalUsers30Days": 36,
+          "totalUsers90Days": 109,
+          "actorReviewRating": 0,
+          "actorReviewCount": 0
+        },
+        "model": "PAY_PER_EVENT"
+      },
+      {
+        "id": "wjAdCT0yKBKYg70Bo",
+        "title": "Website Contact Scraper – Emails, Phones & Socials",
+        "url": "https://apify.com/emastra/website-contact-scraper",
+        "notice": "NONE",
+        "stats": {
+          "totalUsers": 1258,
+          "totalRuns": 57475,
+          "totalUsers7Days": 8,
+          "totalUsers30Days": 52,
+          "totalUsers90Days": 161,
+          "actorReviewRating": 4.999999999999999,
+          "actorReviewCount": 1
+        },
+        "model": "PAY_PER_EVENT"
+      },
+      {
+        "id": "U6Qxd7KzcFdL8qBCq",
+        "title": "Instagram Scraper",
+        "url": "https://apify.com/vortex_data/instagram-scraper",
+        "notice": "NONE",
+        "stats": {
+          "totalUsers": 583,
+          "totalRuns": 472186,
+          "totalUsers7Days": 25,
+          "totalUsers30Days": 66,
+          "totalUsers90Days": 161,
+          "actorReviewRating": 5,
+          "actorReviewCount": 2
+        },
+        "model": "PAY_PER_EVENT"
+      },
+      {
+        "id": "uH4Si53lhxXOx4Dbt",
+        "title": "Zhihu Scraper 2026",
+        "url": "https://apify.com/devcake/zhihu-scraper",
+        "notice": "UNDER_MAINTENANCE",
+        "stats": {
+          "totalUsers": 191,
+          "totalRuns": 682,
+          "totalUsers7Days": 2,
+          "totalUsers30Days": 3,
+          "totalUsers90Days": 133,
+          "actorReviewRating": 0,
+          "actorReviewCount": 0
+        },
+        "model": "PAY_PER_EVENT"
+      },
+      {
+        "id": "oswTfkC2bDo3rWgOi",
+        "title": "PDF Text Extractor — PDF to Text, Markdown, Tables & OCR",
+        "url": "https://apify.com/lergassy/pdf-text-extractor",
+        "notice": "NONE",
+        "stats": {
+          "totalUsers": 70,
+          "totalRuns": 875,
+          "totalUsers7Days": 7,
+          "totalUsers30Days": 21,
+          "totalUsers90Days": 36,
+          "actorReviewRating": 0,
+          "actorReviewCount": 0
+        },
+        "model": "PAY_PER_EVENT"
+      },
+      {
+        "id": "e98XAu5rphu6by5Kh",
+        "title": "LinkedIn Jobs Scraper · No Login · $0.2/1k",
+        "url": "https://apify.com/alfalfa/linkedin-jobs-scraper",
+        "notice": "NONE",
+        "stats": {
+          "totalUsers": 74,
+          "totalRuns": 15565,
+          "totalUsers7Days": 22,
+          "totalUsers30Days": 35,
+          "totalUsers90Days": 56,
+          "actorReviewRating": 0,
+          "actorReviewCount": 0
+        },
+        "model": "PAY_PER_EVENT"
+      },
+      {
+        "id": "1ktyriRvS9RUBp419",
+        "title": "Facebook Comments Scraper · No Login · $0.2/1k",
+        "url": "https://apify.com/alfalfa/facebook-comments-scraper",
+        "notice": "NONE",
+        "stats": {
+          "totalUsers": 111,
+          "totalRuns": 7231,
+          "totalUsers7Days": 12,
+          "totalUsers30Days": 18,
+          "totalUsers90Days": 53,
+          "actorReviewRating": 0,
+          "actorReviewCount": 0
+        },
+        "model": "PAY_PER_EVENT"
+      },
+      {
+        "id": "h2EoxImZEBCZMvXE5",
+        "title": "Telegram Scraper: Keyword Search, Channels, Messages, Comments",
+        "url": "https://apify.com/n1raxi/telegram-channel-scraper",
+        "notice": "NONE",
+        "stats": {
+          "totalUsers": 59,
+          "totalRuns": 1188,
+          "totalUsers7Days": 6,
+          "totalUsers30Days": 15,
+          "totalUsers90Days": 25,
+          "actorReviewRating": 5,
+          "actorReviewCount": 2
+        },
+        "model": "PAY_PER_EVENT"
+      },
+      {
+        "id": "WRbD3mhjsXATCTSpw",
+        "title": "Vinted Scraper - Listings & Seller Ratings, 27 Countries",
+        "url": "https://apify.com/alkausari_mujahid/vinted-products-crawler",
+        "notice": "NONE",
+        "stats": {
+          "totalUsers": 125,
+          "totalRuns": 2122,
+          "totalUsers7Days": 3,
+          "totalUsers30Days": 13,
+          "totalUsers90Days": 38,
+          "actorReviewRating": 0,
+          "actorReviewCount": 0
+        },
+        "model": "PAY_PER_EVENT"
+      }
+    ]
+  },
+  {
+    "query": "address normalization",
+    "utc": "2026-12-30T12:52:02.2968964Z",
+    "url": "https://api.apify.com/v2/store?search=address%20normalization&limit=15",
+    "total": 15,
+    "items": [
+      {
+        "id": "DYFzkdbYmMF6x7QMG",
+        "title": "Jobs API, Job Scraper: LinkedIn Jobs, Indeed, Glassdoor Scraper",
+        "url": "https://apify.com/openclawai/job-board-scraper",
+        "notice": "NONE",
+        "stats": {
+          "totalUsers": 8834,
+          "totalRuns": 70955,
+          "totalUsers7Days": 394,
+          "totalUsers30Days": 1607,
+          "totalUsers90Days": 3432,
+          "actorReviewRating": 5,
+          "actorReviewCount": 8
+        },
+        "model": "PAY_PER_EVENT"
+      },
+      {
+        "id": "9mxOViMYmR3PJ2VNt",
+        "title": "Adobe Stock Analyzer",
+        "url": "https://apify.com/kawsar/adobe-stock-analyzer",
+        "notice": "NONE",
+        "stats": {
+          "totalUsers": 895,
+          "totalRuns": 63325,
+          "totalUsers7Days": 132,
+          "totalUsers30Days": 461,
+          "totalUsers90Days": 634,
+          "actorReviewRating": 4,
+          "actorReviewCount": 1
+        },
+        "model": "PAY_PER_EVENT"
+      },
+      {
+        "id": "gSacZNumOMAibImhL",
+        "title": "Reverse Phone Lookup — Name, Email & Location",
+        "url": "https://apify.com/neuralverge/neuralverge-phone-enrichment",
+        "notice": "NONE",
+        "stats": {
+          "totalUsers": 1620,
+          "totalRuns": 137847,
+          "totalUsers7Days": 75,
+          "totalUsers30Days": 215,
+          "totalUsers90Days": 486,
+          "actorReviewRating": 5,
+          "actorReviewCount": 3
+        },
+        "model": "PAY_PER_EVENT"
+      },
+      {
+        "id": "LP2X15E8c4ebfnPRC",
+        "title": "WhatsApp Number Validator — Registration & Number Checks",
+        "url": "https://apify.com/apivault_labs/whatsapp-number-validator",
+        "notice": "NONE",
+        "stats": {
+          "totalUsers": 1354,
+          "totalRuns": 37288,
+          "totalUsers7Days": 68,
+          "totalUsers30Days": 174,
+          "totalUsers90Days": 447,
+          "actorReviewRating": 2.1051810843244323,
+          "actorReviewCount": 4
+        },
+        "model": "PAY_PER_EVENT"
+      },
+      {
+        "id": "bcoWkzaZvBMTucbl8",
+        "title": "Business Email Lookup — Email Finder by Name and Domain",
+        "url": "https://apify.com/nexgendata/person-business-email-finder",
+        "notice": "NONE",
+        "stats": {
+          "totalUsers": 138,
+          "totalRuns": 770,
+          "totalUsers7Days": 2,
+          "totalUsers30Days": 7,
+          "totalUsers90Days": 67,
+          "actorReviewRating": 0,
+          "actorReviewCount": 0
+        },
+        "model": "PAY_PER_EVENT"
+      },
+      {
+        "id": "nB3k50aUB1TOYYuyn",
+        "title": "Email Verifier I Free To Use",
+        "url": "https://apify.com/fatihtahta/email-verifier-free-to-use",
+        "notice": "NONE",
+        "stats": {
+          "totalUsers": 564,
+          "totalRuns": 128682,
+          "totalUsers7Days": 4,
+          "totalUsers30Days": 19,
+          "totalUsers90Days": 59,
+          "actorReviewRating": 5,
+          "actorReviewCount": 3
+        },
+        "model": "FREE"
+      },
+      {
+        "id": "vFDBqKNXeGllTgOLz",
+        "title": "Fast Website Content Crawler",
+        "url": "https://apify.com/6sigmag/fast-website-content-crawler",
+        "notice": "NONE",
+        "stats": {
+          "totalUsers": 4886,
+          "totalRuns": 1222446,
+          "totalUsers7Days": 39,
+          "totalUsers30Days": 107,
+          "totalUsers90Days": 269,
+          "actorReviewRating": 4.901418590329143,
+          "actorReviewCount": 7
+        },
+        "model": "PAY_PER_EVENT"
+      },
+      {
+        "id": "0JQtOaYzS6S7b5QTf",
+        "title": "WhatsApp Number Validator (Single and Bulk)",
+        "url": "https://apify.com/api_factory/whatsapp-number-validator-single-and-bulk",
+        "notice": "NONE",
+        "stats": {
+          "totalUsers": 1602,
+          "totalRuns": 1248320,
+          "totalUsers7Days": 26,
+          "totalUsers30Days": 131,
+          "totalUsers90Days": 239,
+          "actorReviewRating": 3.267572030247796,
+          "actorReviewCount": 3
+        },
+        "model": "PAY_PER_EVENT"
+      },
+      {
+        "id": "vPgMVzqiBbxqsPQDl",
+        "title": "WhatsApp Number Lookup — Business Emails & Profiles",
+        "url": "https://apify.com/apivault_labs/whatsapp-data-lookup",
+        "notice": "NONE",
+        "stats": {
+          "totalUsers": 121,
+          "totalRuns": 417,
+          "totalUsers7Days": 3,
+          "totalUsers30Days": 15,
+          "totalUsers90Days": 40,
+          "actorReviewRating": 0,
+          "actorReviewCount": 0
+        },
+        "model": "PAY_PER_EVENT"
+      },
+      {
+        "id": "5rkl00rFGoyw7UclT",
+        "title": "BDJobs Scraper — Jobs, Salaries & Company Details",
+        "url": "https://apify.com/vero-api/bdjobs-jobs-scraper",
+        "notice": "NONE",
+        "stats": {
+          "totalUsers": 106,
+          "totalRuns": 1403,
+          "totalUsers7Days": 3,
+          "totalUsers30Days": 7,
+          "totalUsers90Days": 38,
+          "actorReviewRating": 5,
+          "actorReviewCount": 1
+        },
+        "model": "PAY_PER_EVENT"
+      },
+      {
+        "id": "ifSzlmFTHgVlc1vwt",
+        "title": "微信公众号 API | WeChat Official Account Article Search",
+        "url": "https://apify.com/socialdatax/socialdatax-wechat-mp-data-api",
+        "notice": "NONE",
+        "stats": {
+          "totalUsers": 2669,
+          "totalRuns": 12876,
+          "totalUsers7Days": 109,
+          "totalUsers30Days": 113,
+          "totalUsers90Days": 115,
+          "actorReviewRating": 0,
+          "actorReviewCount": 0
+        },
+        "model": "PAY_PER_EVENT"
+      },
+      {
+        "id": "iUWm9bLqFzMMAnXDg",
+        "title": "Dataset Merge & Dedup Datasets — Filter, Join CSV & Excel",
+        "url": "https://apify.com/saliga/dataset-merge-dedupe",
+        "notice": "NONE",
+        "stats": {
+          "totalUsers": 145,
+          "totalRuns": 929,
+          "totalUsers7Days": 5,
+          "totalUsers30Days": 38,
+          "totalUsers90Days": 103,
+          "actorReviewRating": 0,
+          "actorReviewCount": 0
+        },
+        "model": "PAY_PER_EVENT"
+      },
+      {
+        "id": "yN1sFmWDvvi3veZz4",
+        "title": "YouTube Transcript Scraper",
+        "url": "https://apify.com/api-ninja/youtube-transcript-scraper",
+        "notice": "NONE",
+        "stats": {
+          "totalUsers": 323,
+          "totalRuns": 1589,
+          "totalUsers7Days": 4,
+          "totalUsers30Days": 11,
+          "totalUsers90Days": 101,
+          "actorReviewRating": 5,
+          "actorReviewCount": 5
+        },
+        "model": "PAY_PER_EVENT"
+      },
+      {
+        "id": "Sp6MNdZNfA4qgQeS9",
+        "title": "Bulk Email Validator — Verify & Clean Lists API",
+        "url": "https://apify.com/nexgendata/email-validator",
+        "notice": "NONE",
+        "stats": {
+          "totalUsers": 48,
+          "totalRuns": 444,
+          "totalUsers7Days": 0,
+          "totalUsers30Days": 0,
+          "totalUsers90Days": 5,
+          "actorReviewRating": 0,
+          "actorReviewCount": 0
+        },
+        "model": "PAY_PER_EVENT"
+      },
+      {
+        "id": "yeau1LOQJ259hN8ti",
+        "title": "Inmuebles24 Scraper with Emails🧡 $1/1K Mexico Real Estate API",
+        "url": "https://apify.com/azzouzana/inmuebles24-scraper-pro-by-search-url",
+        "notice": "NONE",
+        "stats": {
+          "totalUsers": 288,
+          "totalRuns": 17252,
+          "totalUsers7Days": 18,
+          "totalUsers30Days": 40,
+          "totalUsers90Days": 92,
+          "actorReviewRating": 4.2307865284608885,
+          "actorReviewCount": 3
+        },
+        "model": "PAY_PER_EVENT"
+      }
+    ]
+  },
+  {
+    "query": "pdf merge",
+    "utc": "2026-12-30T12:52:03.7088769Z",
+    "url": "https://api.apify.com/v2/store?search=pdf%20merge&limit=15",
+    "total": 15,
+    "items": [
+      {
+        "id": "fi6BChInLJciOWmhI",
+        "title": "Website Screenshot API — Full-Page PNG, WebP & HTML to PDF",
+        "url": "https://apify.com/autofacts/website-screenshot-api",
+        "notice": "NONE",
+        "stats": {
+          "totalUsers": 70,
+          "totalRuns": 3096,
+          "totalUsers7Days": 1,
+          "totalUsers30Days": 8,
+          "totalUsers90Days": 18,
+          "actorReviewRating": 0,
+          "actorReviewCount": 0
+        },
+        "model": "PAY_PER_EVENT"
+      },
+      {
+        "id": "QXGNR9uobVenxNVNV",
+        "title": "Merge, Dedup & Transform Datasets - Limited permissions",
+        "url": "https://apify.com/lukaskrivka/dedup-datasets-limited-permissions",
+        "notice": "NONE",
+        "stats": {
+          "totalUsers": 1831,
+          "totalRuns": 4633,
+          "totalUsers7Days": 48,
+          "totalUsers30Days": 467,
+          "totalUsers90Days": 1263,
+          "actorReviewRating": 0,
+          "actorReviewCount": 0
+        },
+        "model": "FREE"
+      },
+      {
+        "id": "hPoDPuM4tQIRqkAj0",
+        "title": "Dataset Transformer: Merge, Filter, Dedupe, JSON to CSV",
+        "url": "https://apify.com/humble-echidna/dataset-transform",
+        "notice": "NONE",
+        "stats": {
+          "totalUsers": 282,
+          "totalRuns": 2028,
+          "totalUsers7Days": 10,
+          "totalUsers30Days": 70,
+          "totalUsers90Days": 211,
+          "actorReviewRating": 0,
+          "actorReviewCount": 0
+        },
+        "model": "PAY_PER_EVENT"
+      },
+      {
+        "id": "R3lXbW9ji22HqE23H",
+        "title": "PDF Merge — Combine PDFs into One",
+        "url": "https://apify.com/hipersoft/pdf-merge",
+        "notice": "NONE",
+        "stats": {
+          "totalUsers": 2,
+          "totalRuns": 120,
+          "totalUsers7Days": 0,
+          "totalUsers30Days": 1,
+          "totalUsers90Days": 2,
+          "actorReviewRating": 0,
+          "actorReviewCount": 0
+        },
+        "model": "PAY_PER_EVENT"
+      },
+      {
+        "id": "GopabUiu7wAuvdK5X",
+        "title": "Merge Datasets & Remove Duplicates — Deduplicate, Filter, Excel",
+        "url": "https://apify.com/tidydata/merge-dedupe-datasets",
+        "notice": "NONE",
+        "stats": {
+          "totalUsers": 181,
+          "totalRuns": 2643,
+          "totalUsers7Days": 6,
+          "totalUsers30Days": 58,
+          "totalUsers90Days": 127,
+          "actorReviewRating": 0,
+          "actorReviewCount": 0
+        },
+        "model": "PAY_PER_EVENT"
+      },
+      {
+        "id": "4hGfRCihgwdC4fEI2",
+        "title": "Dataset Filter & Transform: Remove Duplicates, Merge CSV, Excel",
+        "url": "https://apify.com/nerolabs/dataset-filter-transform",
+        "notice": "NONE",
+        "stats": {
+          "totalUsers": 256,
+          "totalRuns": 3051,
+          "totalUsers7Days": 5,
+          "totalUsers30Days": 16,
+          "totalUsers90Days": 120,
+          "actorReviewRating": 0,
+          "actorReviewCount": 0
+        },
+        "model": "PAY_PER_EVENT"
+      },
+      {
+        "id": "iUWm9bLqFzMMAnXDg",
+        "title": "Dataset Merge & Dedup Datasets — Filter, Join CSV & Excel",
+        "url": "https://apify.com/saliga/dataset-merge-dedupe",
+        "notice": "NONE",
+        "stats": {
+          "totalUsers": 145,
+          "totalRuns": 929,
+          "totalUsers7Days": 5,
+          "totalUsers30Days": 38,
+          "totalUsers90Days": 103,
+          "actorReviewRating": 0,
+          "actorReviewCount": 0
+        },
+        "model": "PAY_PER_EVENT"
+      },
+      {
+        "id": "VJYPJX5fUDLjtl0uo",
+        "title": "PDF Power Tools",
+        "url": "https://apify.com/agenscrape/pdf-power-tools",
+        "notice": "NONE",
+        "stats": {
+          "totalUsers": 69,
+          "totalRuns": 4370,
+          "totalUsers7Days": 2,
+          "totalUsers30Days": 2,
+          "totalUsers90Days": 13,
+          "actorReviewRating": 0,
+          "actorReviewCount": 0
+        },
+        "model": "PAY_PER_EVENT"
+      },
+      {
+        "id": "3pWx1pl0aID38XCeA",
+        "title": "Merge, Dedup & Transform Datasets – Filter, CSV, Excel",
+        "url": "https://apify.com/gazidev/dataset-filter-transform",
+        "notice": "NONE",
+        "stats": {
+          "totalUsers": 101,
+          "totalRuns": 917,
+          "totalUsers7Days": 9,
+          "totalUsers30Days": 50,
+          "totalUsers90Days": 80,
+          "actorReviewRating": 0,
+          "actorReviewCount": 0
+        },
+        "model": "PAY_PER_EVENT"
+      },
+      {
+        "id": "taQ9OGa0z3Fh8TD8J",
+        "title": "PDF Merge, Split, Compress, Watermark, Unlock: PDF Toolkit",
+        "url": "https://apify.com/tanod/pdf-toolkit",
+        "notice": "NONE",
+        "stats": {
+          "totalUsers": 2,
+          "totalRuns": 47,
+          "totalUsers7Days": 1,
+          "totalUsers30Days": 1,
+          "totalUsers90Days": 1,
+          "actorReviewRating": 0,
+          "actorReviewCount": 0
+        },
+        "model": "PAY_PER_EVENT"
+      },
+      {
+        "id": "j8OZ4lgfK9xza6dUC",
+        "title": "PDF Merger & Splitter: Merge, Split, Extract Pages",
+        "url": "https://apify.com/data-done-right/pdf-merger-splitter",
+        "notice": "NONE",
+        "stats": {
+          "totalUsers": 2,
+          "totalRuns": 32,
+          "totalUsers7Days": 1,
+          "totalUsers30Days": 1,
+          "totalUsers90Days": 1,
+          "actorReviewRating": 0,
+          "actorReviewCount": 0
+        },
+        "model": "PAY_PER_EVENT"
+      },
+      {
+        "id": "UxU6XwrgR5b17IEK1",
+        "title": "Merge Dedup Datasets — Combine Runs, Dedupe, Only New Items",
+        "url": "https://apify.com/apimy/merge-dedup-datasets",
+        "notice": "NONE",
+        "stats": {
+          "totalUsers": 53,
+          "totalRuns": 147,
+          "totalUsers7Days": 23,
+          "totalUsers30Days": 50,
+          "totalUsers90Days": 50,
+          "actorReviewRating": 0,
+          "actorReviewCount": 0
+        },
+        "model": "PAY_PER_EVENT"
+      },
+      {
+        "id": "oyjy3FcHWqW3puVYc",
+        "title": "PDF Tools (Merge / Split / Compress / OCR / Watermark)",
+        "url": "https://apify.com/mrkrokko/pdf-tools",
+        "notice": "NONE",
+        "stats": {
+          "totalUsers": 7,
+          "totalRuns": 313,
+          "totalUsers7Days": 0,
+          "totalUsers30Days": 1,
+          "totalUsers90Days": 4,
+          "actorReviewRating": 0,
+          "actorReviewCount": 0
+        },
+        "model": "PAY_PER_EVENT"
+      },
+      {
+        "id": "Wpx6wWnu9fK9LE0NV",
+        "title": "Merge PDF API: Combine PDFs with Page Ranges",
+        "url": "https://apify.com/ferrolark/pdf-merge-api",
+        "notice": "NONE",
+        "stats": {
+          "totalUsers": 2,
+          "totalRuns": 17,
+          "totalUsers7Days": 1,
+          "totalUsers30Days": 1,
+          "totalUsers90Days": 1,
+          "actorReviewRating": 0,
+          "actorReviewCount": 0
+        },
+        "model": "PAY_PER_EVENT"
+      },
+      {
+        "id": "yyuAQ2kXEeyt8ihpJ",
+        "title": "PDF Toolkit: Merge, Split, Compress, Stamp & Unlock PDFs",
+        "url": "https://apify.com/jumblemog/pdf-toolkit",
+        "notice": "NONE",
+        "stats": {
+          "totalUsers": 2,
+          "totalRuns": 18,
+          "totalUsers7Days": 1,
+          "totalUsers30Days": 1,
+          "totalUsers90Days": 1,
+          "actorReviewRating": 0,
+          "actorReviewCount": 0
+        },
+        "model": "PAY_PER_EVENT"
+      }
+    ]
+  },
+  {
+    "query": "image compression",
+    "utc": "2026-12-30T12:52:05.0746827Z",
+    "url": "https://api.apify.com/v2/store?search=image%20compression&limit=15",
+    "total": 15,
+    "items": [
+      {
+        "id": "hdvAZqhpT0LSN2dFn",
+        "title": "Image Compressor & Converter — Batch WebP / JPEG / PNG",
+        "url": "https://apify.com/marielise.dev/image-converter",
+        "notice": "NONE",
+        "stats": {
+          "totalUsers": 415,
+          "totalRuns": 3737,
+          "totalUsers7Days": 40,
+          "totalUsers30Days": 125,
+          "totalUsers90Days": 261,
+          "actorReviewRating": 0,
+          "actorReviewCount": 0
+        },
+        "model": "PAY_PER_EVENT"
+      },
+      {
+        "id": "YEWzTtRkKcmuMrQLm",
+        "title": "Image Converter",
+        "url": "https://apify.com/moving_beacon-owner1/image-converter",
+        "notice": "NONE",
+        "stats": {
+          "totalUsers": 113,
+          "totalRuns": 991,
+          "totalUsers7Days": 1,
+          "totalUsers30Days": 6,
+          "totalUsers90Days": 45,
+          "actorReviewRating": 0,
+          "actorReviewCount": 0
+        },
+        "model": "PAY_PER_EVENT"
+      },
+      {
+        "id": "yqyV8URigfgBWuShj",
+        "title": "Bulk Image Compressor",
+        "url": "https://apify.com/maximedupre/bulk-image-compressor",
+        "notice": "NONE",
+        "stats": {
+          "totalUsers": 29,
+          "totalRuns": 393,
+          "totalUsers7Days": 0,
+          "totalUsers30Days": 1,
+          "totalUsers90Days": 6,
+          "actorReviewRating": 0,
+          "actorReviewCount": 0
+        },
+        "model": "PAY_PER_EVENT"
+      },
+      {
+        "id": "OJZNdGE39DWfNhxY4",
+        "title": "Bulk Image Converter & Compressor – WebP, AVIF, JPG, Resize",
+        "url": "https://apify.com/gazidev/image-converter",
+        "notice": "NONE",
+        "stats": {
+          "totalUsers": 25,
+          "totalRuns": 160,
+          "totalUsers7Days": 5,
+          "totalUsers30Days": 11,
+          "totalUsers90Days": 19,
+          "actorReviewRating": 0,
+          "actorReviewCount": 0
+        },
+        "model": "PAY_PER_EVENT"
+      },
+      {
+        "id": "G6ngaOhlNEgKPFtf0",
+        "title": "Bulk Image Converter & Compressor: WebP, AVIF, HEIC",
+        "url": "https://apify.com/conserving_celerytop/image-converter-compressor",
+        "notice": "NONE",
+        "stats": {
+          "totalUsers": 21,
+          "totalRuns": 561,
+          "totalUsers7Days": 3,
+          "totalUsers30Days": 5,
+          "totalUsers90Days": 16,
+          "actorReviewRating": 0,
+          "actorReviewCount": 0
+        },
+        "model": "PAY_PER_EVENT"
+      },
+      {
+        "id": "yHe7GnwvfbSjFsGfW",
+        "title": "1688 Scraper - Products, Wholesale Suppliers, Image Search",
+        "url": "https://apify.com/scrapewise/alibaba-1688-scraper",
+        "notice": "NONE",
+        "stats": {
+          "totalUsers": 8209,
+          "totalRuns": 143162,
+          "totalUsers7Days": 562,
+          "totalUsers30Days": 1492,
+          "totalUsers90Days": 1735,
+          "actorReviewRating": 5,
+          "actorReviewCount": 1
+        },
+        "model": "PAY_PER_EVENT"
+      },
+      {
+        "id": "SEQBnEA5oe2R9Hgdj",
+        "title": "Dataset Image Downloader & Uploader",
+        "url": "https://apify.com/lukaskrivka/images-download-upload",
+        "notice": "NONE",
+        "stats": {
+          "totalUsers": 3173,
+          "totalRuns": 499585,
+          "totalUsers7Days": 177,
+          "totalUsers30Days": 587,
+          "totalUsers90Days": 1031,
+          "actorReviewRating": 5,
+          "actorReviewCount": 1
+        },
+        "model": "FREE"
+      },
+      {
+        "id": "bvAQMqCbp6wE53JzK",
+        "title": "Google Images API - $0.10 per 1,000 - Fast Image API",
+        "url": "https://apify.com/johnvc/google-images-api",
+        "notice": "NONE",
+        "stats": {
+          "totalUsers": 1471,
+          "totalRuns": 544242,
+          "totalUsers7Days": 261,
+          "totalUsers30Days": 577,
+          "totalUsers90Days": 1025,
+          "actorReviewRating": 5,
+          "actorReviewCount": 5
+        },
+        "model": "PAY_PER_EVENT"
+      },
+      {
+        "id": "4nHSiNhcVlyNqPfi2",
+        "title": "1688 Image Search — Find Suppliers & Factories by Photo",
+        "url": "https://apify.com/crawleast/1688-image-search-scraper",
+        "notice": "NONE",
+        "stats": {
+          "totalUsers": 10529,
+          "totalRuns": 166994,
+          "totalUsers7Days": 127,
+          "totalUsers30Days": 435,
+          "totalUsers90Days": 844,
+          "actorReviewRating": 5,
+          "actorReviewCount": 2
+        },
+        "model": "PAY_PER_EVENT"
+      },
+      {
+        "id": "lYIkVIHO31ee83tnm",
+        "title": "Image Resizer API",
+        "url": "https://apify.com/maximedupre/image-resizer-api",
+        "notice": "NONE",
+        "stats": {
+          "totalUsers": 30,
+          "totalRuns": 373,
+          "totalUsers7Days": 0,
+          "totalUsers30Days": 2,
+          "totalUsers90Days": 9,
+          "actorReviewRating": 0,
+          "actorReviewCount": 0
+        },
+        "model": "PAY_PER_EVENT"
+      },
+      {
+        "id": "MaNVYRogwHemtywEz",
+        "title": "Google Lens | AI Mode | Reverse image search | Translation+OCR",
+        "url": "https://apify.com/borderline/google-lens",
+        "notice": "NONE",
+        "stats": {
+          "totalUsers": 2828,
+          "totalRuns": 48857,
+          "totalUsers7Days": 81,
+          "totalUsers30Days": 268,
+          "totalUsers90Days": 688,
+          "actorReviewRating": 3.911231109071275,
+          "actorReviewCount": 4
+        },
+        "model": "PAY_PER_EVENT"
+      },
+      {
+        "id": "za8xRMh8wisC5uuhN",
+        "title": "Google Lens API & Scraper - Reverse Image Search",
+        "url": "https://apify.com/s-r/google-lens",
+        "notice": "NONE",
+        "stats": {
+          "totalUsers": 975,
+          "totalRuns": 23500,
+          "totalUsers7Days": 106,
+          "totalUsers30Days": 345,
+          "totalUsers90Days": 677,
+          "actorReviewRating": 0,
+          "actorReviewCount": 0
+        },
+        "model": "PAY_PER_EVENT"
+      },
+      {
+        "id": "SZ9RmtaKHRn8R0z75",
+        "title": "FLUX.2 Klein Image Generator (Text-to-Image & Image-to-Image)",
+        "url": "https://apify.com/danitn11/flux2-klein-image-generator",
+        "notice": "NONE",
+        "stats": {
+          "totalUsers": 1201,
+          "totalRuns": 52909,
+          "totalUsers7Days": 166,
+          "totalUsers30Days": 328,
+          "totalUsers90Days": 624,
+          "actorReviewRating": 0,
+          "actorReviewCount": 0
+        },
+        "model": "PAY_PER_EVENT"
+      },
+      {
+        "id": "KXtydhfbdBPC0hU7R",
+        "title": "Google Lens API | Reverse Image and Visual Product Search",
+        "url": "https://apify.com/johnvc/google-lens-api",
+        "notice": "NONE",
+        "stats": {
+          "totalUsers": 875,
+          "totalRuns": 60050,
+          "totalUsers7Days": 146,
+          "totalUsers30Days": 349,
+          "totalUsers90Days": 568,
+          "actorReviewRating": 5,
+          "actorReviewCount": 1
+        },
+        "model": "PAY_PER_EVENT"
+      },
+      {
+        "id": "fAnyV3fOvTHoiWL2f",
+        "title": "Image to Text OCR: images and scanned PDF OCR, per line",
+        "url": "https://apify.com/steadydata/image-ocr-text",
+        "notice": "NONE",
+        "stats": {
+          "totalUsers": 692,
+          "totalRuns": 1742,
+          "totalUsers7Days": 52,
+          "totalUsers30Days": 244,
+          "totalUsers90Days": 533,
+          "actorReviewRating": 0,
+          "actorReviewCount": 0
+        },
+        "model": "PAY_PER_EVENT"
+      }
+    ]
+  },
+  {
+    "query": "currency conversion",
+    "utc": "2026-12-30T12:52:06.5649416Z",
+    "url": "https://api.apify.com/v2/store?search=currency%20conversion&limit=15",
+    "total": 15,
+    "items": [
+      {
+        "id": "nmdyrR62YooFl1bBS",
+        "title": "LinkedIn Jobs Scraper: Applicants, Seniority",
+        "url": "https://apify.com/agentx/linkedin-jobs-scraper",
+        "notice": "NONE",
+        "stats": {
+          "totalUsers": 512,
+          "totalRuns": 13414,
+          "totalUsers7Days": 4,
+          "totalUsers30Days": 8,
+          "totalUsers90Days": 64,
+          "actorReviewRating": 5.000000000000001,
+          "actorReviewCount": 3
+        },
+        "model": "PAY_PER_EVENT"
+      },
+      {
+        "id": "h9kEJvo62ufE8PkSC",
+        "title": "Kickstarter Scraper",
+        "url": "https://apify.com/epctex/kickstarter-scraper",
+        "notice": "NONE",
+        "stats": {
+          "totalUsers": 940,
+          "totalRuns": 390873,
+          "totalUsers7Days": 5,
+          "totalUsers30Days": 26,
+          "totalUsers90Days": 57,
+          "actorReviewRating": 5,
+          "actorReviewCount": 7
+        },
+        "model": "PAY_PER_EVENT"
+      },
+      {
+        "id": "soc9WktXbQXtS30Ra",
+        "title": "Allegro Scraper | Listings, Prices & Sellers (PL, CZ, SK, HU)",
+        "url": "https://apify.com/piotrv1001/allegro-listings-scraper",
+        "notice": "NONE",
+        "stats": {
+          "totalUsers": 255,
+          "totalRuns": 5818,
+          "totalUsers7Days": 4,
+          "totalUsers30Days": 23,
+          "totalUsers90Days": 42,
+          "actorReviewRating": 4.999999999999999,
+          "actorReviewCount": 2
+        },
+        "model": "PAY_PER_EVENT"
+      },
+      {
+        "id": "INCMBKwmEB1bokJQv",
+        "title": "AliExpress Scraper",
+        "url": "https://apify.com/automly/aliexpress-scraper",
+        "notice": "NONE",
+        "stats": {
+          "totalUsers": 27,
+          "totalRuns": 1416,
+          "totalUsers7Days": 9,
+          "totalUsers30Days": 10,
+          "totalUsers90Days": 12,
+          "actorReviewRating": 0,
+          "actorReviewCount": 0
+        },
+        "model": "PAY_PER_EVENT"
+      },
+      {
+        "id": "LFX1KRHlex87SwOyk",
+        "title": "eBay Product Scraper",
+        "url": "https://apify.com/apt_marble/ebay-product-scraper",
+        "notice": "NONE",
+        "stats": {
+          "totalUsers": 21,
+          "totalRuns": 235,
+          "totalUsers7Days": 2,
+          "totalUsers30Days": 6,
+          "totalUsers90Days": 11,
+          "actorReviewRating": 0,
+          "actorReviewCount": 0
+        },
+        "model": "PAY_PER_EVENT"
+      },
+      {
+        "id": "7hFLi5LqSMsJOjw2d",
+        "title": "Shopee Search Scraper - Keyword & Category Results, 11 Markets",
+        "url": "https://apify.com/apimy/shopee-search-scraper",
+        "notice": "NONE",
+        "stats": {
+          "totalUsers": 104,
+          "totalRuns": 687,
+          "totalUsers7Days": 31,
+          "totalUsers30Days": 64,
+          "totalUsers90Days": 74,
+          "actorReviewRating": 4.999999999999999,
+          "actorReviewCount": 3
+        },
+        "model": "PAY_PER_EVENT"
+      },
+      {
+        "id": "qey7K0Q2Si0YQ7EYD",
+        "title": "Kickstarter Scraper",
+        "url": "https://apify.com/solidcode/kickstarter-scraper",
+        "notice": "NONE",
+        "stats": {
+          "totalUsers": 99,
+          "totalRuns": 1698,
+          "totalUsers7Days": 20,
+          "totalUsers30Days": 32,
+          "totalUsers90Days": 44,
+          "actorReviewRating": 0,
+          "actorReviewCount": 0
+        },
+        "model": "PAY_PER_EVENT"
+      },
+      {
+        "id": "SEQBnEA5oe2R9Hgdj",
+        "title": "Dataset Image Downloader & Uploader",
+        "url": "https://apify.com/lukaskrivka/images-download-upload",
+        "notice": "NONE",
+        "stats": {
+          "totalUsers": 3173,
+          "totalRuns": 499585,
+          "totalUsers7Days": 177,
+          "totalUsers30Days": 587,
+          "totalUsers90Days": 1031,
+          "actorReviewRating": 5,
+          "actorReviewCount": 1
+        },
+        "model": "FREE"
+      },
+      {
+        "id": "6xoTiGfCmvG8ZKmtn",
+        "title": "🔥 Etsy Listings Scraper – Live Carts & Ads",
+        "url": "https://apify.com/yumitori/etsy-listings-scraper",
+        "notice": "NONE",
+        "stats": {
+          "totalUsers": 2276,
+          "totalRuns": 28509,
+          "totalUsers7Days": 64,
+          "totalUsers30Days": 350,
+          "totalUsers90Days": 928,
+          "actorReviewRating": 0,
+          "actorReviewCount": 0
+        },
+        "model": "PAY_PER_EVENT"
+      },
+      {
+        "id": "TtNHnWLCScLvjQhcZ",
+        "title": "Google AI Overviews Scraper & SERP API · Local Pack",
+        "url": "https://apify.com/trakk/google-search-results-scraper",
+        "notice": "NONE",
+        "stats": {
+          "totalUsers": 5,
+          "totalRuns": 71,
+          "totalUsers7Days": 2,
+          "totalUsers30Days": 5,
+          "totalUsers90Days": 5,
+          "actorReviewRating": 0,
+          "actorReviewCount": 0
+        },
+        "model": "PAY_PER_EVENT"
+      },
+      {
+        "id": "mvGpQY5LAn3eew2kv",
+        "title": "Just Join IT Scraper",
+        "url": "https://apify.com/piotrv1001/just-join-it-scraper",
+        "notice": "NONE",
+        "stats": {
+          "totalUsers": 157,
+          "totalRuns": 1968,
+          "totalUsers7Days": 2,
+          "totalUsers30Days": 3,
+          "totalUsers90Days": 6,
+          "actorReviewRating": 0,
+          "actorReviewCount": 0
+        },
+        "model": "PAY_PER_EVENT"
+      },
+      {
+        "id": "hJ1Rz842UcHiEljd5",
+        "title": "HH.kz Job Scraper — Vacancies, Salaries & Employers",
+        "url": "https://apify.com/yadroo/hh-kz-vacancies",
+        "notice": "NONE",
+        "stats": {
+          "totalUsers": 32,
+          "totalRuns": 934,
+          "totalUsers7Days": 2,
+          "totalUsers30Days": 6,
+          "totalUsers90Days": 26,
+          "actorReviewRating": 0,
+          "actorReviewCount": 0
+        },
+        "model": "PAY_PER_EVENT"
+      },
+      {
+        "id": "j0f6uiJuanPWT8Kp4",
+        "title": "Kickstarter Scraper: Projects, Funding & Backers",
+        "url": "https://apify.com/tortuga/kickstarter-scraper",
+        "notice": "NONE",
+        "stats": {
+          "totalUsers": 38,
+          "totalRuns": 1868,
+          "totalUsers7Days": 13,
+          "totalUsers30Days": 28,
+          "totalUsers90Days": 32,
+          "actorReviewRating": 0,
+          "actorReviewCount": 0
+        },
+        "model": "PAY_PER_EVENT"
+      },
+      {
+        "id": "qObxbEnKI5TVqSsBS",
+        "title": "Vinted Scraper — Listings, Prices & Sellers · 26 Markets",
+        "url": "https://apify.com/memo23/apify-vinted-scraper",
+        "notice": "NONE",
+        "stats": {
+          "totalUsers": 32,
+          "totalRuns": 923,
+          "totalUsers7Days": 2,
+          "totalUsers30Days": 3,
+          "totalUsers90Days": 4,
+          "actorReviewRating": 0,
+          "actorReviewCount": 0
+        },
+        "model": "PAY_PER_EVENT"
+      },
+      {
+        "id": "kuCnU6eqlt6iFtCNx",
+        "title": "1688 Product Scraper (No Login): SKUs, MOQ & Suppliers",
+        "url": "https://apify.com/automatic/1688-product-details",
+        "notice": "NONE",
+        "stats": {
+          "totalUsers": 8,
+          "totalRuns": 157,
+          "totalUsers7Days": 0,
+          "totalUsers30Days": 3,
+          "totalUsers90Days": 4,
+          "actorReviewRating": 0,
+          "actorReviewCount": 0
+        },
+        "model": "PAY_PER_EVENT"
+      }
+    ]
+  },
+  {
+    "query": "product feed",
+    "utc": "2026-12-30T12:52:08.0247173Z",
+    "url": "https://api.apify.com/v2/store?search=product%20feed&limit=15",
+    "total": 15,
+    "items": [
+      {
+        "id": "5WuysISIwPUkNAFlo",
+        "title": "Pinduoduo (拼多多) product feed",
+        "url": "https://apify.com/data_dino/pinduoduo-products-scraper",
+        "notice": "NONE",
+        "stats": {
+          "totalUsers": 44,
+          "totalRuns": 177,
+          "totalUsers7Days": 1,
+          "totalUsers30Days": 11,
+          "totalUsers90Days": 20,
+          "actorReviewRating": 0,
+          "actorReviewCount": 0
+        },
+        "model": "PAY_PER_EVENT"
+      },
+      {
+        "id": "3C7cyespKY3I9YbO8",
+        "title": "Temu Product Scraper",
+        "url": "https://apify.com/axlymxp/temu-product-scraper",
+        "notice": "NONE",
+        "stats": {
+          "totalUsers": 641,
+          "totalRuns": 1695,
+          "totalUsers7Days": 7,
+          "totalUsers30Days": 34,
+          "totalUsers90Days": 66,
+          "actorReviewRating": 0,
+          "actorReviewCount": 0
+        },
+        "model": "PAY_PER_EVENT"
+      },
+      {
+        "id": "IzsJGwuOmYzIYgoNc",
+        "title": "Screwfix Product Scraper",
+        "url": "https://apify.com/sian.agency/screwfix-product-scraper",
+        "notice": "NONE",
+        "stats": {
+          "totalUsers": 34,
+          "totalRuns": 1493,
+          "totalUsers7Days": 1,
+          "totalUsers30Days": 2,
+          "totalUsers90Days": 10,
+          "actorReviewRating": 0,
+          "actorReviewCount": 0
+        },
+        "model": "PAY_PER_EVENT"
+      },
+      {
+        "id": "8xXbGdrRRMgDsAm98",
+        "title": "Ecommerce Product Feed Builder",
+        "url": "https://apify.com/dabooti/ecommerce-product-feed-builder",
+        "notice": "NONE",
+        "stats": {
+          "totalUsers": 3,
+          "totalRuns": 60,
+          "totalUsers7Days": 2,
+          "totalUsers30Days": 2,
+          "totalUsers90Days": 2,
+          "actorReviewRating": 0,
+          "actorReviewCount": 0
+        },
+        "model": "PAY_PER_EVENT"
+      },
+      {
+        "id": "lnajT2z5aYfypiyp9",
+        "title": "TikTok Shop 小店 Product Scraper - Prices, Units Sold & Sellers",
+        "url": "https://apify.com/parseforge/tiktok-shop-scraper",
+        "notice": null,
+        "stats": {
+          "totalUsers": 69,
+          "totalRuns": 1979,
+          "totalUsers7Days": 0,
+          "totalUsers30Days": 2,
+          "totalUsers90Days": 7,
+          "actorReviewRating": 0,
+          "actorReviewCount": 0
+        },
+        "model": "PAY_PER_EVENT"
+      },
+      {
+        "id": "uITnTTJ4nLYnd6NNv",
+        "title": "Macy's Product Scraper",
+        "url": "https://apify.com/sian.agency/macys-product-scraper",
+        "notice": "NONE",
+        "stats": {
+          "totalUsers": 10,
+          "totalRuns": 195,
+          "totalUsers7Days": 0,
+          "totalUsers30Days": 1,
+          "totalUsers90Days": 6,
+          "actorReviewRating": 0,
+          "actorReviewCount": 0
+        },
+        "model": "PAY_PER_EVENT"
+      },
+      {
+        "id": "XkvKP9BWwTYSzaHY6",
+        "title": "Faire Wholesale Product Scraper",
+        "url": "https://apify.com/parseforge/faire-scraper",
+        "notice": "NONE",
+        "stats": {
+          "totalUsers": 19,
+          "totalRuns": 782,
+          "totalUsers7Days": 2,
+          "totalUsers30Days": 4,
+          "totalUsers90Days": 5,
+          "actorReviewRating": 0,
+          "actorReviewCount": 0
+        },
+        "model": "PAY_PER_EVENT"
+      },
+      {
+        "id": "3UxxDeVghKBPqgSqB",
+        "title": "Shopify Product Scraper 🛍️",
+        "url": "https://apify.com/shahidirfan/shopify-product-scraper",
+        "notice": "NONE",
+        "stats": {
+          "totalUsers": 42,
+          "totalRuns": 512,
+          "totalUsers7Days": 1,
+          "totalUsers30Days": 1,
+          "totalUsers90Days": 5,
+          "actorReviewRating": 4.833561801692365,
+          "actorReviewCount": 4
+        },
+        "model": "PAY_PER_EVENT"
+      },
+      {
+        "id": "cbYB2d5IkmcVvRBQB",
+        "title": "Product Image Resizer - Square, Pad, Crop for Shops & Feeds",
+        "url": "https://apify.com/digivibetech/product-image-resizer",
+        "notice": "NONE",
+        "stats": {
+          "totalUsers": 3,
+          "totalRuns": 27,
+          "totalUsers7Days": 2,
+          "totalUsers30Days": 2,
+          "totalUsers90Days": 2,
+          "actorReviewRating": 0,
+          "actorReviewCount": 0
+        },
+        "model": "PAY_PER_EVENT"
+      },
+      {
+        "id": "nf1wKBC0VnWGnb6en",
+        "title": "Bol.com Product Scraper 🛍️",
+        "url": "https://apify.com/shahidirfan/bol-com-product-scraper",
+        "notice": "NONE",
+        "stats": {
+          "totalUsers": 5,
+          "totalRuns": 21,
+          "totalUsers7Days": 1,
+          "totalUsers30Days": 4,
+          "totalUsers90Days": 4,
+          "actorReviewRating": 0,
+          "actorReviewCount": 0
+        },
+        "model": "PAY_PER_EVENT"
+      },
+      {
+        "id": "Jk2pqSY9mrgReeoSj",
+        "title": "Taobao Product Feed Scraper",
+        "url": "https://apify.com/dami_studio/taobao-product-feed-scraper",
+        "notice": "NONE",
+        "stats": {
+          "totalUsers": 3,
+          "totalRuns": 648,
+          "totalUsers7Days": 1,
+          "totalUsers30Days": 1,
+          "totalUsers90Days": 1,
+          "actorReviewRating": 5,
+          "actorReviewCount": 1
+        },
+        "model": "PAY_PER_EVENT"
+      },
+      {
+        "id": "qa0O92xqY56TCcQde",
+        "title": "Product Feed Validator",
+        "url": "https://apify.com/gifted_wagon/product-feed-validator",
+        "notice": "NONE",
+        "stats": {
+          "totalUsers": 2,
+          "totalRuns": 118,
+          "totalUsers7Days": 0,
+          "totalUsers30Days": 1,
+          "totalUsers90Days": 1,
+          "actorReviewRating": 0,
+          "actorReviewCount": 0
+        },
+        "model": "PAY_PER_EVENT"
+      },
+      {
+        "id": "YFR6oQFhRaeMJ8HsN",
+        "title": "Product Feed Auditor - XML, CSV & GTIN Checks",
+        "url": "https://apify.com/surefeed/product-feed-auditor",
+        "notice": "NONE",
+        "stats": {
+          "totalUsers": 1,
+          "totalRuns": 38,
+          "totalUsers7Days": 0,
+          "totalUsers30Days": 1,
+          "totalUsers90Days": 1,
+          "actorReviewRating": 0,
+          "actorReviewCount": 0
+        },
+        "model": "PAY_PER_EVENT"
+      },
+      {
+        "id": "p4ZBCjnSjn9aWRaXl",
+        "title": "Pinterest Product Feed CSV Validator",
+        "url": "https://apify.com/biztoolsus/pinterest-retail-catalog-csv-validator",
+        "notice": "NONE",
+        "stats": {
+          "totalUsers": 2,
+          "totalRuns": 74,
+          "totalUsers7Days": 1,
+          "totalUsers30Days": 1,
+          "totalUsers90Days": 1,
+          "actorReviewRating": 0,
+          "actorReviewCount": 0
+        },
+        "model": "PAY_PER_EVENT"
+      },
+      {
+        "id": "kQv7f4rUqnwmfHhDV",
+        "title": "Feed Delta Guard — Product Feed Regression Audit",
+        "url": "https://apify.com/passionate_legacy_pev/feed-delta-guard",
+        "notice": "NONE",
+        "stats": {
+          "totalUsers": 2,
+          "totalRuns": 26,
+          "totalUsers7Days": 1,
+          "totalUsers30Days": 1,
+          "totalUsers90Days": 1,
+          "actorReviewRating": 0,
+          "actorReviewCount": 0
+        },
+        "model": "FREE"
+      }
+    ]
+  },
+  {
+    "query": "isbn lookup",
+    "utc": "2026-12-30T12:52:09.4865011Z",
+    "url": "https://api.apify.com/v2/store?search=isbn%20lookup&limit=15",
+    "total": 15,
+    "items": [
+      {
+        "id": "eWT8czb4kT3gH1OWt",
+        "title": "Email Finder & Verifier - B2B Email Lookup API",
+        "url": "https://apify.com/clearpath/email-finder-api",
+        "notice": "NONE",
+        "stats": {
+          "totalUsers": 3382,
+          "totalRuns": 156700,
+          "totalUsers7Days": 55,
+          "totalUsers30Days": 317,
+          "totalUsers90Days": 1054,
+          "actorReviewRating": 3.8413887236436377,
+          "actorReviewCount": 4
+        },
+        "model": "PAY_PER_EVENT"
+      },
+      {
+        "id": "ajAikTO5i3NRsIdgo",
+        "title": "Google Keyword Search Volume: Keyword Planner, Keyword Research",
+        "url": "https://apify.com/steadyfetch/keyword-search-volume-scraper",
+        "notice": "NONE",
+        "stats": {
+          "totalUsers": 2358,
+          "totalRuns": 10503,
+          "totalUsers7Days": 499,
+          "totalUsers30Days": 1004,
+          "totalUsers90Days": 1852,
+          "actorReviewRating": 0,
+          "actorReviewCount": 0
+        },
+        "model": "PAY_PER_EVENT"
+      },
+      {
+        "id": "7eBLtpkdsw40ZmJaH",
+        "title": "WhatsApp Number Lookup — Profile, Leaks, Telegram, Bulk",
+        "url": "https://apify.com/eduair94/whatsapp-data-lookup",
+        "notice": "NONE",
+        "stats": {
+          "totalUsers": 3345,
+          "totalRuns": 692460,
+          "totalUsers7Days": 81,
+          "totalUsers30Days": 223,
+          "totalUsers90Days": 574,
+          "actorReviewRating": 4.9463470997944015,
+          "actorReviewCount": 13
+        },
+        "model": "PAY_PER_EVENT"
+      },
+      {
+        "id": "dNJ28LaGMyaihcFND",
+        "title": "Holehe Email OSINT Checker — Account Finder & Reverse Lookup",
+        "url": "https://apify.com/ntriqpro/email-osint-search",
+        "notice": "NONE",
+        "stats": {
+          "totalUsers": 2888,
+          "totalRuns": 12178,
+          "totalUsers7Days": 35,
+          "totalUsers30Days": 141,
+          "totalUsers90Days": 488,
+          "actorReviewRating": 5,
+          "actorReviewCount": 1
+        },
+        "model": "PAY_PER_EVENT"
+      },
+      {
+        "id": "gSacZNumOMAibImhL",
+        "title": "Reverse Phone Lookup — Name, Email & Location",
+        "url": "https://apify.com/neuralverge/neuralverge-phone-enrichment",
+        "notice": "NONE",
+        "stats": {
+          "totalUsers": 1620,
+          "totalRuns": 137847,
+          "totalUsers7Days": 75,
+          "totalUsers30Days": 215,
+          "totalUsers90Days": 486,
+          "actorReviewRating": 5,
+          "actorReviewCount": 3
+        },
+        "model": "PAY_PER_EVENT"
+      },
+      {
+        "id": "S1zN4UBZ0h57Xptmd",
+        "title": "Telegram Phone Number Lookup",
+        "url": "https://apify.com/akula.marketing/telegram-get-phone-info",
+        "notice": "NONE",
+        "stats": {
+          "totalUsers": 5313,
+          "totalRuns": 118075,
+          "totalUsers7Days": 49,
+          "totalUsers30Days": 158,
+          "totalUsers90Days": 426,
+          "actorReviewRating": 4.9432893196334335,
+          "actorReviewCount": 4
+        },
+        "model": "PAY_PER_EVENT"
+      },
+      {
+        "id": "efEfKCr4yxtfk9zad",
+        "title": "Reverse Email Lookup | Email to LinkedIn",
+        "url": "https://apify.com/oday/mawsool-email-linkedin-lookup",
+        "notice": "NONE",
+        "stats": {
+          "totalUsers": 702,
+          "totalRuns": 107280,
+          "totalUsers7Days": 70,
+          "totalUsers30Days": 187,
+          "totalUsers90Days": 417,
+          "actorReviewRating": 4.407240877396386,
+          "actorReviewCount": 8
+        },
+        "model": "PAY_PER_EVENT"
+      },
+      {
+        "id": "MUF85JoqnH8dgVXUr",
+        "title": "Email OSINT Lookup - Find Accounts by Email, Check Breaches",
+        "url": "https://apify.com/s-r/apifyosintemail",
+        "notice": "NONE",
+        "stats": {
+          "totalUsers": 4017,
+          "totalRuns": 122678,
+          "totalUsers7Days": 40,
+          "totalUsers30Days": 138,
+          "totalUsers90Days": 398,
+          "actorReviewRating": 4.308128984769231,
+          "actorReviewCount": 3
+        },
+        "model": "PAY_PER_EVENT"
+      },
+      {
+        "id": "XfLU0iePKsTkKQZsY",
+        "title": "Phone Validator, Carrier & TCPA Litigator Lookup (US, Canada)",
+        "url": "https://apify.com/checkthatphone/phone-validator",
+        "notice": "NONE",
+        "stats": {
+          "totalUsers": 1426,
+          "totalRuns": 14280,
+          "totalUsers7Days": 65,
+          "totalUsers30Days": 206,
+          "totalUsers90Days": 374,
+          "actorReviewRating": 5,
+          "actorReviewCount": 3
+        },
+        "model": "PAY_PER_EVENT"
+      },
+      {
+        "id": "M5Myh7i6WMTmfwMlw",
+        "title": "Instahyre Jobs Scraper: India Tech Jobs & Hiring Monitor",
+        "url": "https://apify.com/getascraper/instahyre-jobs-scraper",
+        "notice": "NONE",
+        "stats": {
+          "totalUsers": 1631,
+          "totalRuns": 8935,
+          "totalUsers7Days": 125,
+          "totalUsers30Days": 375,
+          "totalUsers90Days": 889,
+          "actorReviewRating": 0,
+          "actorReviewCount": 0
+        },
+        "model": "PAY_PER_EVENT"
+      },
+      {
+        "id": "HhSeWFWcYLvZpCZH5",
+        "title": "Goodreads Books Scraper",
+        "url": "https://apify.com/thescrapelab/apify-goodreads-scraper",
+        "notice": "NONE",
+        "stats": {
+          "totalUsers": 190,
+          "totalRuns": 64000,
+          "totalUsers7Days": 8,
+          "totalUsers30Days": 15,
+          "totalUsers90Days": 47,
+          "actorReviewRating": 0,
+          "actorReviewCount": 0
+        },
+        "model": "PAY_PER_EVENT"
+      },
+      {
+        "id": "3PdxhkbM52rM75ehy",
+        "title": "X (Twitter) Profile Scraper | $0.00015/Profile | Pay-Per-Result",
+        "url": "https://apify.com/xquik/x-profile-scraper",
+        "notice": "NONE",
+        "stats": {
+          "totalUsers": 1226,
+          "totalRuns": 437007,
+          "totalUsers7Days": 237,
+          "totalUsers30Days": 498,
+          "totalUsers90Days": 782,
+          "actorReviewRating": 4.999999999999999,
+          "actorReviewCount": 2
+        },
+        "model": "PAY_PER_EVENT"
+      },
+      {
+        "id": "GRUJeL303PnfTSmTB",
+        "title": "Reverse Email Lookup — Name, LinkedIn, Phone & Company",
+        "url": "https://apify.com/neuralverge/neuralverge-email-enrichment",
+        "notice": "NONE",
+        "stats": {
+          "totalUsers": 717,
+          "totalRuns": 182212,
+          "totalUsers7Days": 27,
+          "totalUsers30Days": 92,
+          "totalUsers90Days": 235,
+          "actorReviewRating": 5,
+          "actorReviewCount": 1
+        },
+        "model": "PAY_PER_EVENT"
+      },
+      {
+        "id": "IoV6AXAbg7br51Rgy",
+        "title": "Email Finder by Name & Domain - Verified Work Emails",
+        "url": "https://apify.com/sandy_yclept/work-email-finder",
+        "notice": "NONE",
+        "stats": {
+          "totalUsers": 752,
+          "totalRuns": 9729,
+          "totalUsers7Days": 105,
+          "totalUsers30Days": 361,
+          "totalUsers90Days": 552,
+          "actorReviewRating": 5,
+          "actorReviewCount": 1
+        },
+        "model": "PAY_PER_EVENT"
+      },
+      {
+        "id": "8MRM7VypsdT5ujejY",
+        "title": "Tech Stack Detector: Website CMS, Analytics, Hosting Lookup",
+        "url": "https://apify.com/magicfingers/techstack-detector",
+        "notice": "NONE",
+        "stats": {
+          "totalUsers": 439,
+          "totalRuns": 6919,
+          "totalUsers7Days": 43,
+          "totalUsers30Days": 144,
+          "totalUsers90Days": 213,
+          "actorReviewRating": 4.311415009980652,
+          "actorReviewCount": 2
+        },
+        "model": "PAY_PER_EVENT"
+      }
+    ]
+  },
+  {
+    "query": "ean lookup",
+    "utc": "2026-12-30T12:52:11.4224131Z",
+    "url": "https://api.apify.com/v2/store?search=ean%20lookup&limit=15",
+    "total": 15,
+    "items": [
+      {
+        "id": "7gVJmLj7pGFX4nIaT",
+        "title": "idealo Scraper – Prices, Shop Offers & EAN Lookup, 6 Countries",
+        "url": "https://apify.com/apimy/idealo-scraper",
+        "notice": "NONE",
+        "stats": {
+          "totalUsers": 137,
+          "totalRuns": 7385,
+          "totalUsers7Days": 30,
+          "totalUsers30Days": 85,
+          "totalUsers90Days": 100,
+          "actorReviewRating": 5,
+          "actorReviewCount": 4
+        },
+        "model": "PAY_PER_EVENT"
+      },
+      {
+        "id": "bgExMtMhPdRxYniMZ",
+        "title": "Geizhals Scraper – All Shop Offers with Shipping, EAN Lookup",
+        "url": "https://apify.com/apimy/geizhals-scraper",
+        "notice": "NONE",
+        "stats": {
+          "totalUsers": 53,
+          "totalRuns": 246,
+          "totalUsers7Days": 8,
+          "totalUsers30Days": 48,
+          "totalUsers90Days": 48,
+          "actorReviewRating": 0,
+          "actorReviewCount": 0
+        },
+        "model": "PAY_PER_EVENT"
+      },
+      {
+        "id": "xd3WfRkDGKp7QMZhj",
+        "title": "Google Shopping Scraper - Prices, Offers & EAN Lookup",
+        "url": "https://apify.com/scrapewise/google-shopping",
+        "notice": "NONE",
+        "stats": {
+          "totalUsers": 100,
+          "totalRuns": 1542,
+          "totalUsers7Days": 4,
+          "totalUsers30Days": 12,
+          "totalUsers90Days": 43,
+          "actorReviewRating": 0,
+          "actorReviewCount": 0
+        },
+        "model": "PAY_PER_EVENT"
+      },
+      {
+        "id": "yUuVlBzpzLL6slbPk",
+        "title": "Idealo Scraper — Prices, Offers, History & EAN Lookup ·$2.50/1K",
+        "url": "https://apify.com/ahmed_jasarevic/idealo-scraper",
+        "notice": "NONE",
+        "stats": {
+          "totalUsers": 65,
+          "totalRuns": 2548,
+          "totalUsers7Days": 5,
+          "totalUsers30Days": 13,
+          "totalUsers90Days": 40,
+          "actorReviewRating": 0,
+          "actorReviewCount": 0
+        },
+        "model": "PAY_PER_EVENT"
+      },
+      {
+        "id": "eWT8czb4kT3gH1OWt",
+        "title": "Email Finder & Verifier - B2B Email Lookup API",
+        "url": "https://apify.com/clearpath/email-finder-api",
+        "notice": "NONE",
+        "stats": {
+          "totalUsers": 3382,
+          "totalRuns": 156700,
+          "totalUsers7Days": 55,
+          "totalUsers30Days": 317,
+          "totalUsers90Days": 1054,
+          "actorReviewRating": 3.8413887236436377,
+          "actorReviewCount": 4
+        },
+        "model": "PAY_PER_EVENT"
+      },
+      {
+        "id": "iNS2iVAeLyBEK2ym3",
+        "title": "Amazon Product Details Scraper",
+        "url": "https://apify.com/khadinakbar/amazon-product-details-scraper",
+        "notice": "NONE",
+        "stats": {
+          "totalUsers": 708,
+          "totalRuns": 6168,
+          "totalUsers7Days": 23,
+          "totalUsers30Days": 155,
+          "totalUsers90Days": 447,
+          "actorReviewRating": 0,
+          "actorReviewCount": 0
+        },
+        "model": "PAY_PER_EVENT"
+      },
+      {
+        "id": "ajAikTO5i3NRsIdgo",
+        "title": "Google Keyword Search Volume: Keyword Planner, Keyword Research",
+        "url": "https://apify.com/steadyfetch/keyword-search-volume-scraper",
+        "notice": "NONE",
+        "stats": {
+          "totalUsers": 2358,
+          "totalRuns": 10503,
+          "totalUsers7Days": 499,
+          "totalUsers30Days": 1004,
+          "totalUsers90Days": 1852,
+          "actorReviewRating": 0,
+          "actorReviewCount": 0
+        },
+        "model": "PAY_PER_EVENT"
+      },
+      {
+        "id": "7eBLtpkdsw40ZmJaH",
+        "title": "WhatsApp Number Lookup — Profile, Leaks, Telegram, Bulk",
+        "url": "https://apify.com/eduair94/whatsapp-data-lookup",
+        "notice": "NONE",
+        "stats": {
+          "totalUsers": 3345,
+          "totalRuns": 692460,
+          "totalUsers7Days": 81,
+          "totalUsers30Days": 223,
+          "totalUsers90Days": 574,
+          "actorReviewRating": 4.9463470997944015,
+          "actorReviewCount": 13
+        },
+        "model": "PAY_PER_EVENT"
+      },
+      {
+        "id": "dNJ28LaGMyaihcFND",
+        "title": "Holehe Email OSINT Checker — Account Finder & Reverse Lookup",
+        "url": "https://apify.com/ntriqpro/email-osint-search",
+        "notice": "NONE",
+        "stats": {
+          "totalUsers": 2888,
+          "totalRuns": 12178,
+          "totalUsers7Days": 35,
+          "totalUsers30Days": 141,
+          "totalUsers90Days": 488,
+          "actorReviewRating": 5,
+          "actorReviewCount": 1
+        },
+        "model": "PAY_PER_EVENT"
+      },
+      {
+        "id": "gSacZNumOMAibImhL",
+        "title": "Reverse Phone Lookup — Name, Email & Location",
+        "url": "https://apify.com/neuralverge/neuralverge-phone-enrichment",
+        "notice": "NONE",
+        "stats": {
+          "totalUsers": 1620,
+          "totalRuns": 137847,
+          "totalUsers7Days": 75,
+          "totalUsers30Days": 215,
+          "totalUsers90Days": 486,
+          "actorReviewRating": 5,
+          "actorReviewCount": 3
+        },
+        "model": "PAY_PER_EVENT"
+      },
+      {
+        "id": "S1zN4UBZ0h57Xptmd",
+        "title": "Telegram Phone Number Lookup",
+        "url": "https://apify.com/akula.marketing/telegram-get-phone-info",
+        "notice": "NONE",
+        "stats": {
+          "totalUsers": 5313,
+          "totalRuns": 118075,
+          "totalUsers7Days": 49,
+          "totalUsers30Days": 158,
+          "totalUsers90Days": 426,
+          "actorReviewRating": 4.9432893196334335,
+          "actorReviewCount": 4
+        },
+        "model": "PAY_PER_EVENT"
+      },
+      {
+        "id": "efEfKCr4yxtfk9zad",
+        "title": "Reverse Email Lookup | Email to LinkedIn",
+        "url": "https://apify.com/oday/mawsool-email-linkedin-lookup",
+        "notice": "NONE",
+        "stats": {
+          "totalUsers": 702,
+          "totalRuns": 107280,
+          "totalUsers7Days": 70,
+          "totalUsers30Days": 187,
+          "totalUsers90Days": 417,
+          "actorReviewRating": 4.407240877396386,
+          "actorReviewCount": 8
+        },
+        "model": "PAY_PER_EVENT"
+      },
+      {
+        "id": "MUF85JoqnH8dgVXUr",
+        "title": "Email OSINT Lookup - Find Accounts by Email, Check Breaches",
+        "url": "https://apify.com/s-r/apifyosintemail",
+        "notice": "NONE",
+        "stats": {
+          "totalUsers": 4017,
+          "totalRuns": 122678,
+          "totalUsers7Days": 40,
+          "totalUsers30Days": 138,
+          "totalUsers90Days": 398,
+          "actorReviewRating": 4.308128984769231,
+          "actorReviewCount": 3
+        },
+        "model": "PAY_PER_EVENT"
+      },
+      {
+        "id": "XfLU0iePKsTkKQZsY",
+        "title": "Phone Validator, Carrier & TCPA Litigator Lookup (US, Canada)",
+        "url": "https://apify.com/checkthatphone/phone-validator",
+        "notice": "NONE",
+        "stats": {
+          "totalUsers": 1426,
+          "totalRuns": 14280,
+          "totalUsers7Days": 65,
+          "totalUsers30Days": 206,
+          "totalUsers90Days": 374,
+          "actorReviewRating": 5,
+          "actorReviewCount": 3
+        },
+        "model": "PAY_PER_EVENT"
+      },
+      {
+        "id": "WoRHXxVSK8QCaZkQq",
+        "title": "Idealo Scraper - EAN Lookup & Price Comparison API",
+        "url": "https://apify.com/s-r/idealo-scraper",
+        "notice": "NONE",
+        "stats": {
+          "totalUsers": 57,
+          "totalRuns": 14279,
+          "totalUsers7Days": 5,
+          "totalUsers30Days": 9,
+          "totalUsers90Days": 16,
+          "actorReviewRating": 0,
+          "actorReviewCount": 0
+        },
+        "model": "PAY_PER_EVENT"
+      }
+    ]
+  },
+  {
+    "query": "vat validation",
+    "utc": "2026-12-30T12:52:12.8513640Z",
+    "url": "https://api.apify.com/v2/store?search=vat%20validation&limit=15",
+    "total": 15,
+    "items": [
+      {
+        "id": "nwua9Gu5YrADL7ZDj",
+        "title": "Google Maps Scraper",
+        "url": "https://apify.com/compass/crawler-google-places",
+        "notice": "NONE",
+        "stats": {
+          "totalUsers": 758693,
+          "totalRuns": 52564679,
+          "totalUsers7Days": 17443,
+          "totalUsers30Days": 49524,
+          "totalUsers90Days": 104630,
+          "actorReviewRating": 4.718534580027784,
+          "actorReviewCount": 1853
+        },
+        "model": "PAY_PER_EVENT"
+      },
+      {
+        "id": "LpVuK3Zozwuipa5bp",
+        "title": "LinkedIn Profile Scraper + Email (No Cookies)",
+        "url": "https://apify.com/harvestapi/linkedin-profile-scraper",
+        "notice": "NONE",
+        "stats": {
+          "totalUsers": 120641,
+          "totalRuns": 58316534,
+          "totalUsers7Days": 6757,
+          "totalUsers30Days": 16533,
+          "totalUsers90Days": 32275,
+          "actorReviewRating": 4.719004496576381,
+          "actorReviewCount": 95
+        },
+        "model": "PAY_PER_EVENT"
+      },
+      {
+        "id": "M2FMdjRVeF1HPGFcc",
+        "title": "LinkedIn Profile Search Scraper (No Cookies) Find all people",
+        "url": "https://apify.com/harvestapi/linkedin-profile-search",
+        "notice": "NONE",
+        "stats": {
+          "totalUsers": 66984,
+          "totalRuns": 10658971,
+          "totalUsers7Days": 2952,
+          "totalUsers30Days": 7925,
+          "totalUsers90Days": 17040,
+          "actorReviewRating": 4.39787361762356,
+          "actorReviewCount": 102
+        },
+        "model": "PAY_PER_EVENT"
+      },
+      {
+        "id": "Vb6LZkh4EqRlR0Ka9",
+        "title": "LinkedIn Company Employees Scraper (No Cookies)",
+        "url": "https://apify.com/harvestapi/linkedin-company-employees",
+        "notice": "NONE",
+        "stats": {
+          "totalUsers": 48916,
+          "totalRuns": 8970360,
+          "totalUsers7Days": 2020,
+          "totalUsers30Days": 5641,
+          "totalUsers90Days": 12136,
+          "actorReviewRating": 4.075697270756083,
+          "actorReviewCount": 48
+        },
+        "model": "PAY_PER_EVENT"
+      },
+      {
+        "id": "9Sk4JJhEma9vBKqrg",
+        "title": "Contact Details Scraper",
+        "url": "https://apify.com/vdrmota/contact-info-scraper",
+        "notice": "NONE",
+        "stats": {
+          "totalUsers": 73212,
+          "totalRuns": 13607341,
+          "totalUsers7Days": 930,
+          "totalUsers30Days": 3284,
+          "totalUsers90Days": 8960,
+          "actorReviewRating": 4.23093643743655,
+          "actorReviewCount": 93
+        },
+        "model": "PAY_PER_EVENT"
+      },
+      {
+        "id": "j4YDbwiXnPFzYeF5w",
+        "title": "Bulk Email Verifier & Validator — BounceVerify $0.89/1k",
+        "url": "https://apify.com/bounceverify/bounceverify-email-verifier",
+        "notice": "NONE",
+        "stats": {
+          "totalUsers": 13562,
+          "totalRuns": 1988131,
+          "totalUsers7Days": 1343,
+          "totalUsers30Days": 3769,
+          "totalUsers90Days": 7285,
+          "actorReviewRating": 4.844150463698242,
+          "actorReviewCount": 5
+        },
+        "model": "PAY_PER_EVENT"
+      },
+      {
+        "id": "CP1SVZfEwWflrmWCX",
+        "title": "LinkedIn Profile Search By Name scraper (No Cookies)",
+        "url": "https://apify.com/harvestapi/linkedin-profile-search-by-name",
+        "notice": "NONE",
+        "stats": {
+          "totalUsers": 15206,
+          "totalRuns": 15617834,
+          "totalUsers7Days": 1171,
+          "totalUsers30Days": 3316,
+          "totalUsers90Days": 7061,
+          "actorReviewRating": 4.596970724636878,
+          "actorReviewCount": 18
+        },
+        "model": "PAY_PER_EVENT"
+      },
+      {
+        "id": "2Mdma1N6Fd0y3QEjR",
+        "title": "Google Maps Extractor",
+        "url": "https://apify.com/compass/google-maps-extractor",
+        "notice": "NONE",
+        "stats": {
+          "totalUsers": 106915,
+          "totalRuns": 4293167,
+          "totalUsers7Days": 396,
+          "totalUsers30Days": 1152,
+          "totalUsers90Days": 3625,
+          "actorReviewRating": 4.868141171269496,
+          "actorReviewCount": 233
+        },
+        "model": "PAY_PER_EVENT"
+      },
+      {
+        "id": "heLL6fUofdPgRXZie",
+        "title": "🍏 Leads Finder - Email 📧 + Mobile Number 📞​",
+        "url": "https://apify.com/microworlds/leads-finder",
+        "notice": "NONE",
+        "stats": {
+          "totalUsers": 26380,
+          "totalRuns": 20782196,
+          "totalUsers7Days": 202,
+          "totalUsers30Days": 823,
+          "totalUsers90Days": 2674,
+          "actorReviewRating": 2.9079059785407617,
+          "actorReviewCount": 117
+        },
+        "model": "PAY_PER_EVENT"
+      },
+      {
+        "id": "kVYdvNOefemtiDXO5",
+        "title": "🎉Leads Scraper ✅ $1/1k Leads ✅ 50K/Run With EMAILS✅Like Apollo",
+        "url": "https://apify.com/pipelinelabs/lead-scraper-apollo-zoominfo-lusha-ppe",
+        "notice": "NONE",
+        "stats": {
+          "totalUsers": 19807,
+          "totalRuns": 2854054,
+          "totalUsers7Days": 245,
+          "totalUsers30Days": 970,
+          "totalUsers90Days": 2648,
+          "actorReviewRating": 3.0061591518660866,
+          "actorReviewCount": 89
+        },
+        "model": "PAY_PER_EVENT"
+      },
+      {
+        "id": "oJMZe85C0opC0xcx2",
+        "title": "Linkedin Profile Scraper with Email & Company Data (No Cookie)",
+        "url": "https://apify.com/datadoping/linkedin-profile-scraper",
+        "notice": "NONE",
+        "stats": {
+          "totalUsers": 8219,
+          "totalRuns": 1790065,
+          "totalUsers7Days": 333,
+          "totalUsers30Days": 1194,
+          "totalUsers90Days": 2126,
+          "actorReviewRating": 4.006989593594505,
+          "actorReviewCount": 11
+        },
+        "model": "PAY_PER_EVENT"
+      },
+      {
+        "id": "T1XDXWc1L92AfIJtd",
+        "title": "Leads Scraper ✅ $1/1k with EMAILS ✅ Apollo | LinkedIn Profile",
+        "url": "https://apify.com/peakydev/leads-scraper-ppe",
+        "notice": "NONE",
+        "stats": {
+          "totalUsers": 19445,
+          "totalRuns": 170608,
+          "totalUsers7Days": 230,
+          "totalUsers30Days": 841,
+          "totalUsers90Days": 1923,
+          "actorReviewRating": 3.954557114837347,
+          "actorReviewCount": 151
+        },
+        "model": "PAY_PER_EVENT"
+      },
+      {
+        "id": "vmf6h5lxPAkB1W2gT",
+        "title": "Skip Trace",
+        "url": "https://apify.com/one-api/skip-trace",
+        "notice": "NONE",
+        "stats": {
+          "totalUsers": 32924,
+          "totalRuns": 5517016,
+          "totalUsers7Days": 290,
+          "totalUsers30Days": 628,
+          "totalUsers90Days": 1559,
+          "actorReviewRating": 4.351188645805604,
+          "actorReviewCount": 108
+        },
+        "model": "PAY_PER_EVENT"
+      },
+      {
+        "id": "yZnhB5JewWf9xSmoM",
+        "title": "Linkedin Profile Scraper ✅ No cookie",
+        "url": "https://apify.com/supreme_coder/linkedin-profile-scraper",
+        "notice": "NONE",
+        "stats": {
+          "totalUsers": 10414,
+          "totalRuns": 5766802,
+          "totalUsers7Days": 219,
+          "totalUsers30Days": 576,
+          "totalUsers90Days": 1523,
+          "actorReviewRating": 4.856745333048638,
+          "actorReviewCount": 32
+        },
+        "model": "PAY_PER_EVENT"
+      },
+      {
+        "id": "JabmO39Sb2VHt2FGb",
+        "title": "WhatsApp Number Validator",
+        "url": "https://apify.com/devscrapper/whatsapp-number-validator",
+        "notice": "NONE",
+        "stats": {
+          "totalUsers": 6984,
+          "totalRuns": 995503,
+          "totalUsers7Days": 372,
+          "totalUsers30Days": 764,
+          "totalUsers90Days": 1291,
+          "actorReviewRating": 5,
+          "actorReviewCount": 7
+        },
+        "model": "PAY_PER_EVENT"
+      }
+    ]
+  },
+  {
+    "query": "file conversion",
+    "utc": "2026-12-30T12:52:14.2648550Z",
+    "url": "https://api.apify.com/v2/store?search=file%20conversion&limit=15",
+    "total": 15,
+    "items": [
+      {
+        "id": "SEQBnEA5oe2R9Hgdj",
+        "title": "Dataset Image Downloader & Uploader",
+        "url": "https://apify.com/lukaskrivka/images-download-upload",
+        "notice": "NONE",
+        "stats": {
+          "totalUsers": 3173,
+          "totalRuns": 499585,
+          "totalUsers7Days": 177,
+          "totalUsers30Days": 587,
+          "totalUsers90Days": 1031,
+          "actorReviewRating": 5,
+          "actorReviewCount": 1
+        },
+        "model": "FREE"
+      },
+      {
+        "id": "WzOol1rY8axvAo8Pg",
+        "title": "YouTube Video Downloader - MP4 up to 4K & MP3",
+        "url": "https://apify.com/coder2077/youtube-video-downloader",
+        "notice": "NONE",
+        "stats": {
+          "totalUsers": 1018,
+          "totalRuns": 645812,
+          "totalUsers7Days": 322,
+          "totalUsers30Days": 439,
+          "totalUsers90Days": 496,
+          "actorReviewRating": 0,
+          "actorReviewCount": 0
+        },
+        "model": "PAY_PER_EVENT"
+      },
+      {
+        "id": "vcSGsZFGVpJJvAn0n",
+        "title": "Universal Downloader 📥 Any File, Headers, Proxies & HLS to MP4",
+        "url": "https://apify.com/dz_omar/universal-downloader",
+        "notice": "NONE",
+        "stats": {
+          "totalUsers": 1130,
+          "totalRuns": 112446,
+          "totalUsers7Days": 18,
+          "totalUsers30Days": 49,
+          "totalUsers90Days": 169,
+          "actorReviewRating": 0,
+          "actorReviewCount": 0
+        },
+        "model": "PAY_PER_EVENT"
+      },
+      {
+        "id": "6xoTiGfCmvG8ZKmtn",
+        "title": "🔥 Etsy Listings Scraper – Live Carts & Ads",
+        "url": "https://apify.com/yumitori/etsy-listings-scraper",
+        "notice": "NONE",
+        "stats": {
+          "totalUsers": 2276,
+          "totalRuns": 28509,
+          "totalUsers7Days": 64,
+          "totalUsers30Days": 350,
+          "totalUsers90Days": 928,
+          "actorReviewRating": 0,
+          "actorReviewCount": 0
+        },
+        "model": "PAY_PER_EVENT"
+      },
+      {
+        "id": "qq0smwvcggvvHjvuy",
+        "title": "Facebook Video Download",
+        "url": "https://apify.com/easyapi/facebook-video-download",
+        "notice": "NONE",
+        "stats": {
+          "totalUsers": 787,
+          "totalRuns": 248294,
+          "totalUsers7Days": 19,
+          "totalUsers30Days": 51,
+          "totalUsers90Days": 149,
+          "actorReviewRating": 4.730762741209959,
+          "actorReviewCount": 6
+        },
+        "model": "PAY_PER_EVENT"
+      },
+      {
+        "id": "4X8u4O2IIS8NiIxrM",
+        "title": "Website Screenshot API — URL & HTML to PNG, JPEG, WebP, PDF",
+        "url": "https://apify.com/moonweil/url-screenshot-api",
+        "notice": "NONE",
+        "stats": {
+          "totalUsers": 563,
+          "totalRuns": 26361,
+          "totalUsers7Days": 26,
+          "totalUsers30Days": 119,
+          "totalUsers90Days": 379,
+          "actorReviewRating": 0,
+          "actorReviewCount": 0
+        },
+        "model": "PAY_PER_EVENT"
+      },
+      {
+        "id": "hdvAZqhpT0LSN2dFn",
+        "title": "Image Compressor & Converter — Batch WebP / JPEG / PNG",
+        "url": "https://apify.com/marielise.dev/image-converter",
+        "notice": "NONE",
+        "stats": {
+          "totalUsers": 415,
+          "totalRuns": 3737,
+          "totalUsers7Days": 40,
+          "totalUsers30Days": 125,
+          "totalUsers90Days": 261,
+          "actorReviewRating": 0,
+          "actorReviewCount": 0
+        },
+        "model": "PAY_PER_EVENT"
+      },
+      {
+        "id": "YEWzTtRkKcmuMrQLm",
+        "title": "Image Converter",
+        "url": "https://apify.com/moving_beacon-owner1/image-converter",
+        "notice": "NONE",
+        "stats": {
+          "totalUsers": 113,
+          "totalRuns": 991,
+          "totalUsers7Days": 1,
+          "totalUsers30Days": 6,
+          "totalUsers90Days": 45,
+          "actorReviewRating": 0,
+          "actorReviewCount": 0
+        },
+        "model": "PAY_PER_EVENT"
+      },
+      {
+        "id": "UUhJDfKJT2SsXdclR",
+        "title": "YouTube Video Downloader",
+        "url": "https://apify.com/streamers/youtube-video-downloader",
+        "notice": "NONE",
+        "stats": {
+          "totalUsers": 36692,
+          "totalRuns": 1577912,
+          "totalUsers7Days": 863,
+          "totalUsers30Days": 2022,
+          "totalUsers90Days": 4188,
+          "actorReviewRating": 4.256463106245819,
+          "actorReviewCount": 28
+        },
+        "model": "PAY_PER_EVENT"
+      },
+      {
+        "id": "hEtwH0WrBPu9Omvqp",
+        "title": "ClickBank Marketplace Scraper | Gravity, Sales, Refund Rate",
+        "url": "https://apify.com/bovi/clickbank-marketplace-scraper",
+        "notice": "NONE",
+        "stats": {
+          "totalUsers": 188,
+          "totalRuns": 5408,
+          "totalUsers7Days": 23,
+          "totalUsers30Days": 68,
+          "totalUsers90Days": 115,
+          "actorReviewRating": 0,
+          "actorReviewCount": 0
+        },
+        "model": "PAY_PER_EVENT"
+      },
+      {
+        "id": "09xObdTUSZVYoV9nw",
+        "title": "YouTube Music Downloader",
+        "url": "https://apify.com/thenetaji/youtube-music-downloader",
+        "notice": "NONE",
+        "stats": {
+          "totalUsers": 244,
+          "totalRuns": 10378,
+          "totalUsers7Days": 5,
+          "totalUsers30Days": 9,
+          "totalUsers90Days": 27,
+          "actorReviewRating": 5,
+          "actorReviewCount": 2
+        },
+        "model": "PAY_PER_EVENT"
+      },
+      {
+        "id": "gdVQ69aZFVH0R2Itg",
+        "title": "TikTok Ads Scraper — Ad Library, Targeting & Hashtag Trends",
+        "url": "https://apify.com/memo23/tiktok-ads-scraper-cheerio",
+        "notice": "NONE",
+        "stats": {
+          "totalUsers": 273,
+          "totalRuns": 24468,
+          "totalUsers7Days": 11,
+          "totalUsers30Days": 31,
+          "totalUsers90Days": 98,
+          "actorReviewRating": 5,
+          "actorReviewCount": 1
+        },
+        "model": "PAY_PER_EVENT"
+      },
+      {
+        "id": "7hFLi5LqSMsJOjw2d",
+        "title": "Shopee Search Scraper - Keyword & Category Results, 11 Markets",
+        "url": "https://apify.com/apimy/shopee-search-scraper",
+        "notice": "NONE",
+        "stats": {
+          "totalUsers": 104,
+          "totalRuns": 687,
+          "totalUsers7Days": 31,
+          "totalUsers30Days": 64,
+          "totalUsers90Days": 74,
+          "actorReviewRating": 4.999999999999999,
+          "actorReviewCount": 3
+        },
+        "model": "PAY_PER_EVENT"
+      },
+      {
+        "id": "OJZNdGE39DWfNhxY4",
+        "title": "Bulk Image Converter & Compressor – WebP, AVIF, JPG, Resize",
+        "url": "https://apify.com/gazidev/image-converter",
+        "notice": "NONE",
+        "stats": {
+          "totalUsers": 25,
+          "totalRuns": 160,
+          "totalUsers7Days": 5,
+          "totalUsers30Days": 11,
+          "totalUsers90Days": 19,
+          "actorReviewRating": 0,
+          "actorReviewCount": 0
+        },
+        "model": "PAY_PER_EVENT"
+      },
+      {
+        "id": "nmdyrR62YooFl1bBS",
+        "title": "LinkedIn Jobs Scraper: Applicants, Seniority",
+        "url": "https://apify.com/agentx/linkedin-jobs-scraper",
+        "notice": "NONE",
+        "stats": {
+          "totalUsers": 512,
+          "totalRuns": 13414,
+          "totalUsers7Days": 4,
+          "totalUsers30Days": 8,
+          "totalUsers90Days": 64,
+          "actorReviewRating": 5.000000000000001,
+          "actorReviewCount": 3
+        },
+        "model": "PAY_PER_EVENT"
+      }
+    ]
+  },
+  {
+    "query": "text to speech",
+    "utc": "2026-12-30T12:52:15.6907850Z",
+    "url": "https://api.apify.com/v2/store?search=text%20to%20speech&limit=15",
+    "total": 15,
+    "items": [
+      {
+        "id": "FpxKndO75kb5LynOI",
+        "title": "ElevenLabs Text to Speech (v3, v4, Multilingual v2)",
+        "url": "https://apify.com/speakvela/elevenlabs-text-to-speech",
+        "notice": "NONE",
+        "stats": {
+          "totalUsers": 687,
+          "totalRuns": 17831,
+          "totalUsers7Days": 142,
+          "totalUsers30Days": 291,
+          "totalUsers90Days": 427,
+          "actorReviewRating": 0,
+          "actorReviewCount": 0
+        },
+        "model": "PAY_PER_EVENT"
+      },
+      {
+        "id": "S9A11NvceWaGorwwh",
+        "title": "Instagram Transcript API & Profile Scraper - AI Video to Text",
+        "url": "https://apify.com/apple_yang/instagram-transcripts-scraper",
+        "notice": "NONE",
+        "stats": {
+          "totalUsers": 4507,
+          "totalRuns": 1742306,
+          "totalUsers7Days": 257,
+          "totalUsers30Days": 618,
+          "totalUsers90Days": 1611,
+          "actorReviewRating": 4.499231199506975,
+          "actorReviewCount": 13
+        },
+        "model": "PAY_PER_EVENT"
+      },
+      {
+        "id": "K6ztZl4b7is6gA70v",
+        "title": "Bulk Text to Speech: MP3 + SRT Subtitles | No API Key",
+        "url": "https://apify.com/fayoussef/bulk-text-to-speech",
+        "notice": "NONE",
+        "stats": {
+          "totalUsers": 303,
+          "totalRuns": 2657,
+          "totalUsers7Days": 75,
+          "totalUsers30Days": 163,
+          "totalUsers90Days": 191,
+          "actorReviewRating": 0,
+          "actorReviewCount": 0
+        },
+        "model": "PAY_PER_EVENT"
+      },
+      {
+        "id": "5VpcU9e2AI8qtDctP",
+        "title": "ElevenLabs AI Text-to-Speech (Multilingual v2 & v3)",
+        "url": "https://apify.com/dev00/elevenlabs-tts-actor",
+        "notice": "NONE",
+        "stats": {
+          "totalUsers": 152,
+          "totalRuns": 1087,
+          "totalUsers7Days": 11,
+          "totalUsers30Days": 26,
+          "totalUsers90Days": 89,
+          "actorReviewRating": 0,
+          "actorReviewCount": 0
+        },
+        "model": "PAY_PER_EVENT"
+      },
+      {
+        "id": "SZ9RmtaKHRn8R0z75",
+        "title": "FLUX.2 Klein Image Generator (Text-to-Image & Image-to-Image)",
+        "url": "https://apify.com/danitn11/flux2-klein-image-generator",
+        "notice": "NONE",
+        "stats": {
+          "totalUsers": 1201,
+          "totalRuns": 52909,
+          "totalUsers7Days": 166,
+          "totalUsers30Days": 328,
+          "totalUsers90Days": 624,
+          "actorReviewRating": 0,
+          "actorReviewCount": 0
+        },
+        "model": "PAY_PER_EVENT"
+      },
+      {
+        "id": "8RYcneJakY8A4AQkc",
+        "title": "ElevenLabs Text to Speech - v4, v3, Multilingual v2 MP3",
+        "url": "https://apify.com/seemuapps/text-to-speech-elevenlabs",
+        "notice": "NONE",
+        "stats": {
+          "totalUsers": 67,
+          "totalRuns": 352,
+          "totalUsers7Days": 37,
+          "totalUsers30Days": 48,
+          "totalUsers90Days": 53,
+          "actorReviewRating": 0,
+          "actorReviewCount": 0
+        },
+        "model": "PAY_PER_EVENT"
+      },
+      {
+        "id": "ePG5bBkORYrIFfqyT",
+        "title": "Video & Audio Transcriber — Podcast & Media Transcript to Text",
+        "url": "https://apify.com/memo23/video-audio-transcriber",
+        "notice": "NONE",
+        "stats": {
+          "totalUsers": 1475,
+          "totalRuns": 14990,
+          "totalUsers7Days": 131,
+          "totalUsers30Days": 446,
+          "totalUsers90Days": 916,
+          "actorReviewRating": 4,
+          "actorReviewCount": 1
+        },
+        "model": "PAY_PER_EVENT"
+      },
+      {
+        "id": "JHpv1LcFz3wD942Bo",
+        "title": "Video to Text — Podcast Transcription Scraper, Audio to Text",
+        "url": "https://apify.com/steadyfetch/media-transcriber",
+        "notice": "NONE",
+        "stats": {
+          "totalUsers": 1041,
+          "totalRuns": 12755,
+          "totalUsers7Days": 113,
+          "totalUsers30Days": 411,
+          "totalUsers90Days": 766,
+          "actorReviewRating": 0,
+          "actorReviewCount": 0
+        },
+        "model": "PAY_PER_EVENT"
+      },
+      {
+        "id": "RcimXds0kc0aSKE2A",
+        "title": "Instagram Reels Transcript API – Reels & Video to Text, Whisper",
+        "url": "https://apify.com/tubetext/instagram-reels-transcript",
+        "notice": "NONE",
+        "stats": {
+          "totalUsers": 4892,
+          "totalRuns": 23895,
+          "totalUsers7Days": 1134,
+          "totalUsers30Days": 3161,
+          "totalUsers90Days": 4003,
+          "actorReviewRating": 0,
+          "actorReviewCount": 0
+        },
+        "model": "PAY_PER_EVENT"
+      },
+      {
+        "id": "e7ArXViqT5t6hW1AG",
+        "title": "YouTube Transcript, YouTube Subtitles Scraper & Speech to Text",
+        "url": "https://apify.com/steadyfetch/youtube-transcript-scraper",
+        "notice": "NONE",
+        "stats": {
+          "totalUsers": 249,
+          "totalRuns": 2104,
+          "totalUsers7Days": 24,
+          "totalUsers30Days": 71,
+          "totalUsers90Days": 182,
+          "actorReviewRating": 0,
+          "actorReviewCount": 0
+        },
+        "model": "PAY_PER_EVENT"
+      },
+      {
+        "id": "MekB9EynAbqI5xhTu",
+        "title": "Facebook Video & Reel AI Transcript Extractor",
+        "url": "https://apify.com/sian.agency/facebook-ai-transcript-extractor",
+        "notice": "NONE",
+        "stats": {
+          "totalUsers": 1394,
+          "totalRuns": 16055,
+          "totalUsers7Days": 167,
+          "totalUsers30Days": 383,
+          "totalUsers90Days": 661,
+          "actorReviewRating": 5,
+          "actorReviewCount": 4
+        },
+        "model": "PAY_PER_EVENT"
+      },
+      {
+        "id": "IkDpcLzNadKE1YGV0",
+        "title": "Hunyuan Image 3 — AI Text to Image Generator",
+        "url": "https://apify.com/danitn11/hunyuan-image-3-t2i",
+        "notice": "NONE",
+        "stats": {
+          "totalUsers": 166,
+          "totalRuns": 2416,
+          "totalUsers7Days": 50,
+          "totalUsers30Days": 70,
+          "totalUsers90Days": 125,
+          "actorReviewRating": 0,
+          "actorReviewCount": 0
+        },
+        "model": "PAY_PER_EVENT"
+      },
+      {
+        "id": "63Aragxwin15cqyJ8",
+        "title": "PDF to MP3 - Convert PDF, EPUB, DOCX & Text to Audiobook",
+        "url": "https://apify.com/marielise.dev/pdf-to-mp3",
+        "notice": "NONE",
+        "stats": {
+          "totalUsers": 63,
+          "totalRuns": 525,
+          "totalUsers7Days": 0,
+          "totalUsers30Days": 8,
+          "totalUsers90Days": 28,
+          "actorReviewRating": 0,
+          "actorReviewCount": 0
+        },
+        "model": "PAY_PER_EVENT"
+      },
+      {
+        "id": "qKjcBbGNEk89PlCae",
+        "title": "Whisper — audio to text, audio transcription & speech to text",
+        "url": "https://apify.com/amanatools/whisper-transcriber",
+        "notice": "NONE",
+        "stats": {
+          "totalUsers": 237,
+          "totalRuns": 1493,
+          "totalUsers7Days": 16,
+          "totalUsers30Days": 36,
+          "totalUsers90Days": 121,
+          "actorReviewRating": 0,
+          "actorReviewCount": 0
+        },
+        "model": "PAY_PER_EVENT"
+      },
+      {
+        "id": "fehJLVKhWFSdYCSFT",
+        "title": "Audio & Video to Text: Whisper YouTube Podcast Transcription",
+        "url": "https://apify.com/firsthand/audio-video-transcription",
+        "notice": "NONE",
+        "stats": {
+          "totalUsers": 395,
+          "totalRuns": 4218,
+          "totalUsers7Days": 104,
+          "totalUsers30Days": 208,
+          "totalUsers90Days": 267,
+          "actorReviewRating": 0,
+          "actorReviewCount": 0
+        },
+        "model": "PAY_PER_EVENT"
+      }
+    ]
+  },
+  {
+    "query": "video transcription",
+    "utc": "2026-12-30T12:52:17.1364972Z",
+    "url": "https://api.apify.com/v2/store?search=video%20transcription&limit=15",
+    "total": 15,
+    "items": [
+      {
+        "id": "JHpv1LcFz3wD942Bo",
+        "title": "Video to Text — Podcast Transcription Scraper, Audio to Text",
+        "url": "https://apify.com/steadyfetch/media-transcriber",
+        "notice": "NONE",
+        "stats": {
+          "totalUsers": 1041,
+          "totalRuns": 12755,
+          "totalUsers7Days": 113,
+          "totalUsers30Days": 411,
+          "totalUsers90Days": 766,
+          "actorReviewRating": 0,
+          "actorReviewCount": 0
+        },
+        "model": "PAY_PER_EVENT"
+      },
+      {
+        "id": "3W2KtIbvHitDH8GCc",
+        "title": "Audio Transcription - Video to Text, Audio to Text, Whisper",
+        "url": "https://apify.com/tidytools/audio-transcriber",
+        "notice": "NONE",
+        "stats": {
+          "totalUsers": 1033,
+          "totalRuns": 9864,
+          "totalUsers7Days": 97,
+          "totalUsers30Days": 374,
+          "totalUsers90Days": 755,
+          "actorReviewRating": 0,
+          "actorReviewCount": 0
+        },
+        "model": "PAY_PER_EVENT"
+      },
+      {
+        "id": "JWCfii39pwy5bhO2Z",
+        "title": "Speech to Text — Audio & Video Transcription, Whisper, Podcast",
+        "url": "https://apify.com/tidydata/audio-video-transcription",
+        "notice": "NONE",
+        "stats": {
+          "totalUsers": 452,
+          "totalRuns": 3282,
+          "totalUsers7Days": 125,
+          "totalUsers30Days": 299,
+          "totalUsers90Days": 389,
+          "actorReviewRating": 0,
+          "actorReviewCount": 0
+        },
+        "model": "PAY_PER_EVENT"
+      },
+      {
+        "id": "fehJLVKhWFSdYCSFT",
+        "title": "Audio & Video to Text: Whisper YouTube Podcast Transcription",
+        "url": "https://apify.com/firsthand/audio-video-transcription",
+        "notice": "NONE",
+        "stats": {
+          "totalUsers": 395,
+          "totalRuns": 4218,
+          "totalUsers7Days": 104,
+          "totalUsers30Days": 208,
+          "totalUsers90Days": 267,
+          "actorReviewRating": 0,
+          "actorReviewCount": 0
+        },
+        "model": "PAY_PER_EVENT"
+      },
+      {
+        "id": "VZTENHFJOyJEGIKCv",
+        "title": "Audio & Video Transcription: Video to Text, Podcasts, Whisper",
+        "url": "https://apify.com/hgservices/speech-to-text",
+        "notice": "NONE",
+        "stats": {
+          "totalUsers": 445,
+          "totalRuns": 12702,
+          "totalUsers7Days": 14,
+          "totalUsers30Days": 28,
+          "totalUsers90Days": 83,
+          "actorReviewRating": 5,
+          "actorReviewCount": 4
+        },
+        "model": "PAY_PER_EVENT"
+      },
+      {
+        "id": "LrpJOofkgRAe9PjY4",
+        "title": "Audio & Video Transcription: Video to Text, Speech to Text",
+        "url": "https://apify.com/stanvanrooy6/audio-video-transcriber",
+        "notice": "NONE",
+        "stats": {
+          "totalUsers": 184,
+          "totalRuns": 1389,
+          "totalUsers7Days": 7,
+          "totalUsers30Days": 13,
+          "totalUsers90Days": 72,
+          "actorReviewRating": 0,
+          "actorReviewCount": 0
+        },
+        "model": "PAY_PER_EVENT"
+      },
+      {
+        "id": "g66vjjmwdBMoybNNb",
+        "title": "Whisper Transcriber — Video Links & Files to Text",
+        "url": "https://apify.com/lergassy/whisper-transcriber",
+        "notice": "NONE",
+        "stats": {
+          "totalUsers": 116,
+          "totalRuns": 627,
+          "totalUsers7Days": 2,
+          "totalUsers30Days": 19,
+          "totalUsers90Days": 65,
+          "actorReviewRating": 4.999999999999999,
+          "actorReviewCount": 2
+        },
+        "model": "PAY_PER_EVENT"
+      },
+      {
+        "id": "hCHn9LCqU00CEGppr",
+        "title": "Vimeo, Loom & Podcast Transcript Generator - Video URL to Text",
+        "url": "https://apify.com/kaz_kakyo/media-url-transcriber",
+        "notice": "NONE",
+        "stats": {
+          "totalUsers": 81,
+          "totalRuns": 386,
+          "totalUsers7Days": 4,
+          "totalUsers30Days": 14,
+          "totalUsers90Days": 51,
+          "actorReviewRating": 0,
+          "actorReviewCount": 0
+        },
+        "model": "PAY_PER_EVENT"
+      },
+      {
+        "id": "PcaM0KemSERT6FC5X",
+        "title": "YouTube to Text & Instagram Video Transcript: TikTok, Reels, X",
+        "url": "https://apify.com/pnda/social-video-transcript",
+        "notice": "NONE",
+        "stats": {
+          "totalUsers": 53,
+          "totalRuns": 196,
+          "totalUsers7Days": 2,
+          "totalUsers30Days": 35,
+          "totalUsers90Days": 48,
+          "actorReviewRating": 5,
+          "actorReviewCount": 2
+        },
+        "model": "PAY_PER_EVENT"
+      },
+      {
+        "id": "YNB1yh5HMYVKa8NeM",
+        "title": "Whisper Speech to Text: Audio/Video Transcription + Diarization",
+        "url": "https://apify.com/tinplatelabs/transcriber",
+        "notice": "NONE",
+        "stats": {
+          "totalUsers": 81,
+          "totalRuns": 287,
+          "totalUsers7Days": 0,
+          "totalUsers30Days": 5,
+          "totalUsers90Days": 64,
+          "actorReviewRating": 0,
+          "actorReviewCount": 0
+        },
+        "model": "PAY_PER_EVENT"
+      },
+      {
+        "id": "MekB9EynAbqI5xhTu",
+        "title": "Facebook Video & Reel AI Transcript Extractor",
+        "url": "https://apify.com/sian.agency/facebook-ai-transcript-extractor",
+        "notice": "NONE",
+        "stats": {
+          "totalUsers": 1394,
+          "totalRuns": 16055,
+          "totalUsers7Days": 167,
+          "totalUsers30Days": 383,
+          "totalUsers90Days": 661,
+          "actorReviewRating": 5,
+          "actorReviewCount": 4
+        },
+        "model": "PAY_PER_EVENT"
+      },
+      {
+        "id": "w0EDCQvS3edo1dz4H",
+        "title": "Facebook Video Transcript Scraper — Reels, Text, SRT & VTT",
+        "url": "https://apify.com/memo23/facebook-video-transcript-scraper",
+        "notice": "NONE",
+        "stats": {
+          "totalUsers": 553,
+          "totalRuns": 2568,
+          "totalUsers7Days": 119,
+          "totalUsers30Days": 262,
+          "totalUsers90Days": 427,
+          "actorReviewRating": 0,
+          "actorReviewCount": 0
+        },
+        "model": "PAY_PER_EVENT"
+      },
+      {
+        "id": "9gGHAFoDt1HgX35A5",
+        "title": "Speech to Text: Audio & Video Transcription, Podcast Transcript",
+        "url": "https://apify.com/andronixmd/speech-to-text-transcriber",
+        "notice": "NONE",
+        "stats": {
+          "totalUsers": 27,
+          "totalRuns": 425,
+          "totalUsers7Days": 1,
+          "totalUsers30Days": 4,
+          "totalUsers90Days": 14,
+          "actorReviewRating": 0,
+          "actorReviewCount": 0
+        },
+        "model": "PAY_PER_EVENT"
+      },
+      {
+        "id": "iJIfU8oKU4sjfzl3b",
+        "title": "Audio & Video to Text Transcription (Whisper): Speech to Text",
+        "url": "https://apify.com/fguiraud/audio-video-transcriber",
+        "notice": "NONE",
+        "stats": {
+          "totalUsers": 154,
+          "totalRuns": 4328,
+          "totalUsers7Days": 13,
+          "totalUsers30Days": 40,
+          "totalUsers90Days": 117,
+          "actorReviewRating": 0,
+          "actorReviewCount": 0
+        },
+        "model": "PAY_PER_EVENT"
+      },
+      {
+        "id": "z3OJfmBPQQz9svFFB",
+        "title": "Speech to Text API: Audio to Text & Video to Text, Whisper",
+        "url": "https://apify.com/sauliusautomatesit/media-transcriber",
+        "notice": "NONE",
+        "stats": {
+          "totalUsers": 81,
+          "totalRuns": 800,
+          "totalUsers7Days": 0,
+          "totalUsers30Days": 5,
+          "totalUsers90Days": 23,
+          "actorReviewRating": 0,
+          "actorReviewCount": 0
+        },
+        "model": "PAY_PER_EVENT"
+      }
+    ]
+  },
+  {
+    "query": "image to text",
+    "utc": "2026-12-30T12:52:18.5365348Z",
+    "url": "https://api.apify.com/v2/store?search=image%20to%20text&limit=15",
+    "total": 15,
+    "items": [
+      {
+        "id": "fAnyV3fOvTHoiWL2f",
+        "title": "Image to Text OCR: images and scanned PDF OCR, per line",
+        "url": "https://apify.com/steadydata/image-ocr-text",
+        "notice": "NONE",
+        "stats": {
+          "totalUsers": 692,
+          "totalRuns": 1742,
+          "totalUsers7Days": 52,
+          "totalUsers30Days": 244,
+          "totalUsers90Days": 533,
+          "actorReviewRating": 0,
+          "actorReviewCount": 0
+        },
+        "model": "PAY_PER_EVENT"
+      },
+      {
+        "id": "kzp5Q8SUwTlVMTk12",
+        "title": "Image to Text OCR - Extract Text from Images & PDFs",
+        "url": "https://apify.com/zenomastro/image-ocr-text-extractor",
+        "notice": "NONE",
+        "stats": {
+          "totalUsers": 653,
+          "totalRuns": 2661,
+          "totalUsers7Days": 81,
+          "totalUsers30Days": 240,
+          "totalUsers90Days": 434,
+          "actorReviewRating": 0,
+          "actorReviewCount": 0
+        },
+        "model": "PAY_PER_EVENT"
+      },
+      {
+        "id": "SZ9RmtaKHRn8R0z75",
+        "title": "FLUX.2 Klein Image Generator (Text-to-Image & Image-to-Image)",
+        "url": "https://apify.com/danitn11/flux2-klein-image-generator",
+        "notice": "NONE",
+        "stats": {
+          "totalUsers": 1201,
+          "totalRuns": 52909,
+          "totalUsers7Days": 166,
+          "totalUsers30Days": 328,
+          "totalUsers90Days": 624,
+          "actorReviewRating": 0,
+          "actorReviewCount": 0
+        },
+        "model": "PAY_PER_EVENT"
+      },
+      {
+        "id": "lLnKDJXM395nSyWXi",
+        "title": "Image to Text OCR API: Receipt & Invoice OCR, QR & Barcode",
+        "url": "https://apify.com/gochujang/image-ocr-extractor",
+        "notice": "NONE",
+        "stats": {
+          "totalUsers": 261,
+          "totalRuns": 1493,
+          "totalUsers7Days": 31,
+          "totalUsers30Days": 85,
+          "totalUsers90Days": 180,
+          "actorReviewRating": 0,
+          "actorReviewCount": 0
+        },
+        "model": "PAY_PER_EVENT"
+      },
+      {
+        "id": "eoVXILAQvzkbyNVrD",
+        "title": "Google Lens OCR API: Image to Text and PDF OCR with Word Boxes",
+        "url": "https://apify.com/getascraper/google-lens-ocr",
+        "notice": "NONE",
+        "stats": {
+          "totalUsers": 290,
+          "totalRuns": 4956,
+          "totalUsers7Days": 28,
+          "totalUsers30Days": 55,
+          "totalUsers90Days": 143,
+          "actorReviewRating": 0,
+          "actorReviewCount": 0
+        },
+        "model": "PAY_PER_EVENT"
+      },
+      {
+        "id": "S9A11NvceWaGorwwh",
+        "title": "Instagram Transcript API & Profile Scraper - AI Video to Text",
+        "url": "https://apify.com/apple_yang/instagram-transcripts-scraper",
+        "notice": "NONE",
+        "stats": {
+          "totalUsers": 4507,
+          "totalRuns": 1742306,
+          "totalUsers7Days": 257,
+          "totalUsers30Days": 618,
+          "totalUsers90Days": 1611,
+          "actorReviewRating": 4.499231199506975,
+          "actorReviewCount": 13
+        },
+        "model": "PAY_PER_EVENT"
+      },
+      {
+        "id": "pF3ocmhEeA8vmAaPN",
+        "title": "Google Lens OCR API - Image to Text ~800ms REST API",
+        "url": "https://apify.com/zen-studio/google-lens-ocr",
+        "notice": "NONE",
+        "stats": {
+          "totalUsers": 688,
+          "totalRuns": 98148,
+          "totalUsers7Days": 22,
+          "totalUsers30Days": 56,
+          "totalUsers90Days": 120,
+          "actorReviewRating": 5,
+          "actorReviewCount": 1
+        },
+        "model": "PAY_PER_EVENT"
+      },
+      {
+        "id": "3UhrH3ItLIhaCV4tM",
+        "title": "Base64 Encoder & Decoder API: Text, Files, Image to Data URI",
+        "url": "https://apify.com/eliai/base64-encoder-decoder",
+        "notice": "NONE",
+        "stats": {
+          "totalUsers": 330,
+          "totalRuns": 3500,
+          "totalUsers7Days": 15,
+          "totalUsers30Days": 68,
+          "totalUsers90Days": 198,
+          "actorReviewRating": 0,
+          "actorReviewCount": 0
+        },
+        "model": "PAY_PER_EVENT"
+      },
+      {
+        "id": "y02xrPM5b1EGDbCTL",
+        "title": "Google Lens OCR API - Handwriting, Translation & Image to Text",
+        "url": "https://apify.com/s-r/google-lens-ocr",
+        "notice": "NONE",
+        "stats": {
+          "totalUsers": 268,
+          "totalRuns": 4116,
+          "totalUsers7Days": 4,
+          "totalUsers30Days": 15,
+          "totalUsers90Days": 79,
+          "actorReviewRating": 0,
+          "actorReviewCount": 0
+        },
+        "model": "PAY_PER_EVENT"
+      },
+      {
+        "id": "ePG5bBkORYrIFfqyT",
+        "title": "Video & Audio Transcriber — Podcast & Media Transcript to Text",
+        "url": "https://apify.com/memo23/video-audio-transcriber",
+        "notice": "NONE",
+        "stats": {
+          "totalUsers": 1475,
+          "totalRuns": 14990,
+          "totalUsers7Days": 131,
+          "totalUsers30Days": 446,
+          "totalUsers90Days": 916,
+          "actorReviewRating": 4,
+          "actorReviewCount": 1
+        },
+        "model": "PAY_PER_EVENT"
+      },
+      {
+        "id": "RcimXds0kc0aSKE2A",
+        "title": "Instagram Reels Transcript API – Reels & Video to Text, Whisper",
+        "url": "https://apify.com/tubetext/instagram-reels-transcript",
+        "notice": "NONE",
+        "stats": {
+          "totalUsers": 4892,
+          "totalRuns": 23895,
+          "totalUsers7Days": 1134,
+          "totalUsers30Days": 3161,
+          "totalUsers90Days": 4003,
+          "actorReviewRating": 0,
+          "actorReviewCount": 0
+        },
+        "model": "PAY_PER_EVENT"
+      },
+      {
+        "id": "JHpv1LcFz3wD942Bo",
+        "title": "Video to Text — Podcast Transcription Scraper, Audio to Text",
+        "url": "https://apify.com/steadyfetch/media-transcriber",
+        "notice": "NONE",
+        "stats": {
+          "totalUsers": 1041,
+          "totalRuns": 12755,
+          "totalUsers7Days": 113,
+          "totalUsers30Days": 411,
+          "totalUsers90Days": 766,
+          "actorReviewRating": 0,
+          "actorReviewCount": 0
+        },
+        "model": "PAY_PER_EVENT"
+      },
+      {
+        "id": "gzzNKKyLzA7Z0ZSMc",
+        "title": "Bulk OCR: Image to Text & PDF to Text from CSV or Google Sheet",
+        "url": "https://apify.com/nerolabs/bulk-ocr-image-pdf-to-text",
+        "notice": "NONE",
+        "stats": {
+          "totalUsers": 88,
+          "totalRuns": 446,
+          "totalUsers7Days": 1,
+          "totalUsers30Days": 3,
+          "totalUsers90Days": 66,
+          "actorReviewRating": 0,
+          "actorReviewCount": 0
+        },
+        "model": "PAY_PER_EVENT"
+      },
+      {
+        "id": "5Z6nOka1yB74YDPyI",
+        "title": "PDF Text Extractor — PDF to Text, Markdown, Pages & Metadata",
+        "url": "https://apify.com/automation-lab/pdf-text-extractor",
+        "notice": "NONE",
+        "stats": {
+          "totalUsers": 942,
+          "totalRuns": 10828,
+          "totalUsers7Days": 66,
+          "totalUsers30Days": 191,
+          "totalUsers90Days": 409,
+          "actorReviewRating": 0,
+          "actorReviewCount": 0
+        },
+        "model": "PAY_PER_EVENT"
+      },
+      {
+        "id": "fF0eJ3gseUwt4eUUL",
+        "title": "Image OCR – Extract Text from Images, Image to Text in Bulk",
+        "url": "https://apify.com/gazidev/image-ocr",
+        "notice": "NONE",
+        "stats": {
+          "totalUsers": 47,
+          "totalRuns": 266,
+          "totalUsers7Days": 7,
+          "totalUsers30Days": 18,
+          "totalUsers90Days": 35,
+          "actorReviewRating": 0,
+          "actorReviewCount": 0
+        },
+        "model": "PAY_PER_EVENT"
+      }
+    ]
+  },
+  {
+    "query": "json to excel",
+    "utc": "2026-12-30T12:52:20.0211537Z",
+    "url": "https://api.apify.com/v2/store?search=json%20to%20excel&limit=15",
+    "total": 15,
+    "items": [
+      {
+        "id": "hPoDPuM4tQIRqkAj0",
+        "title": "Dataset Transformer: Merge, Filter, Dedupe, JSON to CSV",
+        "url": "https://apify.com/humble-echidna/dataset-transform",
+        "notice": "NONE",
+        "stats": {
+          "totalUsers": 282,
+          "totalRuns": 2028,
+          "totalUsers7Days": 10,
+          "totalUsers30Days": 70,
+          "totalUsers90Days": 211,
+          "actorReviewRating": 0,
+          "actorReviewCount": 0
+        },
+        "model": "PAY_PER_EVENT"
+      },
+      {
+        "id": "I4F3OfghlbcbwlsgT",
+        "title": "2GIS Scraper | Парсер 2ГИС",
+        "url": "https://apify.com/m_mamaev/2gis-places-scraper",
+        "notice": "NONE",
+        "stats": {
+          "totalUsers": 1911,
+          "totalRuns": 46899,
+          "totalUsers7Days": 48,
+          "totalUsers30Days": 161,
+          "totalUsers90Days": 383,
+          "actorReviewRating": 5.000000000000001,
+          "actorReviewCount": 14
+        },
+        "model": "PAY_PER_EVENT"
+      },
+      {
+        "id": "fRSgBvgbsRB4o7t30",
+        "title": "Yandex Maps Scraper | Парсер Яндекс Карт - Leads & Reviews",
+        "url": "https://apify.com/zen-studio/yandex-maps-scraper",
+        "notice": "NONE",
+        "stats": {
+          "totalUsers": 1675,
+          "totalRuns": 133926,
+          "totalUsers7Days": 23,
+          "totalUsers30Days": 99,
+          "totalUsers90Days": 265,
+          "actorReviewRating": 3.591302699617084,
+          "actorReviewCount": 6
+        },
+        "model": "PAY_PER_EVENT"
+      },
+      {
+        "id": "PSCXgHmlrrRaoXgRx",
+        "title": "Yandex Maps Scraper | Яндекс Карты",
+        "url": "https://apify.com/m_mamaev/yandex-maps-places-scraper",
+        "notice": "NONE",
+        "stats": {
+          "totalUsers": 1816,
+          "totalRuns": 34994,
+          "totalUsers7Days": 26,
+          "totalUsers30Days": 77,
+          "totalUsers90Days": 199,
+          "actorReviewRating": 4.633451231041172,
+          "actorReviewCount": 13
+        },
+        "model": "PAY_PER_EVENT"
+      },
+      {
+        "id": "wjAdCT0yKBKYg70Bo",
+        "title": "Website Contact Scraper – Emails, Phones & Socials",
+        "url": "https://apify.com/emastra/website-contact-scraper",
+        "notice": "NONE",
+        "stats": {
+          "totalUsers": 1258,
+          "totalRuns": 57475,
+          "totalUsers7Days": 8,
+          "totalUsers30Days": 52,
+          "totalUsers90Days": 161,
+          "actorReviewRating": 4.999999999999999,
+          "actorReviewCount": 1
+        },
+        "model": "PAY_PER_EVENT"
+      },
+      {
+        "id": "U6Qxd7KzcFdL8qBCq",
+        "title": "Instagram Scraper",
+        "url": "https://apify.com/vortex_data/instagram-scraper",
+        "notice": "NONE",
+        "stats": {
+          "totalUsers": 583,
+          "totalRuns": 472186,
+          "totalUsers7Days": 25,
+          "totalUsers30Days": 66,
+          "totalUsers90Days": 161,
+          "actorReviewRating": 5,
+          "actorReviewCount": 2
+        },
+        "model": "PAY_PER_EVENT"
+      },
+      {
+        "id": "uGmHQl91MwNvDNjIi",
+        "title": "Instagram Followers Export to Excel (cookieless)",
+        "url": "https://apify.com/monumental_world/instagram-followers-scraper---no-login",
+        "notice": "NONE",
+        "stats": {
+          "totalUsers": 1811,
+          "totalRuns": 9685,
+          "totalUsers7Days": 8,
+          "totalUsers30Days": 18,
+          "totalUsers90Days": 62,
+          "actorReviewRating": 1,
+          "actorReviewCount": 1
+        },
+        "model": "PAY_PER_EVENT"
+      },
+      {
+        "id": "mqQyDGEWtrrSMXjaf",
+        "title": "Tiktok Product Reviews Scraper",
+        "url": "https://apify.com/web_wanderer/tiktok-reviews-scraper",
+        "notice": "NONE",
+        "stats": {
+          "totalUsers": 3049,
+          "totalRuns": 193225,
+          "totalUsers7Days": 357,
+          "totalUsers30Days": 1416,
+          "totalUsers90Days": 1528,
+          "actorReviewRating": 5,
+          "actorReviewCount": 2
+        },
+        "model": "PAY_PER_EVENT"
+      },
+      {
+        "id": "e98XAu5rphu6by5Kh",
+        "title": "LinkedIn Jobs Scraper · No Login · $0.2/1k",
+        "url": "https://apify.com/alfalfa/linkedin-jobs-scraper",
+        "notice": "NONE",
+        "stats": {
+          "totalUsers": 74,
+          "totalRuns": 15565,
+          "totalUsers7Days": 22,
+          "totalUsers30Days": 35,
+          "totalUsers90Days": 56,
+          "actorReviewRating": 0,
+          "actorReviewCount": 0
+        },
+        "model": "PAY_PER_EVENT"
+      },
+      {
+        "id": "1ktyriRvS9RUBp419",
+        "title": "Facebook Comments Scraper · No Login · $0.2/1k",
+        "url": "https://apify.com/alfalfa/facebook-comments-scraper",
+        "notice": "NONE",
+        "stats": {
+          "totalUsers": 111,
+          "totalRuns": 7231,
+          "totalUsers7Days": 12,
+          "totalUsers30Days": 18,
+          "totalUsers90Days": 53,
+          "actorReviewRating": 0,
+          "actorReviewCount": 0
+        },
+        "model": "PAY_PER_EVENT"
+      },
+      {
+        "id": "FzXXmis0AF2EYyyii",
+        "title": "TikTok Shop Scraper API — Products, Reviews, GMV | $2/1k",
+        "url": "https://apify.com/pro100chok/tiktok-shop-scraper-usage",
+        "notice": "NONE",
+        "stats": {
+          "totalUsers": 2079,
+          "totalRuns": 57659,
+          "totalUsers7Days": 178,
+          "totalUsers30Days": 429,
+          "totalUsers90Days": 829,
+          "actorReviewRating": 5,
+          "actorReviewCount": 1
+        },
+        "model": "PAY_PER_EVENT"
+      },
+      {
+        "id": "bBoEDhBBfWHh82dce",
+        "title": "AutoTrader.ca Scraper: Car Prices, VIN, Mileage & Dealers",
+        "url": "https://apify.com/fayoussef/autotrader-canada",
+        "notice": "NONE",
+        "stats": {
+          "totalUsers": 380,
+          "totalRuns": 88409,
+          "totalUsers7Days": 19,
+          "totalUsers30Days": 34,
+          "totalUsers90Days": 55,
+          "actorReviewRating": 5,
+          "actorReviewCount": 4
+        },
+        "model": "PAY_PER_EVENT"
+      },
+      {
+        "id": "h2EoxImZEBCZMvXE5",
+        "title": "Telegram Scraper: Keyword Search, Channels, Messages, Comments",
+        "url": "https://apify.com/n1raxi/telegram-channel-scraper",
+        "notice": "NONE",
+        "stats": {
+          "totalUsers": 59,
+          "totalRuns": 1188,
+          "totalUsers7Days": 6,
+          "totalUsers30Days": 15,
+          "totalUsers90Days": 25,
+          "actorReviewRating": 5,
+          "actorReviewCount": 2
+        },
+        "model": "PAY_PER_EVENT"
+      },
+      {
+        "id": "We2axPP3LqNTebMMu",
+        "title": "Instagram Profile Posts Scraper | No cookies",
+        "url": "https://apify.com/krazee_kaushik/instagram-profile-posts-and-comments-scraper",
+        "notice": "UNDER_MAINTENANCE",
+        "stats": {
+          "totalUsers": 535,
+          "totalRuns": 16792,
+          "totalUsers7Days": 3,
+          "totalUsers30Days": 7,
+          "totalUsers90Days": 45,
+          "actorReviewRating": 0,
+          "actorReviewCount": 0
+        },
+        "model": "PAY_PER_EVENT"
+      },
+      {
+        "id": "MdJIadsWKRaguareT",
+        "title": "Welcome to the Jungle Scraper - WTTJ Jobs Fast Export",
+        "url": "https://apify.com/clearpath/welcome-to-the-jungle-jobs-api",
+        "notice": "NONE",
+        "stats": {
+          "totalUsers": 1209,
+          "totalRuns": 64642,
+          "totalUsers7Days": 101,
+          "totalUsers30Days": 207,
+          "totalUsers90Days": 456,
+          "actorReviewRating": 0,
+          "actorReviewCount": 0
+        },
+        "model": "PAY_PER_EVENT"
+      }
+    ]
+  },
+  {
+    "query": "subtitle generator",
+    "utc": "2026-12-30T12:52:21.4978441Z",
+    "url": "https://api.apify.com/v2/store?search=subtitle%20generator&limit=15",
+    "total": 15,
+    "items": [
+      {
+        "id": "7mAA6asPlKoEdX9Wd",
+        "title": "SRT Subtitle Generator — Subtitles from Any Video",
+        "url": "https://apify.com/lergassy/srt-subtitle-generator",
+        "notice": "NONE",
+        "stats": {
+          "totalUsers": 64,
+          "totalRuns": 385,
+          "totalUsers7Days": 2,
+          "totalUsers30Days": 16,
+          "totalUsers90Days": 40,
+          "actorReviewRating": 5,
+          "actorReviewCount": 2
+        },
+        "model": "PAY_PER_EVENT"
+      },
+      {
+        "id": "rGCyoaKTKhyMiiTvS",
+        "title": "Website Screenshot Generator",
+        "url": "https://apify.com/apify/screenshot-url",
+        "notice": "NONE",
+        "stats": {
+          "totalUsers": 23602,
+          "totalRuns": 2590081,
+          "totalUsers7Days": 5294,
+          "totalUsers30Days": 8585,
+          "totalUsers90Days": 11124,
+          "actorReviewRating": 3.8783932885839865,
+          "actorReviewCount": 20
+        },
+        "model": "FREE"
+      },
+      {
+        "id": "hCHn9LCqU00CEGppr",
+        "title": "Vimeo, Loom & Podcast Transcript Generator - Video URL to Text",
+        "url": "https://apify.com/kaz_kakyo/media-url-transcriber",
+        "notice": "NONE",
+        "stats": {
+          "totalUsers": 81,
+          "totalRuns": 386,
+          "totalUsers7Days": 4,
+          "totalUsers30Days": 14,
+          "totalUsers90Days": 51,
+          "actorReviewRating": 0,
+          "actorReviewCount": 0
+        },
+        "model": "PAY_PER_EVENT"
+      },
+      {
+        "id": "jGzQBaO651moSvamI",
+        "title": "Leads ✅ Finder | Similar to Apollo LinkedIn Leads Generator",
+        "url": "https://apify.com/braveleads/leads-finder-linkedin-apollo-leads-generator",
+        "notice": "NONE",
+        "stats": {
+          "totalUsers": 6127,
+          "totalRuns": 52539,
+          "totalUsers7Days": 75,
+          "totalUsers30Days": 347,
+          "totalUsers90Days": 1116,
+          "actorReviewRating": 4.3103640917687445,
+          "actorReviewCount": 43
+        },
+        "model": "PAY_PER_EVENT"
+      },
+      {
+        "id": "eFcJRSfLVupVJuSFh",
+        "title": "Alt Text Generator: Bulk Image Captions & Website Alt Audit",
+        "url": "https://apify.com/ntriqpro/alt-text-batch",
+        "notice": "NONE",
+        "stats": {
+          "totalUsers": 35,
+          "totalRuns": 401,
+          "totalUsers7Days": 0,
+          "totalUsers30Days": 6,
+          "totalUsers90Days": 17,
+          "actorReviewRating": 0,
+          "actorReviewCount": 0
+        },
+        "model": "PAY_PER_EVENT"
+      },
+      {
+        "id": "8ErGD603lkiCCdWUw",
+        "title": "Traffic Generator (Youtube, Web, Etsy, Behance and many more!)",
+        "url": "https://apify.com/epctex/traffic-generator",
+        "notice": "NONE",
+        "stats": {
+          "totalUsers": 47354,
+          "totalRuns": 244968,
+          "totalUsers7Days": 213,
+          "totalUsers30Days": 564,
+          "totalUsers90Days": 695,
+          "actorReviewRating": 4.643282985382861,
+          "actorReviewCount": 26
+        },
+        "model": "PAY_PER_EVENT"
+      },
+      {
+        "id": "SZ9RmtaKHRn8R0z75",
+        "title": "FLUX.2 Klein Image Generator (Text-to-Image & Image-to-Image)",
+        "url": "https://apify.com/danitn11/flux2-klein-image-generator",
+        "notice": "NONE",
+        "stats": {
+          "totalUsers": 1201,
+          "totalRuns": 52909,
+          "totalUsers7Days": 166,
+          "totalUsers30Days": 328,
+          "totalUsers90Days": 624,
+          "actorReviewRating": 0,
+          "actorReviewCount": 0
+        },
+        "model": "PAY_PER_EVENT"
+      },
+      {
+        "id": "riRrK8fdLTwvvYPFB",
+        "title": "SRT Subtitle Generator: Auto Subtitles for Video & Audio",
+        "url": "https://apify.com/fguiraud/srt-subtitle-generator",
+        "notice": "NONE",
+        "stats": {
+          "totalUsers": 3,
+          "totalRuns": 109,
+          "totalUsers7Days": 0,
+          "totalUsers30Days": 0,
+          "totalUsers90Days": 3,
+          "actorReviewRating": 0,
+          "actorReviewCount": 0
+        },
+        "model": "PAY_PER_EVENT"
+      },
+      {
+        "id": "YKfqiRhT4JBr4GN9Y",
+        "title": "MiniMax Hailuo H3 AI Video Generator (Text & Reference)",
+        "url": "https://apify.com/danitn11/minimax-h3-video-generator",
+        "notice": "NONE",
+        "stats": {
+          "totalUsers": 1051,
+          "totalRuns": 8254,
+          "totalUsers7Days": 132,
+          "totalUsers30Days": 235,
+          "totalUsers90Days": 446,
+          "actorReviewRating": 0,
+          "actorReviewCount": 0
+        },
+        "model": "PAY_PER_EVENT"
+      },
+      {
+        "id": "PcaM0KemSERT6FC5X",
+        "title": "YouTube to Text & Instagram Video Transcript: TikTok, Reels, X",
+        "url": "https://apify.com/pnda/social-video-transcript",
+        "notice": "NONE",
+        "stats": {
+          "totalUsers": 53,
+          "totalRuns": 196,
+          "totalUsers7Days": 2,
+          "totalUsers30Days": 35,
+          "totalUsers90Days": 48,
+          "actorReviewRating": 5,
+          "actorReviewCount": 2
+        },
+        "model": "PAY_PER_EVENT"
+      },
+      {
+        "id": "1Ec2BGWwrOtXPcque",
+        "title": "AI Image Generator & Editor: GPT Image 2, 2.5 & 2.6 (up to 4K)",
+        "url": "https://apify.com/newpo/ai-image-generator",
+        "notice": "NONE",
+        "stats": {
+          "totalUsers": 466,
+          "totalRuns": 3313,
+          "totalUsers7Days": 170,
+          "totalUsers30Days": 278,
+          "totalUsers90Days": 368,
+          "actorReviewRating": 0,
+          "actorReviewCount": 0
+        },
+        "model": "PAY_PER_EVENT"
+      },
+      {
+        "id": "DX3hwU5XRNEJkpeC4",
+        "title": "Bulk AI Image Generator & Photo Editor: Nano Banana Pro",
+        "url": "https://apify.com/fayoussef/bulk-ai-image-generator",
+        "notice": "NONE",
+        "stats": {
+          "totalUsers": 1325,
+          "totalRuns": 6744,
+          "totalUsers7Days": 46,
+          "totalUsers30Days": 190,
+          "totalUsers90Days": 355,
+          "actorReviewRating": 5,
+          "actorReviewCount": 1
+        },
+        "model": "PAY_PER_EVENT"
+      },
+      {
+        "id": "PdYnhcUYJJOKTd6n8",
+        "title": "AI Subtitle Generator",
+        "url": "https://apify.com/dami_studio/auto-caption-burner",
+        "notice": "NONE",
+        "stats": {
+          "totalUsers": 7,
+          "totalRuns": 244,
+          "totalUsers7Days": 0,
+          "totalUsers30Days": 0,
+          "totalUsers90Days": 2,
+          "actorReviewRating": 0,
+          "actorReviewCount": 0
+        },
+        "model": "PAY_PER_EVENT"
+      },
+      {
+        "id": "hfcpV2bkurj7G17Xv",
+        "title": "AI Image Generator & Bulk Editor – Nano Banana, GPT Image",
+        "url": "https://apify.com/gazidev/bulk-ai-image-editor",
+        "notice": "NONE",
+        "stats": {
+          "totalUsers": 328,
+          "totalRuns": 1780,
+          "totalUsers7Days": 53,
+          "totalUsers30Days": 175,
+          "totalUsers90Days": 228,
+          "actorReviewRating": 0,
+          "actorReviewCount": 0
+        },
+        "model": "PAY_PER_EVENT"
+      },
+      {
+        "id": "5ylQCrmemlwHpSCwO",
+        "title": "(New) Best Website Traffic Generator",
+        "url": "https://apify.com/harshmaur/website-traffic-generator",
+        "notice": "NONE",
+        "stats": {
+          "totalUsers": 3794,
+          "totalRuns": 207026,
+          "totalUsers7Days": 67,
+          "totalUsers30Days": 120,
+          "totalUsers90Days": 198,
+          "actorReviewRating": 4.978538563436513,
+          "actorReviewCount": 7
+        },
+        "model": "PAY_PER_EVENT"
+      }
+    ]
+  }
+]

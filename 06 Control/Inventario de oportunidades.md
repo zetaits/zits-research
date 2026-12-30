@@ -3,21 +3,22 @@
 
 > Índice automático de [[actualizar.py]]. Edita las fichas o el diario para actualizarlo.
 
-55 fichas. Para pistas sin ficha consulta [[Banco de hipótesis]].
+58 fichas. Para pistas sin ficha consulta [[Banco de hipótesis]].
 
 | Estrategia | Estado de la ficha | Alias | Revisión |
 | --- | --- | --- | --- |
 | [[Aave V3]] | Simulado | — | 2026-12-28 |
 | [[Alquiler de GPU]] | Descartado para el objetivo | — | 2026-12-28 |
-| [[Amazon FBA mayorista]] | En validación | FBA Wholesale, Amazon Wholesale, Reventa mayorista en Amazon | 2026-12-29 |
+| [[Amazon FBA mayorista]] | En validación | FBA Wholesale, Amazon Wholesale, Reventa mayorista en Amazon | 2026-12-30 |
 | [[Arbitraje CEX y DEX]] | Pendiente | — | 2026-12-28 |
 | [[Aura Finance]] | Pausado | — | 2026-12-28 |
 | [[Betfair Exchange]] | Excluido por usuario | — | 2026-12-28 |
 | [[Cartas en custodia]] | Descartado para el objetivo | Fanatics Collect, Reventa en Vault, Cartas PSA | 2026-12-29 |
 | [[Cash and carry]] | Descartado para el objetivo | — | 2026-12-28 |
-| [[Comercio con logística delegada]] | Pendiente | Logística externalizada, Amazon FBA, Walmart WFS, Fulfillment | 2026-12-29 |
+| [[Comercio con logística delegada]] | Pendiente | Logística externalizada, Amazon FBA, Walmart WFS, Fulfillment | 2026-12-30 |
 | [[Complementos de JetBrains]] | Pendiente | JetBrains Marketplace, Plugins IntelliJ, IntelliJ IDEA Marketplace | 2026-12-29 |
 | [[Compound III]] | Simulado | — | 2026-12-28 |
+| [[Compra de aplicaciones Android]] | Baja prioridad | Flippa Android, Traspaso de apps Google Play, H20 Android | 2026-12-30 |
 | [[Concursos de optimización]] | Descartado para el objetivo | Kaggle Santa, AtCoder Heuristic Contest, AHC | 2026-12-29 |
 | [[Contrasplits]] | Pendiente | Reverse split, Redondeo de fracciones, Round-up | 2026-12-29 |
 | [[Convertibles]] | Pendiente | — | 2026-12-28 |
@@ -48,6 +49,7 @@
 | [[Pruebas de software remuneradas]] | Fuera de foco | — | 2026-12-28 |
 | [[Recompensas de Modrinth]] | Pendiente | Modrinth Rewards, Reparto publicitario de mods | 2026-12-29 |
 | [[Recompensas de software abierto]] | Descartado para el objetivo | Algora, Opire, Recompensas por mantenimiento | 2026-12-29 |
+| [[Recompra de objetivos fotográficos]] | Descartado para el objetivo | MPB, ES Photo, Reventa de ópticas | 2026-12-30 |
 | [[Recompra por catálogo]] | Descartado para el objetivo | CeX por volumen, WeBuy España | 2026-12-29 |
 | [[Reventa física]] | Fuera de foco | — | 2026-12-28 |
 | [[Rocket Pool rETH]] | Pausado | — | 2026-12-28 |
@@ -60,5 +62,6 @@
 | [[Subastas de botellas en depósito]] | Descartado para el objetivo | Whisky Hammer, Whisky Auctioneer, Reventa de botellas | 2026-12-29 |
 | [[Tarjetas regalo]] | Baja prioridad | — | 2026-12-28 |
 | [[Triangular en Kraken]] | Pausado | — | 2026-12-28 |
+| [[Utilidades por uso en Apify]] | En validación | Apify Store, Actors de pago por evento, Apify PPE | 2026-12-30 |
 | [[ZitsArbitrage]] | En uso | — | 2026-12-28 |
 | [[ZitsRecompras]] | Simulado | — | 2026-12-28 |

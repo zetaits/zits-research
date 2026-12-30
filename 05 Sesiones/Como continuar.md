@@ -15,6 +15,9 @@ El vault debe estar disponible para el asistente. En otra sesión se puede indic
 Lee [[AGENTS]] y abre [[Panel de investigación]]. Revisa [[Experimentos activos]], [[Ranking de candidatas]], [[Registro de descartes]] y [[Historial de investigación]]. Aplica [[Método de selección]]. Usa las plantillas y ejecuta [[actualizar.py]] según las instrucciones del panel. Conserva los archivos previos y documenta cada cambio de criterio.
 
 ## Última revisión
+[[Explorar o profundizar]] · 30-12-2026. Seguir explorando. H24 en [[Banco de hipótesis]], buscar dos utilidades de empresa con ingresos recurrentes atribuibles al canal y horas comprobables. Si solo hay instalaciones, pasar a H25. Evitar desarrollo hasta acreditar al menos 100 €/mes después de costes en una prueba comparable. [[Lotes pequeños y salida en FBA]] solo se reabre con oferta materialmente distinta, cuota vendible y salida o pérdida íntegra admisible. Las prioridades bursátiles son condicionales. [[Seguimiento de generadores]] propuesto el 28-01 y 27-02 de 2027, sin proceso activo.
+
+## Revisión anterior de FBA
 [[Amazon FBA y ventaja competitiva]] · Buscar datos autorizados de dos proveedores y logística de preparación y retirada. Si no hay coste ni salida verificables, pasar a H20 o H21 en [[Banco de hipótesis]]. La prueba de software compara contra herramienta comercial más hoja. [[Seguimiento de generadores]] queda como observación manual de baja prioridad.
 
 ## Revisión anterior de estrategias

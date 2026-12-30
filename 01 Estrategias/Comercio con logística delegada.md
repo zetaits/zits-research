@@ -1,10 +1,8 @@
 ---
 estado: Pendiente
-revision: 2026-12-29
+revision: 2026-12-30
 tags: [estrategia]
 aliases: [Logística externalizada, Amazon FBA, Walmart WFS, Fulfillment]
-prioridad: 2
-prueba: Verificar lote y salida con condiciones accesibles según Amazon FBA mayorista o buscar otro canal
 filtro_1250: pendiente
 filtro_2000: pendiente
 confianza: baja
@@ -45,3 +43,6 @@ BrickLink exige posesión física nacional y prohíbe envío directo del proveed
 
 ## Profundización en FBA mayorista
 [[Amazon FBA mayorista]] · [[Caja y ventaja en Amazon FBA]]. Caso español con auditoría propia. Sin cuota capturable, precio de cuenta ni lote de riesgo aceptable. Continúa pendiente.
+
+## Cierre de la prueba de lote · 30-12-2026
+[[Lotes pequeños y salida en FBA]] documenta preparación y recepción de retiradas con tercero, sin suelo de salida. Se retira la prioridad 2 tras agotar el cruce público. Otra oferta con ventas por referencia y riesgo acotado permitiría reabrir. No trasladar ventas ni precios entre canales.
