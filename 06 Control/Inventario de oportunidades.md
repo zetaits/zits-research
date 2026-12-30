@@ -3,13 +3,14 @@
 
 > Índice automático de [[actualizar.py]]. Edita las fichas o el diario para actualizarlo.
 
-73 fichas. Para pistas sin ficha consulta [[Banco de hipótesis]].
+80 fichas. Para pistas sin ficha consulta [[Banco de hipótesis]].
 
 | Estrategia | Estado de la ficha | Alias | Revisión |
 | --- | --- | --- | --- |
 | [[Aave V3]] | Simulado | — | 2026-12-28 |
 | [[Alquiler de GPU]] | Descartado para el objetivo | — | 2026-12-28 |
 | [[Amazon FBA mayorista]] | En validación | FBA Wholesale, Amazon Wholesale, Reventa mayorista en Amazon | 2026-12-30 |
+| [[Antecedentes de patentes en PATROLL]] | En validación | Unified Patents, PATROLL, Búsqueda remunerada de antecedentes | 2026-12-30 |
 | [[Aplicaciones Forge para Jira]] | Pendiente | Atlassian Marketplace, Forge Cloud, Listas de tareas en Jira | 2026-12-30 |
 | [[Aportaciones por dependencias en thanks.dev]] | Baja prioridad | thanks.dev, Financiación automática por dependencias | 2026-12-30 |
 | [[Arbitraje CEX y DEX]] | Pendiente | — | 2026-12-28 |
@@ -29,7 +30,10 @@
 | [[Crucigramas para prensa]] | Baja prioridad | NYT crossword, New York Times Crossword, Crucigramas dominicales | 2026-12-30 |
 | [[Curve PegKeepers]] | Pausado | — | 2026-12-28 |
 | [[Derechos de suscripción]] | Pendiente | DSP, Derechos preferentes, Rights issue | 2026-12-29 |
+| [[Descuento de facturas en Inversa]] | Descartado para el objetivo | Inversa Invoice Market, Crowdfactoring, Cesión de facturas al descuento | 2026-12-30 |
+| [[Disponibilidad eléctrica en SRAD]] | Descartado para el objetivo | Respuesta activa de la demanda, SRAD, Flexibilidad eléctrica agregada | 2026-12-30 |
 | [[Documentos en Canva Creators]] | En validación | Canva Creators, Canva Template Creator, Regalías por plantillas | 2026-12-30 |
+| [[Dominios a plazos en Afternic]] | Descartado para el objetivo | Afternic Lease to Own, Afternic LTO, Dominios genéricos a plazos | 2026-12-30 |
 | [[Economías virtuales]] | Pendiente | MTGO, Magic Online | 2026-12-29 |
 | [[Efectos de interfaz en Pond5]] | Baja prioridad | Pond5, SFX de interfaz, UI sound effects | 2026-12-30 |
 | [[Encargos de interfaz en Expensify]] | Fuera de foco | Expensify App, MelvinBot, Expensify Help Wanted | 2026-12-29 |
@@ -48,6 +52,7 @@
 | [[Licencias tipográficas]] | Pendiente | MyFonts, Monotype, Fundición tipográfica digital | 2026-12-29 |
 | [[Liquity V1]] | Complemento | — | 2026-12-28 |
 | [[Liquity V2]] | Pagos verificados | — | 2026-12-28 |
+| [[Lotes públicos de suministros]] | Baja prioridad | PSCP Catalunya, Licitación de pequeños suministros, Lotes CPV 30 | 2026-12-30 |
 | [[Mantenimiento con Tidelift]] | Descartado para el objetivo | Tidelift Lifter Program, Sonar Lifter | 2026-12-30 |
 | [[Mapas en Avenza]] | Descartado para el objetivo | Avenza Maps, Avenza Map Store, Mapas georreferenciados | 2026-12-30 |
 | [[Market making]] | Pendiente | — | 2026-12-28 |
@@ -57,8 +62,10 @@
 | [[Morpho Blue]] | Simulado | — | 2026-12-28 |
 | [[Patrones de tejido en Ravelry]] | Baja prioridad | Ravelry, Patrones de punto en PDF, Tejido digital | 2026-12-30 |
 | [[Pawns.app]] | Descartado para el objetivo | IPRoyal Pawns, tráfico residencial, compartir ancho de banda | 2026-12-29 |
+| [[Plantillas web en Framer]] | Pendiente | Framer Marketplace, Plantillas de Framer, Framer Templates | 2026-12-30 |
 | [[Polymarket]] | Excluido por usuario | — | 2026-12-28 |
 | [[PoolTogether en Base]] | Pausado | — | 2026-12-28 |
+| [[Premios quincenales de MiniBench]] | Baja prioridad | Metaculus MiniBench, FutureEval MiniBench, Competiciones de bots autónomos | 2026-12-30 |
 | [[Promociones con cobertura]] | Baja prioridad | — | 2026-12-28 |
 | [[Pruebas de software remuneradas]] | Fuera de foco | — | 2026-12-28 |
 | [[Recompensas de Modrinth]] | Pendiente | Modrinth Rewards, Reparto publicitario de mods | 2026-12-29 |

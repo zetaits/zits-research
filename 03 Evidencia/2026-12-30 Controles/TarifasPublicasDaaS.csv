@@ -1,0 +1,8 @@
+consulta;proveedor;plan;usd_mes;unidad;capacidad;resenas_visibles;abono_conciliado;fuente
+2026-12-30;O-mega;Market Data Licence;490;organizacion;18 tablas;ND;ND;https://aws.amazon.com/marketplace/pp/prodview-6ax2seacf4qvw
+2026-12-30;Weatherbit;Startup;249;peticiones_dia;25000;0;ND;https://aws.amazon.com/marketplace/pp/prodview-b4roj37iprvsq
+2026-12-30;Weatherbit;Pro;499;peticiones_dia;100000;0;ND;https://aws.amazon.com/marketplace/pp/prodview-b4roj37iprvsq
+2026-12-30;Weatherbit;Advanced;999;peticiones_dia;1000000;0;ND;https://aws.amazon.com/marketplace/pp/prodview-b4roj37iprvsq
+2026-12-30;Weatherbit;Enterprise;2499;peticiones_dia;5000000;0;ND;https://aws.amazon.com/marketplace/pp/prodview-b4roj37iprvsq
+2026-12-30;Shovels;Basic;599;creditos_mes;25000;0;ND;https://aws.amazon.com/marketplace/pp/prodview-acu5gjcotmk4c
+2026-12-30;Shovels;Pro;999;creditos_mes;50000;0;ND;https://aws.amazon.com/marketplace/pp/prodview-acu5gjcotmk4c

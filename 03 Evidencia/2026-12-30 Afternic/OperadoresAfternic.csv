@@ -1,0 +1,23 @@
+fecha_informe,operador,periodo,variable,valor,unidad,alcance,url
+2026-08-25,DataCube,agosto,contrato,36000,USD,Windwood.com última de 12 cuotas declarada recibida el 19 de agosto vía Afternic,https://www.namepros.com/threads/report-completed-domain-name-sales-here.83628/page-1362
+2026-04-13,Cush,abril,contrato,2400,USD,primer aviso de LTO en Afternic tras años de renovaciones sin prospección,https://www.namepros.com/threads/my-first-afternic-lto-sale.1383889/
+2026-04-13,Cush,abril,plazo,24,meses,plazo declarado sin observar pagos futuros,https://www.namepros.com/threads/my-first-afternic-lto-sale.1383889/
+2026-07-15,Cush,julio,contrato_recordado,2500,USD,importe distinto al de abril no se identifica dominio,https://www.namepros.com/threads/afternic-lto-option-buyer-defaulted-on-payments.1392802/
+2026-07-15,Cush,julio,cuota_aprox,77,USD,24 meses tras gastos según recuerdo,https://www.namepros.com/threads/afternic-lto-option-buyer-defaulted-on-payments.1392802/
+2026-07-15,Cush,julio,pagos,3,cuotas,posterior impago y devolución del dominio,https://www.namepros.com/threads/afternic-lto-option-buyer-defaulted-on-payments.1392802/
+2026-05-31,NameBio,corte,contratos,290,LTO,Afternic vía TheDomains el 1 de junio,https://www.thedomains.com/2026/06/01/michael-sumner-gives-a-detailed-breakdown-of-290-lto-deals-at-afternic-news-you-can-use/
+2026-05-31,NameBio,corte,cancelados,78,LTO,incluye en la base acuerdos activos,https://www.thedomains.com/2026/06/01/michael-sumner-gives-a-detailed-breakdown-of-290-lto-deals-at-afternic-news-you-can-use/
+2026-05-31,NameBio,corte,cancelados_una_cuota,28,LTO,subconjunto de 78,https://www.thedomains.com/2026/06/01/michael-sumner-gives-a-detailed-breakdown-of-290-lto-deals-at-afternic-news-you-can-use/
+2026-05-31,NameBio,corte,cancelados_hasta_seis,63,LTO,subconjunto de 78,https://www.thedomains.com/2026/06/01/michael-sumner-gives-a-detailed-breakdown-of-290-lto-deals-at-afternic-news-you-can-use/
+2026-05-31,NameBio,corte,cancelados_resueltos,41,porcentaje,solo desenlaces conocidos aproximado,https://domainnamewire.com/2026/06/01/lease-to-own-statistics-from-a-large-domain-portfolio/
+2026-12-14,Bob Hawkes,2026 parcial,inventario_medio,2370,dominios,estimación sin 299 nombres gratuitos,https://www.namepros.com/blog/my-2026-in-domain-names-conducting-a-year-end-assessment.1408165/
+2026-12-14,Bob Hawkes,2026 parcial,ventas,33,minoristas,incluye nuevos LTO aun cancelados y excluye seis mayoristas,https://www.namepros.com/blog/my-2026-in-domain-names-conducting-a-year-end-assessment.1408165/
+2026-12-14,Bob Hawkes,2026 parcial,afternic,9,minoristas,de 33 multicanal sin atribuir todas a LTO,https://www.namepros.com/blog/my-2026-in-domain-names-conducting-a-year-end-assessment.1408165/
+2026-12-14,Bob Hawkes,2026 parcial,cobrado_tras_comision,23.68,USD/dominio,multicanal antes de adquisición y renovación solo cuotas recibidas,https://www.namepros.com/blog/my-2026-in-domain-names-conducting-a-year-end-assessment.1408165/
+2026-12-14,Bob Hawkes,2026 parcial,minimo_tenencia,67,días,entre las ventas,https://www.namepros.com/blog/my-2026-in-domain-names-conducting-a-year-end-assessment.1408165/
+2026-12-14,Bob Hawkes,2026 parcial,maximo_tenencia,2577,días,entre las ventas,https://www.namepros.com/blog/my-2026-in-domain-names-conducting-a-year-end-assessment.1408165/
+2026-09-30,4L.com,septiembre,inventario,20864,dominios,cuatro letras sin 2768 menos líquidos a 10000 USD con opción 24 meses #205,https://www.namepros.com/threads/exploring-optimal-prices-for-4l-com-domains.1336296/page-11
+2026-09-30,4L.com,septiembre,ventas,0,ventas,experimento a precio fijo #205,https://www.namepros.com/threads/exploring-optimal-prices-for-4l-com-domains.1336296/page-11
+2026-11-02,4L.com,octubre,ventas,3,contratos,10000 USD cada uno #206 incluye 2 LTO a valor íntegro,https://www.namepros.com/threads/exploring-optimal-prices-for-4l-com-domains.1336296/page-11
+2026-11-02,4L.com,octubre,lto,2,contratos,24 meses #206,https://www.namepros.com/threads/exploring-optimal-prices-for-4l-com-domains.1336296/page-11
+2026-11-02,4L.com,septiembre_octubre,resultado_declarado,-12221.13,USD,comisiones y compra de vendidos y renovación teórica revisada #206,https://www.namepros.com/threads/exploring-optimal-prices-for-4l-com-domains.1336296/page-11

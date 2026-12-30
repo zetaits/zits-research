@@ -15,6 +15,9 @@ El vault debe estar disponible para el asistente. En otra sesión se puede indic
 Lee [[AGENTS]] y abre [[Panel de investigación]]. Revisa [[Experimentos activos]], [[Ranking de candidatas]], [[Registro de descartes]] y [[Historial de investigación]]. Aplica [[Método de selección]]. Usa las plantillas y ejecuta [[actualizar.py]] según las instrucciones del panel. Conserva los archivos previos y documenta cada cambio de criterio.
 
 ## Última revisión
+[[Premios y capital inmovilizado]] · 30-12-2026. Comprobar [[Experimentos activos]] y buscar dos historiales públicos de remesas, horas e intentos fallidos en [[Contraste de premios por investigador]]. Evitar duplicar Gaea. Si solo hay anuncios, retirar la prioridad de H44 y pasar a H45 en [[Banco de hipótesis]]. Exigir compra y salida por calidad y lote sin posesión ni captación de compradores. Si falla, H46. Sin altas ni compromisos. Generadores el 28-01 y 27-02, DaaS y Canva el 01-03 de 2027. H44 el 01-04 solo si hay evidencia adicional. Nada programado.
+
+## Revisión anterior de regalías
 [[Regalías y frecuencia de cobro]] · 30-12-2026. H38 en [[Banco de hipótesis]] para distinguir venta de plantillas de Framer de afiliación y servicios. Si no se acredita demanda del catálogo, H39 para medir ventas a plazos por dominio incluyendo inventario sin salida. Sin adquirir activos. Mantener [[Seguimiento de generadores]] propuesto 28-01 y 27-02 de 2027, [[Control de licencias DaaS]] y [[Validación de regalías de documentos]] el 01-03-2027 salvo datos anteriores. Nada programado.
 
 ## Revisión anterior de distribución y cobros

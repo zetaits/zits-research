@@ -42,7 +42,14 @@ Pistas para explorar. Ninguna acredita ingresos. Al promover una pista enlaza su
 | H35 | Patrones digitales de tejido | Medir costes de muestra y pruebas delegadas frente a ventas fuera de lanzamiento | [[Patrones de tejido en Ravelry]] |
 | H36 | Propuestas editoriales de crucigramas | Comparar honorarios por formato con firmas por autor, rechazos y plazos | [[Crucigramas para prensa]] |
 | H37 | Aventuras originales de rol en PDF | Medir ventas por referencia madura y precio efectivo sin impresión ni preventa | [[Aventuras en PDF en DriveThruRPG]] |
-| H38 | Plantillas web de pago en Framer Marketplace | Distinguir licencias vendidas desde el catálogo, afiliación y encargos de personalización. Buscar dos historiales con soporte medido y salida a España | Nueva · primera comprobación |
-| H39 | Venta a plazos de dominios genéricos mediante Afternic | Contrastar ventas efectivas por cartera incluida la parte sin vender, renovación, impago y plazo de abono. Parar si el inventario sin salida excede 125 o 200 € | Nueva · sin adquirir dominios |
+| H38 | Plantillas web de pago en Framer Marketplace | Distinguir licencias vendidas desde el catálogo, afiliación y encargos de personalización. Buscar dos historiales con soporte medido y salida a España | [[Plantillas web en Framer]] |
+| H39 | Venta a plazos de dominios genéricos mediante Afternic | Contrastar ventas efectivas por cartera incluida la parte sin vender, renovación, impago y plazo de abono. Parar si el inventario sin salida excede 125 o 200 € | [[Dominios a plazos en Afternic]] |
+| H40 | Lotes públicos con entrega delegada | Medir adjudicaciones abiertas por importe y capital necesario hasta conformidad y pago | [[Lotes públicos de suministros]] |
+| H41 | Disponibilidad para reducir demanda eléctrica | Comprobar potencia, agregación y efectivo residual del titular | [[Disponibilidad eléctrica en SRAD]] |
+| H42 | Financiación de facturas y compra secundaria | Separar intereses de descuentos realmente cruzados y contrastar el recobro | [[Descuento de facturas en Inversa]] |
+| H43 | Rondas automáticas de bots | Comparar frecuencia de resolución y transferencia, descontar todos los intentos | [[Premios quincenales de MiniBench]] |
+| H44 | Premios por antecedentes documentales | Deduplicar por expediente, separar reparto y cobro individual y contar búsquedas perdidas | [[Antecedentes de patentes en PATROLL]] |
+| H45 | Negociante sin posesión de recortes limpios de cartón | Exigir precio firme por grado y tonelaje, registro y tratamiento aplicables, transporte delegado y rechazo cubierto. Parar ante necesidad de captar compradores o riesgo superior al límite | Nueva · [[CribaExterior.txt]] |
+| H46 | Distribución de capacidad de aparcamiento por franjas | Comprobar permiso expreso del titular para intermediación, acceso físico y atención delegados y ausencia de mínimo garantizado antes de simular ocupación | Nueva · [[CribaExterior.txt]] |
 
 Las referencias FBA y WFS aportadas por el usuario inspiran H01. Sin acceso personal ni rendimiento verificado. AHC074 de AtCoder exige residencia japonesa para la final presencial. Buscar otras convocatorias H04. Ver [[ConsultasCanales.txt]]. Las posibilidades condicionadas a una futura residencia no integran la caja actual.

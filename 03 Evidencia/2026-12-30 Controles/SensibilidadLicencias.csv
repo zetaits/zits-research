@@ -1,0 +1,33 @@
+origen;eur_por_usd;coste_mensual_eur;producto;plan;dos_contratos_eur;contratos_100;contratos_800;contratos_800_si_falla_uno;usos_canva_100;usos_canva_800
+supuesto;0.90000000;30;O-mega;Market Data Licence;825.54;1;2;3;ND;ND
+supuesto;0.90000000;30;Weatherbit;Startup;404.75;1;4;5;ND;ND
+supuesto;0.90000000;30;Weatherbit;Pro;841.25;1;2;3;ND;ND
+supuesto;0.90000000;30;Weatherbit;Advanced;1714.25;1;1;2;ND;ND
+supuesto;0.90000000;30;Weatherbit;Enterprise;4333.25;1;1;2;ND;ND
+supuesto;0.90000000;30;Shovels;Basic;1015.85;1;2;3;ND;ND
+supuesto;0.90000000;30;Shovels;Pro;1714.25;1;1;2;ND;ND
+supuesto;0.90000000;30;Canva;Intrepid-Yoghurt-419;ND;ND;ND;ND;5159;32937
+supuesto;0.90000000;118.64;O-mega;Market Data Licence;736.90;1;3;4;ND;ND
+supuesto;0.90000000;118.64;Weatherbit;Startup;316.11;2;5;6;ND;ND
+supuesto;0.90000000;118.64;Weatherbit;Pro;752.61;1;3;4;ND;ND
+supuesto;0.90000000;118.64;Weatherbit;Advanced;1625.61;1;2;3;ND;ND
+supuesto;0.90000000;118.64;Weatherbit;Enterprise;4244.61;1;1;2;ND;ND
+supuesto;0.90000000;118.64;Shovels;Basic;927.21;1;2;3;ND;ND
+supuesto;0.90000000;118.64;Shovels;Pro;1625.61;1;2;3;ND;ND
+supuesto;0.90000000;118.64;Canva;Intrepid-Yoghurt-419;ND;ND;ND;ND;8677;36454
+BCE_20261229;0.93791034;30;O-mega;Market Data Licence;861.58;1;2;3;ND;ND
+BCE_20261229;0.93791034;30;Weatherbit;Startup;423.07;1;4;5;ND;ND
+BCE_20261229;0.93791034;30;Weatherbit;Pro;877.95;1;2;3;ND;ND
+BCE_20261229;0.93791034;30;Weatherbit;Advanced;1787.73;1;1;2;ND;ND
+BCE_20261229;0.93791034;30;Weatherbit;Enterprise;4517.05;1;1;2;ND;ND
+BCE_20261229;0.93791034;30;Shovels;Basic;1059.91;1;2;3;ND;ND
+BCE_20261229;0.93791034;30;Shovels;Pro;1787.73;1;1;2;ND;ND
+BCE_20261229;0.93791034;30;Canva;Intrepid-Yoghurt-419;ND;ND;ND;ND;4951;31606
+BCE_20261229;0.93791034;118.64;O-mega;Market Data Licence;772.94;1;3;4;ND;ND
+BCE_20261229;0.93791034;118.64;Weatherbit;Startup;334.43;1;5;6;ND;ND
+BCE_20261229;0.93791034;118.64;Weatherbit;Pro;789.31;1;3;4;ND;ND
+BCE_20261229;0.93791034;118.64;Weatherbit;Advanced;1699.09;1;2;3;ND;ND
+BCE_20261229;0.93791034;118.64;Weatherbit;Enterprise;4428.41;1;1;2;ND;ND
+BCE_20261229;0.93791034;118.64;Shovels;Basic;971.27;1;2;3;ND;ND
+BCE_20261229;0.93791034;118.64;Shovels;Pro;1699.09;1;2;3;ND;ND
+BCE_20261229;0.93791034;118.64;Canva;Intrepid-Yoghurt-419;ND;ND;ND;ND;8326;34981

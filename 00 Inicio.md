@@ -2,6 +2,9 @@
 **30 de diciembre de 2026** · Ingresos digitales · Banca de 1.250–2.000 €
 
 > [!summary] Última decisión
+> [[Premios y capital inmovilizado]] · 80 fichas. Ninguna acredita aún los 800 € con todos los filtros. Comprobar primero [[Contraste de premios por investigador]], después H45 y H46. Mantener los controles manuales de AWS y Canva sin gasto.
+
+> [!info] Decisión anterior del 30 de diciembre
 > [[Regalías y frecuencia de cobro]] · Explorar H38 y H39 sin gasto. Conservar DaaS en primer lugar y añadir [[Validación de regalías de documentos]] en segundo. Ninguna de 73 fichas supera aún todos los filtros.
 
 > [!info] Decisión anterior del 30 de diciembre
@@ -60,6 +63,7 @@ Gestión desde el ordenador, sin captar clientes ni manipular mercancía. Se adm
 - [[ZitsKeepers - Cartera de protocolos]] · [[Liquity V2]], [[Compound III]] y seis protocolos adicionales. En pausa.
 
 ## Historial de decisiones
+- 30-12-2026 · [[Premios y capital inmovilizado]]
 - 30-12-2026 · [[Regalías y frecuencia de cobro]]
 - 30-12-2026 · [[Distribución y cobros recurrentes]]
 - 30-12-2026 · [[Canales con demanda propia]]

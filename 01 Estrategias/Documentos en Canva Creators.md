@@ -6,7 +6,7 @@ aliases: [Canva Creators, Canva Template Creator, Regalías por plantillas]
 confianza: baja
 filtro_1250: pendiente
 filtro_2000: pendiente
-prioridad: 2
+prioridad: 3
 prueba: Buscar dos autores de documentos con seis meses de abonos, usos por formato, horas y regalías sin bonos ni promoción propia
 ---
 # Documentos en Canva Creators
@@ -34,3 +34,5 @@ Segunda comprobación condicionada, sin crear cuenta ni catálogo. Aplicar [[Val
 
 ## Registro
 - 30-12-2026 · Hay evidencia suficiente para comparar cobros. El rendimiento de documentos sigue sin identificar.
+
+- 30-12-2026 · [[Revisión anticipada de licencias]] añade dos cuentas sin desglose de documentos por mes. Tercera prioridad tras H44 y H25. Mantener el control de marzo y el criterio de retirada si sigue sin haber datos útiles.

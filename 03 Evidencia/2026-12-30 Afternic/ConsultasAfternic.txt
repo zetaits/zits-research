@@ -1,0 +1,44 @@
+H39 · Lectura pública puntual del 30-12-2026. Fin de captura, sin registro, contacto, compra ni servicio activo.
+
+Consultas representativas
+site:afternic.com lease to own commissions default payment payout transfer domain 2026 seller
+Afternic portfolio renewal LTO results 2025 2026 number of sales sell through rate domains LTO defaults portfolio namepros
+"2026" "LTO" domain portfolio results quarterly sales report .com average portfolio size Afternic annual domain investor sales
+site:blog.afternic.com "NameFind" "down payments" results December 2026 cancellation rates
+site:godaddy.com lease to own renewal included cost seller buyer responsibility domain
+site:afternic.com portfolio API approval limits 50 domains portfolio access minimum
+site:help.afternic.com "payee" payment fees threshold eCheck
+site:godaddy.com payees currencies fees domain payments "eCheck" $5 fee transfer international payees
+site:porkbun.com .com domain registration renewal cost $11 .com 2026
+site:dondominio.com .com registrar renovar precio transferencia euros España .com precio IVA renovación dominios
+
+Acceso, costes y condiciones consultados en la fecha del corte
+https://help.afternic.com/s/article/Lease-to-Own-FAQ
+Precio fijo de 495 a 5.000.000 USD, extensión admitida en GoDaddy. Canales con plazos limitados a la página personalizada, GoDaddy, intermediarios de Afternic y enlace propio. No imputar toda la red de distribución de dominios. Primera liberación tras transferencia, remesas los días 7, 14, 21 o 28 según pago inicial. Se conservan cuotas recibidas al cancelarse y vuelve el nombre a la cuenta. Las cuotas siguientes no son caja exigible.
+https://www.godaddy.com/en-uk/help/what-is-a-lease-to-own-domain-41829?commerce_reseller_content=true
+Traslado habitual 5–7 días si elegible. El comprador puede cancelar o anticipar el saldo. A 24 meses el recargo del comprador es 10 % y cubre entre otros costes el de renovación durante el contrato. No añadirlo a la remesa del vendedor.
+https://www.afternic.com/sell-domains
+https://www.afternic.com/lease-to-own
+https://blog.afternic.com/lease-to-own-down-payments/ (29-10-2026)
+Comisión básica 15 % con servidores de Afternic, 25 % con otros. Boost añade 5 puntos. Se interpreta el mínimo de 15 USD por venta sobre el total. Rebaja por plazo en puntos porcentuales de 0, 5, 10 y 15 en los tramos 2–12, 13–24, 25–36 y 37–60 meses. Entrada opcional sin descuento y saldo ≥99 USD/mes para exigirla. En 2.400 USD a 24 meses, una entrada de 10 % dejaría 90 USD/mes antes del recargo, insuficiente para mantener ese plazo. Más de cuatro millones de dominios con página personalizada según la plataforma. Su cifra comercial de crecimiento del 26 % no estima la probabilidad de vender cada dominio nuevo.
+https://blog.afternic.com/portfolio-api/ (22-10-2026)
+https://blog.afternic.com/whats-new-in-the-portfolio-api/ (02-12-2026)
+API de cartera para vendedores. GoDaddy ensaya una entrada del 10 % en parte del inventario de NameFind por encima de 10.000 USD. No se hallaron resultados transferibles a nombres económicos.
+
+https://www.godaddy.com/es-es/help/what-is-list-for-sale-27761?help-origin=25&lc=en-US
+https://www.godaddy.com/de/help/unterstutzte-zahlungsmethoden-nach-zahlungsempfangerlandern-nt-41014
+https://www.godaddy.com/help/about-my-payee-account-32022?preview=true
+https://help.afternic.com/s/topic/0TO3j000001KvzYGAS/selling-a-domain
+Bloqueo de transferencia entre registradores durante los primeros 60 días. Perfil de cobro de Afternic obligatorio. La tabla general GoDaddy para España muestra transferencia EUR o USD, eCheck local EUR y PayPal. La URL N–T con preview=true falló y sin el parámetro cargó. GoDaddy indica 5 USD por eCheck, 0 por PayPal y umbral general de 25 USD para ambos. No se pudo cotejar la tabla específica de Afternic ni la disponibilidad individual. No aplicar automáticamente tarifas de otro producto. Si cada cuota originase un eCheck de 5 USD saldrían 76,50 € antes de otras deducciones y harían falta 11 contratos para 800 € en ambas bancas incluyendo el prorrateo.
+https://porkbun.com/products/domains/com
+https://www.dondominio.com/es/products/domains/com/
+https://www.dondominio.com/es/products/domains/domain-rates/
+Registro y renovación anual estándar .com de 11,81 USD o 16,95 € respectivamente. El precio español excluye IVA, sin requisito de residencia para registrar esta extensión. No se comprobó liquidación fiscal personal. A la tarifa española solo cabrían 7 o 11 nombres al límite de pérdida antes de IVA.
+
+OperadoresAfternic.csv
+Transcripción de magnitudes declaradas con fechas y enlaces por registro. Selección intencional de informes con denominador, un contrato completado y un impago. No sumar casos. Los dos mensajes de Cush difieren en precio y no identifican nombre. No probarían dos contratos independientes. 4L.com cuenta septiembre inicialmente a −17.378,52 USD y revisa a −17.399,32 en #206. Octubre suma 5.178,19 USD bajo renovación proporcional de 10,18 USD anuales y atribución íntegra de 20.000 USD a dos contratos pendientes. Noviembre cambia precios, servidores y canal principal. No es un control de eficacia. NameBio es una declaración reproducida por dos medios, no dos fuentes de contratos. El 41 % de los resueltos puede sobreponderar bajas rápidas. No extrapolar a nuevos registros ni aplicar como probabilidad fija. Hawkes etiqueta 33 ventas de 2026, pero su balance viene fechado a 14 de diciembre e incluye algún desfase de pago. Se usa tal cual, sin proyectar diciembre.
+
+Reproducción desde la raíz
+python "03 Evidencia/2026-12-30 Afternic/PruebaAfternic.py"
+Lee datos de Cush y Hawkes y el agregado de NameBio. Imprime umbrales y resumen, sobrescribe solo CajaAfternic.csv. Aritmética sin red, 2 bancas × 5 casos × 27 meses. Redondeo al mostrar. Escenarios independientes sin desembolsos adicionales, intereses, reinversión, financiación ni salida garantizada. Supuesto optimista de coste nuevo igual al registro no premium, sin otros fijos, prima, impuestos indirectos, incidencias, coste de empresa, giro ni diferencial de cambio, 0,90 €/USD constante. Mínimos calculados con el alta completa prorrateada en 12 meses. El CSV carga el alta solo en mes 1 y la posible renovación al comenzar el mes 13. Caída del saldo desde máximo bajo supuesto de reventa inmediata nula, sin valorar contratos futuros ni computar dos veces el inventario.
+caducar y renovar_una_vez suponen cero ventas. Los otros tres escenarios fuerzan inicio de todos los acuerdos en el mes 3 suponiendo ya resuelto el bloqueo de transferencia. La actividad comercial y el primer abono pueden tardar mucho más. uno_impaga recibe tres cuotas de un único contrato. meta supone exactamente los contratos simultáneos para 800 € y cobra las 24 cuotas completas. meta_menos_uno pierde uno tras la tercera cuota. No hay contratos de sustitución ni retrasos bancarios, los demás dominios sin acuerdo se dejan caducar y un nombre recuperado no se revende. Ingreso mensual es la suma tras comisión supuesta, sin reconocer futuros pagos. Mes 27 sin contratos. Ninguna serie representa rentabilidad histórica propia.

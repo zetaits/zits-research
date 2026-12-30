@@ -16,3 +16,6 @@ Consultar páginas públicas de los autores, [ayuda](https://www.canva.com/es_es
 
 ## Cierre
 Condición para plantear un piloto posterior. Ambos autores deben superar o igualar 100 € netos de documentos en cuatro de los cinco meses sin diciembre y en la mediana de esos cinco, sin bonos ni distribución externa necesaria. Verificar que sus horas sean compatibles con la cartera y que haya abonos conciliables. Incluso entonces medir el riesgo acumulado de 125 y 200 € antes de cualquier inversión. Si faltan los datos no asignar ceros, retirar la prioridad si no aparece ningún desglose útil y volver a explorar. El umbral solo valida un posible complemento.
+
+## Lectura adicional del 30-12-2026
+[[Revisión anticipada de licencias]] · Dos cuentas adicionales sin remesa por formato. Admitir ingresos de una cartera exclusivamente documental verificada o desglose directo. No prorratear a partir de usos sin conocer el reparto. Revisión propuesta sin iniciar.

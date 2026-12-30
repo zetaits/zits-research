@@ -1,10 +1,13 @@
 # Experimentos activos
 [[Panel de investigación]] · [[00 Inicio]]
 
-**Corte del 30 de diciembre de 2026** · [[Regalías y frecuencia de cobro]]. Sin mediciones en ejecución ni controles vencidos. Las capturas son puntuales y terminaron.
+**Corte del 30 de diciembre de 2026** · [[Premios y capital inmovilizado]]. Sin mediciones en ejecución ni controles vencidos. Las capturas son puntuales y terminaron.
 
 | Prueba | Estado | Inicio y próximo control | Dato decisivo |
 |---|---|---|---|
+| [[Contraste de premios por investigador]] | Propuesta sin iniciar | Próxima sesión y 01-04-2027 solo con datos adicionales | Dos historiales con abonos, intentos y horas. Separar premio y giro |
+| [[Concentración de premios PATROLL]] y [[Caja de contratos pequeños]] | Cortes cerrados | Diciembre 2025 a noviembre 2026 | 18 anuncios monetarios distintos y 57 lotes filtrados |
+| [[Revisión anticipada de licencias]] | Lectura cerrada | No sustituye a marzo | Sin atribución ni remesas nuevas |
 | [[Validación de regalías de documentos]] | Propuesta sin iniciar | Manual el 01-03-2027 salvo datos anteriores | Dos autores, seis meses, regalías sin incentivos y tráfico propio separado |
 | [[Del uso al cobro]] | Captura cerrada | Sin control automático | Nueve registros de Canva, 182 duraciones, 61 tramos y 30 firmas dominicales individuales o compartidas |
 | [[Contraste de distribución]] | Captura cerrada | Libro de diciembre de 2025 a noviembre de 2026, sin revisión programada | 90 débitos a 38 cuentas, sin atribución personal |

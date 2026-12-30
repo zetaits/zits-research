@@ -1,0 +1,45 @@
+H38 · Consulta pública del 30-12-2026. Cierre puntual. Sin altas, contacto, pagos, descargas de productos ni tareas automáticas.
+
+Consultas representativas
+"Framer templates" "sales" transparent earnings revenue "marketplace" real support creator breakdown template sales 2026 revenue first 6 months
+"Framer" "template sales" monthly earnings "April" "May" creator revenue templates site:reddit.com OR site:medium.com OR site:substack.com
+"Sanna Granqvist" "templates" "sales" Framer annual income Darling earnings affiliated 2026
+site:ramishdotdesign.substack.com 2026 "template sales" revenue Framer monthly creator "August" breakdown "September"
+site:framer.com/legal "community terms" creator paid template support Framer seller obligations Framer community platforms paid templates
+site:framer.com/help seller paid template checkout support refund Lemon squeezy creator obligations rules 2026
+site:docs.lemonsqueezy.com fees Spain supported countries payout fees UK EU payout minimum tax docs
+site:docs.lemonsqueezy.com "chargeback" cost chargeback $15 handling fees merchants refund
+
+SeriesFramer.csv · Declaraciones de terceros, sin justificantes bancarios. Los totales son comprobaciones y pueden duplicar importes ya desglosados. No agregar.
+A · 10-08-2025 · https://www.reddit.com/r/framer/comments/1mmeqiv/6month_framer_roundup/
+Siete meses pese al título. La autora enlaza a su perfil de Sanna Granqvist. Tres plantillas gratuitas y tres de pago al cierre. Dice que apenas promociona, con algunas publicaciones en comunidades. Más de cinco años en diseño. No atribuye 578 USD a un único producto. Enero puede incluir tiempo sin exposición. Sin reparto por procedencia ni remesas.
+B · 02-01-2026 · https://ramishdotdesign.substack.com/p/studio-notes-90my-first-year-running
+Once lanzamientos y 18 vídeos en 2025. Los doce importes mensuales carecen de conciliación con las dos cifras anuales. No deducir una serie de ventas directas.
+C · 06-03-2026 · https://ramishdotdesign.substack.com/p/studio-notes-140-february-2026-every
+D · 11-05-2026 · https://ramishdotdesign.substack.com/p/studio-notes-160-april-2026-812202
+Mismo autor que B. Febrero y abril identifican ventas y afiliación, pero no el origen de cada licencia. En abril trabajó menos, seguían llegando visitas por contenidos anteriores.
+E · 2026 · https://www.reddit.com/r/framer/comments/1wvokf7/six_months_into_selling_framer_templates_only_one/
+Tres plantillas y dos componentes activos. Una venta sin precio ni identificación de producto. El resto de meses exactos y el cobro son desconocidos.
+F · 24-08-2026 · https://byfelix.substack.com/p/my-first-two-months-selling-framer
+Cuatro plantillas gratuitas. Diez apuntes por nueve clientes de planes. Declara unas 5–12 horas diarias durante el trabajo en plantillas. El umbral de Dub para referidos no se aplica a la venta de licencias.
+
+Contraste de competencia
+https://www.framer.com/marketplace/templates/darling/ · Ficha enlazada en A. Publicada 31-07-2025 y actualizada 27-12-2026. Gratis al consultar. Fecha y motivo del cambio de oferta ND.
+https://www.framer.com/marketplace/templates/categories/weddings/ · OfertasBodas.csv. Orden de la primera página de tendencias al consultar mediante búsqueda web. Se extrajeron título, autor visible, precio y dominio del botón de las 64 tarjetas del primer resultado completo. Free se codifica como 0 y $ como USD. El título procede de la etiqueta de imagen. La posición cambia y el índice web puede tener retraso. La página 2 aparecía indexada en otra semana y no se fusiona. Incluye las fichas limítrofes como Birthday Wish. No es muestra aleatoria, censo ni serie de ventas. No se siguieron botones de pago. Sin datos de tráfico o precios finales.
+
+Acceso y liquidación · fuentes oficiales consultadas al corte
+https://www.framer.com/help/articles/how-to-publish-a-template/ · Actualizada 10-12-2026. Perfil y cuenta de siete días, límite semanal.
+https://www.framer.com/help/articles/how-the-creator-program-works/ · Actualizada 10-12-2026. Venta y comisión de suscripción separadas.
+https://www.framer.com/legal/community-terms · Apartados 1, 4, 6, 7.3.2 y 9. Derechos, soporte, promociones y licencia de un proyecto.
+https://www.framer.com/help/articles/accept-payments-in-the-community/ · Enlace directo externo.
+https://www.framer.com/academy/lessons/sell-on-lemon-squeezy · 23-04-2023. Ejemplo histórico de entrega. Comprobar interfaz antes de operar.
+https://docs.lemonsqueezy.com/help/getting-started/activate-your-store · Validar identidad, negocio y producto.
+https://docs.lemonsqueezy.com/help/getting-started/supported-countries · Spain bajo pagos bancarios.
+https://docs.lemonsqueezy.com/help/getting-started/fees · Tarjeta internacional y banco fuera de EE. UU.
+https://docs.lemonsqueezy.com/help/getting-started/getting-paid · Cortes, mínimo y demora.
+https://docs.lemonsqueezy.com/help/payments/refunds-chargebacks · Posibles reembolsos discrecionales en 60 días, disputa con cargo habitual de 15 USD y posible suspensión.
+https://docs.lemonsqueezy.com/help/payments/currencies · Giro en EUR con conversión al abono. Usamos cambio simulado fijo.
+
+Reproducción sin red
+Ejecutar python ContrasteFramer.py en esta carpeta. Lee los dos CSV de observaciones, contrasta importes e imprime umbrales. Regenera CajaFramer.csv con decimales y redondeo comercial. No usa ingresos de terceros como entradas de tesorería.
+Escenarios independientes de 0, 1, 4, 20 o 21 ventas cada mes de enero a junio de 2027, precio de mediana antes de impuesto. Tarjeta internacional, sin PayPal, cupones, referidos ni incidencias. 20 % del ejemplo de IVA del procesador, sin atribuir residencia al comprador. Tipo 0,90 €/USD. Fijo de 30 € cada día 1. Se asigna la mitad de pedidos al día 4 (uno más si impar) y el resto al 18. Si se alcanzan 50 USD, el primero de estos grupos se gira el 28 y el segundo el 14 siguiente. En caso contrario se acumula al próximo lote. Cinco días naturales adicionales supuestos sin ajuste de festivos. El saldo bajo mínimo se expresa en USD antes de la comisión bancaria. En curso se expresa en EUR tras el giro simulado. No se computa el saldo pendiente como pérdida. No se extiende la ventana para mejorar el flujo inicial. Sin recuperación, retirada personal ni reinversión modelada fuera del semestre.

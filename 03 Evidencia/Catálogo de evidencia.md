@@ -1,6 +1,15 @@
 # Catálogo de evidencia
 [[00 Inicio]] · [[Liquity - Auditoria del operador]]
 
+## Premios y capital inmovilizado · 30-12-2026
+[[Premios y capital inmovilizado]] · Python 3.10+ desde cada carpeta, sin red salvo la captura opcional. Evidencia por canal sin sumar ingresos.
+
+- `Disponibilidad 2026-12-30` · [[ConsultasDisponibilidad.txt]] · [[CribaExterior.txt]] · [[Caja de contratos pequeños]]. Ejecutar `python ContrasteDisponibilidad.py` con [[MuestraPSCP.csv]] y [[RondasMB.csv]] para generar [[VolumenLotes.csv]] y [[CajaLotes.csv]] y mostrar sensibilidades. [[ContrasteDisponibilidad.py]] · Opcional con red, `python CapturaLotes.py otro.csv` crea una copia independiente. [[CapturaLotes.py]] no sobrescribe la muestra. Si cambian las filas, comprobar cobertura antes de repetir.
+- Misma carpeta · [[Concentración de premios PATROLL]] · [[PaginasPremios.csv]] y [[PremiosPublicados.csv]]. Ejecutar `python MedirPremios.py` para regenerar [[MesesPremios.csv]] y [[CajaPremios.csv]] con [[MedirPremios.py]]. [[Contraste de premios por investigador]] pendiente.
+- `2026-12-30 Framer` · [[ConsultasFramer.txt]] · [[SeriesFramer.csv]] · [[OfertasBodas.csv]]. Ejecutar `python ContrasteFramer.py` para generar [[CajaFramer.csv]] mediante [[ContrasteFramer.py]].
+- `2026-12-30 Afternic` · [[ConsultasAfternic.txt]] · [[OperadoresAfternic.csv]]. Ejecutar `python PruebaAfternic.py` para obtener [[CajaAfternic.csv]] mediante [[PruebaAfternic.py]].
+- `2026-12-30 Controles` · [[Revisión anticipada de licencias]] · [[ConsultasControles.txt]] · [[TarifasPublicasDaaS.csv]] · [[TestimoniosPlantillas.csv]]. Ejecutar `python ContrastarCostes.py` para obtener [[SensibilidadLicencias.csv]] con [[ContrastarCostes.py]].
+
 ## Regalías y frecuencia de cobro · 30-12-2026
 [[Regalías y frecuencia de cobro]] · [[Del uso al cobro]] · Desde `Regalías 2026-12-30` ejecutar `python MedirRegalías.py` sin red. [[MedirRegalías.py]] comprueba las cuatro muestras y genera [[EscalaRegalías.csv]] y [[CajaPlantillas.csv]].
 

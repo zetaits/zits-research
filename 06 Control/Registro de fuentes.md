@@ -3,6 +3,13 @@
 
 | Fuente y corte | Utilidad | Límite y enlace local |
 |---|---|---|
+| [Noticias de Unified Patents](https://www.unifiedpatents.com/insights?category=PATROLL) · 30-12-2026 | Importe y adjudicatarios | [[PremiosPublicados.csv]] · cotejar duplicados y remesas |
+| [PSCP](https://analisi.transparenciacatalunya.cat/Economia/Contractaci-p-blica-a-Catalunya-publicacions-a-la-/ybgg-dgi6) · 30-12-2026 | Procedimiento, lote, ofertas e importe | [[CapturaLotes.py]] · sin giros |
+| [Framer](https://www.framer.com/marketplace/templates/categories/weddings/) · 30-12-2026 | Comparar oferta | [[OfertasBodas.csv]] · portada variable |
+| [Afternic](https://www.afternic.com/lease-to-own) · 30-12-2026 | Descuento por plazo | [[ConsultasAfternic.txt]] · no prueba ventas |
+| [REE](https://api.esios.ree.es/documents/4443/download?locale=en) e [Inversa](https://www.inversa.es/estrategias-de-inversion/) · 30-12-2026 | Volumen y acceso | [[ConsultasDisponibilidad.txt]] · no acreditar ingresos particulares |
+| [MiniBench](https://www.metaculus.com/futureeval/minibench/) · 30-12-2026 | Bolsa y calendario | [[RondasMB.csv]] · no confundir con giro |
+| [Importass](https://portal.seg-social.gob.es/wps/portal/importass/importass/Colectivos/Trabajo%2BAutonomo/Guia) y [AWS](https://docs.aws.amazon.com/marketplace/latest/userguide/collections-disbursement-dashboard.html) · 30-12-2026 | Cuota y conciliación | [[Revisión anticipada de licencias]] · situación personal ND |
 | [Pond5](https://contributor.pond5.com/data-trends/sound-effects/) · nov 2026 | Precio de efectos vendidos | [[ConsultasPond.txt]] · categoría completa |
 | [Canva](https://www.canva.com/es_es/help/canva-creators-program/) · 30-12-2026 | Reparto por uso | [[ConsultasCanva.txt]] · tarifa variable |
 | [Tabla de Ravelry de enero de 2019](https://docs.google.com/spreadsheets/d/1r6vyEJsoKZ3FgUHcSPRR9hiG4LSTOdhrde_O3XxsIGA/edit) | Distribución histórica de ventas | [[DistribucionPatrones.csv]] · sin ceros |

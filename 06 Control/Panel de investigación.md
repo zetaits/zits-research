@@ -2,6 +2,9 @@
 [[Panel de investigación]] · [[00 Inicio]]
 
 ## Para continuar
+[[Premios y capital inmovilizado]] · H38–H44 revisadas. Siguiente comprobación en [[Contraste de premios por investigador]]. Si faltan abonos, H45 y H46. Sin observaciones en marcha.
+
+## Corte anterior
 [[Regalías y frecuencia de cobro]] · H33–H37 revisadas. Explorar H38 y H39. Mantener [[Control de licencias DaaS]] y añadir [[Validación de regalías de documentos]] como segunda comprobación condicionada. Sin observaciones automáticas.
 
 1. [[Como continuar]] da la última decisión y la siguiente prueba.

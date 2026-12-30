@@ -5,6 +5,7 @@
 
 | Fecha | Sesión | Tipo | Resultado |
 | --- | --- | --- | --- |
+| 2026-12-30 | [[Premios y capital inmovilizado]] | investigación | PATROLL pasa a primera comprobación por premios repetidos pero concentrados. Siete fichas nuevas, tres descartes y ningún ingreso nuevo acreditado. |
 | 2026-12-30 | [[Regalías y frecuencia de cobro]] | investigación | Canva pasa a segunda comprobación condicionada. Sin fuente nueva de 800 € verificada en las cinco vías. |
 | 2026-12-30 | [[Distribución y cobros recurrentes]] | investigación | Dos cierres, dos canales pendientes y una vía de baja prioridad. Mantener ambas bancas disponibles. |
 | 2026-12-30 | [[Canales con demanda propia]] | investigación | AWS DaaS queda primero para contrastar cobros. Cinco fichas nuevas y ningún ingreso sostenible acreditado. |

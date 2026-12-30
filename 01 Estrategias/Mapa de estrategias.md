@@ -33,6 +33,9 @@ Cada ficha indica el nivel de evidencia y cuándo cambiar la decisión. Las menc
 - [[ZitsArbitrage]]
 
 ## Descartado para el objetivo
+- [[Dominios a plazos en Afternic]] · Compra de nombres ordinarios.
+- [[Disponibilidad eléctrica en SRAD]] · Sin capacidad reducible previa.
+- [[Descuento de facturas en Inversa]] · Interés ordinario insuficiente.
 - [[Mapas en Avenza]] · Alta y nuevas cargas cerradas.
 - [[Mantenimiento con Tidelift]] · Fin anunciado del programa Lifter.
 - [[Recompra de objetivos fotográficos]] · Tasación previa sin compromiso
@@ -56,6 +59,7 @@ Cada ficha indica el nivel de evidencia y cuándo cambiar la decisión. Las menc
 - [[Skins de CS2]]
 
 ## En validación
+- [[Antecedentes de patentes en PATROLL]] · [[Contraste de premios por investigador]]
 - [[Documentos en Canva Creators]] · Aislar regalías sin bonos ni promoción.
 - [[Licencias de datos empresariales]] · [[Control de licencias DaaS]]
 - [[Utilidades por uso en Apify]] · Conversor genérico archivado
@@ -63,6 +67,7 @@ Cada ficha indica el nivel de evidencia y cuándo cambiar la decisión. Las menc
 - [[Generadores para Blender]]
 
 ## Pendiente
+- [[Plantillas web en Framer]] · Atribuir licencias sin afiliación.
 - [[Aventuras en PDF en DriveThruRPG]] · Comparar ventas por título fuera del estreno.
 - [[Licencias AMI por hora]] · Horas de licencia tras la prueba y carga de soporte.
 - [[Herramientas de edición en Unity]] · Faltan remesas y ventas regulares sin promoción.
@@ -84,6 +89,8 @@ Cada ficha indica el nivel de evidencia y cuándo cambiar la decisión. Las menc
 - [[Economías virtuales]]
 
 ## Baja prioridad
+- [[Lotes públicos de suministros]] · Muestra de Cataluña.
+- [[Premios quincenales de MiniBench]] · Liquidación por temporada.
 - [[Efectos de interfaz en Pond5]] · Falta demanda recurrente por efecto.
 - [[Patrones de tejido en Ravelry]] · Exposición a costes de muestras y edición.
 - [[Crucigramas para prensa]] · Baja frecuencia por firma en domingos.

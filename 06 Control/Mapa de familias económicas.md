@@ -4,6 +4,13 @@
 ## Cobertura y vías de entrada
 | Familia | Situación | Pregunta útil |
 |---|---|---|
+| Premios por hallazgos documentales | [[Antecedentes de patentes en PATROLL]] | ¿Qué recibe cada investigador por hora incluidos rechazos? |
+| Compra pública competitiva | [[Lotes públicos de suministros]] | ¿Permite el proveedor pagar después de la conformidad con entrega y devoluciones delegadas? |
+| Disponibilidad energética | [[Disponibilidad eléctrica en SRAD]] | ¿Existe capacidad ya controlada y un contrato de reparto monetario? |
+| Anticipo comercial | [[Descuento de facturas en Inversa]] | ¿Qué descuentos reales sobreviven a demora e insolvencia? |
+| Torneos de automatización recurrentes | [[Premios quincenales de MiniBench]] | ¿Cuánto cuesta una temporada sin premio? |
+| Venta financiada de nombres | [[Dominios a plazos en Afternic]] | ¿Cuántas cuotas sobreviven a la cancelación por nombre mantenido? |
+| Plantillas con cobro externo | [[Plantillas web en Framer]] | ¿Separa la tienda pedidos de buscador y ventas por promoción propia? |
 | Licencia de efectos sonoros | [[Efectos de interfaz en Pond5]] | ¿Cuál es la regalía tras suscripciones y descuentos por efecto y mes? |
 | Reparto por uso de plantillas | [[Documentos en Canva Creators]] | ¿Qué queda sin incentivos y difusión propia? |
 | Instrucciones con muestra externalizada | [[Patrones de tejido en Ravelry]] | ¿Se recupera el coste completo de probar y fotografiar el diseño? |

@@ -1,0 +1,31 @@
+30-12-2026 · H25 y H34. Consultas públicas dirigidas, no exhaustivas. Sin altas, contactos, publicaciones, pagos ni uso de áreas de vendedor.
+TarifasPublicasDaaS.csv conserva las columnas visibles de un mes. Se exige Delivery method = Data as a Service. Se excluyen otros métodos de entrega aunque el título contenga DaaS. Sin operaciones observadas. Cero reseñas no identifica ventas. Contradicción de duración en el resumen generado de Weatherbit. Usar tabla de precios solo como indicación.
+TestimoniosPlantillas.csv conserva dos testimonios ajenos, sin inferir fechas exactas de etiquetas relativas. Intervalos y valores centrales aproximados. El signo $ se interpreta como USD solo en simulación. No hay serie comparable de documentos ni origen de comprador. Las consultas en castellano y neerlandés juntas no devolvieron resultados útiles. La apertura de https://note.com/canva_yuimaru/n/na373671f7c97?hl=en falló y https://www.canva.com/help/earnings-and-content-performance/ redirigió a ayuda genérica. Se excluye el caso de elementos de Creator Toolkit del corte previo.
+La auditoría Revisión anticipada de licencias contiene las restantes URLs y fechas de los documentos oficiales consultados y los criterios del cálculo. ContrastarCostes.py usa Decimal sin red. Resultados a dos decimales, techo al calcular las cantidades y tipo de referencia del BCE sin redondear para los cálculos. Las hipótesis de coste no son presupuestos ni tramos personalizados.
+
+Consultas efectuadas, además de navegación por documentos y fichas
+"AWS Marketplace" "DaaS" data providers "sales" customer subscriptions 2026 November December commercial data AWS seller launch partners
+"AWS Marketplace" "O-mega" AI dataset sales customers ai data broker first purchase
+site:aws.amazon.com/marketplace/pp/prodview- "Data as a Service" "1-month contract" -O-mega datasets AWS Marketplace delivery method 2026 -ADX
+site:shovels.ai "AWS Marketplace" 2026 revenue customers Shovels data pricing monthly revenue data ARR
+site:weatherbit.io "AWS Marketplace" subscribers sales customers pricing annual weatherbit API revenue
+site:docs.aws.amazon.com AWS Marketplace seller "disbursed" "offer visibility" disbursement report public private gross agreement ID collection
+site:docs.aws.amazon.com AWS Marketplace report "Public" "private" disbursement dashboard offers commercial transaction offer_id
+site:ecb.europa.eu December 29 2026 exchange rates USD ECB EUR USD 29 December 2026 exchange ECB euro foreign exchange reference rates
+site:ecb.europa.eu exchange rates 28 December 2026 USD JPY December 2026 daily USD ECB
+site:canva.com "earnings" template creators report template royalty breakdown filters export royalty usage insights template per design creations template creator analytics dashboard 2026
+site:canva.com template creators royalties creator payment "insights" analytics template creator individual earnings royalties dashboard Canva Creators Cora
+site:seg-social.es cotización autónomos 2026 tabla 653,59 contingencias tipos tipos MEI España 2026 Seguridad Social autónomos tramos
+site:boe.es 2026 cotización trabajadores autónomos 653,59 tipo 2026 contingencias profesionales
+site:portal.seg-social.gob.es 2026 cuota reducida nuevos autónomos 2026 80 euros cuota mínima 2026 mensual
+"Canva Creator" "royalties" "templates" "exports" "earned" resume templates 2026 creator income report payout month -site:digatelier.nl -site:canva.com -Etsy
+"Canva Creator" "royalties" "templates" "June" "July" 2026 my monthly total earnings real numbers as Canva Creator creator program -site:digatelier.nl -site:canva.com -Etsy
+"Canva Creator" "Royalty" 2026 เดือน รายได้ Canva Creator เทมเพลต ครีเอเตอร์ รายได้เดือนรายได้ 2569
+"Canva" "Creator" penghasilan "royalti" bulan 2026 template resume dibayar desain pengalaman penghasilanku Canva 2026
+"Canva" "テンプレート" "収益" Canvaクリエイター 収益 12月 2026年11月 公開 テンプレート 収益 公式 クリエイター ねこまる
+"Canva" "テンプレート" "公式" 報酬 2026 9月 円 公開 テンプレート 収益 Canvaクリエイター 収入 2026 Canva公式クリエイター -site:note.com
+site:canva.com "Tracking earnings" template performance creator template export type creator royalties royalties template performance dashboard
+"site:reddit.com/r/canva" "template creator" royalties "Cora" drop income December 2026 decreased royalties exports
+site:reddit.com/r/canva 2026 "templates" "royalties" "bonus" month earned creator earnings $ templates creator decreasing
+"plantillas" "Canva Creator" "regalías" "exportaciones" cuánto gano "España" 2026 informe ingresos sin Etsy
+"Canva Creator" "verdien" "royalties" inkomsten sjablonen Canva 2026 mijn verdiensten templates per maand inkomen september november officieel inkomstenrapport

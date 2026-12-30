@@ -6,7 +6,7 @@ aliases: [AWS Marketplace DaaS, Snowflake Marketplace, AWS Data Exchange, Datos 
 confianza: baja
 filtro_1250: pendiente
 filtro_2000: pendiente
-prioridad: 1
+prioridad: 2
 prueba: A partir del 01-03-2027 o ante datos nuevos, verificar tres meses de abonos públicos DaaS de dos proveedores pequeños y el coste de actualización
 ---
 # Licencias de datos empresariales
@@ -28,3 +28,5 @@ Dos contratos con el descuento anual del ejemplo solo equivaldrían a 682,95 €
 
 ## Decisión y registro
 - 30-12-2026 · Primera prueba condicionada por el valor de una licencia y la compra sin contacto. No asignar dinero ni desarrollo. Buscar dos operadores pequeños con tres meses de abonos, ventas públicas separadas de negociadas, renovaciones, horas y derechos de distribución. Medir seis meses y escenarios de bajas antes de plantear cartera. Sin esos datos pasar a otra familia.
+
+- 30-12-2026 · [[Revisión anticipada de licencias]] suma seis precios sin giros acreditados. Segunda comprobación tras H44. A 490 USD se necesitarían tres organizaciones si se suma cuota reducida incremental de 88,64 € y cuatro para soportar una baja. Comprobar canal de llegada además de visibilidad de la oferta.

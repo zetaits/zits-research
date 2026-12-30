@@ -3,6 +3,13 @@
 
 | Caso | Periodo y hecho verificable | Límite | Evidencia |
 |---|---|---|---|
+| Umesh Kumar y Ekta Aswal | Dic 2025–nov 2026 · anuncios en seis y dos meses | Reparto hipotético, sin retiradas observadas | [[MesesPremios.csv]] |
+| Sanna Granqvist y Ramish | 2025 y 2026 · 1.278 USD de enero a julio y 2.839 USD en abril, respectivamente | Origen de la venta incompleto | [[SeriesFramer.csv]] |
+| Hawkes, 4L.com, NameBio, Cush y DataCube | Cortes 2026 · ventas, impagos y un contrato completado | Inventarios y denominadores diferentes | [[OperadoresAfternic.csv]] |
+| Grupos PSCP | Dic 2025–nov 2026 · 49 adjudicatarios en 57 lotes filtrados | Contratos, sin facturas cobradas | [[MuestraPSCP.csv]] |
+| edisonymy-bot | Verano 2026 · declara entrar en premios en tres de cuatro rondas | Importe y coste ND | [[Premios quincenales de MiniBench]] |
+| Weatherbit y Shovels | 30-12-2026 · seis precios | Sin atribución ni pagos | [[TarifasPublicasDaaS.csv]] |
+| DiwataDisko y odonkormaxwell12 | 30-12-2026 · unos 50 dólares al mes y 514,33 acumulados en regalías, respectivamente | No se aíslan documentos | [[TestimoniosPlantillas.csv]] |
 | Marco Venturini Autieri y Joonas | Marzo de 2025 y relato de 2020 · meses sin ventas de efectos | Sin serie de interfaz | [[ConsultasPond.txt]] |
 | Digatelier y Nekomaru | 2024 y 2025 inferido · nueve importes, solo un mes con incentivos cuantificados | Catálogos mixtos | [[SeriesCanva.csv]] |
 | Kristen Jancuk y Whimsy North | Enero 2019 y primer año respectivamente · 183,75 USD tras deducciones y 801,58 USD brutos | Audiencia previa y costes diferentes | [[ConsultasPatrones.txt]] |

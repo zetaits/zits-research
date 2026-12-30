@@ -11,3 +11,6 @@ Propuesta manual, sin registros periódicos, sin servicio local, sin tarea progr
 
 ## Cierre
 Si solo existen anuncios, o hay que captar clientes, parar. Superar la prueba de 100 € permitiría estudiar un segmento y medir la ventaja de sus datos frente a la opción gratuita. Para 800 €, exigir seis meses, escenarios de pérdida del mayor cliente y devolución, costes de alta y empresa, horas conjuntas y caja sin anticipar abonos. Límite inicial de 125 / 200 €. Confirmar acceso individual. No publicar ni contratar como parte del control.
+
+## Lectura adicional del 30-12-2026
+[[Revisión anticipada de licencias]] · Ampliar a O-mega, Shovels y Weatherbit. Buscar visibilidad pública, producto, remesas y origen independiente del comprador. Tres tarifas de proveedores distintos no son tres casos de éxito. Exigir costes incrementales por actividad. Sin iniciar observación regular.
