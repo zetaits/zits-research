@@ -33,6 +33,8 @@ Cada ficha indica el nivel de evidencia y cuándo cambiar la decisión. Las menc
 - [[ZitsArbitrage]]
 
 ## Descartado para el objetivo
+- [[Recortes de cartón sin posesión]]
+- [[Aparcamiento por franjas]]
 - [[Dominios a plazos en Afternic]] · Compra de nombres ordinarios.
 - [[Disponibilidad eléctrica en SRAD]] · Sin capacidad reducible previa.
 - [[Descuento de facturas en Inversa]] · Interés ordinario insuficiente.

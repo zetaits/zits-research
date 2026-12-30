@@ -15,6 +15,11 @@ El vault debe estar disponible para el asistente. En otra sesión se puede indic
 Lee [[AGENTS]] y abre [[Panel de investigación]]. Revisa [[Experimentos activos]], [[Ranking de candidatas]], [[Registro de descartes]] y [[Historial de investigación]]. Aplica [[Método de selección]]. Usa las plantillas y ejecuta [[actualizar.py]] según las instrucciones del panel. Conserva los archivos previos y documenta cada cambio de criterio.
 
 ## Última revisión
+[[ZitsPriorArt y productos con demanda]] · 30-12-2026. Consultar [[Experimentos activos]] y el reparto orientativo de [[AGENTS]]. Primera candidata para experimentación, [[Guía de ZitsPriorArt]]. Reproducir con las pruebas locales. El primer corte no pasó. Única pregunta antes de seguir con código, si una fuente permitida con fechas verificables y bases del caso mejora la cobertura. No entrenar ni cambiar el umbral sobre los veinte expedientes. Sin nueva fuente, dejarlo en pausa técnica.
+
+En paralelo buscar ventas y remesas de vendedores pequeños en [[Productos para AWS DaaS]] y [[Productos para Apify]]. No construir alertas genéricas. Si faltan ventas por canal, pasar a H47 y H48 en [[Banco de hipótesis]] y seguir buscando mecanismos distintos con contraparte identificada. Conservar los controles de Superhive, DaaS y Canva en sus fechas.
+
+## Revisión anterior de premios
 [[Premios y capital inmovilizado]] · 30-12-2026. Comprobar [[Experimentos activos]] y buscar dos historiales públicos de remesas, horas e intentos fallidos en [[Contraste de premios por investigador]]. Evitar duplicar Gaea. Si solo hay anuncios, retirar la prioridad de H44 y pasar a H45 en [[Banco de hipótesis]]. Exigir compra y salida por calidad y lote sin posesión ni captación de compradores. Si falla, H46. Sin altas ni compromisos. Generadores el 28-01 y 27-02, DaaS y Canva el 01-03 de 2027. H44 el 01-04 solo si hay evidencia adicional. Nada programado.
 
 ## Revisión anterior de regalías

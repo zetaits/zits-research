@@ -3,6 +3,10 @@
 
 | Caso | Periodo y hecho verificable | Límite | Evidencia |
 |---|---|---|---|
+| Tussell y National Audit Office | Adjudicación de 81.000 GBP en 2024. Dos versiones con fechas de fin distintas | Servicios agrupados, desembolso y canal DaaS ND | [[Productos para AWS DaaS]] |
+| Barbour ABI y DESNZ | 110.800 GBP adjudicados en 2025 por dos bases | Compra de mantenimiento, no ventas de una alerta propia | [[ComprasDatosUK.csv]] |
+| Olivier Reynaud | Declara 15–20 h semanales para 98 utilidades | No atribuir el resultado de la cartera a una tarea | [[Productos para Apify]] |
+| Helicto | Corte del 30-12-2026 con cero usuarios visibles del servicio por fecha | Lanzamiento reciente y cobertura parcial. Sin remesas observadas | [[Productos para Apify]] |
 | Umesh Kumar y Ekta Aswal | Dic 2025–nov 2026 · anuncios en seis y dos meses | Reparto hipotético, sin retiradas observadas | [[MesesPremios.csv]] |
 | Sanna Granqvist y Ramish | 2025 y 2026 · 1.278 USD de enero a julio y 2.839 USD en abril, respectivamente | Origen de la venta incompleto | [[SeriesFramer.csv]] |
 | Hawkes, 4L.com, NameBio, Cush y DataCube | Cortes 2026 · ventas, impagos y un contrato completado | Inventarios y denominadores diferentes | [[OperadoresAfternic.csv]] |

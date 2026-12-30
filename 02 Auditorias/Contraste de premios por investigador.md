@@ -9,3 +9,6 @@
 3. Si pasa lo anterior, diseñar una comparación ciega en casos históricos ordinarios no sensibles con datos externos autorizados, sin reutilizar envíos. Fijar fecha de corte y mismos documentos y tiempo para búsqueda manual y asistida. Registrar minutos, omisiones, falsos positivos y correcciones. No inducir ventaja por información posterior al cierre. No probar con plataformas que exijan alta sin autorización.
 
 Sin procesos ni recordatorios. Control complementario propuesto el 01-04-2027 solo ante resultados nuevos para diciembre–marzo, separando remesas tardías. Al terminar la lectura registrar lagunas y parar. No convertir una mención pública en abono.
+
+## Revisión del 30-12-2026 tras la decisión de prototipar
+Búsqueda de historiales realizada, consultas en [[ConsultasZPA.txt]]. No se obtuvieron las dos series ni una conciliación independiente de Gaea. Seguir contando una sola vez. Las reglas de pago no son recibos. Finaliza la búsqueda inmediata de los mismos anuncios. H45 y H46 ya tienen ficha. El usuario adelantó la parte técnica de 3 con alcance limitado. [[Validación retrospectiva de ZitsPriorArt]] no alcanza el umbral ni establece ahorro frente a Pearl. Las condiciones 1 y 2 siguen vigentes para cualquier decisión económica. Revisar nuevas series solo si aportan los datos ausentes.

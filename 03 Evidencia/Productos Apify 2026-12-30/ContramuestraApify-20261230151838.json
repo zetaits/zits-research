@@ -1,0 +1,340 @@
+[
+  {
+    "group": "transporte",
+    "name": "l3digital/gtfs-service-date-report",
+    "url": "https://api.apify.com/v2/acts/l3digital~gtfs-service-date-report",
+    "utc": "2026-12-30T15:18:31.3955491+00:00",
+    "id": "R1nmLd5WvEHTIk2qp",
+    "listedAt": "2026-10-21T12:04:21.37Z",
+    "isListed": true,
+    "notice": "NONE",
+    "users30": 1,
+    "reviews": 0,
+    "runs30": {
+      "ABORTED": 0,
+      "FAILED": 0,
+      "SUCCEEDED": 29,
+      "TIMED-OUT": 0,
+      "TOTAL": 29
+    },
+    "defaultMB": 512,
+    "effective": "2026-09-29T08:37:05.538Z",
+    "model": "PAY_PER_EVENT",
+    "events": [
+      {
+        "code": "report-produced",
+        "flat": 0.05,
+        "bronze": null,
+        "silver": null,
+        "gold": null,
+        "primary": true,
+        "once": true
+      }
+    ]
+  },
+  {
+    "group": "transporte",
+    "name": "afkdigital/gtfs-service-change-diff",
+    "url": "https://api.apify.com/v2/acts/afkdigital~gtfs-service-change-diff",
+    "utc": "2026-12-30T15:18:32.5758975+00:00",
+    "id": "g6smD9BScLGIc5GQC",
+    "listedAt": "2026-11-16T16:16:55.028Z",
+    "isListed": true,
+    "notice": "NONE",
+    "users30": 1,
+    "reviews": 0,
+    "runs30": {
+      "ABORTED": 0,
+      "FAILED": 0,
+      "SUCCEEDED": 12,
+      "TIMED-OUT": 0,
+      "TOTAL": 12
+    },
+    "defaultMB": 2048,
+    "effective": "2026-11-14T13:58:59.567Z",
+    "model": "PAY_PER_EVENT",
+    "events": [
+      {
+        "code": "feed-pair-completed",
+        "flat": 1,
+        "bronze": null,
+        "silver": null,
+        "gold": null,
+        "primary": true,
+        "once": null
+      }
+    ]
+  },
+  {
+    "group": "transporte",
+    "name": "thirdwatch/gtfs-service-change-auditor",
+    "url": "https://api.apify.com/v2/acts/thirdwatch~gtfs-service-change-auditor",
+    "utc": "2026-12-30T15:18:33.5235338+00:00",
+    "id": "1mFuxMymyI97v0HCP",
+    "listedAt": "2026-11-16T16:14:31.108Z",
+    "isListed": true,
+    "notice": "NONE",
+    "users30": 1,
+    "reviews": 0,
+    "runs30": {
+      "ABORTED": 0,
+      "FAILED": 11,
+      "SUCCEEDED": 1,
+      "TIMED-OUT": 0,
+      "TOTAL": 12
+    },
+    "defaultMB": 256,
+    "effective": "2026-11-13T16:44:51.611Z",
+    "model": "PAY_PER_EVENT",
+    "events": [
+      {
+        "code": "service-date-compared",
+        "flat": null,
+        "bronze": 0.0135,
+        "silver": 0.012,
+        "gold": 0.0105,
+        "primary": true,
+        "once": false
+      }
+    ]
+  },
+  {
+    "group": "informes",
+    "name": "constructive_calm/sec-edgar-scraper",
+    "url": "https://api.apify.com/v2/acts/constructive_calm~sec-edgar-scraper",
+    "utc": "2026-12-30T15:18:34.4405094+00:00",
+    "id": "Cx29Vg35C28yv5QmS",
+    "listedAt": "2026-10-21T12:01:15.717Z",
+    "isListed": true,
+    "notice": "NONE",
+    "users30": 31,
+    "reviews": 1,
+    "runs30": {
+      "ABORTED": 3,
+      "FAILED": 0,
+      "SUCCEEDED": 599,
+      "TIMED-OUT": 0,
+      "TOTAL": 602
+    },
+    "defaultMB": 1024,
+    "effective": "2026-12-27T10:16:26.908Z",
+    "model": "PAY_PER_EVENT",
+    "events": [
+      {
+        "code": "apify-actor-start",
+        "flat": 0.01,
+        "bronze": null,
+        "silver": null,
+        "gold": null,
+        "primary": null,
+        "once": true
+      },
+      {
+        "code": "filing-fetched",
+        "flat": 0.0004,
+        "bronze": null,
+        "silver": null,
+        "gold": null,
+        "primary": true,
+        "once": false
+      },
+      {
+        "code": "xbrl-fact-fetched",
+        "flat": 0.00015,
+        "bronze": null,
+        "silver": null,
+        "gold": null,
+        "primary": null,
+        "once": false
+      },
+      {
+        "code": "fulltext-hit-fetched",
+        "flat": 0.0003,
+        "bronze": null,
+        "silver": null,
+        "gold": null,
+        "primary": null,
+        "once": false
+      },
+      {
+        "code": "change-detected",
+        "flat": 0.0003,
+        "bronze": null,
+        "silver": null,
+        "gold": null,
+        "primary": null,
+        "once": false
+      },
+      {
+        "code": "ai-summary-generated",
+        "flat": 0.05,
+        "bronze": null,
+        "silver": null,
+        "gold": null,
+        "primary": null,
+        "once": false
+      },
+      {
+        "code": "peer-comparison-generated",
+        "flat": 0.001,
+        "bronze": null,
+        "silver": null,
+        "gold": null,
+        "primary": null,
+        "once": false
+      },
+      {
+        "code": "risk-factor-diff-generated",
+        "flat": 0.002,
+        "bronze": null,
+        "silver": null,
+        "gold": null,
+        "primary": null,
+        "once": false
+      },
+      {
+        "code": "proxy-statement-parsed",
+        "flat": 0.0008,
+        "bronze": null,
+        "silver": null,
+        "gold": null,
+        "primary": null,
+        "once": false
+      },
+      {
+        "code": "filing-text-extracted",
+        "flat": 0.002,
+        "bronze": null,
+        "silver": null,
+        "gold": null,
+        "primary": null,
+        "once": false
+      },
+      {
+        "code": "normalized-statement-fetched",
+        "flat": 0.0005,
+        "bronze": null,
+        "silver": null,
+        "gold": null,
+        "primary": null,
+        "once": null
+      }
+    ]
+  },
+  {
+    "group": "informes",
+    "name": "mrotis/sec-edgar-filings-scraper",
+    "url": "https://api.apify.com/v2/acts/mrotis~sec-edgar-filings-scraper",
+    "utc": "2026-12-30T15:18:35.3945098+00:00",
+    "id": "zioxx06x4mI7FP2M7",
+    "listedAt": "2026-10-21T12:15:31.926Z",
+    "isListed": true,
+    "notice": "NONE",
+    "users30": 13,
+    "reviews": 0,
+    "runs30": {
+      "ABORTED": 0,
+      "FAILED": 0,
+      "SUCCEEDED": 1266,
+      "TIMED-OUT": 0,
+      "TOTAL": 1266
+    },
+    "defaultMB": 4096,
+    "effective": null,
+    "model": null,
+    "events": []
+  },
+  {
+    "group": "informes",
+    "name": "autofacts/sec-edgar-scraper",
+    "url": "https://api.apify.com/v2/acts/autofacts~sec-edgar-scraper",
+    "utc": "2026-12-30T15:18:36.2917826+00:00",
+    "id": "svWWXihUAAjV4ugh1",
+    "listedAt": "2026-10-21T12:10:57.072Z",
+    "isListed": true,
+    "notice": "NONE",
+    "users30": 15,
+    "reviews": 0,
+    "runs30": {
+      "ABORTED": 1,
+      "FAILED": 6,
+      "SUCCEEDED": 92,
+      "TIMED-OUT": 0,
+      "TOTAL": 99
+    },
+    "defaultMB": 512,
+    "effective": "2026-06-18T07:13:17.872Z",
+    "model": "PAY_PER_EVENT",
+    "events": [
+      {
+        "code": "filing-metadata",
+        "flat": 0.001,
+        "bronze": null,
+        "silver": null,
+        "gold": null,
+        "primary": true,
+        "once": false
+      },
+      {
+        "code": "filing-fulltext",
+        "flat": 0.005,
+        "bronze": null,
+        "silver": null,
+        "gold": null,
+        "primary": false,
+        "once": false
+      },
+      {
+        "code": "xbrl-fact",
+        "flat": 0.0002,
+        "bronze": null,
+        "silver": null,
+        "gold": null,
+        "primary": false,
+        "once": false
+      }
+    ]
+  },
+  {
+    "group": "informes",
+    "name": "zinin/sec-industry-financial-frames",
+    "url": "https://api.apify.com/v2/acts/zinin~sec-industry-financial-frames",
+    "utc": "2026-12-30T15:18:37.2122605+00:00",
+    "id": "AA152GPqQbwaT15Ek",
+    "listedAt": "2026-12-18T04:48:27.141Z",
+    "isListed": true,
+    "notice": "NONE",
+    "users30": 13,
+    "reviews": 0,
+    "runs30": {
+      "ABORTED": 0,
+      "FAILED": 0,
+      "SUCCEEDED": 20,
+      "TIMED-OUT": 0,
+      "TOTAL": 20
+    },
+    "defaultMB": 512,
+    "effective": "2026-11-10T20:25:19.112Z",
+    "model": "PAY_PER_EVENT",
+    "events": [
+      {
+        "code": "apify-actor-start",
+        "flat": 0.002,
+        "bronze": null,
+        "silver": null,
+        "gold": null,
+        "primary": null,
+        "once": true
+      },
+      {
+        "code": "result-found",
+        "flat": null,
+        "bronze": 0.002375,
+        "silver": 0.00225,
+        "gold": 0.002125,
+        "primary": null,
+        "once": false
+      }
+    ]
+  }
+]

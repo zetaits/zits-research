@@ -1,0 +1,455 @@
+[
+  {
+    "group": "comercio",
+    "name": "muhzuhaib/google-shopping-feed-validator",
+    "url": "https://api.apify.com/v2/acts/muhzuhaib~google-shopping-feed-validator",
+    "utc": "2026-12-30T15:16:47.9872024+00:00",
+    "id": "iv1MAKeeASQUItVDv",
+    "listedAt": "2026-10-21T12:08:42.029Z",
+    "isListed": true,
+    "notice": "NONE",
+    "users30": 1,
+    "reviews": 0,
+    "runs30": {
+      "ABORTED": 0,
+      "FAILED": 0,
+      "SUCCEEDED": 29,
+      "TIMED-OUT": 0,
+      "TOTAL": 29
+    },
+    "defaultMB": 2048,
+    "effective": "2026-09-10T14:58:34.854Z",
+    "model": "PAY_PER_EVENT",
+    "events": [
+      {
+        "code": "apify-actor-start",
+        "flat": 5E-05,
+        "bronze": null,
+        "silver": null,
+        "gold": null,
+        "primary": null,
+        "once": true
+      },
+      {
+        "code": "feed-monitored-day",
+        "flat": 1.5,
+        "bronze": null,
+        "silver": null,
+        "gold": null,
+        "primary": true,
+        "once": true
+      }
+    ]
+  },
+  {
+    "group": "comercio",
+    "name": "aladzhov/merchant-feedguard",
+    "url": "https://api.apify.com/v2/acts/aladzhov~merchant-feedguard",
+    "utc": "2026-12-30T15:16:49.2008444+00:00",
+    "id": "iFsx7MYNutfTnHBWj",
+    "listedAt": "2026-11-08T06:40:07.896Z",
+    "isListed": true,
+    "notice": "NONE",
+    "users30": 2,
+    "reviews": 0,
+    "runs30": {
+      "ABORTED": 0,
+      "FAILED": 0,
+      "SUCCEEDED": 1,
+      "TIMED-OUT": 0,
+      "TOTAL": 1
+    },
+    "defaultMB": 4096,
+    "effective": "2026-11-07T20:24:16Z",
+    "model": "PAY_PER_EVENT",
+    "events": [
+      {
+        "code": "item-validated",
+        "flat": 0.0005,
+        "bronze": null,
+        "silver": null,
+        "gold": null,
+        "primary": null,
+        "once": null
+      },
+      {
+        "code": "landing-page-checked",
+        "flat": 0.01,
+        "bronze": null,
+        "silver": null,
+        "gold": null,
+        "primary": null,
+        "once": null
+      }
+    ]
+  },
+  {
+    "group": "comercio",
+    "name": "opendatatools/ean-upc-validator",
+    "url": "https://api.apify.com/v2/acts/opendatatools~ean-upc-validator",
+    "utc": "2026-12-30T15:16:50.1339096+00:00",
+    "id": "w3TGyDy8j03GhSwvw",
+    "listedAt": "2026-10-21T12:14:41.894Z",
+    "isListed": true,
+    "notice": "NONE",
+    "users30": 2,
+    "reviews": 0,
+    "runs30": {
+      "ABORTED": 0,
+      "FAILED": 0,
+      "SUCCEEDED": 29,
+      "TIMED-OUT": 0,
+      "TOTAL": 29
+    },
+    "defaultMB": 1024,
+    "effective": "2026-11-26T17:05:24.45Z",
+    "model": "FREE",
+    "events": []
+  },
+  {
+    "group": "comercio",
+    "name": "comall-agency/barcode-checkdigit-validator",
+    "url": "https://api.apify.com/v2/acts/comall-agency~barcode-checkdigit-validator",
+    "utc": "2026-12-30T15:16:51.0548634+00:00",
+    "id": "ptRs5k0TUxbUWfmvp",
+    "listedAt": "2026-10-21T12:10:15.97Z",
+    "isListed": true,
+    "notice": "NONE",
+    "users30": 1,
+    "reviews": 0,
+    "runs30": {
+      "ABORTED": 0,
+      "FAILED": 0,
+      "SUCCEEDED": 1,
+      "TIMED-OUT": 0,
+      "TOTAL": 1
+    },
+    "defaultMB": 256,
+    "effective": "2026-08-26T22:46:40.592Z",
+    "model": "PAY_PER_EVENT",
+    "events": [
+      {
+        "code": "barcode-checked",
+        "flat": 0.003,
+        "bronze": null,
+        "silver": null,
+        "gold": null,
+        "primary": true,
+        "once": false
+      }
+    ]
+  },
+  {
+    "group": "comercio",
+    "name": "b2b_data_tools/eu-display-energy-label-matcher",
+    "url": "https://api.apify.com/v2/acts/b2b_data_tools~eu-display-energy-label-matcher",
+    "utc": "2026-12-30T15:16:52.0825569+00:00",
+    "id": "XoEaaRRWj7LUlhxcy",
+    "listedAt": "2026-12-15T04:15:34.426Z",
+    "isListed": true,
+    "notice": "NONE",
+    "users30": 0,
+    "reviews": 0,
+    "runs30": null,
+    "defaultMB": 512,
+    "effective": "2026-12-10T13:31:40.366Z",
+    "model": "PAY_PER_EVENT",
+    "events": [
+      {
+        "code": "match-found",
+        "flat": 0.005,
+        "bronze": null,
+        "silver": null,
+        "gold": null,
+        "primary": true,
+        "once": false
+      },
+      {
+        "code": "apify-actor-start",
+        "flat": 0.005,
+        "bronze": null,
+        "silver": null,
+        "gold": null,
+        "primary": null,
+        "once": true
+      },
+      {
+        "code": "row-checked",
+        "flat": 0.001,
+        "bronze": null,
+        "silver": null,
+        "gold": null,
+        "primary": null,
+        "once": false
+      }
+    ]
+  },
+  {
+    "group": "transporte",
+    "name": "datamule/gtfs-feed-extractor",
+    "url": "https://api.apify.com/v2/acts/datamule~gtfs-feed-extractor",
+    "utc": "2026-12-30T15:16:53.0427572+00:00",
+    "id": "9P8fxAn9niFElUCxd",
+    "listedAt": "2026-10-21T12:00:23.975Z",
+    "isListed": true,
+    "notice": "NONE",
+    "users30": 1,
+    "reviews": 0,
+    "runs30": {
+      "ABORTED": 0,
+      "FAILED": 0,
+      "SUCCEEDED": 29,
+      "TIMED-OUT": 0,
+      "TOTAL": 29
+    },
+    "defaultMB": 4096,
+    "effective": "2026-07-07T00:11:55Z",
+    "model": "PAY_PER_EVENT",
+    "events": [
+      {
+        "code": "record",
+        "flat": null,
+        "bronze": 0.00045,
+        "silver": 0.0004,
+        "gold": 0.00035,
+        "primary": true,
+        "once": null
+      }
+    ]
+  },
+  {
+    "group": "transporte",
+    "name": "scrapnel/gtfs-transit-feed-finder",
+    "url": "https://api.apify.com/v2/acts/scrapnel~gtfs-transit-feed-finder",
+    "utc": "2026-12-30T15:16:53.9438085+00:00",
+    "id": "Mvtaext55s8KKyu6d",
+    "listedAt": "2026-12-11T02:07:43.281Z",
+    "isListed": true,
+    "notice": "NONE",
+    "users30": 0,
+    "reviews": 0,
+    "runs30": null,
+    "defaultMB": 1024,
+    "effective": "2026-11-21T18:26:39.399Z",
+    "model": "PAY_PER_EVENT",
+    "events": [
+      {
+        "code": "apify-default-dataset-item",
+        "flat": 0.003,
+        "bronze": null,
+        "silver": null,
+        "gold": null,
+        "primary": true,
+        "once": null
+      }
+    ]
+  },
+  {
+    "group": "informes",
+    "name": "webdata_labs/sec-financials-api",
+    "url": "https://api.apify.com/v2/acts/webdata_labs~sec-financials-api",
+    "utc": "2026-12-30T15:16:54.8459969+00:00",
+    "id": "lZxNjxhRXeUJMXaht",
+    "listedAt": "2026-10-21T12:09:16.207Z",
+    "isListed": true,
+    "notice": "NONE",
+    "users30": 1,
+    "reviews": 0,
+    "runs30": {
+      "ABORTED": 0,
+      "FAILED": 0,
+      "SUCCEEDED": 1,
+      "TIMED-OUT": 0,
+      "TOTAL": 1
+    },
+    "defaultMB": 4096,
+    "effective": "2026-07-19T11:32:53.956Z",
+    "model": "PAY_PER_EVENT",
+    "events": [
+      {
+        "code": "apify-default-dataset-item",
+        "flat": null,
+        "bronze": 0.002,
+        "silver": 0.00175,
+        "gold": 0.0015,
+        "primary": true,
+        "once": false
+      }
+    ]
+  },
+  {
+    "group": "informes",
+    "name": "northpine-studio/sec-edgar-financials",
+    "url": "https://api.apify.com/v2/acts/northpine-studio~sec-edgar-financials",
+    "utc": "2026-12-30T15:16:55.7449941+00:00",
+    "id": "gUh1DfTDvFDyrjC5G",
+    "listedAt": "2026-10-21T12:08:08.61Z",
+    "isListed": true,
+    "notice": "NONE",
+    "users30": 1,
+    "reviews": 0,
+    "runs30": {
+      "ABORTED": 0,
+      "FAILED": 0,
+      "SUCCEEDED": 29,
+      "TIMED-OUT": 0,
+      "TOTAL": 29
+    },
+    "defaultMB": 1024,
+    "effective": "2026-10-06T14:38:29.299Z",
+    "model": "PAY_PER_EVENT",
+    "events": [
+      {
+        "code": "apify-default-dataset-item",
+        "flat": 0.002,
+        "bronze": null,
+        "silver": null,
+        "gold": null,
+        "primary": null,
+        "once": null
+      }
+    ]
+  },
+  {
+    "group": "informes",
+    "name": "parselab/sec-edgar-financials-scraper",
+    "url": "https://api.apify.com/v2/acts/parselab~sec-edgar-financials-scraper",
+    "utc": "2026-12-30T15:16:56.6461664+00:00",
+    "id": "HxtZKhv6e6exJ1eGT",
+    "listedAt": "2026-10-21T12:02:23.367Z",
+    "isListed": true,
+    "notice": "NONE",
+    "users30": 1,
+    "reviews": 0,
+    "runs30": {
+      "ABORTED": 0,
+      "FAILED": 0,
+      "SUCCEEDED": 29,
+      "TIMED-OUT": 0,
+      "TOTAL": 29
+    },
+    "defaultMB": 256,
+    "effective": "2026-09-14T23:12:19.89Z",
+    "model": "PAY_PER_EVENT",
+    "events": [
+      {
+        "code": "apify-actor-start",
+        "flat": 0.001,
+        "bronze": null,
+        "silver": null,
+        "gold": null,
+        "primary": null,
+        "once": true
+      },
+      {
+        "code": "result-item",
+        "flat": null,
+        "bronze": 0.03208,
+        "silver": 0.02917,
+        "gold": 0.02625,
+        "primary": true,
+        "once": false
+      }
+    ]
+  },
+  {
+    "group": "informes",
+    "name": "plainapi/sec-edgar-filings-xbrl-financials",
+    "url": "https://api.apify.com/v2/acts/plainapi~sec-edgar-filings-xbrl-financials",
+    "utc": "2026-12-30T15:16:57.5316265+00:00",
+    "id": "ecSGyX56scOJTLLly",
+    "listedAt": "2026-10-21T12:07:35.37Z",
+    "isListed": true,
+    "notice": "NONE",
+    "users30": 1,
+    "reviews": 0,
+    "runs30": {
+      "ABORTED": 0,
+      "FAILED": 1,
+      "SUCCEEDED": 28,
+      "TIMED-OUT": 0,
+      "TOTAL": 29
+    },
+    "defaultMB": 4096,
+    "effective": "2026-08-22T13:54:45.125Z",
+    "model": "PAY_PER_EVENT",
+    "events": [
+      {
+        "code": "apify-actor-start",
+        "flat": 1E-05,
+        "bronze": null,
+        "silver": null,
+        "gold": null,
+        "primary": null,
+        "once": true
+      },
+      {
+        "code": "apify-default-dataset-item",
+        "flat": 0.0005,
+        "bronze": null,
+        "silver": null,
+        "gold": null,
+        "primary": true,
+        "once": false
+      }
+    ]
+  },
+  {
+    "group": "informes",
+    "name": "sam_i_am_not/sec-edgar-scraper",
+    "url": "https://api.apify.com/v2/acts/sam_i_am_not~sec-edgar-scraper",
+    "utc": "2026-12-30T15:16:58.4957953+00:00",
+    "id": "pDnmK9Sygu2zUQFug",
+    "listedAt": "2026-10-25T20:32:00.903Z",
+    "isListed": true,
+    "notice": "NONE",
+    "users30": 1,
+    "reviews": 0,
+    "runs30": {
+      "ABORTED": 0,
+      "FAILED": 0,
+      "SUCCEEDED": 29,
+      "TIMED-OUT": 0,
+      "TOTAL": 29
+    },
+    "defaultMB": 256,
+    "effective": "2026-10-25T15:50:14.333Z",
+    "model": "PAY_PER_EVENT",
+    "events": [
+      {
+        "code": "filing",
+        "flat": null,
+        "bronze": 0.0004,
+        "silver": 0.0003,
+        "gold": 0.0003,
+        "primary": true,
+        "once": null
+      },
+      {
+        "code": "financial-fact",
+        "flat": null,
+        "bronze": 0.0001,
+        "silver": 8E-05,
+        "gold": 8E-05,
+        "primary": null,
+        "once": null
+      },
+      {
+        "code": "apify-actor-start",
+        "flat": null,
+        "bronze": 5E-05,
+        "silver": 5E-05,
+        "gold": 5E-05,
+        "primary": null,
+        "once": null
+      }
+    ]
+  },
+  {
+    "group": "informes",
+    "name": "crawlerbros/sec-edgar-filings-scraper",
+    "url": "https://api.apify.com/v2/acts/crawlerbros~sec-edgar-filings-scraper",
+    "utc": "2026-12-30T15:16:59.4260345+00:00",
+    "error": "Response status code does not indicate success: 404 (Not Found)."
+  }
+]

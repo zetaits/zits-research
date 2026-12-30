@@ -1,0 +1,57 @@
+30-12-2026 · H45 y H46. Lectura puntual en español e inglés de ofertas, normas, estadísticas y términos públicos. Sin cuenta, compra, solicitud comercial, reserva ni monitorización. Ningún ingreso de terceros es un ingreso propio.
+
+H45 · Consultas
+site:boe.es "negociante" residuos no peligrosos "valor positivo" artículo 23 35 ley 7 2022 traslado rechazo residuos
+site:boe.es "rechazo" "traslado de residuos" "tratamiento" 553/2020 operador residuos contrato destino
+site:gencat.cat alta negociante residuos no peligrosos importe tasa 2026 agente negociante
+"recortes" "cartón ondulado" 4.01 precio tonelada papel recuperación cotización España 2026 aspapel repacar
+"4.01.00" "new corrugated" shavings prices mill Spain supplier specifications old kraft
+site:recircular.net/recursos/papel-y-carton/ "Balas de cartón ondulado compactado" precio
+site:aspapel.es "2025" "papel para reciclar" millones toneladas consumo utilizado fábricas españolas 2026
+site:saica.com residuos cartón papel recogida industria toneladas 2025 España Saica Natur plantas recuperación papel
+
+https://www.boe.es/eli/es/l/2022/04/08/7/con
+Ley 7/2022, arts. 2.s, 23.4 y 35.2. La comunicación se presenta en la comunidad de la sede. Las garantías no deben extrapolarse de los residuos peligrosos sin verificar normativa específica de la actividad. No se asigna a los recortes un código de residuo por el mero nombre del material o grado comercial. Verificar origen y condición jurídica de cada flujo. Tampoco se presupone que todo excedente de producción sea residuo.
+https://residus.gencat.cat/es/consultes_i_tramits_-_nou/tramits/detall/20491-agents-i-negociants
+Ejemplo de trámite autonómico de agente o negociante sin tasa publicado para sede catalana. No sitúa allí al usuario ni elimina gastos de cumplimiento.
+https://www.boe.es/eli/es/rd/2020/06/02/553/con
+RD 553/2020, arts. 2 a 7. Para traslados entre comunidades, verificar habilitación de participantes, contrato previo, identificación, notificación si procede y devolución o traslado a planta alternativa en rechazo. La autorización escrita para actuar como operador del traslado no sustituye al registro. En operaciones dentro de una comunidad comprobar su régimen.
+https://www.veyzle.com/en/branch-solutions/secondary-disposers-traders/en643-waste-paper-species-list/?lang=en-gb
+Lista comercial que describe 4.01.00 como recorte, plancha o caja de ondulado sin usar. No acredita inspección, aceptación en España ni cotización. El anuncio de Zaragoza corresponde a material usado y sus datos no se aplican al nuevo.
+https://recircular.net/recursos/papel-y-carton
+https://recircular.net/recursos/papel-y-carton/envases-de-papel-y-carton/balas-de-carton-ondulado-compactado
+La categoría sí abrió. La ficha directa estaba indexada con descripción, ejemplo de 240 € y gestión de 15 €, pero falló su apertura. La categoría acredita por separado los 3.000 kg y los 0,08 €/kg. El rótulo vendido o agotado de Badajoz no revela importe liquidado. No se deduce disponibilidad futura ni lote mínimo de ninguno de los dos anuncios.
+https://recircular.net/plataforma/tarifas
+https://recircular.net/informacion/transporte-residuos
+Transacciones profesionales, pago por pasarela o transferencia. Gestión del 5 % con mínimo de 15 € por usuario. El portal no es gestor de residuos y no incluye transporte. La venta directa a planta se supone gratuita solo a efectos de comparación. Revender a través del portal añadiría al menos otra gestión de 15 €.
+https://www.valorenvasepapelcarton.es/
+PreciosRecuperacion.csv contiene todos los trimestres publicados en la tabla consultada, 1T25–3T26. 4T26 sin valor. Son mínimos y máximos medios nacionales de cartón usado 1.05. La cifra más alta no es una cota por operación individual. Se trata de poner a prueba un coste fijo de compra contra entornos de precio distintos. No es un backtest con inventario histórico ni prueba de margen realizable. Ver CondicionesSalidas.csv para el contraste de escala y competencia de ASPAPEL y Saica.
+
+H46 · Consultas
+site:parclick.es/partnership/parking "parking" operador condiciones de colaboración comisión atención reservas
+site:mobypark.com/es "permiso" "alquilar" Mobypark "propietario" plaza si alquilo mi plaza de aparcamiento consideración subarrendamiento
+site:mobypark.com/es/ "alquilar" "comisión" "recibo" particulares Mobypark acuerdo ingresos pago a propietarios plazo 2026
+site:mobypark.com/es parking Barcelona España Madrid reseñas reservas acceso plaza particular
+site:boe.es "Ley 40/2002" aparcamiento hora estacionamiento titular real minutos responsabilidad
+site:aena.es 2025 ingresos aparcamientos rotación España reservas parking cuentas 2025
+site:parkbee.com/ "revenue" management operators Spain parking partner access automated dynamic pricing hotel
+
+https://parclick.es/partnership/parking
+https://parclick.es/partnership/travel
+Se distingue promoción a proveedores del canal para agencias. No se consultaron condiciones individuales ni se envió formulario. El reclamo sin riesgos no implica que el operador del parking ceda al tercero la distribución sin ningún mínimo.
+https://www.mobypark.com/es/preguntas-frecuentes/es-legal-subarrendar-mi-garaje
+https://www.mobypark.com/es/condicionles-legales
+https://www.mobypark.com/es/preguntas-frecuentes/como-recibo-el-pago-de-la-reserva
+Secciones de listados, obligaciones, cesión del contrato del conductor y controversias. La ayuda contempla una gestora en el canal de empresa. No consta un contrato concreto que delegue la obligación de acceso y atención al titular y cubra la compensación al distribuir en nombre propio. El pago automático de empresas se procesa mensualmente. Los 3–5 días bancarios de particulares no se trasladan a la empresa.
+https://www.boe.es/buscar/act.php?id=BOE-A-2002-22187
+Ley 40/2002, arts. 1–3 y 5. Confirmar la figura contractual y cumplimiento del operador para cada espacio. La autorización del dueño y la admisión en la plataforma son cuestiones distintas.
+https://business.parkbee.com/en/pricing
+Competidor de automatización. Declara distribución en más de 20 aplicaciones, API para socios y precios dinámicos. Países enumerados en el corte, Países Bajos, Bélgica, Alemania y Reino Unido. No se imputa oferta española.
+Ver CondicionesSalidas.csv para la presentación de Aena, publicidad de Mobypark y tarifa del anuncio histórico de Barcelona. La ficha 4261 se leyó en copia indexada antigua. La 1689 no abrió directamente. Sin reservas confirmadas ni comparación de ocupación.
+
+Reproducción desde la raíz
+python "03 Evidencia/Nuevas salidas 2026-12-30/UmbralesSalidas.py"
+Requiere solo la biblioteca estándar. Lee PreciosRecuperacion.csv y CondicionesSalidas.csv, genera ContrastesSalidas.csv. Decimales con punto. Mínimos redondeados hacia arriba al céntimo. Cifras parciales en euros antes de impuestos personales, sin IVA, financiación ni supuestos de reinversión.
+H45. Margen del lote = 3 t por índice menos 255 €. Invertir esa fórmula para precio de equilibrio y objetivos con un solo lote en el mes. Porte, tratamiento residual y coste fijo omitidos favorecen la hipótesis. No se aplica el precio de otra calidad a recortes nuevos.
+H46. Base mensual necesaria = (objetivo + 30 € de fijos hipotéticos) / ((1 − 0,30) × parte del remanente que cobraría el distribuidor). El 100 % es el caso límite sin pagar nada al titular. El 20 y el 10 % son sensibilidades sin contrato. La base está definida antes de la comisión de la plataforma, con importes netos de anulaciones y sin modelar IVA. No convertir la base en horas vendidas porque no se superó el control de acceso y cobertura.
+Ambas. Cobertura mínima = exposición en un evento menos el 10 % de la banca inicial. No incorpora gastos simultáneos ni garantiza el filtro dinámico desde máximo. Cada caso por separado. Sin observaciones propias de frecuencia, caídas diarias, semanales, trimestrales, meses ≥800 €, meses vacíos, recuperación o dedicación. Los 5.000 € hipotéticos no intervienen.

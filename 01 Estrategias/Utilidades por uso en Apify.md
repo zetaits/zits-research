@@ -6,6 +6,8 @@ aliases: [Apify Store, Actors de pago por evento, Apify PPE]
 confianza: baja
 filtro_1250: pendiente
 filtro_2000: pendiente
+prioridad: 3
+prueba: Buscar tres meses de liquidaciones por utilidad de dos operadores comparables a la reconstrucción contable por fecha. Sin ventas específicas, parar
 ---
 # Utilidades por uso en Apify
 [[Mapa de estrategias]] · [[Método de selección]] · H23 · [[Uso y facturación de utilidades]]
@@ -26,3 +28,5 @@ Un saldo de 800 € impagado definitivamente excedería ambos límites si antes 
 
 ## Decisión y registro
 - 30-12-2026 · Aparcar el conversor genérico. Mantener el mecanismo de cobro en observación. Solo profundizar en una tarea distinta si existe evidencia por operador de eventos facturados, lotes reales y recurrencia. Un segundo corte de uso público podría refutar volumen bajo supuestos concretos. No demuestra disposición de pago. Sin publicar ni desarrollar.
+
+- 30-12-2026 · [[Productos para Apify]] prueba localmente el problema del beneficio por acción según la fecha de presentación. Es la única variante de las tres que mantiene una diferencia concreta. Al precio de contraste hacen falta 653.625 filas de pago al mes con 118,64 € fijos. Comprobar lotes reales y abonos antes de desarrollar. No imputar ingresos de toda una cartera.

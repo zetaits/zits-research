@@ -1,0 +1,32 @@
+hipotesis,prueba,escenario,valor,unidad
+H45,comparacion_con_indice,2025T1_minimo,-0.48,EUR por lote antes de portes
+H45,comparacion_con_indice,2025T1_maximo,58.20,EUR por lote antes de portes
+H45,comparacion_con_indice,2025T2_minimo,83.82,EUR por lote antes de portes
+H45,comparacion_con_indice,2025T2_maximo,159.24,EUR por lote antes de portes
+H45,comparacion_con_indice,2025T3_minimo,1.41,EUR por lote antes de portes
+H45,comparacion_con_indice,2025T3_maximo,5.94,EUR por lote antes de portes
+H45,comparacion_con_indice,2025T4_minimo,-32.07,EUR por lote antes de portes
+H45,comparacion_con_indice,2025T4_maximo,-1.11,EUR por lote antes de portes
+H45,comparacion_con_indice,2026T1_minimo,-35.49,EUR por lote antes de portes
+H45,comparacion_con_indice,2026T1_maximo,-34.14,EUR por lote antes de portes
+H45,comparacion_con_indice,2026T2_minimo,-10.65,EUR por lote antes de portes
+H45,comparacion_con_indice,2026T2_maximo,-8.46,EUR por lote antes de portes
+H45,comparacion_con_indice,2026T3_minimo,-37.44,EUR por lote antes de portes
+H45,comparacion_con_indice,2026T3_maximo,-6.99,EUR por lote antes de portes
+H45,perdida_si_se_materializa,1250,20.40,porcentaje banca inicial
+H45,cobertura_minima,1250,130.00,EUR antes de otros riesgos
+H46,perdida_si_se_materializa,1250,20,porcentaje banca inicial
+H46,cobertura_minima,1250,125.00,EUR antes de otros riesgos
+H45,perdida_si_se_materializa,2000,12.75,porcentaje banca inicial
+H45,cobertura_minima,2000,55.00,EUR antes de otros riesgos
+H46,perdida_si_se_materializa,2000,12.5,porcentaje banca inicial
+H46,cobertura_minima,2000,50.00,EUR antes de otros riesgos
+H45,precio_venta_un_lote,0,85.00,EUR/t sin portes ni fijos
+H45,precio_venta_un_lote,100,118.34,EUR/t sin portes ni fijos
+H45,precio_venta_un_lote,800,351.67,EUR/t sin portes ni fijos
+H46,base_mensual_meta_100,1,185.72,EUR antes de comision para fraccion supuesta del remanente
+H46,base_mensual_meta_100,0.2,928.58,EUR antes de comision para fraccion supuesta del remanente
+H46,base_mensual_meta_100,0.1,1857.15,EUR antes de comision para fraccion supuesta del remanente
+H46,base_mensual_meta_800,1,1185.72,EUR antes de comision para fraccion supuesta del remanente
+H46,base_mensual_meta_800,0.2,5928.58,EUR antes de comision para fraccion supuesta del remanente
+H46,base_mensual_meta_800,0.1,11857.15,EUR antes de comision para fraccion supuesta del remanente

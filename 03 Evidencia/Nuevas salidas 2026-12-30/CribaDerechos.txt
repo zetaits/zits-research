@@ -1,0 +1,47 @@
+30-12-2026 · Ocho pistas de acceso adicionales a H45 y H46. Lectura preliminar de reglas y demanda posible. Las dos primeras merecen otra comprobación por la posibilidad de transferir derechos sin comprar ni mover físicamente la mercancía. No implican ingreso acreditado. Las restantes se aparcan en esta fase. Sin registros, fondos, contacto, ensayos ni adquisición.
+
+1. Cesión de ahorros anteriores a la emisión de certificados de ahorro energético
+site:miteco.gob.es intermediario CAE propietario original ahorro convenio contratos 2026
+site:contrataciondelestado.es "intermediario" enajenación ahorros energéticos "sujeto" subasta
+https://www.miteco.gob.es/es/energia/eficiencia/cae/preguntas-frecuentes.html
+El MITECO distingue el ahorro anterior a certificación de los CAE ya emitidos. Estos últimos se compran y venden entre sujetos obligados o delegados. En la primera fase admite la cesión privada con contraprestación, trazabilidad y como máximo un intermediario para convenios firmados desde el 15-12-2024. Desde esa fecha exige establecimiento permanente en España al empresario o profesional que adquiere la titularidad. La verificación y solicitud corresponden a actores habilitados. El expediente de emisión puede agregar actuaciones hasta alcanzar el mínimo de 30 MWh. No se asigna al intermediario esa escala mínima por contrato.
+Probar si se puede casar primera cesión directamente del titular de una actuación estandarizada ya ejecutada con un comprador obligado o delegado que publique precio firme en €/kWh. Verificar normativa y convocatoria concreta antes de estudiar automatización de expedientes y deduplicación. Exigir contraprestación trazable, cobro y pago compatibles, riesgo de rechazo cubierto y condiciones sin prospección de compradores. No se acreditó un lote casado. No confundir con cobrar por reducir potencia a petición de la red.
+
+2. Saldos transferibles de europalets
+site:paki-logistics.com albaranes digitales e-Voucher canjear terceros cuenta Europa
+"Palettenscheine" "Ankauf" Palettenscheine abkaufen Epal Palettengutscheine "Paki" Gebühren
+https://www.paki-logistics.com/es/soluciones/e-voucher/
+https://www.paki-logistics.com/solutions/e-voucher/
+PAKi documenta reenvío del albarán electrónico a terceros con cuenta y canje de crédito por palets. Anuncia presencia de este producto en 22 países de la UE. No demuestra admisión de una empresa española sin flujo propio de mercancía, cesión por dinero, conversión en efectivo ni precio del crédito. Comprobar esas condiciones primero. Si hay recompra o receptor delegado por grado y ubicación, comparar asignación de saldos contra la plataforma existente incluyendo transporte y rechazo. Parar ante exigencia de manipular palets, buscar compradores o inmovilizar más de 125 / 200 € sin salida.
+
+3. Cesiones temporales de derechos de uso del agua
+site:boe.es "derechos de uso" "centros de intercambio" derechos uso del agua "titulares" contrato cesión artículo 67 aguas
+https://www.boe.es/buscar/act.php?id=BOE-A-2001-14276#a67
+El art. 67 del texto refundido de la Ley de Aguas contempla cesión entre concesionarios o titulares, autorización administrativa y reglas de rango con excepciones. No se acredita título habilitante para rotar derechos.
+
+4. Importación de garantías de origen eléctrico
+site:boe.es "garantías de origen" "importación" "comercializadoras" titular garantía de origen
+https://www.boe.es/buscar/act.php?id=BOE-A-2018-5717
+La Circular 1/2018 de la CNMC limita la importación a comercializadores de electricidad y excluye a los de referencia. No consta esa habilitación. No aplicar aquí la figura de intermediario de ahorros.
+
+5. Derechos de ayuda básica a la renta de la PAC
+site:boe.es "derechos de ayuda básica" "agricultor activo" cesión derechos 2026 PAC hectáreas España cesión temporal sin tierras derechos de ayuda
+https://www.boe.es/buscar/act.php?id=BOE-A-2022-23045
+El RD 1045/2022 parte de agricultores activos con explotación inscrita para la titularidad ordinaria. Una transmisión sin tierra no justifica presumir que un operador externo puede cobrar y renovar derechos.
+
+6. Capacidad de direccionamiento de Internet con alta propia
+site:ripe.net/ "Billing Procedure 2026" "sign-up" LIR account 2026
+https://www.ripe.net/membership/payment/ripe-ncc-billing-procedure-2026/
+https://www.ripe.net/publications/docs/ripe-848/
+Las tablas públicas de RIPE NCC consultadas en el índice de búsqueda muestran 1.000 € de alta por nueva cuenta LIR y 1.800 € anuales en 2026. La apertura directa no cargó. Solo el alta excede ambas pérdidas máximas iniciales. Sin presuponer asignación ni derecho a ceder.
+
+7. Remuneración por señales cuantitativas de terceros
+site:worldquantbrain.com research consultant Spain eligible countries list compensation per Alpha
+https://worldquantbrain.com/consultant
+El programa de consultores de WorldQuant BRAIN enumera 17 territorios y no incluye España en la lista consultada. Clasificación e invitación aparte. No valorar pagos promocionales como rentabilidad.
+
+8. Premios por propuestas de nombre sin registrar dominios
+site:atom.com name contests creative payout prize 2026 winners ranking commission payout Spain contest creators
+https://www.atom.com/pricing
+https://www.atom.com/help/article/how-do-i-get-paid
+Atom incluye premios de 135, 200 y 300 USD en paquetes de naming. Límites de propuestas según nivel, elección del convocante y pago previa validación fiscal y de cuenta de PayPal o Payoneer. A falta de pruebas de aceptación objetiva o de tiempo por intento fallido no se prioriza. No extrapolar precios de paquetes ni confundir esta pista con adquirir nombres de dominio.

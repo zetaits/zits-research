@@ -3,14 +3,15 @@
 
 > Índice automático de [[actualizar.py]]. Edita las fichas o el diario para actualizarlo.
 
-80 fichas. Para pistas sin ficha consulta [[Banco de hipótesis]].
+82 fichas. Para pistas sin ficha consulta [[Banco de hipótesis]].
 
 | Estrategia | Estado de la ficha | Alias | Revisión |
 | --- | --- | --- | --- |
 | [[Aave V3]] | Simulado | — | 2026-12-28 |
 | [[Alquiler de GPU]] | Descartado para el objetivo | — | 2026-12-28 |
 | [[Amazon FBA mayorista]] | En validación | FBA Wholesale, Amazon Wholesale, Reventa mayorista en Amazon | 2026-12-30 |
-| [[Antecedentes de patentes en PATROLL]] | En validación | Unified Patents, PATROLL, Búsqueda remunerada de antecedentes | 2026-12-30 |
+| [[Antecedentes de patentes en PATROLL]] | En validación | ZitsPriorArt, Unified Patents, PATROLL, Búsqueda remunerada de antecedentes | 2026-12-30 |
+| [[Aparcamiento por franjas]] | Descartado para el objetivo | Mobypark, Parclick, Cupos de aparcamiento | 2026-12-30 |
 | [[Aplicaciones Forge para Jira]] | Pendiente | Atlassian Marketplace, Forge Cloud, Listas de tareas en Jira | 2026-12-30 |
 | [[Aportaciones por dependencias en thanks.dev]] | Baja prioridad | thanks.dev, Financiación automática por dependencias | 2026-12-30 |
 | [[Arbitraje CEX y DEX]] | Pendiente | — | 2026-12-28 |
@@ -72,6 +73,7 @@
 | [[Recompensas de software abierto]] | Descartado para el objetivo | Algora, Opire, Recompensas por mantenimiento | 2026-12-29 |
 | [[Recompra de objetivos fotográficos]] | Descartado para el objetivo | MPB, ES Photo, Reventa de ópticas | 2026-12-30 |
 | [[Recompra por catálogo]] | Descartado para el objetivo | CeX por volumen, WeBuy España | 2026-12-29 |
+| [[Recortes de cartón sin posesión]] | Descartado para el objetivo | Negociante de cartón, Recortes de ondulado, recircular | 2026-12-30 |
 | [[Reventa física]] | Fuera de foco | — | 2026-12-28 |
 | [[Rocket Pool rETH]] | Pausado | — | 2026-12-28 |
 | [[Simulacros de certificación en Udemy]] | Baja prioridad | Cursos de práctica sin vídeo, Udemy Practice Tests, Simulacros MO-210 | 2026-12-30 |

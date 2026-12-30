@@ -1,0 +1,88 @@
+30-12-2026 · Captura pública, por lectura del índice de noticias y búsqueda web. No se consultaron expedientes privados ni se realizó extracción de la plataforma de concursos.
+Anuncios · https://www.unifiedpatents.com/insights?category=PATROLL con páginas de archivo según RespuestasZPA.csv. Separar objetivo y primer bloque Winning Submissions en anuncios con varios casos. Números según anuncio. Registro de consultas, no réplica de la posición histórica del motor.
+Página bibliográfica · https://patents.google.com/patent/{publicacion}/en para objetivo, fechas de los resultados, puentes y metadatos de respuestas. Apartados de citas de patente, familia y similares según se vean en la lectura. No usar la columna de prioridad en vez de publicación.
+Búsqueda convencional y reformulación, con filtro de fecha como petición al motor y comprobación posterior en local
+Z01 https://patents.google.com/patent/US7171629B2/en
+site:patents.google.com/patent/ web sites urls list sequence timed presentation before:2000-10-20
+site:patents.google.com/patent/ browser bookmarks slideshow automatic display duration before:2000-10-20
+Z02 https://patents.google.com/patent/US7287088B1/en
+site:patents.google.com/patent/ portable digital camera image identifier upload bandwidth before:2000-10-06
+site:patents.google.com/patent/ photograph storage remote server thumbnail sharing before:2000-10-06
+Z03 https://patents.google.com/patent/US9661104B2/en
+site:patents.google.com/patent/ http streaming presentation metadata segment request before:2011-02-07
+site:patents.google.com/patent/ adaptive media manifest description client retrieval before:2011-02-07
+Z04 https://patents.google.com/patent/US8230105B2/en
+site:patents.google.com/patent/ streaming media receiver report network bitrate before:2007-07-10
+site:patents.google.com/patent/ video bandwidth adaptation rate control feedback before:2007-07-10
+Z05 https://patents.google.com/patent/US7184339B2/en
+site:patents.google.com/patent/ semiconductor memory test data input output cells before:2004-10-21
+site:patents.google.com/patent/ chip testing control registers memory circuit before:2004-10-21
+Z06 https://patents.google.com/patent/US8195878B2/en
+site:patents.google.com/patent/ hard disk solid state drive cache read miss before:2009-02-19
+site:patents.google.com/patent/ hybrid storage flash caching request memory before:2009-02-19
+Z07 https://patents.google.com/patent/US8319619B2/en
+site:patents.google.com/patent/ automobile multiple cameras surrounding trip recording before:2004-04-15
+site:patents.google.com/patent/ vehicle panoramic image video journey recorder before:2004-04-15
+Z08 https://patents.google.com/patent/US11762224B2/en
+site:patents.google.com/patent/ eyewear frame extended endpiece electrical components before:2003-10-09
+site:patents.google.com/patent/ eyeglasses temples electronic circuit mounted before:2003-10-09
+Z09 https://patents.google.com/patent/US12037004B2/en
+site:patents.google.com/patent/ self driving vehicle driving mode fault driver before:2015-09-25
+site:patents.google.com/patent/ autonomous vehicle control manual takeover failure before:2015-09-25
+Z10 https://patents.google.com/patent/US11134316B1/en
+site:patents.google.com/patent/ interactive video layer shopping product selection before:2016-12-28
+site:patents.google.com/patent/ television embedded object purchase merchandise before:2016-12-28
+Z11 https://patents.google.com/patent/US8112104B1/en
+site:patents.google.com/patent/ wireless headset incoming text message notification before:2003-12-08
+site:patents.google.com/patent/ mobile telephone earphone messaging speech before:2003-12-08
+Z12 https://patents.google.com/patent/US12078870B2/en
+site:patents.google.com/patent/ eyewear frame arm battery charging housing before:2003-04-15
+site:patents.google.com/patent/ spectacles rechargeable power supply case contacts before:2003-04-15
+Z13 https://patents.google.com/patent/US9020697B2/en
+site:patents.google.com/patent/ vehicle network device discovery connection zone before:2012-03-14
+site:patents.google.com/patent/ automobile communication terminal detection onboard before:2012-03-14
+Z14 https://patents.google.com/patent/US9147297B2/en
+site:patents.google.com/patent/ vehicle infotainment configuration user profile before:2012-03-14
+site:patents.google.com/patent/ automobile entertainment personalization settings before:2012-03-14
+Z15 https://patents.google.com/patent/US8793034B2/en
+site:patents.google.com/patent/ vehicle passenger identification zone console configuration before:2011-11-16
+site:patents.google.com/patent/ automobile occupant recognition preferences seat before:2011-11-16
+Z16 https://patents.google.com/patent/US9208155B2/en
+site:patents.google.com/patent/ recommended list items user position recommendation before:2011-09-09
+site:patents.google.com/patent/ personalized ranking recommendations feedback display before:2011-09-09
+Z17 https://patents.google.com/patent/US8849707B2/en
+site:patents.google.com/patent/ internet search results buying selling entities before:2006-01-27
+site:patents.google.com/patent/ business matching buyers suppliers contact directory before:2006-01-27
+Z18 https://patents.google.com/patent/US8799083B1/en
+site:patents.google.com/patent/ restaurant mobile phone menu bill self checkout before:2002-08-19
+site:patents.google.com/patent/ dining wireless ordering payment terminal before:2002-08-19
+Z19 https://patents.google.com/patent/US8810803B2/en
+site:patents.google.com/patent/ light projection pattern emitters cluster lenses before:2007-11-12
+site:patents.google.com/patent/ illumination array optical projector lens assembly before:2007-11-12
+Z20 https://patents.google.com/patent/US10521846B2/en
+site:patents.google.com/patent/ wireless device motion targeted advertisement selection before:2008-01-16
+site:patents.google.com/patent/ mobile advertising movement location delivery before:2008-01-16
+Hasta 5 puentes por objetivo según TiemposZPA.csv. Celdas vacías y puentes sin filas significan dato no recuperado. Tablas visibles con identificadores de publicación, fecha ISO y título. Filtro previo por materias excluidas. Sin descripciones técnicas completas.
+Comprobación de abonos y condiciones
+"PATROLL" "prior art" payment award received paypal researcher hours income "Ekta Aswal" Umesh Kumar 2026
+site:unifiedpatents.com/insights Gaea patent prior art PATROLL winner duplicate Gaea 2026
+https://support.unifiedpatents.com/hc/en-us/articles/46150191586839-How-to-Win-Prizes-with-PATROLL
+https://support.unifiedpatents.com/hc/en-us/articles/115002498773-How-to-submit-a-PATROLL-Contest-response
+https://www.uspto.gov/web/offices/pac/mpep/s2154.html
+https://www.uspto.gov/web/offices/pac/mpep/s2136.html
+Disponibilidad de otra fuente · PatentsView, rutas históricas download/g_patent.tsv.zip y pregrant_publications/pgpub_published_application.tsv.zip, HEAD 403. No se descargaron ni se intentó eludir el control.
+https://www.uspto.gov/subscription-center/2026/patentsview-migrating-uspto-open-data-portal-march-20
+
+Segunda comprobación SOLO de fechas de referencias premiadas, sin alterar el conjunto de candidatos. Justia se usó para las seis siguientes conservando el número sin presuponer sufijo de publicación
+https://patents.justia.com/patent/20070064124
+https://patents.justia.com/patent/5654786
+https://patents.justia.com/patent/9883249
+https://patents.justia.com/patent/8611919
+https://patents.justia.com/patent/7095331
+https://patents.justia.com/patent/7536190
+Metadatos de tablas de publicación y de citas indexadas en Google Patents, por identificador exacto
+https://patents.google.com/patent/WO2002045044A1/en
+https://patents.google.com/patent/FR2806238B1/en (WO2003056790A1)
+https://patents.google.com/patent/US7425902B2/en
+https://patents.google.com/patent/US20080292146A1/en (US7768380B2)
+https://patents.google.com/patent/US9619201B2

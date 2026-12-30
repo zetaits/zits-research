@@ -1,6 +1,14 @@
 # Catálogo de evidencia
 [[00 Inicio]] · [[Liquity - Auditoria del operador]]
 
+## ZitsPriorArt y productos con demanda · 30-12-2026
+[[ZitsPriorArt y productos con demanda]] · Cortes cerrados. Python 3.10+ sin red por defecto. Los cálculos de cada carpeta se ejecutan sin argumentos, salvo las instrucciones del prototipo.
+
+- [[Guía de ZitsPriorArt]] · Código en la raíz del proyecto dentro de ZitsPriorArt. [[zpa.py]], [[importar.py]], [[evaluar.py]], [[test_zpa.py]]. En Evidencia, carpeta ZitsPriorArt 2026-12-30. [[ProtocoloPrevio]], [[ObjetivosZPA.csv]], [[CandidatosZPA.csv]], [[TiemposZPA.csv]], [[OrdenZPA.csv]] y [[FiltrosZPA.csv]] preceden al cotejo. Después [[RespuestasZPA.csv]], [[MetadatosPremiosZPA.csv]], [[RevisionFechasZPA.csv]], [[ConsultasZPA.txt]], [[EvaluacionZPA.csv]] y [[MetricasZPA.csv]]. Límites en [[Validación retrospectiva de ZitsPriorArt]].
+- [[Productos para AWS DaaS]] · [[ComprobarProductosAWS.py]], [[ConsultasProductosAWS.txt]], [[ComprasDatosUK.csv]], [[VencimientosFTS.csv]], [[ComprobacionCierresFTS.csv]], [[BateriasREPD.csv]] y [[UmbralesProductosAWS.csv]]. No usar --obtener sobre la captura archivada.
+- [[Productos para Apify]] · [[PruebaProductosApify.py]], [[VersionesAppleApify.csv]], [[CajaProductosApify.csv]], [[UmbralesProductosApify.csv]] y [[ConsultasProductosApify.txt]]. Capturas públicas en [[BusquedasApify-20261230151808.json]], [[CorteProductosApify-20261230151700.json]], [[ContramuestraApify-20261230151838.json]] y [[FechaContableApify-20261230151953.json]]. Lectura opcional de red en [[CapturaProductosApify.ps1]] y [[ControlSeleccionApify.ps1]].
+- [[Recortes de cartón sin posesión]] y [[Aparcamiento por franjas]] · [[UmbralesSalidas.py]], [[CondicionesSalidas.csv]], [[PreciosRecuperacion.csv]], [[ContrastesSalidas.csv]], [[ConsultasSalidas.txt]] y [[CribaDerechos.txt]]. Ocho pistas adicionales, dos promovidas al banco.
+
 ## Premios y capital inmovilizado · 30-12-2026
 [[Premios y capital inmovilizado]] · Python 3.10+ desde cada carpeta, sin red salvo la captura opcional. Evidencia por canal sin sumar ingresos.
 

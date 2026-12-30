@@ -7,7 +7,7 @@ confianza: baja
 filtro_1250: pendiente
 filtro_2000: pendiente
 prioridad: 2
-prueba: A partir del 01-03-2027 o ante datos nuevos, verificar tres meses de abonos públicos DaaS de dos proveedores pequeños y el coste de actualización
+prueba: Verificar abonos públicos DaaS de dos proveedores pequeños durante tres meses y coste de conciliar prórrogas británicas. Control 01-03-2027 o ante novedades
 ---
 # Licencias de datos empresariales
 [[Mapa de estrategias]] · [[Método de selección]] · [[Canales con demanda propia]]
@@ -30,3 +30,5 @@ Dos contratos con el descuento anual del ejemplo solo equivaldrían a 682,95 €
 - 30-12-2026 · Primera prueba condicionada por el valor de una licencia y la compra sin contacto. No asignar dinero ni desarrollo. Buscar dos operadores pequeños con tres meses de abonos, ventas públicas separadas de negociadas, renovaciones, horas y derechos de distribución. Medir seis meses y escenarios de bajas antes de plantear cartera. Sin esos datos pasar a otra familia.
 
 - 30-12-2026 · [[Revisión anticipada de licencias]] suma seis precios sin giros acreditados. Segunda comprobación tras H44. A 490 USD se necesitarían tres organizaciones si se suma cuota reducida incremental de 88,64 € y cuatro para soportar una baja. Comprobar canal de llegada además de visibilidad de la oferta.
+
+- 30-12-2026 · [[Productos para AWS DaaS]] conserva solo la conciliación de cambios de plazo británicos condicionada a abonos del canal. La alerta genérica y el histórico de baterías ya tienen alternativas. A 59 USD y 118,64 € de fijos se necesitarían 18 organizaciones y 19 para soportar una baja. El contrato de Tussell cubre más servicios y no identifica ventas por AWS.

@@ -14,3 +14,6 @@ Si solo existen anuncios, o hay que captar clientes, parar. Superar la prueba de
 
 ## Lectura adicional del 30-12-2026
 [[Revisión anticipada de licencias]] · Ampliar a O-mega, Shovels y Weatherbit. Buscar visibilidad pública, producto, remesas y origen independiente del comprador. Tres tarifas de proveedores distintos no son tres casos de éxito. Exigir costes incrementales por actividad. Sin iniciar observación regular.
+
+## Producto seleccionado para contraste
+[[Productos para AWS DaaS]] · Si hay ventas y remesas de dos vendedores independientes durante tres meses por el canal, contrastar 50 contratos británicos con cambios contra la mejor fuente accesible. Diferenciar fin inicial, opción y ejercicio probado. Exigir menos falsas alarmas sin interpretación diaria. Sin evidencias nuevas, esperar al control manual del 01-03-2027. No financiar más lecturas del catálogo de baterías.

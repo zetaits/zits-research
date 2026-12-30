@@ -3,6 +3,10 @@
 
 | Fuente y corte | Utilidad | Límite y enlace local |
 |---|---|---|
+| Unified, Google Patents, Justia, USPTO · 30-12-2026 | Anuncios de 2024–25, fechas y títulos | [[Validación retrospectiva de ZitsPriorArt]] · captura posterior al concurso y fechas incompletas |
+| Find a Tender, Contracts Finder, DESNZ y REF · 30-12-2026 | Contratos y proyectos antes y después de prórrogas o plazos | [[Productos para AWS DaaS]] · demanda adyacente, atribución al canal ND |
+| Apify Store y SEC · 30-12-2026 | Actividad, precios y versiones de informes | [[Productos para Apify]] · una ejecución puede ser gratuita o automática |
+| recircular, índices de recuperación, Mobypark · 30-12-2026 | Condiciones y exposición | [[CondicionesSalidas.csv]] · sin comprador firme ni cobertura contractual |
 | [Noticias de Unified Patents](https://www.unifiedpatents.com/insights?category=PATROLL) · 30-12-2026 | Importe y adjudicatarios | [[PremiosPublicados.csv]] · cotejar duplicados y remesas |
 | [PSCP](https://analisi.transparenciacatalunya.cat/Economia/Contractaci-p-blica-a-Catalunya-publicacions-a-la-/ybgg-dgi6) · 30-12-2026 | Procedimiento, lote, ofertas e importe | [[CapturaLotes.py]] · sin giros |
 | [Framer](https://www.framer.com/marketplace/templates/categories/weddings/) · 30-12-2026 | Comparar oferta | [[OfertasBodas.csv]] · portada variable |

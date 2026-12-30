@@ -24,6 +24,9 @@ Por debajo de 50 €/mes, archivar salvo automatización casi total. 50–99 €
 
 Registra por separado teoría, publicidad, declaración de tercero, pago observado, simulación y cobro propio conciliado. Confianza baja con supuestos decisivos, media con datos trazables y prueba reproducible, alta con cobros propios repetidos, costes y fallos conciliados. Un pago ajeno no demuestra capacidad propia.
 
+### Candidata para experimentación
+Designación de trabajo desde el 30-12-2026, compatible con «En validación» y ambos filtros pendientes. Permite una prueba técnica local acotada cuando hay un pagador identificable, una posible ventaja, un control y una condición previa de parada. Registrar protocolo, coste, resultado negativo y condición de reapertura. Separar utilidad técnica y rentabilidad. H44 es el primer caso, con resultado negativo en [[Validación retrospectiva de ZitsPriorArt]]. No añadir al conjunto de ingresos ni multiplicar experimentos sobre los mismos casos.
+
 ## 4. Clasificación reproducible
 El ranking ordena investigación. Preserva una cola manual de pruebas pendientes sin puntos y una tabla separada por banca de candidatas comparables. Los campos se escriben en la cabecera de la ficha. Mantén un título único y alias en una línea. Usa `prioridad` entera positiva sin repetir para ordenar las próximas pruebas y `prueba` para su acción. Para un descarte, usa estado «Descartado para el objetivo», `motivo` y `reabrir`. Una pista puede quedar en el banco antes de tener ficha.
 

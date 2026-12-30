@@ -2,6 +2,9 @@
 [[Panel de investigación]] · [[00 Inicio]]
 
 ## Para continuar
+[[ZitsPriorArt y productos con demanda]] · [[Guía de ZitsPriorArt]] es el primer prototipo. Falló la prueba de cinco resultados. Comprobar la disponibilidad de mejores fechas antes de otra cohorte. [[Productos para AWS DaaS]] y [[Productos para Apify]] esperan atribución de ventas. H45 y H46 cerradas en las variantes estudiadas. H47 y H48 son las siguientes vías nuevas. Sin observaciones en marcha.
+
+## Corte anterior de premios
 [[Premios y capital inmovilizado]] · H38–H44 revisadas. Siguiente comprobación en [[Contraste de premios por investigador]]. Si faltan abonos, H45 y H46. Sin observaciones en marcha.
 
 ## Corte anterior

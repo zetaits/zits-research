@@ -1,0 +1,16 @@
+consulta,hipotesis,fuente,variable,valor,unidad,alcance,url
+2026-12-30,H45,recircular,stock,3000,kg,Zaragoza cartón usado en balas con disponibilidad por confirmar,https://recircular.net/recursos/papel-y-carton
+2026-12-30,H45,recircular,precio,0.08,EUR/kg,oferta de venta sin IVA ni grado garantizado,https://recircular.net/recursos/papel-y-carton
+2026-12-30,H45,recircular,agotado,0.04,EUR/kg,Badajoz agotado sin importe final confirmado,https://recircular.net/recursos/papel-y-carton
+2026-12-30,H45,recircular,gestion,5,porcentaje,por parte en operación cerrada,https://recircular.net/plataforma/tarifas
+2026-12-30,H45,recircular,minimo,15,EUR,por parte en operación cerrada,https://recircular.net/plataforma/tarifas
+2026-12-30,H45,ASPAPEL,consumo_2025,5040,miles de t,papel para reciclar España todas las calidades,https://www.aspapel.es/sector/datos-generales-y-estadisticos/
+2026-12-30,H45,Saica,recuperacion_2023,195,t,papel y cartón de Cabomar en Pontevedra,https://www.saica.com/es/noticias/cabomar-obtiene-el-sello-residuo-zero-del-grupo-saica-en-su-planta-de-pontevedra/
+2026-12-30,H46,Mobypark,comision_empresa,30,porcentaje,sin IVA sobre importe de la transacción,https://www.mobypark.com/es/preguntas-frecuentes/como-recibo-el-pago-de-la-reserva
+2026-12-30,H46,Mobypark,comision_particular,20,porcentaje,sin IVA no aplicada al escenario profesional,https://www.mobypark.com/es/preguntas-frecuentes/como-recibo-el-pago-de-la-reserva
+2026-12-30,H46,Mobypark,liquidacion_empresa,5,día,proceso el mes siguiente sin fecha bancaria confirmada,https://www.mobypark.com/es/preguntas-frecuentes/como-recibo-el-pago-de-la-reserva
+2026-12-30,H46,Mobypark,compensacion,250,EUR,máximo de una compensación en resolución de disputa sin equipararlo al límite total de responsabilidad,https://www.mobypark.com/es/condicionles-legales
+2026-12-30,H46,Mobypark,tarifa_diaria,30,EUR,anuncio histórico 4261 Barcelona mínimo un día y entrega de mando,https://www.mobypark.com/es/parking/4261/parking-de-francisco-parking-cerca-de-plaza-espana-barcelona-espana
+2026-12-30,H46,Mobypark,tarifa_semanal,80,EUR,anuncio histórico 4261 sin prueba de ocupación ni reservas,https://www.mobypark.com/es/parking/4261/parking-de-francisco-parking-cerca-de-plaza-espana-barcelona-espana
+2026-12-30,H46,Mobypark,publicidad_hoteles,100000,EUR por establecimiento y año,hasta esa cifra según plataforma sin muestra española comprobable,https://www.mobypark.com/en/business/hotel-parking
+2026-12-30,H46,Aena,ingresos_2025,221787,miles EUR,aparcamientos cifra de negocio de operador distinto página 17,https://www.aena.es/sites/Satellite?blobcol=urldata&blobkey=id&blobtable=MungoBlobs&blobwhere=1576873374161&ssbinary=true#page=17

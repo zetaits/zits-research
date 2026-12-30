@@ -8,6 +8,7 @@ Descartes para el objetivo individual. Las pausas, exclusiones y actividades fue
 | Estrategia | Motivo | Reabrir si cambia | Revisión |
 | --- | --- | --- | --- |
 | [[Alquiler de GPU]] | Estimación insuficiente incluso antes de electricidad | Equipo ya disponible, consumo y demanda medidos | 2026-12-28 |
+| [[Aparcamiento por franjas]] | Actuar en nombre propio expone a compensaciones de hasta 250 € en Mobypark sin contrato de cobertura ni atención delegada | Titular español que ofrezca cupos sin mínimo y asuma acceso, consultas, sustitución y responsabilidad con liquidaciones verificables al intermediario | 2026-12-30 |
 | [[Cartas en custodia]] | Cuatro señales concentradas y pérdidas superiores al 10 % con dos cartas en estrés | Referencias de menor coste con salidas por certificado repetidas y riesgo agregado medido | 2026-12-29 |
 | [[Cash and carry]] | Escenario hipotético insuficiente con 2.000 € | Cambio sustancial de capital o del mecanismo | 2026-12-28 |
 | [[Concursos de optimización]] | Santa concentra los premios en un cierre y AHC no acredita efectivo accesible desde España | Serie con premios recurrentes retirables desde España y resultados repetidos de participantes comparables | 2026-12-29 |
@@ -22,5 +23,6 @@ Descartes para el objetivo individual. Las pausas, exclusiones y actividades fue
 | [[Recompensas de software abierto]] | Sin canal actual de retirada comprobado en Algora y pago directo a coordinar en Opire | Canal admisible en España con aceptación objetiva y pagos repetidos sin negociación individual | 2026-12-29 |
 | [[Recompra de objetivos fotográficos]] | Tasaciones revisables tras inspección o entrega en tienda en los canales estudiados | Oferta firme previa por referencia, estado y cantidad con inspección y rechazos delegados | 2026-12-30 |
 | [[Recompra por catálogo]] | El precio unitario público de CeX no fija la salida del lote | Oferta vinculante por cantidad y condición con transporte y rechazo delegados | 2026-12-29 |
+| [[Recortes de cartón sin posesión]] | Sin orden firme para recortes limpios y el lote usado de contraste expone 255 € antes del porte | Compra y venta vinculantes del mismo grado y tonelaje con pesaje y rechazo cubiertos por terceros dentro de la pérdida tolerada | 2026-12-30 |
 | [[Storj]] | Escala insuficiente para 800 € incluso con ocupación plena | Capacidad existente y tráfico remunerado medido | 2026-12-29 |
 | [[Subastas de botellas en depósito]] | Sin circuito íntegro confirmado y solo una de 23 comparaciones deja margen con incremento y gastos simulados | Reventa interna permitida desde España con estado verificado, costes completos y demanda repetida | 2026-12-29 |

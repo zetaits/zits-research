@@ -4,6 +4,9 @@
 ## Cobertura y vías de entrada
 | Familia | Situación | Pregunta útil |
 |---|---|---|
+| Material recuperado sin custodia | [[Recortes de cartón sin posesión]] | ¿Hay una compra firme por grado y quién absorbe el rechazo? |
+| Capacidad ociosa por franja | [[Aparcamiento por franjas]] | ¿Asume el titular el acceso y la sustitución sin exigir mínimo? |
+| Cesiones antes de la liquidación | H47 y H48 en [[Banco de hipótesis]] | ¿Se puede transferir directamente el derecho a un comprador con precio vinculante? |
 | Premios por hallazgos documentales | [[Antecedentes de patentes en PATROLL]] | ¿Qué recibe cada investigador por hora incluidos rechazos? |
 | Compra pública competitiva | [[Lotes públicos de suministros]] | ¿Permite el proveedor pagar después de la conformidad con entrega y devoluciones delegadas? |
 | Disponibilidad energética | [[Disponibilidad eléctrica en SRAD]] | ¿Existe capacidad ya controlada y un contrato de reparto monetario? |

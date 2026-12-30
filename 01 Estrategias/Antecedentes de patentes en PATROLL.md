@@ -2,12 +2,12 @@
 estado: En validación
 revision: 2026-12-30
 tags: [estrategia]
-aliases: [Unified Patents, PATROLL, Búsqueda remunerada de antecedentes]
+aliases: [ZitsPriorArt, Unified Patents, PATROLL, Búsqueda remunerada de antecedentes]
 confianza: baja
 filtro_1250: pendiente
 filtro_2000: pendiente
 prioridad: 1
-prueba: Acreditar remesas y horas incluidas búsquedas fallidas de dos investigadores y resolver la duplicación de Gaea antes de probar herramientas
+prueba: ZitsPriorArt · verificar fuente autorizada con fechas y reglas por expediente antes de repetir. Sin cobertura nueva, parar. Exigir aparte remesas y horas de dos investigadores
 ---
 # Antecedentes de patentes en PATROLL
 [[Mapa de estrategias]] · [[Método de selección]] · [[Premios y capital inmovilizado]]
@@ -31,3 +31,5 @@ Sin el mejor mes, media de 770,25 €. Con solo adjudicaciones individuales bajo
 
 ## Decisión y registro
 - 30-12-2026 · Prioridad documental por adjudicaciones repetidas. Aplicar [[Contraste de premios por investigador]] antes de programar o participar. La [guía de envío](https://support.unifiedpatents.com/hc/en-us/articles/115002498773-How-to-submit-a-PATROLL-Contest-response) exige Pearl y permite asistencia sobre fuentes públicas. Falta demostrar ahorro frente al proceso existente y compatibilidad con el límite de tiempo total.
+
+- 30-12-2026 · Segunda revisión. Candidata para experimentación por decisión del usuario. [[Guía de ZitsPriorArt]] adelanta solo la comprobación técnica. [[Validación retrospectiva de ZitsPriorArt]] obtiene 0/20 entre cinco y 1/20 entre diez con ambos clasificadores. Sin ventaja ni nuevos abonos acreditados. Retirar la prioridad de volver a leer anuncios. Mantener una sola comprobación de cobertura documental, sin ampliar esta versión ni enviar trabajos. Filtros financieros pendientes.

@@ -1,0 +1,54 @@
+H23 · 30-12-2026 · Captura pública puntual, sin autenticación. No se lanzó ningún Actor ni se mandaron datos de ejemplo a una plataforma. Los scripts de captura son opcionales, sin servicios iniciados.
+
+Consultas web representativas
+site:apify.com "Merchant Center" "Feed Validator" pricing "month" Apify actor data feed
+site:apify.com actor product barcode validator GTIN EAN check digit
+site:apify.com "GTFS" "Actor" quality GTFS feed validator monthly users price
+site:apify.com SEC edgar XBRL financial statements companies "Actor" monthly users pricing
+site:apify.com "point in time" "XBRL" as of filings financial report restatement
+site:apify.com SEC "asOfDate" "earnings per share" EPS XBRL financial facts split points date asOfDate financial statements US GAAP
+site:edgartools.readthedocs.io "as_of" "facts" point in time filings us-gaap EPS quickstart public
+site:docs.apify.com/api/v2/ "publicActorRunStats30Days" "Get Actor" statistics
+site:docs.apify.com "automated" "daily" public actor test once every 24 hours automatic runs testing Actor monitor daily
+site:docs.apify.com publishing terms pay per event payouts computing free paying users pricing 2026 creators
+site:reddit.com Apify store actors $ users revenue $ earnings paid customers automated runs tests
+site:apify.com/blog income "Actors" "revenue" earnings actual examples creators growth earnings achievements
+site:sec.gov/Archives/edgar/data/320193 Apple 2018 11.91 diluted earnings 2018 2019 2020 split
+site:sec.gov edgar SEC companyfacts API Financial datasets 10 requests SEC fair access licensing company facts
+
+Muestra y sesgos
+API oficial https://docs.apify.com/api/v2/actor-get y https://docs.apify.com/api/v2/store-get
+Con PowerShell 7 desde esta carpeta, en orden, si se quiere otra instantánea (cada ejecución crea un JSON fechado, no toca los cortes actuales).
+./CapturaProductosApify.ps1
+./ControlSeleccionApify.ps1
+./CapturaProductosApify.ps1 -Ampliar
+./CapturaProductosApify.ps1 -Fecha
+Los campos url y utc y el ID de cada consulta permiten comprobar la fecha. La página de cada producto se forma con https://apify.com/ y el campo name. El recolector toma la última tarifa con inicio no posterior a la consulta. Ausencia de tarifa identificada no equivale a gratuidad. No exportar campos de entrada o de despliegue. Los resultados son móviles y el buscador ignora sortBy. Las dos consultas previas de esquema por merchant y por identificador de muhzuhaib se excluyen.
+CorteProductosApify-20261230151700.json · 13 candidatos encontrados en la web, por función, incluidos sustitutos parciales. Un 404 de crawlerbros pese a página indexada. No imputar ventas ni baja definitiva. JSON de las fichas conserva métricas y eventos, no datos de usuarios.
+BusquedasApify-20261230151808.json · 5 consultas y hasta 50 posiciones por relevancia. 216 filas y 208 ID distintos, incluso resultados irrelevantes. Las 50 primeras de merchant feed y gtin validator no incluyen en el último tramo de la URL las cadenas feed ni gtin. No atribuir a los validadores actividad de otros servicios. Se conservaron únicamente URL, ID y contador.
+ContramuestraApify-20261230151838.json · 3 resultados de cambio o fecha de servicio GTFS con uso y los 4 de XBRL con más usuarios, elegidos tras ver el listado para buscar evidencia contraria. La respuesta detallada difiere del buscador en tres contadores de usuarios (mrotis 13 frente a 14, autofacts 15 frente a 16 y zinin 13 frente a 14). Preferir dato detallado y no interpretar la diferencia como pérdida. Páginas de mrotis y zinin no disponibles en el visor. No se identifica tarifa en mrotis. Sin asumir que sus 1.266 ejecuciones generaron ingresos.
+FechaContableApify-20261230151953.json · 2 alternativas próximas tras buscar por corte temporal. Consultar en particular https://apify.com/helicto/sec-point-in-time-fundamentals y https://apify.com/datacrate/sec-xbrl-financials-feed
+https://apify.com/constructive_calm/sec-edgar-scraper · Desde 27-12 indica nueva tarifa de estados normalizados, sin reconstruir el pasado a precio vigente.
+https://apify.com/muhzuhaib/google-shopping-feed-validator · 1,50 USD por día de control de un catálogo, primera auditoría gratis. Inicio adicional de 0,00005 USD por GB según API, no se imputa al ejemplo propio.
+https://apify.com/aladzhov/merchant-feedguard · 0,0005 USD por referencia, página opcional adicional.
+https://apify.com/afkdigital/gtfs-service-change-diff · 1 USD por par comparado, demostración gratuita.
+https://apify.com/thirdwatch/gtfs-service-change-auditor · precio por fecha comparada, no por par completo.
+
+Comprobación sin red
+python PruebaProductosApify.py lee las cuatro capturas, VersionesAppleApify.csv y PixelMuestra.csv y Aft-20261230135439.csv en la carpeta Decision 2026-12-30. Comprueba consistencia de las observaciones, ensaya dos controles locales y regenera únicamente UmbralesProductosApify.csv y CajaProductosApify.csv. No se necesita un segundo corte para repetir estos cálculos. Las comisiones se modelan antes del redondeo del mes. El supuesto 50 % de elegibilidad refiere mitad de lotes idénticos de cuentas gratuitas, no descuentos, pérdidas por fallos ni resultados no cobrables dentro de una ejecución.
+https://support.google.com/merchants/answer/6324461 · prefijos y ausencia de identificador. Formato y control EAN-13, no validación de titularidad. La muestra anterior ya verificó el dígito. Sin suponer permiso de redistribución, solo análisis local de registros previos.
+https://gtfs.org/getting-started/validate/ · alternativa de validación.
+https://www.sec.gov/search-filings/edgar-application-programming-interfaces · XBRL agregado. https://www.sec.gov/about/developer-resources · respetar identificación y límite de 10 peticiones por segundo por usuario en conjunto. No se envió lote a EDGAR.
+VersionesAppleApify.csv incluye URL de tabla y fecha según índice oficial de cada 10-K. Cifras transcritas de las tablas públicas, sin procesar ficheros XBRL ni asumir que la fecha del formulario coincide con la hora de publicación.
+https://www.sec.gov/Archives/edgar/data/320193/000032019320000096/aapl-20200926.htm · ajuste retroactivo por 4 a 1.
+https://edgartools.readthedocs.io/en/latest/guides/company-facts/ · filtrado por fecha. Sin instalar ni ejecutar. No se pudo abrir la guía de 0xArchive, fuera de comparación.
+
+Operación, regulación y testimonios
+https://docs.apify.com/actors/publishing/test · comprobación diaria con excepciones. Presencia en el contador no verificada.
+https://docs.apify.com/actors/monetize/pay-per-event · 80 % menos plataforma con clientes de pago, sin imputar usuarios gratuitos.
+https://docs.apify.com/actors/monetize/monthly-payouts y https://docs.apify.com/legal/store-publishing-terms-and-conditions · discrepancia de mínimo de Wise, revisión de factura, incidencias y riesgo de pérdida del saldo.
+https://wise.com/help/articles/2813542/where-do-i-need-to-live-to-hold-money-with-wise · España en el listado, pendiente cuenta y método concretos.
+https://apify.com/pricing · referencia de 0,20 USD por GB-h de cómputo, 0,20 USD por GB externo y 0,005 USD por 1.000 escrituras de dataset, columna de plan inicial. Tiempo, tráfico y número de escrituras hipotéticos. No se verificó la tarifa efectiva por plan del comprador.
+https://portal.seg-social.gob.es/wps/portal/importass/importass/Colectivos/Trabajo%20Autonomo/Guia · sensibilidad española de 88,64 € heredada del análisis Revisión anticipada de licencias. No presumir bonificación ni cuota actual.
+https://blog.apify.com/building-98-actors-on-apify-store/ · Olivier Reynaud, 22-07-2026. Programa editorial de Apify. Declara 98 actores, 855 usuarios mensuales y 15–20 h/semana. Sin importe atribuible a los productos seleccionados.
+https://www.reddit.com/r/BootstrappedSaaS/comments/1ya3xgn/for_sale_portfolio_of_155_public_apify_actors/ · anuncio interesado de arkad21 en diciembre 2026 que identifica Pinto Studio, 155 actores, 30.956 USD de facturación y 27.956 USD de beneficio en doce meses. Para noviembre declara 12.500 ejecuciones y 100–250 usuarios pagadores diarios aproximadamente, sin documentos públicos por actor. https://apify.com/pintostudio · 157 actores, 35 mil usuarios totales y unos 3 mil mensuales al corte. No confirma relación con el anunciante, composición de costes ni beneficio.

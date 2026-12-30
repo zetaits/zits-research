@@ -1,5 +1,5 @@
 # Zits Research · Guía de trabajo
-Versión del 29 de diciembre de 2026. La raíz es la carpeta de este archivo. Ante «continúa investigando nuevos nichos», ejecuta el ciclo completo sin volver a pedir el contexto ni decisiones rutinarias.
+Versión del 30 de diciembre de 2026. La raíz es la carpeta de este archivo. Ante «continúa investigando nuevos nichos», ejecuta el ciclo completo sin volver a pedir el contexto ni decisiones rutinarias.
 
 ## Qué buscamos
 Una actividad o cartera capaz de generar 800 € mensuales sostenibles después de costes operativos, antes de impuestos personales. Evalúa por separado 1.250 € y 2.000 € propios. Los 5.000 € externos son hipotéticos. Distingue ingresos cobrables ahora, crecimiento por reinversión y opciones que requieren otra banca o residencia. No cuentes esas opciones en la cartera actual.
@@ -17,6 +17,11 @@ ZitsKeepers y Liquity siguen en pausa. Antes de plantear su reapertura exige dat
 
 ## Autonomía
 Consulta información pública o legítimamente accesible, incluida la documentación pública de software comercial cerrado. Puedes crear programas locales, simuladores y recopiladores de lectura permitidos. Mantén separados el desarrollo y la operación. Sin autorización específica no gastes, contrates, abras cuentas, envíes comunicaciones, pidas presupuestos, publiques, conectes fondos ni operes. No almacenes secretos. Para observaciones largas documenta dónde se ejecutan, cómo parar y qué se ha registrado. No declares activa una prueba solo por haber escrito código.
+
+## Foco acordado el 30-12-2026
+Combina experimentación y descubrimiento. Orientación inicial de tiempo, ajustable por evidencia y sin cuotas de resultados. 35 % para [[Guía de ZitsPriorArt]], 30 % para productos concretos de [[Productos para AWS DaaS]] y [[Productos para Apify]], 25 % para otras familias económicas y 10 % para controles. Si falla la condición de una línea, pasa el tiempo disponible a la siguiente pregunta comprobable o a descubrimiento. Ver [[ZitsPriorArt y productos con demanda]] y [[Método de selección]].
+
+El usuario autorizó adelantar la prueba retrospectiva local de ZitsPriorArt. La primera versión no superó el umbral. Antes de programar más, comprobar cobertura y fechas según [[Validación retrospectiva de ZitsPriorArt]]. Mantener separado el contraste de cobros y horas. Ninguna prioridad autoriza gasto, cuentas, participación o publicación comercial.
 
 ## Ciclo de una sesión
 1. Lee [[00 Inicio]], [[Como continuar]], [[Mapa de estrategias]], [[Panel de investigación]], [[Ranking de candidatas]], [[Experimentos activos]] y las últimas sesiones. Revisa las fichas, alias, [[Registro de descartes]] y [[Banco de hipótesis]] antes de buscar. Atiende experimentos vencidos o nuevos datos.

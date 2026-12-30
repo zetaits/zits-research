@@ -1,0 +1,1117 @@
+[
+  {
+    "query": "merchant feed",
+    "utc": "2026-12-30T15:17:59.8815745Z",
+    "url": "https://api.apify.com/v2/store?search=merchant%20feed&limit=50",
+    "items": [
+      {
+        "id": "5jsZGRL0LL8eLzkEP",
+        "url": "https://apify.com/automation-lab/google-shopping-scraper",
+        "users30": 372
+      },
+      {
+        "id": "za8xRMh8wisC5uuhN",
+        "url": "https://apify.com/s-r/google-lens",
+        "users30": 345
+      },
+      {
+        "id": "aLTexEuCetoJNL9bL",
+        "url": "https://apify.com/epctex/google-shopping-scraper",
+        "users30": 208
+      },
+      {
+        "id": "Zmw1t0sjxZybalRCz",
+        "url": "https://apify.com/fetch_cat/shopify-app-reviews-scraper",
+        "users30": 10
+      },
+      {
+        "id": "dsYHmuqeHvtR7NYxx",
+        "url": "https://apify.com/trovevault/shopify-products-scraper",
+        "users30": 198
+      },
+      {
+        "id": "AoPP8ru9uKws5t80G",
+        "url": "https://apify.com/fatihtahta/trendyol-scraper",
+        "users30": 110
+      },
+      {
+        "id": "vQnPW4jHC9w7Oy4Zo",
+        "url": "https://apify.com/santhej/dataforseo-api-gateway",
+        "users30": 70
+      },
+      {
+        "id": "AVOhjBcM0iMDNdjKM",
+        "url": "https://apify.com/maximedupre/google-shopping-ads-scraper",
+        "users30": 64
+      },
+      {
+        "id": "qW4PofSxqL5qhTY3G",
+        "url": "https://apify.com/memo23/google-shopping-scraper",
+        "users30": 223
+      },
+      {
+        "id": "7NgWdBrk2Qz4jARTL",
+        "url": "https://apify.com/memo23/amazon-sellers-scraper",
+        "users30": 126
+      },
+      {
+        "id": "lLnKDJXM395nSyWXi",
+        "url": "https://apify.com/gochujang/image-ocr-extractor",
+        "users30": 86
+      },
+      {
+        "id": "9twVh4isboNg2w6bg",
+        "url": "https://apify.com/apivault_labs/shopify-store-analyzer",
+        "users30": 46
+      },
+      {
+        "id": "hbV4eX6wxemftbPgW",
+        "url": "https://apify.com/automation-lab/shopify-app-store-reviews-scraper",
+        "users30": 75
+      },
+      {
+        "id": "EcYzSBjbmSSaaDX9A",
+        "url": "https://apify.com/pricepirate/idealo-price-data-api",
+        "users30": 60
+      },
+      {
+        "id": "ORje0SAy0li2hRqGd",
+        "url": "https://apify.com/scrape.badger/google-shopping-scraper",
+        "users30": 44
+      },
+      {
+        "id": "4vf0A1m31O9ezsLjA",
+        "url": "https://apify.com/fatihtahta/hepsiburada-scraper",
+        "users30": 54
+      },
+      {
+        "id": "DkbiQT5PwbxZsj57F",
+        "url": "https://apify.com/zaver.api/shopify-store-finder",
+        "users30": 82
+      },
+      {
+        "id": "nICdYs6CuDgCI6CuV",
+        "url": "https://apify.com/clearpath/shop-by-shopify-product-scraper",
+        "users30": 47
+      },
+      {
+        "id": "lZJvuymDV68sRhnqf",
+        "url": "https://apify.com/khadinakbar/pinterest-profile-scraper",
+        "users30": 49
+      },
+      {
+        "id": "Eer3XqdH2655bzag5",
+        "url": "https://apify.com/alwaysprimedev/shopify-app-store-scraper",
+        "users30": 70
+      },
+      {
+        "id": "smMJXiLAFYuwGK3Ph",
+        "url": "https://apify.com/lentic_clockss/ifood-scraper",
+        "users30": 36
+      },
+      {
+        "id": "6QWaYNVicd18qGsWr",
+        "url": "https://apify.com/saswave/trustpilot-company-infos",
+        "users30": 42
+      },
+      {
+        "id": "aekqhXBNvFxWFEdH4",
+        "url": "https://apify.com/pink_comic/us-business-entity-search",
+        "users30": 46
+      },
+      {
+        "id": "VozqihJROBOJicENy",
+        "url": "https://apify.com/memo23/judge-me-reviews-scraper",
+        "users30": 37
+      },
+      {
+        "id": "bb6frdxuU9nnnDCat",
+        "url": "https://apify.com/abotapi/trendyol-scraper",
+        "users30": 40
+      },
+      {
+        "id": "KPjIcPPoeIvfwwPnc",
+        "url": "https://apify.com/lentic_clockss/grab-scraper",
+        "users30": 16
+      },
+      {
+        "id": "37UUTj7D3dZcmJvja",
+        "url": "https://apify.com/trusted_tech_spot/pinduoduo-temu-wholesale-bestsellers-scraper",
+        "users30": 19
+      },
+      {
+        "id": "gZa6MTBRiMun7ga3o",
+        "url": "https://apify.com/budoucnost-ai/chatgpt-search-scraper",
+        "users30": 52
+      },
+      {
+        "id": "OwWS7qxM4DPV0K25N",
+        "url": "https://apify.com/rjmacarthy/bing-search-scraper",
+        "users30": 53
+      },
+      {
+        "id": "4Ei2ruT5W2KBlaXF6",
+        "url": "https://apify.com/memo23/ifood-scraper",
+        "users30": 14
+      },
+      {
+        "id": "J0wu8hAGPabAevW8i",
+        "url": "https://apify.com/datawebot/blibli-scraper",
+        "users30": 9
+      },
+      {
+        "id": "7yuuQbTdutvewMEIB",
+        "url": "https://apify.com/anshumanatrey/upi-id-osint",
+        "users30": 18
+      },
+      {
+        "id": "yUuVlBzpzLL6slbPk",
+        "url": "https://apify.com/ahmed_jasarevic/idealo-scraper",
+        "users30": 13
+      },
+      {
+        "id": "O7dosXB05OlSD6HON",
+        "url": "https://apify.com/cleanscrape/shopify-reviews-scraper",
+        "users30": 30
+      },
+      {
+        "id": "lykgZRORazOQIYzdr",
+        "url": "https://apify.com/scrape.badger/google-lens-scraper",
+        "users30": 24
+      },
+      {
+        "id": "pm41wTnN9V5snf3ES",
+        "url": "https://apify.com/automation-lab/1688-scraper",
+        "users30": 19
+      },
+      {
+        "id": "c1ZKJa4j8Xra8QsFL",
+        "url": "https://apify.com/shahidirfan/trendyol-product-scraper",
+        "users30": 13
+      },
+      {
+        "id": "Iu715wYrS8XBuqBnl",
+        "url": "https://apify.com/webdata_labs/google-shopping-scraper",
+        "users30": 9
+      },
+      {
+        "id": "PKwGz8QAc8H26zPZl",
+        "url": "https://apify.com/abotapi/wine-searcher-scraper",
+        "users30": 19
+      },
+      {
+        "id": "5qtGKXVTess3Ydcv5",
+        "url": "https://apify.com/memo23/blinkit-scraper",
+        "users30": 39
+      },
+      {
+        "id": "7fdhyJYiAWwG8Ss4T",
+        "url": "https://apify.com/subimpact/grabfood-merchant-intel",
+        "users30": 10
+      },
+      {
+        "id": "nTDUDgljGxhe3AQsa",
+        "url": "https://apify.com/litescrape/google-shopping",
+        "users30": 21
+      },
+      {
+        "id": "CcuRcnJ9Epz95WD4M",
+        "url": "https://apify.com/krazee_kaushik/blinkit-product-results-scraper",
+        "users30": 8
+      },
+      {
+        "id": "KziaJqad3LrfzdN4G",
+        "url": "https://apify.com/solidcode/trendyol-scraper",
+        "users30": 15
+      },
+      {
+        "id": "zihefoCIgS4J0DIJb",
+        "url": "https://apify.com/memo23/trusted-shops-reviews-scraper",
+        "users30": 8
+      },
+      {
+        "id": "cSGzAnIE3gBg4uTvo",
+        "url": "https://apify.com/fatihtahta/shopify-app-store-scraper",
+        "users30": 9
+      },
+      {
+        "id": "eWNcRu590TTz8YHJZ",
+        "url": "https://apify.com/edgy_dock/meituan-dianping-scraper",
+        "users30": 16
+      },
+      {
+        "id": "qxau9SDHhTJkU9653",
+        "url": "https://apify.com/solidcode/groupon-scraper",
+        "users30": 19
+      },
+      {
+        "id": "Nc7IwbKatMvNln5bD",
+        "url": "https://apify.com/lentic_clockss/rappi-scraper",
+        "users30": 16
+      },
+      {
+        "id": "u2gh6fq3hNcXaXc40",
+        "url": "https://apify.com/clover_folktale/douyin-shop-scraper",
+        "users30": 18
+      }
+    ]
+  },
+  {
+    "query": "gtin validator",
+    "utc": "2026-12-30T15:18:01.8613639Z",
+    "url": "https://api.apify.com/v2/store?search=gtin%20validator&limit=50",
+    "items": [
+      {
+        "id": "j4YDbwiXnPFzYeF5w",
+        "url": "https://apify.com/bounceverify/bounceverify-email-verifier",
+        "users30": 3769
+      },
+      {
+        "id": "JabmO39Sb2VHt2FGb",
+        "url": "https://apify.com/devscrapper/whatsapp-number-validator",
+        "users30": 764
+      },
+      {
+        "id": "u0sG3Wiy5pdt9mIfU",
+        "url": "https://apify.com/michael.g/email-verifier-validator",
+        "users30": 331
+      },
+      {
+        "id": "rzWN5rWOZelwVxehV",
+        "url": "https://apify.com/blessiticus/email-verifier-pro",
+        "users30": 480
+      },
+      {
+        "id": "18Y0AsGbIVxEbHta4",
+        "url": "https://apify.com/cold_email_master/bulk-email-verifier-validator",
+        "users30": 341
+      },
+      {
+        "id": "LP2X15E8c4ebfnPRC",
+        "url": "https://apify.com/apivault_labs/whatsapp-number-validator",
+        "users30": 174
+      },
+      {
+        "id": "XfLU0iePKsTkKQZsY",
+        "url": "https://apify.com/checkthatphone/phone-validator",
+        "users30": 206
+      },
+      {
+        "id": "LYw8FJeXRRM1o0Pca",
+        "url": "https://apify.com/vero-api/whatsapp-number-checker",
+        "users30": 218
+      },
+      {
+        "id": "rMMUYawDy2g1tELh2",
+        "url": "https://apify.com/mu0i/email-verifier",
+        "users30": 251
+      },
+      {
+        "id": "QM5YJIYftbZQiNpgN",
+        "url": "https://apify.com/xmiso_scrapers/easy-bulk-email-validator---verify-emails-from-1-7-1000-rows",
+        "users30": 98
+      },
+      {
+        "id": "0JQtOaYzS6S7b5QTf",
+        "url": "https://apify.com/api_factory/whatsapp-number-validator-single-and-bulk",
+        "users30": 131
+      },
+      {
+        "id": "7eBLtpkdsw40ZmJaH",
+        "url": "https://apify.com/eduair94/whatsapp-data-lookup",
+        "users30": 223
+      },
+      {
+        "id": "n4DH6fL7RqbgyJjEq",
+        "url": "https://apify.com/pnda/email-verifier",
+        "users30": 369
+      },
+      {
+        "id": "EFbXr2V6eVE1AhFSc",
+        "url": "https://apify.com/memo23/phone-enrichment",
+        "users30": 108
+      },
+      {
+        "id": "5VRd0yDjFG6Ocsoga",
+        "url": "https://apify.com/clearpath/whatsapp-phone-number-validator-api",
+        "users30": 55
+      },
+      {
+        "id": "2S3AHDNnyMLe40CGK",
+        "url": "https://apify.com/michael.g/whatsapp-number-validator",
+        "users30": 44
+      },
+      {
+        "id": "hhRtDQMU63STrBbsD",
+        "url": "https://apify.com/memo23/email-verifier",
+        "users30": 63
+      },
+      {
+        "id": "GrHirQh6poUynVShs",
+        "url": "https://apify.com/vero-api/whatsapp-scraper",
+        "users30": 158
+      },
+      {
+        "id": "Ra1kPBrm9EXDR5PfL",
+        "url": "https://apify.com/maged120/whatsapp-number-checker",
+        "users30": 37
+      },
+      {
+        "id": "86CiYIz484ijMVTP1",
+        "url": "https://apify.com/bulkleads/bulk-email-verifier",
+        "users30": 93
+      },
+      {
+        "id": "z8ABjm5J4jtfnoP3f",
+        "url": "https://apify.com/clearpath/telegram-phone-number-validator",
+        "users30": 24
+      },
+      {
+        "id": "zjec57U2EHqmfIIGI",
+        "url": "https://apify.com/fatihtahta/email-verifier-validator-pro",
+        "users30": 39
+      },
+      {
+        "id": "Z6o2rUWCrBzXbmYgl",
+        "url": "https://apify.com/sumitr_mardy/email-verifier",
+        "users30": 12
+      },
+      {
+        "id": "VsKXYxza3O0jRfIeH",
+        "url": "https://apify.com/leadproof/bulk-email-verifier",
+        "users30": 15
+      },
+      {
+        "id": "eZhQhYJLrRdReBjTT",
+        "url": "https://apify.com/devil_port369-owner/email-verifier",
+        "users30": 15
+      },
+      {
+        "id": "Xi2OmxkeFT2ortjtO",
+        "url": "https://apify.com/api-ninja/email-address-validator",
+        "users30": 2
+      },
+      {
+        "id": "5vq6RBZYC1rIJIbdC",
+        "url": "https://apify.com/khadinakbar/amazon-product-search-scraper",
+        "users30": 96
+      },
+      {
+        "id": "3a9xEZk9wbZoL3R8B",
+        "url": "https://apify.com/lyfe_tools/catchall-email-verifier",
+        "users30": 12
+      },
+      {
+        "id": "dDgeV7mNZAcpGwUh6",
+        "url": "https://apify.com/memo23/allegro-scraper",
+        "users30": 192
+      },
+      {
+        "id": "v58JszdWq1OJgdN8Z",
+        "url": "https://apify.com/scrapersdelight/phone-number-validator-scraper",
+        "users30": 14
+      },
+      {
+        "id": "3dkCWaobeIfkHNDog",
+        "url": "https://apify.com/automation-lab/whatsapp-number-validator",
+        "users30": 18
+      },
+      {
+        "id": "diRRJe93naJq3Zmgb",
+        "url": "https://apify.com/unrivaled_fortress/phone-lookup",
+        "users30": 14
+      },
+      {
+        "id": "qW4PofSxqL5qhTY3G",
+        "url": "https://apify.com/memo23/google-shopping-scraper",
+        "users30": 223
+      },
+      {
+        "id": "g3LV0S1GGp9xVlQPc",
+        "url": "https://apify.com/lergassy/email-phone-verifier",
+        "users30": 12
+      },
+      {
+        "id": "tkwZHoO6RGdsKLdlw",
+        "url": "https://apify.com/automation-lab/phone-number-validator",
+        "users30": 14
+      },
+      {
+        "id": "UPtJToZbqe1EUGif0",
+        "url": "https://apify.com/memo23/whatsapp-number-validator",
+        "users30": 9
+      },
+      {
+        "id": "e98PA49YUeXwx1yWO",
+        "url": "https://apify.com/getprospect/email-verifier",
+        "users30": 35
+      },
+      {
+        "id": "P4M2mVe2FOO2vg6Rf",
+        "url": "https://apify.com/vulnv/email-validator",
+        "users30": 8
+      },
+      {
+        "id": "FzxNShGGntfilAEDe",
+        "url": "https://apify.com/clearpath/coles-scraper",
+        "users30": 20
+      },
+      {
+        "id": "WZ8HFn4tmegYveq6A",
+        "url": "https://apify.com/thirdwatch/email-verifier",
+        "users30": 11
+      },
+      {
+        "id": "nB3k50aUB1TOYYuyn",
+        "url": "https://apify.com/fatihtahta/email-verifier-free-to-use",
+        "users30": 19
+      },
+      {
+        "id": "xlWThR6pfc9ka55eH",
+        "url": "https://apify.com/amr-mando/email-verifier",
+        "users30": 7
+      },
+      {
+        "id": "EeCkCfJiabFCBpInt",
+        "url": "https://apify.com/neuralverge/neuralverge-phone-enrichment-us",
+        "users30": 10
+      },
+      {
+        "id": "yYoab2dEmfdWj5KKa",
+        "url": "https://apify.com/zaiq/email-verifier",
+        "users30": 16
+      },
+      {
+        "id": "DEy6qJYYU1sOLH44l",
+        "url": "https://apify.com/pink_comic/phone-number-validation",
+        "users30": 8
+      },
+      {
+        "id": "PfVrah2zLQNPdRmn0",
+        "url": "https://apify.com/clearpath/email-validation-api",
+        "users30": 6
+      },
+      {
+        "id": "lomkNjbgXJVcxLYHp",
+        "url": "https://apify.com/scrapeai/telegram-phone-number-validator",
+        "users30": 8
+      },
+      {
+        "id": "k3cj6W9lLxINjmBju",
+        "url": "https://apify.com/bouncelayer/bulk-email-verifier",
+        "users30": 19
+      },
+      {
+        "id": "EIrITYEemRTyhwmyD",
+        "url": "https://apify.com/osel_house/email-list-verifier",
+        "users30": 10
+      },
+      {
+        "id": "kyAXdRFXPnz9ZJaWA",
+        "url": "https://apify.com/snipercoder/email-validator",
+        "users30": 4
+      }
+    ]
+  },
+  {
+    "query": "gtfs",
+    "utc": "2026-12-30T15:18:03.4930109Z",
+    "url": "https://api.apify.com/v2/store?search=gtfs&limit=50",
+    "items": [
+      {
+        "id": "9P8fxAn9niFElUCxd",
+        "url": "https://apify.com/datamule/gtfs-feed-extractor",
+        "users30": 1
+      },
+      {
+        "id": "R1nmLd5WvEHTIk2qp",
+        "url": "https://apify.com/l3digital/gtfs-service-date-report",
+        "users30": 1
+      },
+      {
+        "id": "g6smD9BScLGIc5GQC",
+        "url": "https://apify.com/afkdigital/gtfs-service-change-diff",
+        "users30": 1
+      },
+      {
+        "id": "9A9bqsEFe0uiPyoyF",
+        "url": "https://apify.com/saffo/transit-fare-tables",
+        "users30": 1
+      },
+      {
+        "id": "1mFuxMymyI97v0HCP",
+        "url": "https://apify.com/thirdwatch/gtfs-service-change-auditor",
+        "users30": 1
+      },
+      {
+        "id": "jLByOHdB0JFthgPVO",
+        "url": "https://apify.com/automation-lab/rtd-denver-realtime-transit-tracker",
+        "users30": 1
+      },
+      {
+        "id": "bNgjmeLLm4bzS2xOF",
+        "url": "https://apify.com/ponderable_hydrometer/mobility-database-scraper",
+        "users30": 0
+      },
+      {
+        "id": "yPxGbuVGLDjWL2G6q",
+        "url": "https://apify.com/technicaldost/gtfs-wheelchair-metadata-audit",
+        "users30": 0
+      },
+      {
+        "id": "tP9TM0Q8HWYayI3ki",
+        "url": "https://apify.com/stack_pulse/gtfs-transit-intelligence",
+        "users30": 0
+      },
+      {
+        "id": "wd1nYzjAPIO9wX12o",
+        "url": "https://apify.com/min.h/gtfs-station-pathways-audit",
+        "users30": 0
+      },
+      {
+        "id": "Mvtaext55s8KKyu6d",
+        "url": "https://apify.com/scrapnel/gtfs-transit-feed-finder",
+        "users30": 0
+      },
+      {
+        "id": "tgd7GYRJP146NjDlg",
+        "url": "https://apify.com/makerio/gtfs-stop-coordinate-diff",
+        "users30": 0
+      },
+      {
+        "id": "qrOZKyu1vJ6iBqMGy",
+        "url": "https://apify.com/makerio/public-transit-gtfs-service-diff",
+        "users30": 0
+      },
+      {
+        "id": "nwXM9WPOIEV8bhOej",
+        "url": "https://apify.com/andque/jp-places-poi-geospatial-intel",
+        "users30": 0
+      },
+      {
+        "id": "eJ5Z8dEL9uleXpvFq",
+        "url": "https://apify.com/scrapnel/transit-disruptions-monitor",
+        "users30": 0
+      },
+      {
+        "id": "bbD7xTgYiPCs6frf0",
+        "url": "https://apify.com/ponderable_hydrometer/transitland-scraper",
+        "users30": 0
+      }
+    ]
+  },
+  {
+    "query": "sec edgar",
+    "utc": "2026-12-30T15:18:04.7987202Z",
+    "url": "https://api.apify.com/v2/store?search=sec%20edgar&limit=50",
+    "items": [
+      {
+        "id": "Cx29Vg35C28yv5QmS",
+        "url": "https://apify.com/constructive_calm/sec-edgar-scraper",
+        "users30": 31
+      },
+      {
+        "id": "zioxx06x4mI7FP2M7",
+        "url": "https://apify.com/mrotis/sec-edgar-filings-scraper",
+        "users30": 14
+      },
+      {
+        "id": "ijeMFGnK7H4W2kf3c",
+        "url": "https://apify.com/lergassy/us-business-filings",
+        "users30": 37
+      },
+      {
+        "id": "4EIj05wRNsTYBTYdD",
+        "url": "https://apify.com/logiover/sec-edgar-form-d-scraper",
+        "users30": 14
+      },
+      {
+        "id": "svWWXihUAAjV4ugh1",
+        "url": "https://apify.com/autofacts/sec-edgar-scraper",
+        "users30": 16
+      },
+      {
+        "id": "RJGf0DAxVDUuxxsjD",
+        "url": "https://apify.com/nexgendata/startup-funding-tracker",
+        "users30": 16
+      },
+      {
+        "id": "bEWAZOkVZ20CYAssm",
+        "url": "https://apify.com/pink_comic/sec-form-d-startup-funding-leads",
+        "users30": 24
+      },
+      {
+        "id": "RbWVMF46zalVxc5FT",
+        "url": "https://apify.com/seibs.co/b2b-sales-triggers",
+        "users30": 34
+      },
+      {
+        "id": "KKw6KreAPgVe5oJ9N",
+        "url": "https://apify.com/ryanclinton/sec-insider-trading",
+        "users30": 3
+      },
+      {
+        "id": "AA152GPqQbwaT15Ek",
+        "url": "https://apify.com/zinin/sec-industry-financial-frames",
+        "users30": 14
+      },
+      {
+        "id": "rdxxMBwcbBbO8mHe7",
+        "url": "https://apify.com/ryanclinton/edgar-filing-search",
+        "users30": 4
+      },
+      {
+        "id": "MJqE9QpI2jlFVZa3z",
+        "url": "https://apify.com/scionic_dev/financial-news-sentiment",
+        "users30": 6
+      },
+      {
+        "id": "wfn5zjwxckcb71nQC",
+        "url": "https://apify.com/chorelet/sec-edgar-scraper",
+        "users30": 2
+      },
+      {
+        "id": "amiQtbW0R294PG8ot",
+        "url": "https://apify.com/gochujang/stock-earnings-tracker",
+        "users30": 4
+      },
+      {
+        "id": "ulcwOHiOgWof8aaTF",
+        "url": "https://apify.com/automation-lab/company-funding-tracker",
+        "users30": 1
+      },
+      {
+        "id": "7cEVn9ch3fmwX6lu1",
+        "url": "https://apify.com/fetch_cat/sec-form-4-insider-trades-scraper",
+        "users30": 1
+      },
+      {
+        "id": "qfsQJlfP6m0Io7VXW",
+        "url": "https://apify.com/automation-lab/financial-statements-scraper",
+        "users30": 1
+      },
+      {
+        "id": "9Hn0yAS5aAC5QwhEo",
+        "url": "https://apify.com/dataspryva/b2b-leads-finder",
+        "users30": 7
+      },
+      {
+        "id": "0PFsldghMoEZU3r1c",
+        "url": "https://apify.com/nexgendata/sec-edgar-filings-api",
+        "users30": 0
+      },
+      {
+        "id": "gcwPEX2WAh3GXtDIt",
+        "url": "https://apify.com/martc03/sec-edgar-filings",
+        "users30": 1
+      },
+      {
+        "id": "qfcehGkxE8M77ATw6",
+        "url": "https://apify.com/lentic_clockss/sec-edgar-scraper",
+        "users30": 3
+      },
+      {
+        "id": "TXM5TvaNIxzQwqCuR",
+        "url": "https://apify.com/fetch_cat/sec-edgar-company-filings-scraper",
+        "users30": 0
+      },
+      {
+        "id": "OYmaEgBLPCE3cDiCQ",
+        "url": "https://apify.com/johnvc/earnings-call-transcript-api",
+        "users30": 18
+      },
+      {
+        "id": "lZxNjxhRXeUJMXaht",
+        "url": "https://apify.com/webdata_labs/sec-financials-api",
+        "users30": 1
+      },
+      {
+        "id": "8IGcXi06CluUL7zRe",
+        "url": "https://apify.com/inexhaustible_glass/form-d-funding",
+        "users30": 0
+      },
+      {
+        "id": "0gemn6RzYXTu2wbmp",
+        "url": "https://apify.com/devilscrapes/sec-form-d-leads",
+        "users30": 2
+      },
+      {
+        "id": "uoXrOnyfBdgK8C3uI",
+        "url": "https://apify.com/scrapers_lat/sec-13d-13g-activist-stakes-scraper",
+        "users30": 1
+      },
+      {
+        "id": "EQQK3s1vfIG0dzAPA",
+        "url": "https://apify.com/smartmoney-data/sec-13d-13g-activist-stakes",
+        "users30": 2
+      },
+      {
+        "id": "L2nJYYYFmmZbm3TwH",
+        "url": "https://apify.com/yck69/sec-edgar-filings",
+        "users30": 2
+      },
+      {
+        "id": "6VD8BM7VcapITVdoo",
+        "url": "https://apify.com/scraplify/sec-edgar-filings-scraper",
+        "users30": 0
+      },
+      {
+        "id": "d3SFcacXSwyEJTvdi",
+        "url": "https://apify.com/v0iddo/sec-form4-insider-trades",
+        "users30": 0
+      },
+      {
+        "id": "dbhZ9kOv4w2fjIhcs",
+        "url": "https://apify.com/rl1987/sec-edgar-mcp",
+        "users30": 1
+      },
+      {
+        "id": "OCfdhs4REpORt1g8a",
+        "url": "https://apify.com/pink_comic/sec-edgar-company-filings",
+        "users30": 1
+      },
+      {
+        "id": "LjDR4jcUodK65WHLj",
+        "url": "https://apify.com/jungle_synthesizer/sec-edgar-crawler",
+        "users30": 1
+      },
+      {
+        "id": "2Jte3UqcYwduMjhid",
+        "url": "https://apify.com/khadinakbar/sec-edgar-all-in-one-scraper",
+        "users30": 0
+      },
+      {
+        "id": "PSkfnwipFfWQ2RkTJ",
+        "url": "https://apify.com/maydit/sec-edgar-filings-scraper",
+        "users30": 2
+      },
+      {
+        "id": "K0PDukba72tGAHfDY",
+        "url": "https://apify.com/fleet261114/sec-edgar-filings",
+        "users30": 2
+      },
+      {
+        "id": "jb4apSvd3qMrWd9yB",
+        "url": "https://apify.com/adhistory/sec-edgar-filings-export",
+        "users30": 2
+      },
+      {
+        "id": "jUMowTrOEHJSy6eqf",
+        "url": "https://apify.com/devone-studio/sec-edgar-fulltext-search-api",
+        "users30": 2
+      },
+      {
+        "id": "ZgDSjlfENgqMpORKa",
+        "url": "https://apify.com/yakeddgraph/sec-edgar-filings-scraper",
+        "users30": 2
+      },
+      {
+        "id": "GbX87YUVmYGjLjuCt",
+        "url": "https://apify.com/kaz_kakyo/sec-filing-alerts",
+        "users30": 2
+      },
+      {
+        "id": "pRXhJryEX5zT4geWZ",
+        "url": "https://apify.com/cynix_dev/sec-edgar-filings",
+        "users30": 2
+      },
+      {
+        "id": "iC9ncsgeGvf9D8ezk",
+        "url": "https://apify.com/wrenfield-data/sec-form-d-scraper",
+        "users30": 2
+      },
+      {
+        "id": "wqL80dUjx2qsArXL0",
+        "url": "https://apify.com/goat255/sec-edgar-scraper",
+        "users30": 0
+      },
+      {
+        "id": "Trp4XrMVbBF5GWKEa",
+        "url": "https://apify.com/koalastuff/sec-company-facts-explorer",
+        "users30": 2
+      },
+      {
+        "id": "rkHupZdYbQoab1evF",
+        "url": "https://apify.com/bb-tradetec/sec-edgar-filing-catalog",
+        "users30": 2
+      },
+      {
+        "id": "GC4KmnbMBNEWPDuwi",
+        "url": "https://apify.com/chaucerlabs/earnings-release-extractor",
+        "users30": 2
+      },
+      {
+        "id": "7uyoJIKf7L4tFgLaG",
+        "url": "https://apify.com/pink_comic/sec-form-adv-ria-leads",
+        "users30": 1
+      },
+      {
+        "id": "kyBuZQs9VmCEdDPCz",
+        "url": "https://apify.com/gochujang/sec-insider-trading",
+        "users30": 3
+      },
+      {
+        "id": "plkRjAKdS04Z14bgF",
+        "url": "https://apify.com/scrapesage/sec-form-d-funding-scraper",
+        "users30": 1
+      }
+    ]
+  },
+  {
+    "query": "xbrl",
+    "utc": "2026-12-30T15:18:06.4099715Z",
+    "url": "https://api.apify.com/v2/store?search=xbrl&limit=50",
+    "items": [
+      {
+        "id": "Cx29Vg35C28yv5QmS",
+        "url": "https://apify.com/constructive_calm/sec-edgar-scraper",
+        "users30": 31
+      },
+      {
+        "id": "zioxx06x4mI7FP2M7",
+        "url": "https://apify.com/mrotis/sec-edgar-filings-scraper",
+        "users30": 14
+      },
+      {
+        "id": "svWWXihUAAjV4ugh1",
+        "url": "https://apify.com/autofacts/sec-edgar-scraper",
+        "users30": 16
+      },
+      {
+        "id": "AA152GPqQbwaT15Ek",
+        "url": "https://apify.com/zinin/sec-industry-financial-frames",
+        "users30": 14
+      },
+      {
+        "id": "qfcehGkxE8M77ATw6",
+        "url": "https://apify.com/lentic_clockss/sec-edgar-scraper",
+        "users30": 3
+      },
+      {
+        "id": "dqqVi6xsGKe1FfSwS",
+        "url": "https://apify.com/compass_lab/sec-company-facts-scraper",
+        "users30": 1
+      },
+      {
+        "id": "4Yd4dmmcYMcinfgZw",
+        "url": "https://apify.com/fortuitous_pirate/sec-xbrl-financials-scraper",
+        "users30": 1
+      },
+      {
+        "id": "DnaIuV5Rh8eoyEaO0",
+        "url": "https://apify.com/foxlabs/india-listed-company-filings",
+        "users30": 3
+      },
+      {
+        "id": "2iDCfv2hnAjCm00Ao",
+        "url": "https://apify.com/nexgendata/nse-bse-announcements",
+        "users30": 2
+      },
+      {
+        "id": "UNzyMGJ1Egy6hPViu",
+        "url": "https://apify.com/eu_open_data/sec-financial-statements",
+        "users30": 2
+      },
+      {
+        "id": "K0PDukba72tGAHfDY",
+        "url": "https://apify.com/fleet261114/sec-edgar-filings",
+        "users30": 2
+      },
+      {
+        "id": "vzdAkMBHmna5aKuHe",
+        "url": "https://apify.com/automation_craft/sec-xbrl-financials-scraper",
+        "users30": 2
+      },
+      {
+        "id": "nVDpOPasuvKRgMQ6w",
+        "url": "https://apify.com/pink_comic/sec-xbrl-company-facts-financial-metrics",
+        "users30": 1
+      },
+      {
+        "id": "qfsQJlfP6m0Io7VXW",
+        "url": "https://apify.com/automation-lab/financial-statements-scraper",
+        "users30": 1
+      },
+      {
+        "id": "alML98DiXWNmI0HAe",
+        "url": "https://apify.com/automation-lab/bundesanzeiger-company-filings-financials",
+        "users30": 2
+      },
+      {
+        "id": "W9ewcuIrNqYAxvWcy",
+        "url": "https://apify.com/yadroo/sec-company-financials",
+        "users30": 3
+      },
+      {
+        "id": "7hZTEHioqp3ZcAfDc",
+        "url": "https://apify.com/blackfalcondata/sec-filings-scraper",
+        "users30": 1
+      },
+      {
+        "id": "mJx7wWAMz6iMhTo9c",
+        "url": "https://apify.com/fedfacts/sec-financials",
+        "users30": 1
+      },
+      {
+        "id": "LfX2W5TU1IRlbthtl",
+        "url": "https://apify.com/smartmoney-data/us-company-financials",
+        "users30": 1
+      },
+      {
+        "id": "v70jtAc8NDwWS9cWP",
+        "url": "https://apify.com/qilu/sec-edgar-filings-scraper",
+        "users30": 1
+      },
+      {
+        "id": "oRkHd3EfrK5mQ4C0k",
+        "url": "https://apify.com/themineworks/sec-edgar-filings",
+        "users30": 0
+      },
+      {
+        "id": "Ed535tT0DycQOE4ke",
+        "url": "https://apify.com/renzomacar/sec-edgar-scraper",
+        "users30": 1
+      },
+      {
+        "id": "IunO1pyY7u8yQU5qa",
+        "url": "https://apify.com/bosco_labs/esef-annual-reports",
+        "users30": 1
+      },
+      {
+        "id": "4KHNYzPEmGowcMRLA",
+        "url": "https://apify.com/ponderable_zeitgeist/sec-edgar-financial-filings-ai-rag-extractor",
+        "users30": 1
+      },
+      {
+        "id": "4kzfsMu8mlnbBh0io",
+        "url": "https://apify.com/clearstream/sec-edgar-filings-rag-api",
+        "users30": 1
+      },
+      {
+        "id": "ULQx3qcltXrVnI2Ni",
+        "url": "https://apify.com/fairquery/edgar-company-facts-filings",
+        "users30": 1
+      },
+      {
+        "id": "30sn0LmeBgL3eZy6r",
+        "url": "https://apify.com/digivibetech/sec-edgar-filings-financials",
+        "users30": 0
+      },
+      {
+        "id": "SdiGGDdB01XEzbUNr",
+        "url": "https://apify.com/subimpact/sec-edgar-filings",
+        "users30": 0
+      },
+      {
+        "id": "TQjj5s6jCDdz9h0WC",
+        "url": "https://apify.com/winsome_forgiveness/sec-edgar-filings-xbrl-intel",
+        "users30": 1
+      },
+      {
+        "id": "8s9YBZve30IbgTBf8",
+        "url": "https://apify.com/tiger19935/sec-edgar-scraper",
+        "users30": 1
+      },
+      {
+        "id": "bhrq6IoluAhAlBAjz",
+        "url": "https://apify.com/accessible_stockade/sec-edgar-filings-xbrl-api",
+        "users30": 1
+      },
+      {
+        "id": "rwcqlAY8M3AaSPJqQ",
+        "url": "https://apify.com/one_dollar_store/sec-company-financials-xbrl",
+        "users30": 1
+      },
+      {
+        "id": "wYyjUVDl0GePeBymV",
+        "url": "https://apify.com/dataio/sec-edgar-xbrl-financial-screener",
+        "users30": 1
+      },
+      {
+        "id": "0ezGellmsCOAlUWrA",
+        "url": "https://apify.com/winterlock/sec-edgar-scraper",
+        "users30": 1
+      },
+      {
+        "id": "v1sCeFMZ1n9yjYpog",
+        "url": "https://apify.com/inn_corp/sec-company-financials",
+        "users30": 1
+      },
+      {
+        "id": "Anldenef16plCCnu1",
+        "url": "https://apify.com/lost.fany/sec-edgar-filings",
+        "users30": 1
+      },
+      {
+        "id": "B6dEAperrbNEIurFx",
+        "url": "https://apify.com/nexgendata/sec-xbrl-financial-frames",
+        "users30": 1
+      },
+      {
+        "id": "FNGdCN183ksobYffY",
+        "url": "https://apify.com/signalclear/sec-edgar-scraper",
+        "users30": 1
+      },
+      {
+        "id": "snqzoSdzpEiVvTn1o",
+        "url": "https://apify.com/yourevenings/sec-edgar-filings",
+        "users30": 1
+      },
+      {
+        "id": "RHSRaw627ey1UMTJy",
+        "url": "https://apify.com/pandadad0214/sec-financials-excel",
+        "users30": 1
+      },
+      {
+        "id": "h6VCo6270nZgZx2Zt",
+        "url": "https://apify.com/insight.solutions/sec-edgar-api",
+        "users30": 1
+      },
+      {
+        "id": "6Tg3rWL7BdtLDGwKK",
+        "url": "https://apify.com/offgrid-labs/sec-edgar-filings-insider",
+        "users30": 1
+      },
+      {
+        "id": "ufSzc2Gs2Gm7bvVbo",
+        "url": "https://apify.com/ferraz_michel/sec-edgar-filings-mcp",
+        "users30": 1
+      },
+      {
+        "id": "xGM5PLIlQKJzO8Vrz",
+        "url": "https://apify.com/smartmoney-data/sec-edgar-filings",
+        "users30": 1
+      },
+      {
+        "id": "5zIe411hmn68LsxYM",
+        "url": "https://apify.com/atesen-software/sec-edgar-company-data",
+        "users30": 1
+      },
+      {
+        "id": "FSd131FypRhVArDWF",
+        "url": "https://apify.com/taroyamada/sec-xbrl-peer-financial-change-report",
+        "users30": 1
+      },
+      {
+        "id": "lre3UpgohiWfsA6Jm",
+        "url": "https://apify.com/groundtruth/sec-edgar-financial-data",
+        "users30": 1
+      },
+      {
+        "id": "nWXNhHlY67iiTr4ko",
+        "url": "https://apify.com/mehdad-datalabs/sec-10k-10q-xbrl-financial-statements-earnings-api",
+        "users30": 1
+      },
+      {
+        "id": "0OZitOzQc3ZHe6eTv",
+        "url": "https://apify.com/mikee368/sp500-quarterly-reports",
+        "users30": 1
+      },
+      {
+        "id": "oMCw5IVT12go7u9it",
+        "url": "https://apify.com/conserving_celerytop/sec-company-financials-api",
+        "users30": 1
+      }
+    ]
+  }
+]

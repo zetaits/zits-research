@@ -1,0 +1,76 @@
+H25 · 30-12-2026. Dos productos candidatos para DaaS. Revisión documental y capturas terminadas.
+Contains public sector information licensed under the Open Government Licence v3.0.
+https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/
+Fuentes de las proyecciones. Cabinet Office, Contracts Finder y Find a Tender. Department for Energy Security and Net Zero, Renewable Energy Planning Database. Adaptación propia. Sin afiliación ni respaldo oficial.
+No se incluyen contactos, nombres personales, ubicaciones de proyectos o textos de terceros. La consulta de las fuentes públicas se limitó a datos necesarios para comprobar fechas y comparar totales. No se hicieron alertas ni se usaron cuentas, fondos, canales privados o servicios comerciales.
+
+Reproducción desde la carpeta con Python 3.10+ y biblioteca estándar
+python ComprobarProductosAWS.py
+Recalcula conteos desde las proyecciones y escribe UmbralesProductosAWS.csv sin red. Se simulan licencias DaaS de un mes por organización. Los ingresos simulados no prueban ventas. Margen = tarifa USD × (1 − descuento) × (1 − 0,03) × 0,90. Umbral = techo((objetivo + fijo)/margen). Se descuenta el fijo mensual una vez. Una baja es una mensualidad no contratada. Los dos meses pendientes ilustran retraso, no anulación. Sin costes de datos externos, integración, mantenimiento, incidencias, empresa, tipo de cambio bancario o reembolsos medidos. Incremento de 88,64 € solo si procede en la situación personal y según el escenario de Revisión anticipada de licencias.
+python ComprobarProductosAWS.py --obtener
+Opcional, en copia de trabajo si se desea preservar las versiones del corte. Vuelve a leer las fuentes oficiales públicas y sustituye las tres proyecciones locales y la tabla de umbrales. Rechaza cambios del CSV oficial REPD, paginación incompleta y cambios de licencia de FTS. Un registro actualizado o retirado puede cambiar el resultado o impedir la réplica con red. Sin servicio persistente.
+
+Contratos de compradores · ComprasDatosUK.csv
+Tres versiones de dos adjudicaciones. Lectura manual de las tres URLs oficiales del propio CSV. En records se leyó records[0].releases[0] y en releases se leyó releases[0]. Extraer id, date, buyer.name, tender.title y descripción para alcance, awards[0].date, value.amount en GBP, suppliers[0].name y contractPeriod. En las dos versiones de CPT_24_26 se usó el importe adjudicado de 81000 en vez del campo tender.value.amount de 27000. No tratar cada fecha como un ingreso ni atribuir el cambio de fin contractual a una opción ejercida sin confirmación expresa. Tiempos locales del anuncio. Fuentes secundarias para localizar los ID
+https://opentenders.co.uk/tenders/cpt-24-26-government-technology-contracts-and-spending-database-2024-28-d980a5c5
+https://d3tenders.com/contract/?ocid=ocds-b5fd17-4e226aa4-ad76-462d-a84a-f8ac348bccb2
+No se usó una página de gastos agregados que contenía al menos una fecha posterior al corte. No hay un extracto de pagos atribuible a la variante AWS.
+
+VencimientosFTS.csv y ComprobacionCierresFTS.csv
+https://www.gov.uk/government/publications/open-contracting
+https://www.find-tender.service.gov.uk/apidocumentation/1.0/GET-ocdsReleasePackages
+https://www.find-tender.service.gov.uk/api/1.0/ocdsReleasePackages?updatedFrom=2026-11-02T00:00:00Z&updatedTo=2026-11-03T00:00:00Z&limit=100
+Día exploratorio completo, primer lunes de noviembre de 2026. Consulta por fecha de última actualización y filtro posterior por fecha del aviso 02-11. Cubre lo devuelto por esa ventana al consultar el 30-12, no necesariamente todas las publicaciones originales ni el estado de la base el día investigado. 5 páginas hasta agotar links.next, 439 avisos, 271 con etiqueta contract y fecha del día. Exigir estado active en contracts. Conservar última observación por OCID y contrato dentro del corte. 221 filas activas y 221 claves, de 190 avisos distintos. Identificadores y valores monetarios originales, solo amount si currency=GBP, fechas locales de endDate y maxExtentDate. Campo vacío cuando ausente, sin presuponer cero ni ausencia de posible renovación. Contrastar los diez contratos con fin inicial hasta el 30-11 consultando https://www.find-tender.service.gov.uk/api/1.0/ocdsReleasePackages/{ocid} mediante identificadores del CSV. Solo contar avisos publicados a partir del 03-11 y hasta el 29-12. Una actuación con otro OCID puede quedar fuera.
+Exploración del API. stages=contract y noticeId como parámetro de consulta devolvieron 400. La guía permite consulta por ID en la ruta y los filtros planning, tender y award. Se optó por todas las etapas y filtrar localmente. Las vistas HTML de ejemplo fallaron en el navegador de investigación. Se usaron los JSON oficiales.
+
+BateriasREPD.csv
+https://www.gov.uk/government/publications/renewable-energy-planning-database-quarterly-extract
+https://assets.publishing.service.gov.uk/media/6af42ff0a4004bdbe54e54a5/REPD_Publication_Q3_2026.csv
+SHA256 48e76c49f33a1090e78108d1ea9bfe689b35963ea3be1bb4f6516d038a5ff862. CSV de 5219160 bytes. Lectura con csv.DictReader, cp1252 y saltos de línea de campos entrecomillados. Del original de 14968 filas y 14967 Ref ID distintos se extraen todas las Battery, únicas en ese subconjunto. Cinco campos en orden Ref ID, Development Status (short), Installed Capacity (MWelec), Planning Permission Expired y Record Last Updated (dd/mm/yyyy). Hay 583 capacidades vacías y 11 con solo espacios, todas desconocidas. La fecha límite se usa como marca para revisión. No implica caducidad legal ni retirada del proyecto.
+Contraste adicional de dimensiones en memoria, fuera del script, con openpyxl.load_workbook en modo read_only. Pestaña REPD del Excel de 14969 filas incluida cabecera y 53 columnas. No se afirma igualdad celda a celda.
+https://assets.publishing.service.gov.uk/media/6af42ffdb83b3cae0d0a21c9/REPD_Publication_Q3_2026.xlsx
+SHA256 87811e249395a05b223db6855952334f425e66cc9a2106caea0e38fd9e5037ea
+https://assets.publishing.service.gov.uk/media/6a6cbdc00c36759b5ccaa305/REPD_Publication_Q2_2026.csv
+El enlace anterior del trimestre Q2 redirige al Q3 con la misma huella. No se ha estimado la transición trimestral. El portal de texto no pudo abrir los archivos y el lector local sin red no resolvía DNS. Se accedió a los datos oficiales por lectura directa autorizada en memoria.
+Las referencias comerciales y metodológicas se enlazan en Productos para AWS DaaS. Las consultas sobre el catálogo no identificaron licencias DaaS abonadas atribuibles al segmento. El índice web no cubre toda la oferta.
+
+Consultas efectuadas, además de navegación y verificación directa
+site:contractsfinder.service.gov.uk "Tussell" data subscription contract award data UK market intelligence public sector spend
+site:find-tender.service.gov.uk "Tussell" subscriptions contract award Tussell licence market intelligence
+site:contractsfinder.service.gov.uk subscription "renewable" UK planning intelligence Solar subscription RenewableUK EnergyPulse data
+site:find-tender.service.gov.uk subscription renewable energy database "data" solar Modo energy contract award battery software analytics UK
+site:gov.uk renewable energy planning database uk repd 2026 September 2026 downloads CSV latest changes energy data
+UK planning data tracker renewable energy pipeline storage postcode project tracking competitors REPD solar price subscription UK alerts price monthly cost
+"Tussell" data procurement "contract" "Award" Tussell licence 2026 Tussell Ltd market intelligence site:gov.uk
+"Tussell Ltd" "Tussell Licence" payments 2026 contract award procurement software council data
+"Tussell" subscription public sector annual procurement data council £ Tussell Ltd public sector data contract UK cost
+"EnergyPulse" "subscription" "RenewableUK" cost UK membership fees renewable project tracking data price annual "£"
+"Planning" "REPD" alerts UK batteries "£" subscription pipeline sites solar farms tracker alerts paid platform energy developers 2026 research
+site:gov.uk Find a tender notices "Open Government Licence" OCDS API download data public procurement licence Crown 2026
+site:find-tender.service.gov.uk "Open Government Licence" API data OCDS licensed
+site:gov.uk renewable energy planning database planning REPD data "Open Government Licence" Barbour ABI 2026 copyright data.gov.uk
+site:find-tender.service.gov.uk "Renewable Energy Planning Database" contract awarded Barbour ABI "value" 2026 monitoring
+"Renewable Energy Planning Database" "Award" Barbour ABI value contract contractsfinder government UK REPD Department for Energy Security DESNZ contract
+site:find-tender.service.gov.uk "OCDS" APIs Search Find a Tender outputs developer data licensing OGL UK reuse
+site:gov.uk procurement data "Find a Tender" OCDS API open data licensing free search notices services developer
+"REPD_Publication_Q2_2026.csv" "assets.publishing.service.gov.uk" UK Renewable planning databse Q2 2026 CSV github
+"REPD" "July 2026" "CSV" renewable-energy-planning-database-quarterly-extract Q2 csv asset 2026
+site:nationalarchives.gov.uk "open government licence" "commercially" acknowledge open government licence v3.0 commercial use includes information
+site:data.gov.uk "Find a Tender" notices "Open Government Licence" 2026 XML UK data OCDS archive tender notices
+site:tussell.com "contract expiries" customer case study contract expiry expiring public sector contract commercial renewal tender results saved
+site:tussell.com "case study" "expiring" tenders customers contract higher win rates UK framework contracts Toyota
+UK find a tender contract expiry tracker "free" opportunities contract end date alerts free renewals pipeline pricing expiring contracts UK CSV 2026
+UK government contracts expiry tracking notifications contracts pricing "£" contract expiry business software tender intelligence 2026 tracking tender contract expiry Stotles
+site:gov.uk "UK7" "maximum" "estimated" contract notice option period end details contract dates extension UK procurement act 2026
+site:find-tender.service.gov.uk "UK7" "extension" "Contract dates" UK7 contracts UK notice
+"REPD" BESS UK solar pipeline REPD dashboard free project "grid" capacity battery data England first published 2026 outdated data tracker
+"REPD" "battery" "2026" data planning approval development delays free tracker utility scale UK site:gov.uk
+site:aws.amazon.com/marketplace/pp procurement tender contracts UK tenders United Kingdom supply chain data public procurement Tussell lifecycle releases API data as a service
+site:aws.amazon.com/marketplace/pp/ UK energy renewable planning database BESS solar projects REPD "Data as a Service" UK intelligence renewable install project planning public data
+"ocdsReleasePackages" "ocid" API find tender service UK identifier "ocdsReleasePackages/" URL by notice OCDS contract award previous commercial tender how retrieve
+"Tussell" "TUSSELL LIMITED" spend payments government public data £ contracts UK SaaS annual contract purchase council subscription procurement spend supplier UK OpenContract spend transparency public invoices
+site:gov.uk "TUSSELL LTD" payments £ invoice transparency 25,000 supplier commercial SME data purchased public contract subscriptions spend 2026 Tussell Ltd
+"TUSSELL LIMITED" "contract" "£" site:bidstats.uk OR site:stotles.com OR site:contractsfinder.service.gov.uk OR site:find-tender.service.gov.uk
+UK "Tussell" "subscription" "£" invoice annual cost public authority gov.uk spend over £500 procurement database subscription 2026 Tussell limited
+"National Audit Office" "TUSSELL" site:nao.org.uk spending data payments 27000 2024 2025 payments over 25000 and transparency Tussell annual contracts
+site:nao.org.uk information "spend over" data £25,000 2024 national audit office July 2024 2025 public spending

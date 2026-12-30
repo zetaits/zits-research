@@ -6,7 +6,7 @@ confianza: baja
 filtro_1250: pendiente
 filtro_2000: pendiente
 tags: [estrategia]
-prioridad: 4
+prioridad: 5
 prueba: Verificar abono por beneficiario en un intermediario español o europeo antes del censo anual
 ---
 # Contrasplits

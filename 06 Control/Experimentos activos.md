@@ -1,11 +1,13 @@
 # Experimentos activos
 [[Panel de investigación]] · [[00 Inicio]]
 
-**Corte del 30 de diciembre de 2026** · [[Premios y capital inmovilizado]]. Sin mediciones en ejecución ni controles vencidos. Las capturas son puntuales y terminaron.
+**Corte del 30 de diciembre de 2026** · [[ZitsPriorArt y productos con demanda]]. Sin mediciones en ejecución ni controles vencidos. Las capturas son puntuales y terminaron.
 
 | Prueba | Estado | Inicio y próximo control | Dato decisivo |
 |---|---|---|---|
-| [[Contraste de premios por investigador]] | Propuesta sin iniciar | Próxima sesión y 01-04-2027 solo con datos adicionales | Dos historiales con abonos, intentos y horas. Separar premio y giro |
+| [[Validación retrospectiva de ZitsPriorArt]] | Prueba cerrada, sin servicio | 30-12-2026 · no repetir sin fuente mejor | 0/20 en cinco, 1/20 en diez. Falta cobertura |
+| [[Productos para AWS DaaS]] y [[Productos para Apify]] | Cortes terminados | Solo ante ventas demostrables o el control previsto de DaaS | Confirmar pago por conciliación de fechas y horas por operador |
+| [[Contraste de premios por investigador]] | Búsqueda sin series verificables | 01-04-2027 solo con datos adicionales | Dos historiales con abonos, intentos y horas. Separar premio y giro |
 | [[Concentración de premios PATROLL]] y [[Caja de contratos pequeños]] | Cortes cerrados | Diciembre 2025 a noviembre 2026 | 18 anuncios monetarios distintos y 57 lotes filtrados |
 | [[Revisión anticipada de licencias]] | Lectura cerrada | No sustituye a marzo | Sin atribución ni remesas nuevas |
 | [[Validación de regalías de documentos]] | Propuesta sin iniciar | Manual el 01-03-2027 salvo datos anteriores | Dos autores, seis meses, regalías sin incentivos y tráfico propio separado |
