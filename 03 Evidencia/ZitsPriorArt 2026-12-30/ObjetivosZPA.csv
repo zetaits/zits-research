@@ -1,0 +1,21 @@
+caso,objetivo,corte,publicacion,titulo,consulta,alternativa
+Z01,US7171629B2,2000-10-20,2007-01-30,Customizable web site access system and method therefore,web sites urls list sequence timed presentation,browser bookmarks slideshow automatic display duration
+Z02,US7287088B1,2000-10-06,2007-10-23,Transmission bandwidth and memory requirements reduction in a portable image capture device by eliminating duplicate image transmissions,portable digital camera image identifier upload bandwidth,photograph storage remote server thumbnail sharing
+Z03,US9661104B2,2011-02-07,2017-05-23,Method and apparatus for receiving presentation metadata,http streaming presentation metadata segment request,adaptive media manifest description client retrieval
+Z04,US8230105B2,2007-07-10,2012-07-24,Adaptive bitrate management for streaming media over packet networks,streaming media receiver report network bitrate,video bandwidth adaptation rate control feedback
+Z05,US7184339B2,2004-10-21,2007-02-27,"Semi-conductor component, as well as a process for the in-or output of test data",semiconductor memory test data input output cells,chip testing control registers memory circuit
+Z06,US8195878B2,2009-02-19,2012-06-05,Hard disk drive with attached solid state drive cache,hard disk solid state drive cache read miss,hybrid storage flash caching request memory
+Z07,US8319619B2,2004-04-15,2012-11-27,Stored vision for automobiles,automobile multiple cameras surrounding trip recording,vehicle panoramic image video journey recorder
+Z08,US11762224B2,2003-10-09,2023-09-19,Eyewear having extended endpieces to support electrical components,eyewear frame extended endpiece electrical components,eyeglasses temples electronic circuit mounted
+Z09,US12037004B2,2015-09-25,2024-07-16,Controlling driving modes of self-driving vehicles,self driving vehicle driving mode fault driver,autonomous vehicle control manual takeover failure
+Z10,US11134316B1,2016-12-28,2021-09-28,Integrated shopping within long-form entertainment,interactive video layer shopping product selection,television embedded object purchase merchandise
+Z11,US8112104B1,2003-12-08,2012-02-07,Adaptable communication techniques for electronic devices,wireless headset incoming text message notification,mobile telephone earphone messaging speech
+Z12,US12078870B2,2003-04-15,2024-09-03,Eyewear housing for charging embedded battery in eyewear frame,eyewear frame arm battery charging housing,spectacles rechargeable power supply case contacts
+Z13,US9020697B2,2012-03-14,2015-04-28,Vehicle-based multimode discovery,vehicle network device discovery connection zone,automobile communication terminal detection onboard
+Z14,US9147297B2,2012-03-14,2015-09-29,Infotainment system based on user profile,vehicle infotainment configuration user profile,automobile entertainment personalization settings
+Z15,US8793034B2,2011-11-16,2014-07-29,Feature recognition for configuring a vehicle console and associated devices,vehicle passenger identification zone console configuration,automobile occupant recognition preferences seat
+Z16,US9208155B2,2011-09-09,2015-12-08,Adaptive recommendation system,recommended list items user position recommendation,personalized ranking recommendations feedback display
+Z17,US8849707B2,2006-01-27,2014-09-30,Business-oriented search,internet search results buying selling entities,business matching buyers suppliers contact directory
+Z18,US8799083B1,2002-08-19,2014-08-05,System and method for managing restaurant customer data elements,restaurant mobile phone menu bill self checkout,dining wireless ordering payment terminal
+Z19,US8810803B2,2007-11-12,2014-08-19,Lens system,light projection pattern emitters cluster lenses,illumination array optical projector lens assembly
+Z20,US10521846B2,2008-01-16,2019-12-31,Targeted advertisement selection for a wireless communication device (WCD),wireless device motion targeted advertisement selection,mobile advertising movement location delivery
