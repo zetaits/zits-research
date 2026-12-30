@@ -1,0 +1,41 @@
+caso,metodo,consulta,estado,segundos,brutos
+P01,control,"""communication"" OR ""optimizing"" OR ""performance"" OR ""remote"" OR ""server"" OR ""unit""",ok,0.7973,400
+P01,asistida,"""communication"" OR ""optimization"" OR ""performance"" OR ""policy"" OR ""remote"" OR ""server"" OR ""unit""",ok,0.5486,400
+P02,asistida,"""ip"" OR ""network"" OR ""over"" OR ""quality"" OR ""service"" OR ""telephone"" OR ""throttling"" OR ""voice""",ok,0.1194,400
+P02,control,"""ip"" OR ""over"" OR ""quality"" OR ""service"" OR ""telephone"" OR ""voice""",ok,0.0621,400
+P03,control,"""business"" OR ""environment"" OR ""information"" OR ""tracking""",ok,0.1563,400
+P03,asistida,"""business"" OR ""folder"" OR ""information"" OR ""labor"" OR ""product"" OR ""tracking""",ok,0.2564,400
+P04,asistida,"""asymmetric"" OR ""communication"" OR ""conversation"" OR ""electronic"" OR ""platforms"" OR ""real"" OR ""time""",ok,0.7119,400
+P04,control,"""allows"" OR ""asymmetric"" OR ""communication"" OR ""conversations"" OR ""electronic"" OR ""multiple"" OR ""participation"" OR ""platforms"" OR ""real"" OR ""time"" OR ""two"" OR ""way""",ok,0.964,400
+P05,control,"""board"" OR ""module"" OR ""networking"" OR ""vehicle""",ok,0.6329,400
+P05,asistida,"""board"" OR ""command"" OR ""module"" OR ""network"" OR ""vehicle""",ok,0.5718,400
+P06,asistida,"""activity"" OR ""autonomic"" OR ""business"" OR ""data"" OR ""management"" OR ""subscriber""",ok,0.2201,400
+P06,control,"""activity"" OR ""autonomic"" OR ""business"" OR ""discrete"" OR ""management""",ok,0.1213,400
+P07,control,"""connections"" OR ""controlling"" OR ""device"" OR ""devices"" OR ""inter"" OR ""managing"" OR ""routing""",ok,1.3023,400
+P07,asistida,"""connection"" OR ""control"" OR ""device"" OR ""inter"" OR ""interface"" OR ""output"" OR ""routing""",ok,1.1198,400
+P08,asistida,"""account"" OR ""applications"" OR ""client"" OR ""devices"" OR ""server"" OR ""synchronizing""",ok,1.4669,400
+P08,control,"""application"" OR ""devices"" OR ""programs"" OR ""synchronizing""",ok,1.7169,400
+P09,control,"""media"" OR ""programming"" OR ""providing""",ok,0.2478,400
+P09,asistida,"""aggregator"" OR ""feed"" OR ""media"" OR ""programming"" OR ""publisher""",ok,0.1845,400
+P10,asistida,"""coding"" OR ""coefficients"" OR ""decision"" OR ""iterative"" OR ""quantized"" OR ""soft"" OR ""video""",ok,0.1299,400
+P10,control,"""264"" OR ""coding"" OR ""decision"" OR ""iterative"" OR ""mpeg"" OR ""soft"" OR ""video""",ok,0.1305,400
+P11,control,"""based"" OR ""commodity"" OR ""identification"" OR ""information"" OR ""personal"" OR ""program"" OR ""utilization""",ok,0.2386,400
+P11,asistida,"""commodity"" OR ""identification"" OR ""information"" OR ""personal"" OR ""storage""",ok,0.1319,400
+P12,asistida,"""agent"" OR ""computing"" OR ""distributed"" OR ""mobile"" OR ""parallel"" OR ""program""",ok,0.215,400
+P12,control,"""distributed"" OR ""methods"" OR ""parallel"" OR ""programming"" OR ""systems""",ok,1.5936,400
+P13,control,"""information"" OR ""moving"" OR ""receiving"" OR ""while""",ok,0.4356,400
+P13,asistida,"""device"" OR ""information"" OR ""movement"" OR ""sensor"" OR ""signal"" OR ""user""",ok,2.1482,400
+P14,asistida,"""data"" OR ""database"" OR ""engine"" OR ""field"" OR ""search"" OR ""sorting""",ok,0.2096,400
+P14,control,"""databases"" OR ""engine"" OR ""fly"" OR ""search"" OR ""searching"" OR ""sort""",ok,0.0799,400
+P15,control,"""allocation"" OR ""bandwidth"" OR ""fair"" OR ""layered"" OR ""multicast"" OR ""packet"" OR ""prioritization""",ok,0.1581,400
+P15,asistida,"""allocation"" OR ""bandwidth"" OR ""layered"" OR ""multicast"" OR ""packet"" OR ""priority""",ok,0.1142,400
+P16,asistida,"""acceleration"" OR ""distance"" OR ""sensor"" OR ""speed"" OR ""vehicle""",ok,0.2713,400
+P16,control,"""absolute"" OR ""acceleration"" OR ""moving"" OR ""sensor"" OR ""use"" OR ""vehicles""",ok,0.5826,400
+P17,control,"""ambient"" OR ""environment"" OR ""gps"" OR ""map"" OR ""resembling""",ok,0.1025,400
+P17,asistida,"""environment"" OR ""gps"" OR ""location"" OR ""map"" OR ""navigation"" OR ""structure""",ok,0.3338,400
+P18,asistida,"""location"" OR ""memory"" OR ""mobile"" OR ""photographic"" OR ""time""",ok,0.3342,400
+P18,control,"""memory"" OR ""photographic""",ok,0.1598,400
+P19,control,"""communication"" OR ""decoding"" OR ""signals"" OR ""transmission"" OR ""wireless""",ok,0.3344,400
+P19,asistida,"""blocks"" OR ""decoding"" OR ""signals"" OR ""symbols"" OR ""transmission"" OR ""wireless""",ok,0.2653,400
+P20,asistida,"""artistic"" OR ""coordinates"" OR ""maps"" OR ""navigation"" OR ""points""",ok,0.0857,400
+P20,control,"""artistic"" OR ""maps"" OR ""navigating""",ok,0.051,400
