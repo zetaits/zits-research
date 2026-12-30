@@ -3,6 +3,11 @@
 
 | Caso | Periodo y hecho verificable | Límite | Evidencia |
 |---|---|---|---|
+| Marco Venturini Autieri y Joonas | Marzo de 2025 y relato de 2020 · meses sin ventas de efectos | Sin serie de interfaz | [[ConsultasPond.txt]] |
+| Digatelier y Nekomaru | 2024 y 2025 inferido · nueve importes, solo un mes con incentivos cuantificados | Catálogos mixtos | [[SeriesCanva.csv]] |
+| Kristen Jancuk y Whimsy North | Enero 2019 y primer año respectivamente · 183,75 USD tras deducciones y 801,58 USD brutos | Audiencia previa y costes diferentes | [[ConsultasPatrones.txt]] |
+| Cookie Duncan | Agosto de 2024 a abril de 2025 · envío, revisión y publicación | Abono ND | [[ConsultasEditoriales.txt]] |
+| Dungeon Age y Plane Sailing Games | Balance de enero de 2025 y ejercicio 2025 · unas cuatro ventas por éxito maduro y 80 GBP anuales del canal respectivamente | Precios y costes ND | [[ConsultasEditoriales.txt]] |
 | Map the Xperience y HokkaidoWilds | 2018–2025 parcial y 2023–24 · desglose de Avenza | Canales previos, gastos comunes | [[ConsultasAvenza.txt]] |
 | Ant Media, OvenMediaEngine y Wowza | 30-12-2026 · doce precios de cuatro productos | Sin horas cobradas | [[PreciosAMI.csv]] |
 | Zhixiang Zhu y Fig Code Factory | 2025–26 · ventas del primero y 45,09 USD declarados en PayPal por el segundo | Productos distintos, sin serie por mes | [[ConsultasUnity.txt]] |

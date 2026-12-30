@@ -3,7 +3,7 @@
 
 > Índice automático de [[actualizar.py]]. Edita las fichas o el diario para actualizarlo.
 
-68 fichas. Para pistas sin ficha consulta [[Banco de hipótesis]].
+73 fichas. Para pistas sin ficha consulta [[Banco de hipótesis]].
 
 | Estrategia | Estado de la ficha | Alias | Revisión |
 | --- | --- | --- | --- |
@@ -14,6 +14,7 @@
 | [[Aportaciones por dependencias en thanks.dev]] | Baja prioridad | thanks.dev, Financiación automática por dependencias | 2026-12-30 |
 | [[Arbitraje CEX y DEX]] | Pendiente | — | 2026-12-28 |
 | [[Aura Finance]] | Pausado | — | 2026-12-28 |
+| [[Aventuras en PDF en DriveThruRPG]] | Pendiente | DriveThruRPG, Dungeon Age, Aventuras de rol originales | 2026-12-30 |
 | [[Betfair Exchange]] | Excluido por usuario | — | 2026-12-28 |
 | [[Cartas en custodia]] | Descartado para el objetivo | Fanatics Collect, Reventa en Vault, Cartas PSA | 2026-12-29 |
 | [[Cash and carry]] | Descartado para el objetivo | — | 2026-12-28 |
@@ -25,9 +26,12 @@
 | [[Contrasplits]] | Pendiente | Reverse split, Redondeo de fracciones, Round-up | 2026-12-29 |
 | [[Convertibles]] | Pendiente | — | 2026-12-28 |
 | [[Convex Finance]] | Simulado | — | 2026-12-28 |
+| [[Crucigramas para prensa]] | Baja prioridad | NYT crossword, New York Times Crossword, Crucigramas dominicales | 2026-12-30 |
 | [[Curve PegKeepers]] | Pausado | — | 2026-12-28 |
 | [[Derechos de suscripción]] | Pendiente | DSP, Derechos preferentes, Rights issue | 2026-12-29 |
+| [[Documentos en Canva Creators]] | En validación | Canva Creators, Canva Template Creator, Regalías por plantillas | 2026-12-30 |
 | [[Economías virtuales]] | Pendiente | MTGO, Magic Online | 2026-12-29 |
+| [[Efectos de interfaz en Pond5]] | Baja prioridad | Pond5, SFX de interfaz, UI sound effects | 2026-12-30 |
 | [[Encargos de interfaz en Expensify]] | Fuera de foco | Expensify App, MelvinBot, Expensify Help Wanted | 2026-12-29 |
 | [[Excedentes de automatización]] | Descartado para el objetivo | Excedentes PLC, Recompra de autómatas, SPS Ankauf | 2026-12-29 |
 | [[Financiación de perpetuos]] | Descartado para el objetivo | — | 2026-12-28 |
@@ -51,6 +55,7 @@
 | [[Microtareas y evaluación]] | Fuera de foco | — | 2026-12-28 |
 | [[Modelos exclusivos en MakerWorld]] | Baja prioridad | MakerWorld, Puntos exclusivos, Modelos STL gratuitos | 2026-12-30 |
 | [[Morpho Blue]] | Simulado | — | 2026-12-28 |
+| [[Patrones de tejido en Ravelry]] | Baja prioridad | Ravelry, Patrones de punto en PDF, Tejido digital | 2026-12-30 |
 | [[Pawns.app]] | Descartado para el objetivo | IPRoyal Pawns, tráfico residencial, compartir ancho de banda | 2026-12-29 |
 | [[Polymarket]] | Excluido por usuario | — | 2026-12-28 |
 | [[PoolTogether en Base]] | Pausado | — | 2026-12-28 |

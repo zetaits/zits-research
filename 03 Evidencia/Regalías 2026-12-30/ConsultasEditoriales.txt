@@ -1,0 +1,50 @@
+H36 y H37 · Consulta pública del 30-12-2026. Solo metadatos de publicación, normas, precios y declaraciones. Sin descargar productos, enviar propuestas, abrir cuentas, contactar, pagar ni iniciar seguimiento.
+
+H36 · Propuestas editoriales de crucigramas originales en inglés
+New York Times 2027 crossword puzzle submission payment rates December 1 2026 changes $ submission limits editorial closure
+site:nytimes.com 2027 crossword "three puzzles" submissions collaborations 2027 cycle limit additional rules puzzles
+site:nytimes.com crosswords international constructors non US crossword constructor payment policy on acceptance from abroad
+site:xwordinfo.com 2026 November Calendar crossword by author puzzles constructors November 2026
+site:xwordinfo.com/Sundays/2026 December 2026 authors October November 21 x 21 2026
+Crossword puzzle creator publishes number submissions acceptance rate actual New York Times construction blog 2025 acceptance submissions rejected earnings personal NYT 2026
+
+https://www.nytimes.com/2026/12/01/crosswords/2027-changes-to-crossword-submissions.html
+Everdeen Mason, 01-12-2026. Texto oficial indexado. Desde 2027 pasan a pagar 750 USD por 15×15 y 2.250 por 21×21 con independencia del número de publicaciones previas.
+https://puzzlesubmissions.nytimes.com/
+https://www.nytimes.com/article/submit-crossword-puzzles-the-new-york-times.html
+https://www.nytimes.com/puzzles/submissions/crossword
+Portal y guías indexadas, apertura directa limitada. Cerrado al corte. Ventanas 4–15 enero, 5–16 abril, 5–16 julio y 4–15 octubre de 2027. Tres pendientes de revisión a la vez. No se convierte la restricción simultánea en límite anual. Calidad lingüística y revisión humana. Sin confirmar tratamiento de coautorías, permisos de envío automatizado, admisión y cobro bancario desde España. No automatizar envíos.
+https://docs.google.com/spreadsheets/d/12HGynb2VpJR2akQPT7iCMUBXxqcwzmk3kJjic8F24Kk/htmlview/sheet?gid=0&headers=true
+Guía secundaria de especificaciones, fila de New York Times. Contrasta ventanas y precios. Los detalles de coautoría y tiempo de respuesta no prueban un abono.
+https://www.xwordinfo.com/Sundays/2026
+https://www.xwordinfo.com/Sundays
+FirmasDomingo.csv corresponde a las 30 filas consecutivas disponibles en la vista indexada anual desde el 04-01 al 26-07 de 2026, ambas incluidas. Calendario directo y petición de 2025 no accesibles, se omite agosto incompleto. La vista de recientes solapa enero a julio. No se ha sumado. El periodo se fijó por cobertura y se limita a domingos. Fechas de publicación, dimensiones y autores en el orden de cada firma, sin contenido de crucigramas. Asignar A1, A2, etc. por orden de primera aparición. Separar el apellido compartido del 29-03. A6 John Kugelman, A8 Michael Lieberman y A9 Rebecca Goldstein, tres apariciones cada uno. Para el reparto hipotético por mitad, A8 suma 2,5 equivalentes, A6 suma 2 y A9 suma 2. Se conservan cuatro formatos no estándar para calcular un escenario generoso de 2.250 USD a todos. Sin prueba de tarifas históricas, cobro ni reparto real.
+https://www.smith.edu/news-events/news/cookie-duncan-24-cracks-grid
+Smith College, 17-02-2026. Cookie Duncan presentó en agosto de 2024, recibió solicitud de cambios en noviembre y publicó el 24-04-2025. En la entrevista ya contaba con otra aceptación sin fecha de publicación. La universidad cita alrededor de 200 propuestas semanales frente a siete huecos para todos los formatos. Sin estimar tasa individual de un principiante ni tiempo de cobro.
+https://brightsprout.com/blog/crossword-scholarship-winner-interview-2025
+Entrevista de 2025 indexada. El autor relata 40 propuestas al Times hasta la primera aceptación. La página directa no respondió. Es un testimonio aislado.
+
+H37 · Publicación directa de aventuras originales en PDF sin impresión
+site:help.drivethrupartners.com payment earnings publisher exclusive 65% withdrawal PayPal royalties 30 days
+site:help.drivethrupartners.com Spain freelancer country partner Spain PayPal country digital sales publisher register countries no fees
+DriveThruRPG publisher monthly sales report 2026 postmortem system neutral random tables $ income blog sold months 2025
+site:drivethrurpg.com "Dungeon Age" "PDF" "Witches" $ Dungeon Age Joseph Lewis price adventure PDF
+site:josephrlewis.com 2026 Dungeon Age sales postmortem sales numbers new DriveThru 2026 adventure sales price Pay what you want profits
+
+https://help.drivethrupartners.com/hc/es/articles/12780800620823-Configurar-una-cuenta-de-socio
+https://help.drivethrupartners.com/hc/en-us/articles/15316083891351-Product-Approval-Checklist-for-New-Partners
+https://help.drivethrupartners.com/hc/en-us/articles/12780763956119-Partner-Verification-FAQ
+Cuenta de socio editorial, producto original y revisión de nuevos socios. La verificación suele requerir dos títulos públicos de pago y un mes desde la publicación del segundo. Se admite precio voluntario para ese cómputo. Las publicaciones comunitarias no cuentan. Sin alta personal ni prueba de liquidación desde España. Hipótesis de derechos propios y sin depender de propiedad intelectual de terceros.
+https://help.drivethrupartners.com/hc/en-us/articles/12780816206871-Exclusive-vs-Non-Exclusive-Partner-Accounts
+https://help.drivethrupartners.com/hc/en-us/articles/12780762436759-How-We-Pay-Your-Royalties
+65 % digital sin exclusiva y 70 % con exclusiva como referencias. Se usa 65 %. Guía de pago 11-02-2026. PayPal el día 1 si supera el mínimo configurado, cheques el 15. El saldo se habilita 30 días después de la venta para no verificados, 15 para verificados. Sin retirada manual inicial. Faltan comisiones de cobro, cambio y umbral individual. No confundir con liquidación por contenido comunitario ni ingresos de afiliación.
+https://help.drivethrurpg.com/hc/en-us/articles/33369972615319-Bestseller-Metals-and-How-to-Earn-Badges
+Guía de insignias de contenido comunitario. El recuento excluye ventas por debajo de 0,20 USD en esa guía. No se aplica esa tabla a la facturación de un socio editorial.
+https://legacy.drivethrurpg.com/product/565486/Kneel-Before-the-Goblin-King-for-Shadowdark-RPG
+https://www.drivethrurpg.com/en/product/354011/witches-of-frostwyck
+https://pages.drivethrurpg.com/pay-what-you-want-rpgs-how-it-works-our-top-picks/
+Producto de 12 páginas de Dungeon Age con precio sugerido 4,99 USD según ficha indexada. No asumir que todos pagan el importe sugerido. Witches se distribuye también en papel. Hay sustitutos de precio voluntario. No mezclar formatos.
+https://www.josephrlewis.com/2025/01/dungeon-age-sales-numbers/
+Joseph R. Lewis, enero 2025. Desde octubre de 2018 declara unos 25 productos, más de 7.500 unidades a lo largo de 74 meses. En una selección de aventuras exitosas de 25 a 100 ventas mensuales al principio, unas cuatro al mes por título tras tres meses. Máximo de estreno 130 copias en 2020. Anuncios en blog y redes, reseñas y rebaja puntual del catálogo a 0,45 USD. Títulos combinados y traducidos. No consta precio medio real por ejemplar ni rentabilidad por mes de toda la cartera.
+https://planesailinggames.com/post/2026-03-03-looking-back-at-2025/
+Plane Sailing Games, 03-03-2026. En 2025 declara 80 GBP atribuibles a DriveThruRPG frente a 2.073 GBP en todos los canales fuera de Kickstarter. Sin mezclar ingresos de eventos, venta directa o distribución física. Moneda original, sin asumir margen ni tipo de cambio.

@@ -37,7 +37,12 @@ Pistas para explorar. Ninguna acredita ingresos. Al promover una pista enlaza su
 | H30 | Herramientas de productividad para Unity | Contrastar ventas por puesto, descuentos y trabajo de compatibilidad fuera del lanzamiento | [[Herramientas de edición en Unity]] |
 | H31 | Asignación automática del presupuesto de patrocinadores por dependencias | Seguir un año de pagos y separar el saldo del proyecto del abono al autor | [[Aportaciones por dependencias en thanks.dev]] |
 | H32 | Contratos de mantenimiento por paquetes adoptados | Comprobar vigencia y reparto antes de estudiar horas | [[Mantenimiento con Tidelift]] |
-| H33 | Licencias de efectos sonoros originales de interfaz en Pond5 | Verificar admisión y cobro desde España. Buscar dos catálogos pequeños con ventas por efecto fuera de promociones. Parar si solo hay cifras de música o rodajes | Nueva · siguiente exploración |
-| H34 | Regalías por uso de plantillas de documentos en Canva Creators | Revisar admisión en España y liquidaciones por uso de plantillas. Separar encargos particulares y promoción propia | Nueva · contraste de regalías por uso |
+| H33 | Licencias de efectos sonoros originales de interfaz en Pond5 | Verificar admisión y cobro desde España. Buscar dos catálogos pequeños con ventas por efecto fuera de promociones. Parar si solo hay cifras de música o rodajes | [[Efectos de interfaz en Pond5]] |
+| H34 | Regalías por uso de plantillas de documentos en Canva Creators | Revisar admisión en España y liquidaciones por uso de plantillas. Separar encargos particulares y promoción propia | [[Documentos en Canva Creators]] |
+| H35 | Patrones digitales de tejido | Medir costes de muestra y pruebas delegadas frente a ventas fuera de lanzamiento | [[Patrones de tejido en Ravelry]] |
+| H36 | Propuestas editoriales de crucigramas | Comparar honorarios por formato con firmas por autor, rechazos y plazos | [[Crucigramas para prensa]] |
+| H37 | Aventuras originales de rol en PDF | Medir ventas por referencia madura y precio efectivo sin impresión ni preventa | [[Aventuras en PDF en DriveThruRPG]] |
+| H38 | Plantillas web de pago en Framer Marketplace | Distinguir licencias vendidas desde el catálogo, afiliación y encargos de personalización. Buscar dos historiales con soporte medido y salida a España | Nueva · primera comprobación |
+| H39 | Venta a plazos de dominios genéricos mediante Afternic | Contrastar ventas efectivas por cartera incluida la parte sin vender, renovación, impago y plazo de abono. Parar si el inventario sin salida excede 125 o 200 € | Nueva · sin adquirir dominios |
 
 Las referencias FBA y WFS aportadas por el usuario inspiran H01. Sin acceso personal ni rendimiento verificado. AHC074 de AtCoder exige residencia japonesa para la final presencial. Buscar otras convocatorias H04. Ver [[ConsultasCanales.txt]]. Las posibilidades condicionadas a una futura residencia no integran la caja actual.

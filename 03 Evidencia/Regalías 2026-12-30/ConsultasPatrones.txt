@@ -1,0 +1,69 @@
+H35 · Patrones originales en PDF para Ravelry · España · 30-12-2026
+Consulta pública sin registro ni compra. No hubo publicaciones, pruebas físicas, presupuestos solicitados ni ingresos propios. Datos en USD salvo mención. Cambio supuesto de 0,90 EUR/USD. Herramienta de búsqueda y páginas públicas, sin scripts ni capturas recurrentes.
+
+DISTRIBUCIÓN Y OPERADORES
+https://docs.google.com/spreadsheets/d/1r6vyEJsoKZ3FgUHcSPRR9hiG4LSTOdhrde_O3XxsIGA/edit
+DistribucionPatrones.csv transcribe las filas 9–69 de enero de 2019, no son meses sucesivos. Desde cada umbral hasta el siguiente sin incluirlo, última fila abierta. 10.460 vendedores con 2.202.109 USD. Al intentar excluir empresas de hilo y editoriales mediante la página individual y el tamaño del equipo, 10.059 con 2.046.125 USD. Sin vendedores a cero. La suma de los 61 tramos coincide con 10.059 y todas las acumuladas cuadran en orden inverso. De los incluidos, 7.277 (72,34 %) por debajo de 50 USD, 304 con al menos 1.000 USD. Un mes antiguo, no probabilidad de éxito actual ni cuota orgánica. No se encontró una serie mensual reciente de dos operadores sin audiencia.
+https://www.mediaperuana.com/blog1/noonesgettingrich
+https://www.mediaperuana.com/blog1/designerincome
+Kristen Jancuk enlaza la tabla original. Enero 2019, 212 USD en el primer relato, 212,75 en el segundo y 183,75 tras IVA, PayPal y Ravelry en el primero (165,38 EUR antes de producción al cambio supuesto). Declara 3.400 seguidores en Instagram y 762 suscriptores. En 2019 a media jornada, 921 ventas de patrones en todos sus canales. Ingresos conjuntos 7.910,30 USD y resultado 4.647,13 incluyendo cursos, patrocinio y encargos. No imputar todo a Ravelry.
+https://www.whimsynorth.com/year-in-review-how-i-made-money-through-knitting/
+https://www.whimsynorth.com/how-i-made-1766-knitting-in-november-2020/
+Whimsy North declara 801,58 USD brutos en Ravelry el primer año, 60,12 EUR por mes al dividir por doce. Las primeras ventas incluyeron contactos de Instagram. Noviembre 2020, 1.102,86 USD entre Ravelry y Etsy sin desglose preciso, Pinterest principal fuente del blog, algunos meses sin beneficio.
+https://crochetpreneur.com/passive-income-report/
+Contraste de ganchillo. En 2021–2022, unos 80 patrones en varios canales previos. Ravelry 3.545,22 USD, gasto asignado 131,92. (3545,22 − 131,92) × 0,90 / 24 = 128 EUR/mes antes de costes compartidos y otras deducciones. También hubo web, campañas y asistente de Pinterest. Sin comprobantes bancarios en estos casos.
+
+ACCESO Y ALTERNATIVAS
+https://www.ravelry.com/contact?about=designer&question=id_like_to_add_a_pattern_or_be_set_up_as_a_designer_on_ravelry
+https://www.ravelry.com/help/search?query=selling+patterns
+https://www.ravelry.com/tour/designers-welcome
+https://www.ravelry.com/designers/emmaknitty
+Alta de la primera ficha en Contributions y luego tienda. Cobro por PayPal y entrega de PDF por email o biblioteca. La visita guiada es antigua. Emmaknitty se identifica como diseñadora en España, sin acreditar abonos. No se confirma alta personal ni plazo efectivo de cobro.
+https://www.ravelry.com/patterns/library/escalinata-beanie
+https://www.ravelry.com/patterns/library/basic-beanie-71
+Escalinata Beanie, diciembre de 2020, 6 USD y 120–170 yardas, probado, gráficos e instrucciones. Extracto indexado, apertura directa fallida. Basic Beanie, julio de 2022, gratuito, tres tallas y cuatro grosores. No convertir proyectos en unidades vendidas.
+
+TRABAJO DELEGADO
+https://www.polinarysoup.com/sample-knitting
+https://knitjulep.com/knitting-technical-editing-services/
+https://www.jeanettesloandesign.com/test-sample-knitting
+https://www.mediaperuana.com/blog1/2015/3/22/guide-to-test-knitting
+Polinary Soup anuncia 0,24 USD/yarda sencilla, 0,28 compleja y fotos para aprobación. Materiales y envío aparte. KnitJulep 35 USD/h, mínimo una y 1–2 h orientativas para accesorios sencillos, unos diez días de plazo usual. Pide foto de muestra. Edición y prueba son distintas. Sloan coordina probadores externos y correcciones por correo o grupo. Jancuk describe publicar sus fotos en Ravelry con autorización y atribución. No asumir licencia comercial de fotos de aprobación ni disponibilidad gratuita de probadores. Falta pactar destino externo de la muestra. Corregir tallajes, puntos erróneos, responder consultas y mantener el PDF son tareas del diseño sin horas verificadas.
+Ejemplo hipotético de gorro sencillo de 150 yardas. Muestra 36 USD y edición 35–70 USD = 63,90–95,40 EUR antes de hilo, envío, pruebas, fotos comerciales, correcciones y costes de negocio. A pérdida íntegra sin ventas, dos diseños al extremo bajo cuestan 127,80 y cuatro 255,60. Tres al extremo alto 286,20. Límites respectivos 125/200 sobre 1.250/2.000. Con uno al mínimo y 30 EUR mensuales sin ingresos se superan al mes 3/5. Sin recuperación probada.
+
+CÁLCULO COMERCIAL
+https://www.ravelry.com/content/stores/fees
+https://littlemissdropstitch.co.uk/2025/02/23/pattern-profits-earnings-on-ravelry-etsy-lovecrafts/
+https://www.paypal.com/es/business/paypal-business-fees
+Tarifario oficial de Ravelry sin acceso público comprobado, enlace redirigido a inicio de sesión o error. 3,5 % hipotético por referencia de vendedora del 23-02-2025 en tramo de 30–1.500 USD. Verificar IVA, tarifa vigente y liquidación antes de publicar. PayPal España, otras transacciones comerciales 2,90 %, adicional de 1,99 % si comprador de fuera del EEE salvo Reino Unido, fijo de 0,30 USD en esa divisa, conversión saldo Business 3 % sobre cambio base. Retirada local estándar sin comisión adicional si ya convertido.
+Supuesto de comprador de EE. UU., una copia por pedido y 6 USD antes de IVA. [6 × (1 − 0,035 − 0,029 − 0,0199) − 0,30] × 0,90 × 0,97 = 4,5366318 EUR. Ventas = techo((objetivo + fijos + lanzamiento del mes) / margen). Para 100/800 EUR sin fijos 23/177 copias, con 30 EUR hipotéticos de fijos 29/183. Con 30 y una nueva muestra con edición al mínimo al mes, 43/198, al extremo alto 50/204. No se han deducido impuestos, devoluciones ni partidas aún desconocidas. Mismas unidades en ambas bancas. Con 30 y sin estreno, facturar 174/1.098 USD habría requerido situarse entre los 1.123–1.390 / 275–287 vendedores que llegaron a esos umbrales según los tramos de enero de 2019. No mide cobros ni un techo.
+Parar antes de producir. Exigir acuerdo íntegro de prueba y fotografía sin tarea física, costes bajo el filtro y seis meses de ventas orgánicas, incidencias y liquidaciones por dos creadores nuevos fuera de lanzamientos. Sin datos para reinversión, meses a cero o caída histórica.
+
+CONSULTAS
+"Ravelry" "income report" pattern sales March knitting designer Jan 2025 2026 number of patterns monthly income
+"Ravelry" designer monthly sales "patterns" knitting "income report" sales monthly designer transparency income 2024
+"knitwear designer" "Ravelry" "sales" income pattern sales January February full year transparency financial breakdown January designer blog income
+site:ravelry.com sell pattern fees designer PayPal processing Ravelry pro fee sales VAT Spain EU patterns
+site:ravelry.com "pattern" design guidelines photo permission pattern Ravelry sample knitting "photos" must pattern photographed AI
+site:ravelry.com pro how to sell PDF patterns designer ravelry getting started fees paid 2026 seller support
+"Ravelry" "fees" 3.5% "1500" sell patterns site:ravelry.com/pro OR site:ravelry.com/help OR site:ravelry.com/wiki OR site:ravelry.com/advertisers
+site:ravelry.com "VAT" Pattern sales European Union VAT designer PayPal Ravelry 2025
+site:ravelry.com/help/search "permission" pattern pictures use other people project photos designer
+Ravelry fees changes 2026 2025 2024 sell patterns rates percentage 30 usd $1500 $10000 3.5% Ravelry pro fee breakdown
+sample knitting knitting pattern freelance "per yard" price rate knitting designer photographer photos test designer knitting sample knitter hat socks services rates
+knitting design "sample knitting" "photography" fee rates designer sample knitting designer services provide photos knitting Spain freelance sample knitting price
+knitting pattern designer test knitting "photos" rights pattern listing tester rates for designers tech editor hat knitting flat fee USD
+"Ravelry: $" "income" patterns Ravelry Etsy income report crochet designer designs January February PDF knitting design blog breakdown
+"Ravelry sales" "month" designs breakdown "income" sell patterns no marketing knitwear earnings 2026 2025
+"I sold" "on Ravelry" "patterns" first year sales statistics without promotion how many page sales Ravelry  knit designers income blog
+Ravelry Casey 2025 2026 sales statistics dataset "designers" January Ravelry $1000 breakdown independent designers report site:docs.google.com OR site:ravelry.com OR site:reddit.com
+site:ravelry.com/patterns/library "beanie" "€6.00" "Spanish" knitting hat yarn 150 yards PDF hat Spain
+site:ravelry.com "simple hat" ribbed hat beanie "free" 150 yards English español beanie
+site:ravelry.com/patterns/library "beanie" "This pattern is available as a free Ravelry download" DK 150 yards easy hat knit pattern
+site:ravelry.com "permission" project photos "request" pattern page designer permission use photos
+site:ravelry.com "test knitters" "photos" "permission" used with permission hat knitted pattern testers pictures
+"photos" "permission" test knitters "Ravelry" pattern pages photographs designer website use permission test knits photos rights design knitting agreement
+site:ravelry.com/contact "designer" purchase pattern payment refunds direct paypal Ravelry downloads first
+"Ravelry" "designers" sales "data" January 2024 2025 Ravelry Casey spreadsheets designers gross revenue 2019 updated statistics 2026
+site:ravelry.com/contact "designer" purchase pattern payment refunds direct paypal Ravelry downloads
+site:ravelry.com/designers "Spain" designs España "Ravelry" Madrid knit designer España sale hat knit Barcelona

@@ -1,6 +1,12 @@
 # Catálogo de evidencia
 [[00 Inicio]] · [[Liquity - Auditoria del operador]]
 
+## Regalías y frecuencia de cobro · 30-12-2026
+[[Regalías y frecuencia de cobro]] · [[Del uso al cobro]] · Desde `Regalías 2026-12-30` ejecutar `python MedirRegalías.py` sin red. [[MedirRegalías.py]] comprueba las cuatro muestras y genera [[EscalaRegalías.csv]] y [[CajaPlantillas.csv]].
+
+- [[ConsultasPond.txt]] · [[DuracionesPond.csv]] · [[ConsultasCanva.txt]] · [[SeriesCanva.csv]] · [[Validación de regalías de documentos]].
+- [[ConsultasPatrones.txt]] · [[DistribucionPatrones.csv]] · [[ConsultasEditoriales.txt]] · [[FirmasDomingo.csv]].
+
 ## Distribución y cobros recurrentes · 30-12-2026
 [[Distribución y cobros recurrentes]] · [[Contraste de distribución]] · Desde `Distribución 2026-12-30` ejecutar `python MedirDistribución.py` sin red. [[MedirDistribución.py]] verifica los precios y genera [[UmbralesDistribución.csv]] y [[ProyectosThanks.csv]].
 

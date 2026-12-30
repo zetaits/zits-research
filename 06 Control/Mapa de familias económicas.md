@@ -4,6 +4,11 @@
 ## Cobertura y vías de entrada
 | Familia | Situación | Pregunta útil |
 |---|---|---|
+| Licencia de efectos sonoros | [[Efectos de interfaz en Pond5]] | ¿Cuál es la regalía tras suscripciones y descuentos por efecto y mes? |
+| Reparto por uso de plantillas | [[Documentos en Canva Creators]] | ¿Qué queda sin incentivos y difusión propia? |
+| Instrucciones con muestra externalizada | [[Patrones de tejido en Ravelry]] | ¿Se recupera el coste completo de probar y fotografiar el diseño? |
+| Compra editorial por aceptación | [[Crucigramas para prensa]] | ¿Cuántas propuestas revisadas acaba cobrando cada autor? |
+| Publicación digital de aventuras | [[Aventuras en PDF en DriveThruRPG]] | ¿Cuántas ventas quedan por título maduro a precio efectivo? |
 | Cartografía digital especializada | [[Mapas en Avenza]] | ¿Admite editores y mapas de España? |
 | Licencia por hora en infraestructura del comprador | [[Licencias AMI por hora]] | ¿Cuántas horas se cobran tras pruebas y descuentos? |
 | Financiación por adopción de dependencias | [[Aportaciones por dependencias en thanks.dev]] y [[Mantenimiento con Tidelift]] | ¿Qué recibe una persona y qué ocurre si cierra el programa? |

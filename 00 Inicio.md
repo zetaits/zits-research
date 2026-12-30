@@ -2,6 +2,9 @@
 **30 de diciembre de 2026** · Ingresos digitales · Banca de 1.250–2.000 €
 
 > [!summary] Última decisión
+> [[Regalías y frecuencia de cobro]] · Explorar H38 y H39 sin gasto. Conservar DaaS en primer lugar y añadir [[Validación de regalías de documentos]] en segundo. Ninguna de 73 fichas supera aún todos los filtros.
+
+> [!info] Decisión anterior del 30 de diciembre
 > [[Distribución y cobros recurrentes]] · Cerrar Avenza y Tidelift. AMI y Unity esperan evidencia de ventas. Explorar H33 y H34 sin gasto. Mantener [[Control de licencias DaaS]]. Ninguna de 68 fichas acredita todos los filtros.
 
 > [!info] Decisión anterior del 30 de diciembre
@@ -57,6 +60,7 @@ Gestión desde el ordenador, sin captar clientes ni manipular mercancía. Se adm
 - [[ZitsKeepers - Cartera de protocolos]] · [[Liquity V2]], [[Compound III]] y seis protocolos adicionales. En pausa.
 
 ## Historial de decisiones
+- 30-12-2026 · [[Regalías y frecuencia de cobro]]
 - 30-12-2026 · [[Distribución y cobros recurrentes]]
 - 30-12-2026 · [[Canales con demanda propia]]
 - 30-12-2026 · [[Explorar o profundizar]]

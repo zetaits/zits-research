@@ -2,7 +2,7 @@
 [[Panel de investigación]] · [[00 Inicio]]
 
 ## Para continuar
-[[Distribución y cobros recurrentes]] · H28–H32 revisadas. Explorar H33 y H34. Mantener [[Control de licencias DaaS]] como comprobación condicionada. Sin observaciones automáticas.
+[[Regalías y frecuencia de cobro]] · H33–H37 revisadas. Explorar H38 y H39. Mantener [[Control de licencias DaaS]] y añadir [[Validación de regalías de documentos]] como segunda comprobación condicionada. Sin observaciones automáticas.
 
 1. [[Como continuar]] da la última decisión y la siguiente prueba.
 2. [[Mapa de familias económicas]] y [[Banco de hipótesis]] guían el descubrimiento.

@@ -1,0 +1,87 @@
+H34 · 30-12-2026 · Plantillas de documentos en Canva Creators
+Consulta pública sin solicitud, alta, publicación, gasto ni contacto. No se accedió a paneles ni a extractos de cobro. Importes de terceros declarados antes de verificar costes y retenciones. El CSV separa regalías identificadas de ingresos mezclados. ND no significa cero.
+
+Acceso desde España y remuneración
+https://www.canva.com/es_es/creators/
+https://www.canva.com/es_es/creators/templates/
+https://www.canva.com/es_es/help/canva-creators-program/
+https://www.canva.com/creators/apply
+La web española invita a candidaturas internacionales de plantillas. Pide enlace público a 5–10 diseños originales de calidad y variedad de formatos. Incluye documentos, currículums, presentaciones y membretes. El programa de plantillas se describe en beta y la respuesta puede tardar un par de meses. Pausa específica para elementos. El formulario lleva a inicio de sesión. Sin confirmar selección de país, alta personal ni admisión. Canva revisa los envíos y ofrece distribución interna sin gestión ordinaria de compradores ni cuota de producción general.
+El fondo mensual depende de los ingresos por suscripción. Se consideran usos de plantillas gratuitas y Pro, como descargar, imprimir o presentar. Fondo confidencial y sin tarifa pública fija por descarga. No inferir una licencia nueva por cada clic.
+https://www.canva.com/en_gb/help/creators-earnings-cora/
+Si una referencia de Cora contribuye al diseño publicado, el creador puede recibir regalías del fondo ordinario. Puede haber varios creadores. Separar compensación por entrenamiento de modelos. No extrapolar sin cambios datos de 2024.
+https://www.canva.com/policies/contributor-agreement/
+Acuerdo efectivo 14-01-2026, consultado en su variante indexada. §§2–4. Se requiere autoría humana original y derechos. No admite contenido generado por IA. La licencia de una plantilla aceptada tiene exclusividad de tres años desde el envío frente a plataformas de diseño rivales cuando el usuario utiliza allí el diseño. Los elementos ajenos a la biblioteca se deben aportar como gratuitos. Licencias deduplicadas. Canva puede cambiar el modelo y los plazos, descontar reembolsos, recuperar excesos y practicar retenciones. El enlace contractual al detalle de regalías devolvió ayuda genérica.
+https://www.canva.com/es_es/help/set-up-payout-details/
+https://trolley.com/platform/global-payout-network/
+El acuerdo menciona saldo del mes anterior superior a 10 USD. La ayuda operativa distingue mínimo tras retención de 25 USD para wire y 10 para otros medios. La vía bancaria local puede diferir de una transferencia SWIFT. Usar 25 como supuesto conservador en CajaPlantillas.csv. Formulario W-8 o W-9 aplicable y método por Trolley. Envío previsto hacia el 15 o antes, sin garantía del día de recepción. Banco en moneda local o PayPal en USD. Trolley muestra ruta local EUR para España. Sin abono, comisiones de cambio ni retención individual verificados. El umbral impide equiparar devengo y cobro.
+
+Alternativas y demanda
+https://www.canva.com/es_es/curriculums/plantillas/
+https://www.canva.com/es_es/curriculums/plantillas/profesores/
+https://www.canva.com/es_es/curriculum-ia/
+La propia biblioteca ofrece CV por profesión. El título de la página de docentes anuncia más de 152 plantillas y la muestra incluye otros formatos. Indicador de oferta, no cifra de unidades únicas ni demanda. Canva también ofrece generación asistida de CV.
+https://europass.europa.eu/es/what-europass
+https://europass.europa.eu/es/create-europass-cv
+Europass gratuito permite CV en 31 idiomas. Ninguna ventaja probada en CV genérico. Una variante por profesión solo merece otra prueba si hay uso orgánico pagado defendible.
+
+Terceros · importes mensuales en SeriesCanva.csv
+Digatelier, artículos en inglés de 2024. Las dos páginas directas fallaron o no mostraron contenido. Se usó el texto completo indexado hace cinco meses, con fechas originales tal como figuran y meses identificados por el relato. Confianza baja.
+https://digatelier.nl/how-i-made-51707-in-my-first-month-as-an-official-canva-creator/
+Desde 10 de junio, 55 plantillas requeridas por dos actividades de 30 y 25. Declara tráfico del propio Canva. Del total de 517,07 USD, 450 son dos bonos de 250 y 200 (87,03 %), solo 67,07 USD se atribuyen a regalías. Desglose de 13,36 USD por 195 exportaciones gratis y 53,70 USD por 273 Pro, suma 67,06, un céntimo menos que el total declarado. No se separan documentos. No se extrapola a mes completo.
+https://digatelier.nl/canva-creator-income-report/
+Julio, 337,12 USD con un bono sin cifra separada. Unos diez pines diarios en Pinterest. No se atribuye el total a uso orgánico.
+https://note.com/nekodesign/n/n14e5bcb96360
+Nekomaru, japonés, 09-01-2026. Aunque el título habla de seis meses, enumera siete de junio a diciembre. Se conserva cada observación, 2025 inferido. Declara crear a diario y atribuye el pico de diciembre a Año Nuevo. No separa documentos, incentivos, promoción, gastos ni liquidaciones. No asumir independencia del canal.
+https://www.ecb.europa.eu/stats/exchange/eurofxref/shared/pdf/2025/12/20251231.pdf
+Cambio único del 31-12-2025 de 184,09 JPY/EUR como referencia ilustrativa, no conversiones efectivas. Suma 324400 JPY, diciembre 53,33 %. Media 251,74 EUR, mediana 135,80, peor 7,60, media sin diciembre 137,07. Cuatro de siete importes equivalen al menos a 100 y solo diciembre a 800. No son resultados netos.
+https://note.com/sakiiiii_afsnf/n/n75695d6d200e
+Saki, Office SATSUKI, 31-10-2026. Diseño empresarial. Aceptación final de marzo, 72 plantillas al terminar julio y 82 en octubre. Publica 1, 2 y 7 adicionales en agosto, septiembre y octubre. Cuatro de esas diez eran presentaciones. Menciona retos remunerados y pide seguidores. Sin liquidaciones. La apertura de https://www.canva.com/p/office-satsuki-works/ falló.
+https://www.creatortoolkits.in/blog/canva-creator-program-earnings.html
+Naveen Kodali, 05-10-2026. Excluir sus 467,18 USD de regalías en 2025 y 234,93 USD de enero a agosto de 2026. Declara 246 gráficos de elementos y canal en YouTube. No es el producto evaluado.
+
+Sensibilidad y parada
+0,90 EUR/USD supuesto en ambas bancas. Sin costes ni retenciones hacen falta al menos 111,12 y 888,89 USD redondeados al céntimo superior para 100 y 800 EUR. La relación histórica de Digatelier de 67,07/468 USD por exportación equivale a 60,36 EUR totales. Redondear hacia arriba (objetivo + costes en EUR)/(0,90 × 67,07/468) da 776 y 6203 exportaciones sin costes. Con 30 EUR mensuales ilustrativos serían 1008 y 6436. Si se usara solo la relación gratis de 13,36/195 sin costes serían 1622 y 12975, solo Pro de 53,70/273 serían 565 y 4519. No hay un techo comprobado de ingresos ni tarifa actual por uso.
+Sin compra de inventario ni motivo acreditado para comprometer banca. Seis meses sin ventas y 30 EUR mensuales hipotéticos de explotación supondrían 180 EUR (14,4 % de 1250 y 9 % de 2000). En ese escenario se superan los límites 125 y 200 al quinto y séptimo mes respectivamente. No es un coste exigido ni una pérdida histórica. Riesgo común de rechazo, ajustes y pérdida de distribución. Horas, costes iniciales, pérdida por plantilla, exposición simultánea y recuperación desconocidos. No asignar una caída nula. Parar ante falta de dos catálogos con datos de uso de documentos por mes, bonos y tráfico externo separados, cobros, costes y horas. Antes de producir exigir 100 EUR mensuales tras costes y mantenimiento ligero demostrados en comparables.
+
+Consultas efectuadas, además de navegación por documentos y fichas
+site:canva.com Canva Creators España admisión 2026 creador de plantillas regalías España portfolio solicita unirte
+site:canva.com Canva template creators applications 2026 Spain Spanish open 2026 join creator royalties applications closed
+site:canva.com Canva template royalties creator template earnings pool payouts 2026 changes algorithm royalty payment
+site:canvacreatorsupport.zendesk.com royalties template creators 2026 payouts thresholds Canva export policy payouts royalties template creator
+"Canva Creator" ingresos mensuales regalías "plantillas" mi experiencia cuánto gano Canva España 2026 ventas exportaciones -Etsy
+"Canva Creator" My actual earnings as an official template creator Canva monthly earnings royalties templates July August month creator program earnings -Etsy -Pinterest
+site:canva.com "Creator" royalties payment method payout "PayPal" royalties 2026 bank transfer "Canva" Tipalti Spain templates
+site:canva.com payment creators methods "Spain" withholding royalty tax rate Canva creator earnings Spain tips Tipalti 2026
+site:note.com "Canva公式クリエイター" 月 収益 テンプレート 収益公開 報酬 2026 1月 2月 金額
+site:note.com Canvaクリエイター 収益 公式 収入 公開 ロイヤリティ 実績 収益額 収益報告 月
+"criador" "Canva Creators" ganho ganhos reais "meus" templates 2026 quanto recebi mês de janeiro templates programa royale
+"Canva Creators" royalty "penghasilan" template Canva Creator penghasilan bulan pertama template berapa dolar pengalaman saya template 2026
+site:digatelier.nl "Canva Creator" income report earnings month second third royalties template export creator digatelier
+site:canva.com/es_es "España" "Canva Creators" plantillas candidatos España convocatoria portafolio diseños españoles inscripción
+site:canva.com/policies "Royalties" Creators Model pool templates free distribution 2026 contributors royalty rate exports monthly pool
+site:note.com "Canva公式クリエイター" 月分 収益を公開 金額 収益 何円 1月 2月 3月 4月 Canva テンプレート クリエイター -ねこまる
+site:note.com/nekodesign 収益 Canva公式クリエイター 2026年 1月 2月 3月 円 収益データ
+site:ecb.europa.eu JPY 31 December 2025 euro foreign exchange JPY 2025 31 Dec 2025 ECB yen
+site:trolley.com Spain EUR payouts method bank Spain SEPA countries supported EUR Spain receiving payouts
+site:canva.com "Canva Creators" "Spain" template Creator Spain creators program creator selected creator program Spain plantilla paises community
+site:canva.com/es_es diseñadores "España" programa Canva Creators España español creadores plantillas equipo diseñadores españoles
+site:canva.com/es_es plantillas de currículum modelos gratis "plantillas" miles currículum plantillas de informe gratis negocios modelos
+site:canva.com/es_es "regalías" "impuestos" "España" retención creador regalías Creators Australia
+site:digatelier.nl/canva-creator-income-report/ "second month" passive income templates amount exports earned
+site:trolley.com Spain EUR local payout Spain EUR countries PayPal available Trolley bank payment methods Spain EUR locale
+site:canva.com "Canva Creators" "Spain" bank transfer minimum Spain payment currency EUR exchange fee %
+site:canva.com/es_es/help/ "10 USD" "25 USD" "mínimo" Canva Creators regalías transferencia método comisiones monedas
+site:canva.com "Creators" "Creators royalties" withholding Australian royalties US royalties template payments change update 2026 creator payout royalties terms
+site:canva.com/es_es/curriculums/plantillas/ "plantillas" "Filtros" Canva plantillas currículum curriculum número
+site:canva.com/es_es/plantillas/s/curriculum-sin-experiencia/ "plantillas" "Filtros" resultados número diseños
+site:digatelier.nl/how-i-made-51707-in-my-first-month-as-an-official-canva-creator/ earnings how many bonuses templates posted dollars
+site:europass.europa.eu/es create europass cv gratis crear currículum herramientas EU creación plantillas documentos español
+site:canva.com "Creator" creator royalties templates calculation payout threshold royalties creator actual details exports 2026 Canva Creadores fee costs Canva Free membership required creator templates Pro account
+site:canva.com "template creator" "applications" "closed" 2026 template creator application form for creators paused Spain applications still accepting submissions templates
+
+Contraste independiente consultado el 30-12-2026
+https://canva.com/help/article/set-up-payout-details
+La ayuda en inglés precisa el umbral por tipo de transferencia y detalla la vía en moneda local.
+https://www.reddit.com/r/canva/comments/1f3lvap/canva_template_creator_pay/
+Comentario de Intrepid-Yoghurt-419, fecha relativa en la página, aproximadamente un año. Tras un año de actividad declara unas 200 plantillas, unas 10.000 exportaciones mensuales y unos 280 USD en regalías, bonos aparte. Sin tipo de documento, origen de tráfico ni moneda bancaria confirmados. Sensibilidad a 0,028 USD por uso sin tratarlo como tarifa contractual. Consulta adicional «Digatelier 468 67.07 first month 450 Canva creator Pro exports income June 2024».

@@ -56,12 +56,14 @@ Cada ficha indica el nivel de evidencia y cuándo cambiar la decisión. Las menc
 - [[Skins de CS2]]
 
 ## En validación
+- [[Documentos en Canva Creators]] · Aislar regalías sin bonos ni promoción.
 - [[Licencias de datos empresariales]] · [[Control de licencias DaaS]]
 - [[Utilidades por uso en Apify]] · Conversor genérico archivado
 - [[Amazon FBA mayorista]]
 - [[Generadores para Blender]]
 
 ## Pendiente
+- [[Aventuras en PDF en DriveThruRPG]] · Comparar ventas por título fuera del estreno.
 - [[Licencias AMI por hora]] · Horas de licencia tras la prueba y carga de soporte.
 - [[Herramientas de edición en Unity]] · Faltan remesas y ventas regulares sin promoción.
 - [[Aplicaciones Forge para Jira]]
@@ -82,6 +84,9 @@ Cada ficha indica el nivel de evidencia y cuándo cambiar la decisión. Las menc
 - [[Economías virtuales]]
 
 ## Baja prioridad
+- [[Efectos de interfaz en Pond5]] · Falta demanda recurrente por efecto.
+- [[Patrones de tejido en Ravelry]] · Exposición a costes de muestras y edición.
+- [[Crucigramas para prensa]] · Baja frecuencia por firma en domingos.
 - [[Aportaciones por dependencias en thanks.dev]] · Pagos al proyecto con escasa continuidad.
 - [[Modelos exclusivos en MakerWorld]]
 - [[Simulacros de certificación en Udemy]]

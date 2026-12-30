@@ -3,6 +3,11 @@
 
 | Fuente y corte | Utilidad | Límite y enlace local |
 |---|---|---|
+| [Pond5](https://contributor.pond5.com/data-trends/sound-effects/) · nov 2026 | Precio de efectos vendidos | [[ConsultasPond.txt]] · categoría completa |
+| [Canva](https://www.canva.com/es_es/help/canva-creators-program/) · 30-12-2026 | Reparto por uso | [[ConsultasCanva.txt]] · tarifa variable |
+| [Tabla de Ravelry de enero de 2019](https://docs.google.com/spreadsheets/d/1r6vyEJsoKZ3FgUHcSPRR9hiG4LSTOdhrde_O3XxsIGA/edit) | Distribución histórica de ventas | [[DistribucionPatrones.csv]] · sin ceros |
+| [XWord Info](https://www.xwordinfo.com/Sundays/2026) · ene–jul 2026 | Frecuencia por firma | [[FirmasDomingo.csv]] · sin cobros |
+| [DriveThru Partners](https://help.drivethrupartners.com/hc/en-us/articles/12780762436759-How-We-Pay-Your-Royalties) · 11-02-2026 | Retención y calendario | [[ConsultasEditoriales.txt]] · pago personal ND |
 | [FAQ Avenza](https://store.avenza.com/pages/avenza-map-store-publisher-faq) · 30-12-2026 | Admisión de mapas y editores | [[ConsultasAvenza.txt]] · sin calendario de reapertura |
 | [AWS](https://docs.aws.amazon.com/marketplace/latest/userguide/listing-fees.html) · 30-12-2026 | Tarifa por modalidad pública | [[ConsultasAMI.txt]] · horas reales ND |
 | [Unity](https://unity.com/legal/provider) · 30-12-2026 | Liquidación, disputas y soporte | [[ConsultasUnity.txt]] · sin historial bancario |

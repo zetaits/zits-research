@@ -15,6 +15,9 @@ El vault debe estar disponible para el asistente. En otra sesión se puede indic
 Lee [[AGENTS]] y abre [[Panel de investigación]]. Revisa [[Experimentos activos]], [[Ranking de candidatas]], [[Registro de descartes]] y [[Historial de investigación]]. Aplica [[Método de selección]]. Usa las plantillas y ejecuta [[actualizar.py]] según las instrucciones del panel. Conserva los archivos previos y documenta cada cambio de criterio.
 
 ## Última revisión
+[[Regalías y frecuencia de cobro]] · 30-12-2026. H38 en [[Banco de hipótesis]] para distinguir venta de plantillas de Framer de afiliación y servicios. Si no se acredita demanda del catálogo, H39 para medir ventas a plazos por dominio incluyendo inventario sin salida. Sin adquirir activos. Mantener [[Seguimiento de generadores]] propuesto 28-01 y 27-02 de 2027, [[Control de licencias DaaS]] y [[Validación de regalías de documentos]] el 01-03-2027 salvo datos anteriores. Nada programado.
+
+## Revisión anterior de distribución y cobros
 [[Distribución y cobros recurrentes]] · 30-12-2026. Seguir explorando H33 y H34 de [[Banco de hipótesis]]. Comprobar primero que Pond5 admite efectos originales de interfaz de un editor en España y buscar dos historiales por catálogo. Si no se aísla ese canal, pasar a plantillas de documentos en Canva. Mantener [[Seguimiento de generadores]] propuesto 28-01 y 27-02 de 2027 y [[Control de licencias DaaS]] manual el 01-03-2027 salvo evidencia anterior. No hay medición en curso ni capital comprometido.
 
 ## Revisión anterior de distribución
