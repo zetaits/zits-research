@@ -21,7 +21,6 @@ Cada ficha indica el nivel de evidencia y cuándo cambiar la decisión. Las menc
 
 ## Pausado
 - [[Utilidades por uso en Apify]] · [[Utilidades especializadas en Apify]]
-- [[Antecedentes de patentes en PATROLL]] · [[Segunda prueba de ZitsPriorArt]]
 - [[Sky - Subastas]] · [[ZitsKeepers - Cartera de protocolos]]
 - [[Aura Finance]] · [[ZitsKeepers - Cartera de protocolos]]
 - [[Curve PegKeepers]]
@@ -35,6 +34,8 @@ Cada ficha indica el nivel de evidencia y cuándo cambiar la decisión. Las menc
 - [[ZitsArbitrage]]
 
 ## Descartado para el objetivo
+- [[Antecedentes de patentes en PATROLL]] · [[Viabilidad técnica y económica de ZitsPriorArt]]
+- [[Gestión remota de básculas públicas]]
 - [[Revisión estadística en ERROR]]
 - [[Operación delegada de recarga municipal]]
 - [[Cartuchos vacíos para remanufactura]]

@@ -5,6 +5,7 @@
 
 | Fecha | Sesión | Tipo | Resultado |
 | --- | --- | --- | --- |
+| 2026-12-30 | [[Cierre de ZitsPriorArt y pesaje municipal]] | investigación | Descartar ZitsPriorArt tras contrastar búsquedas y cobros. El pesaje municipal tampoco alcanza el objetivo en los centros observados. |
 | 2026-12-30 | [[Cobro por resultados y demanda cautiva]] | investigación | Quantiacs queda en observación sin gasto. Seis fichas nuevas, cinco descartes y ZitsPriorArt en pausa. |
 | 2026-12-30 | [[Búsqueda en millones de títulos y decisiones de inversión]] | investigación | Pausa de ZitsPriorArt y Apify. El nuevo índice no recupera aciertos en cien. Doce variantes AWS, dos descartes y dos pistas. |
 | 2026-12-30 | [[ZitsPriorArt y productos con demanda]] | investigación | ZitsPriorArt obtiene 0/20 entre cinco. Dos productos condicionados a ventas del canal, dos descartes nuevos y ninguna inversión. |

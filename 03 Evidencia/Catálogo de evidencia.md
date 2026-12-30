@@ -1,6 +1,9 @@
 # Catálogo de evidencia
 [[00 Inicio]] · [[Liquity - Auditoria del operador]]
 
+## Revisión de viabilidad · 30-12-2026
+[[Cierre de ZitsPriorArt y pesaje municipal]] · [[Viabilidad técnica y económica de ZitsPriorArt]]. En `Viabilidad 2026-12-30`, [[ConsultasViabilidad.txt]] explica las fuentes, licencia, ubicación y reproducción de los doce archivos de [[OrigenListas.csv]]. [[RecontarListas.py]] con DuckDB recalcula [[AciertosExternos.csv]] y [[ComparacionPareada.csv]] a partir de listas externas. [[ContrastarIngresos.py]] sin dependencias externas procesa [[PremiosPublicados.csv]] y [[MesesPremios.csv]] para generar [[UmbralesPatroll.csv]]. [[CribaBasculas.txt]] registra el contraste de [[Gestión remota de básculas públicas]].
+
 ## Cobro por resultados y demanda cautiva · 30-12-2026
 [[Cobro por resultados y demanda cautiva]] · Comprobaciones cerradas. Para reproducir los cálculos sin red, ejecutar cada comando desde la carpeta indicada con Python 3.10 o posterior. Los datos de entrada corresponden a los cortes archivados.
 

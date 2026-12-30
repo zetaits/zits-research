@@ -3,6 +3,9 @@
 
 | Fuente y corte | Utilidad | Límite y enlace local |
 |---|---|---|
+| Patent Mechanics y Chikkamath et al. · 30-12-2026 | Listas de evaluación y comparación independiente | [[Viabilidad técnica y económica de ZitsPriorArt]] · referencias en procedimientos distintos de PATROLL |
+| Unified y PatentPlusAI · 22 y 30-09 y 07-10 de 2025 | Dos adjudicaciones y testimonio comercial | [[ConsultasViabilidad.txt]] · sin horas ni remesas |
+| Baza, Jumilla y Barbastro · consulta del 30-12-2026 | Volumen, liquidaciones y condiciones | [[CribaBasculas.txt]] · centros y años distintos |
 | Quantiacs y testimonio Q22 · consulta del 30-12-2026 | Posiciones Q23, fórmula Q25 y relato de cobro | [[Asignaciones y cobros de algoritmos]] · ediciones distintas, sin serie bancaria |
 | Darwinex Zero · diciembre 2025 a noviembre 2026 | Once rondas y ejemplos de comisiones | [[RondasSilver.csv]] · falta agosto, sin cohorte individual |
 | GEODNET y precios de equipo y token · 30-12-2026 | Emisión y sensibilidad por ubicación | [[TechoEstaciones.csv]] · sin garantía de salida |

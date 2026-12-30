@@ -15,6 +15,9 @@ El vault debe estar disponible para el asistente. En otra sesión se puede indic
 Lee [[AGENTS]] y abre [[Panel de investigación]]. Revisa [[Experimentos activos]], [[Ranking de candidatas]], [[Registro de descartes]] y [[Historial de investigación]]. Aplica [[Método de selección]]. Usa las plantillas y ejecuta [[actualizar.py]] según las instrucciones del panel. Conserva los archivos previos y documenta cada cambio de criterio.
 
 ## Última revisión
+[[Cierre de ZitsPriorArt y pesaje municipal]] · Consultar [[Experimentos activos]]. H44 y H56 descartadas. Mantener el código histórico. Si no hay bases nuevas de Q26, seguir con H55 y confirmar que las condiciones de recompra permiten delegar inspección y devoluciones. Pasar a otra familia si hace falta manipular los lotes. H57 requiere convocatoria accesible.
+
+## Revisión anterior de cobros
 [[Cobro por resultados y demanda cautiva]] · 30-12-2026. Consultar [[Experimentos activos]]. Verificar si existen condiciones nuevas de Q26 en [[Asignaciones por concurso en Quantiacs]]. Si no las hay, pasar directamente a H55 y H56 de [[Banco de hipótesis]]. Comprobar lotes por peso con precio de salida, autorización de envío delegado y rechazo cubierto. Buscar una báscula en autoservicio que permita al gestor retener recaudación documentada sin trabajo físico. Antes de programar, contrastar demanda, horas y pérdida por operación. H57 y H58 dependen de acceso. Mantener el calendario de Superhive, DaaS y Canva. No reanudar ZitsPriorArt ni Apify.
 
 ## Revisión anterior de la segunda prueba

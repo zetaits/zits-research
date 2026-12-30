@@ -18,6 +18,9 @@ ZitsKeepers y Liquity siguen en pausa. Antes de plantear su reapertura exige dat
 ## Autonomía
 Consulta información pública o legítimamente accesible, incluida la documentación pública de software comercial cerrado. Puedes crear programas locales, simuladores y recopiladores de lectura permitidos. Mantén separados el desarrollo y la operación. Sin autorización específica no gastes, contrates, abras cuentas, envíes comunicaciones, pidas presupuestos, publiques, conectes fondos ni operes. No almacenes secretos. Para observaciones largas documenta dónde se ejecutan, cómo parar y qué se ha registrado. No declares activa una prueba solo por haber escrito código.
 
+## Decisión vigente tras la sesión 19 del 30-12-2026
+[[Cierre de ZitsPriorArt y pesaje municipal]] sustituye la pausa de H44 por descarte para el objetivo. Sin fase III ni seguimiento periódico. Se conservan código y resultados. Reabrir solo si se cumplen las condiciones de [[Antecedentes de patentes en PATROLL]]. H56 cerrada. Continuar con [[Como continuar]] y [[Experimentos activos]].
+
 ## Continuidad tras la sesión 18 del 30-12-2026
 [[Cobro por resultados y demanda cautiva]] conserva ZitsPriorArt y Apify en pausa. Es una parada por falta de ventaja acreditada. No borrar su historial ni reabrir por interés en el tema sin evidencia materialmente distinta. La sesión 18 usó como orientación 50 % mecanismos nuevos, 25 % intermediación, 15 % recompensas técnicas o científicas y 10 % seguimiento. Adaptar el esfuerzo a los datos disponibles. Quantiacs solo merece una comprobación sin gasto si se publican nuevas bases. Las prioridades de investigación no autorizan inscripción, envío, suscripción ni operación.
 

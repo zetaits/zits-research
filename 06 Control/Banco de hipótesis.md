@@ -60,7 +60,7 @@ Pistas para explorar. Ninguna acredita ingresos. Al promover una pista enlaza su
 | H53 | Programa cuantitativo con asignación por concurso | Comprobar convocatorias sin coste y distinguir clasificación de pago posterior al máximo anterior | [[Asignaciones por concurso en Quantiacs]] |
 | H54 | Correcciones de posicionamiento por cobertura | Probar techo por estación al coste de reposición y acceso sin instalación propia | [[Estaciones GNSS con alojamiento delegado]] |
 | H55 | Recompra por peso de bloques mezclados | Contrastar BrickRevive con lotes por kg, portes, piezas impropias, titularidad, devolución y expedición por el proveedor. Parar ante necesidad de clasificar físicamente | Nueva · [[CribaContrapartida.txt]] |
-| H56 | Explotación de básculas públicas automáticas | Verificar concesión reciente, ingreso retenido por pesada, utilización anual, garantías y mantenimiento externo. Excluir custodiar llaves o efectivo | Nueva · [[FuentesRecarga.txt]] |
+| H56 | Explotación de básculas públicas automáticas | Verificar concesión reciente, ingreso retenido por pesada, utilización anual, garantías y mantenimiento externo. Excluir custodiar llaves o efectivo | [[Gestión remota de básculas públicas]] |
 | H57 | Contrato de replicación económica con importe fijo | Verificar convocatoria compatible, acreditación y encargos anuales por investigador. Sin continuidad no modelar como fuente mensual | Nueva · [[ConsultasRevisiones.txt]] |
 | H58 | Encargos industriales asignados a un taller delegado | Exigir permiso escrito de subcontratación desde el inicio, equipo habilitado y responsabilidad por fallos acotada. Descartar actividad que requiera fábrica propia | Nueva · [[ConsultasAsignaciones.txt]] |
 

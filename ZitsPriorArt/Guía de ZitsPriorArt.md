@@ -1,5 +1,5 @@
 # Guía de ZitsPriorArt
-**En pausa tras [[Segunda prueba de ZitsPriorArt]].** El segundo índice mejoró la cobertura, sin recuperar referencias premiadas entre los cien primeros. No repetir sin evidencia que cambie la decisión. Las órdenes siguientes solo reproducen las pruebas.
+**Desarrollo cerrado para el objetivo actual.** Ver [[Viabilidad técnica y económica de ZitsPriorArt]] y [[Segunda prueba de ZitsPriorArt]]. El segundo índice mejoró la cobertura, sin recuperar referencias premiadas entre los cien primeros. No repetir sin evidencia que cambie la decisión. Las órdenes siguientes solo reproducen las pruebas.
 Prototipo local de búsqueda documental para [[Antecedentes de patentes en PATROLL]]. Estado del 30-12-2026 en [[Validación retrospectiva de ZitsPriorArt]]. Sin cuentas, descargas automáticas, comunicaciones ni servicios en segundo plano. No genera ni presenta propuestas. No determina la admisibilidad de un documento.
 
 ## Repetir el corte congelado

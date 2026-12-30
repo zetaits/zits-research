@@ -3,14 +3,14 @@
 
 > Índice automático de [[actualizar.py]]. Edita las fichas o el diario para actualizarlo.
 
-90 fichas. Para pistas sin ficha consulta [[Banco de hipótesis]].
+91 fichas. Para pistas sin ficha consulta [[Banco de hipótesis]].
 
 | Estrategia | Estado de la ficha | Alias | Revisión |
 | --- | --- | --- | --- |
 | [[Aave V3]] | Simulado | — | 2026-12-28 |
 | [[Alquiler de GPU]] | Descartado para el objetivo | — | 2026-12-28 |
 | [[Amazon FBA mayorista]] | En validación | FBA Wholesale, Amazon Wholesale, Reventa mayorista en Amazon | 2026-12-30 |
-| [[Antecedentes de patentes en PATROLL]] | Pausado | ZitsPriorArt, Unified Patents, PATROLL, Búsqueda remunerada de antecedentes | 2026-12-30 |
+| [[Antecedentes de patentes en PATROLL]] | Descartado para el objetivo | ZitsPriorArt, Unified Patents, PATROLL, Búsqueda remunerada de antecedentes | 2026-12-30 |
 | [[Aparcamiento por franjas]] | Descartado para el objetivo | Mobypark, Parclick, Cupos de aparcamiento | 2026-12-30 |
 | [[Aplicaciones Forge para Jira]] | Pendiente | Atlassian Marketplace, Forge Cloud, Listas de tareas en Jira | 2026-12-30 |
 | [[Aportaciones por dependencias en thanks.dev]] | Baja prioridad | thanks.dev, Financiación automática por dependencias | 2026-12-30 |
@@ -47,6 +47,7 @@
 | [[Fondos con descuento]] | Pendiente | — | 2026-12-28 |
 | [[Fusiones]] | Baja prioridad | — | 2026-12-28 |
 | [[Generadores para Blender]] | En validación | Superhive, Blender Market, Generadores procedurales | 2026-12-29 |
+| [[Gestión remota de básculas públicas]] | Descartado para el objetivo | Pesaje municipal, Báscula en autoservicio, Báscula de camiones | 2026-12-30 |
 | [[Herramientas de edición en Unity]] | Pendiente | Unity Asset Store, Unity Editor Extensions, Herramientas para Unity | 2026-12-30 |
 | [[Impresión bajo demanda]] | Pendiente | Amazon KDP, Kindle Direct Publishing, Pasatiempos impresos | 2026-12-29 |
 | [[Juegos web con reparto publicitario]] | Pendiente | CrazyGames, Poki, Portales HTML5 | 2026-12-30 |

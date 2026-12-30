@@ -3,6 +3,8 @@
 
 | Caso | Periodo y hecho verificable | Límite | Evidencia |
 |---|---|---|---|
+| Jake Winter | Septiembre de 2025, un premio compartido de 2.000 USD y otro individual de 3.000 USD | Mismo titular, sin historial de retiradas | [[Viabilidad técnica y económica de ZitsPriorArt]] |
+| Asociación vecinal de Venta Ángulo | Baza comunicó cerca de 900 € acumulados a diciembre de 2025 | Sin desglose de lo retenido | [[Gestión remota de básculas públicas]] |
 | Tim Bai | En noviembre de 2025 confirmó un pago de Q22 tras la espera | Importe final y liquidaciones recurrentes ND | [[Asignaciones por concurso en Quantiacs]] |
 | LSP | Dos menciones del promotor por 11.441,99 y 12.410,75 USD | Posible solapamiento. No sumar | [[AnunciosComisiones.csv]] |
 | Øystein Sørensen y Florian Pargent | Un informe cada uno en la ventana revisada, 21 h 40 min y al menos 25 h | Sin serie de ingresos por persona | [[Revisión estadística en ERROR]] |

@@ -2,6 +2,9 @@
 [[Panel de investigación]] · [[00 Inicio]]
 
 ## Para continuar
+[[Cierre de ZitsPriorArt y pesaje municipal]] · Sin fase III ni control periódico de H44. H56 cerrada. H55 pendiente de logística delegada.
+
+## Corte anterior de asignaciones
 [[Cobro por resultados y demanda cautiva]] · H49–H54 investigadas. H53 en observación sin gasto por un pago declarado y siete asignaciones visibles en otra edición. H55 y H56 para explorar. Sin pruebas activas. No repetir el experimento de títulos.
 
 ## Corte anterior de títulos

@@ -1,0 +1,32 @@
+H56 · Básculas públicas en autoservicio · Criba del 30-12-2026
+
+Se buscó una báscula instalada, accesible a un operador externo por concurso y con usos pagados documentados, que permita delegar mantenimiento e incidencias. Cobrar por uso sin captar clientes sería una ventaja. Los datos de acceso, automatización y recaudación proceden de centros distintos. Ninguno acredita simultáneamente las tres condiciones.
+
+JUMILLA · QUIÉN COBRA Y COMPETENCIA
+https://contrataciondelestado.es/wps/wcm/connect/PLACE_es/Site/area/docAccCmpnt?DocumentIdParam=545bbc9f-4062-4421-ad79-74c05ad88c1c&cmpntname=GetDocumentsById&source=library&srv=cmpnt#page=3
+Acuerdo de 09-03-2020, expediente 402576J, contrato administrativo especial 09/20. El procedimiento anterior cerró el 10-02-2020 sin ofertas. Nueva convocatoria por dos años prorrogables hasta otros dos. El Ayuntamiento recibiría al menos un 20 % del ingreso, mejorable al alza. El mismo documento recoge las objeciones de Secretaría e Intervención a que el contratista recaude los precios públicos. No suponer que la fórmula es aplicable hoy ni que el segundo intento se adjudicó. No se hallaron liquidaciones del gestor.
+https://www.jumilla.org/noticia.asp?cat=7183
+Un extracto indexado de la noticia municipal de 2017 menciona a Corporación Transportista de Jumilla como adjudicataria anterior y un 20 % municipal. Falló la apertura directa. No atribuirle el expediente de 2020 ni calcular márgenes con esta noticia.
+https://datos.jumilla.org/descargas/LIBRO%20ORDENANZAS%202019.pdf#page=160
+Libro de ordenanzas 2019, P-10, art. 3 y 4. Tramos históricos de 0,50 / 1 / 2 / 3 EUR, pago en el acto y emisión de recibo. No acredita autoservicio ni precio actual. Modelo favorable con el tramo superior y el máximo 80 % para el gestor. Para 800 EUR mensuales sin gastos harían falta techo(800 / 2,40) = 334 pesadas cada mes. Con 200 EUR de gastos mensuales hipotéticos hacen falta 417. A 2 EUR y el mismo reparto, 500 y 625 respectivamente. Para 100 EUR sin gastos a 3 EUR, 42 usos. Sin datos para estimar utilización, reparto real, demora, IVA o costes.
+
+BAZA · GESTIÓN DELEGADA POR CONVENIO
+https://ayuntamientodebaza.es/2024/11/11/21786/
+https://ayuntamientodebaza.es/2025/12/29/26928/
+Venta Ángulo. Inversión municipal de 25.000 EUR. Fichas de 2 EUR. La asociación vecinal gestiona y mantiene el servicio 24 horas. El balance del 29-12-2025 declara cerca de 900 EUR recaudados y unas 500 pesadas desde la puesta en marcha de octubre de 2024. Las dos aproximaciones no cuadran exactamente con el precio. Se usa el dato económico comunicado. Incluso comprimiendo el periodo a doce meses serían unos 75 EUR brutos al mes. No consta qué parte conserva la asociación ni acceso de terceros.
+
+BARBASTRO · RECAUDACIÓN MUNICIPAL NETA, ANTES DE COSTES OPERATIVOS
+https://transparencia.barbastro.org/images/DOCUMENTOS/presupuestos/presupuestos-2021/Ayuntamiento/20220524_Otros_DOCUMENTO%20CONTABLE%202022-3363%20%5B1.19.%20-%20LIQUIDACION%20PRESUPUESTO%20INGRESOS%20CORRIENTES%202021%20POR%20SUBCONCEPTO%20AYUNTAMIENTO%5D.pdf#page=11
+https://transparencia.barbastro.org/images/DOCUMENTOS/presupuestos/presupuestos-2022/Ayuntamiento%20de%20Barbastro/20240213_Otros_Documentaci%C3%B3n%20contable_DOCUMENTO%20CONTABLE%202023-3285%20%5B1.19.-%20LIQUIDACION%20PRESUPUESTO%20CORRIENTE%20DE%20INGRESOS%20POR%20SUBCONCEPTO%202022%5D.pdf#page=11
+Liquidaciones de ingresos, pág. 11, concepto 309, subconcepto 01, columna 8. En 2021, 1.697,28 EUR recaudados frente a 1.500 previstos. En 2022, 1.479,11 frente a 1.400. Medias de 141,44 y 123,26 EUR/mes. Sin serie mensual ni contrato de cesión. No extrapolar a Jumilla, aplicar precios posteriores ni imputar como beneficio.
+
+DECISIÓN
+Cerrar esta criba sin desarrollo ni ingresos computables en ninguna banca. No hay prueba de una concesión abierta con cobro automatizado, delegación permitida, costes y liquidaciones del mismo centro. No generalizar a todos los centros. Para reconsiderar, exigir contrato vigente y doce meses del mismo emplazamiento con tráfico y dinero retenido que cubran costes, incidencias y la meta, sin manipular efectivo ni llaves. Cuantificar fianza, sanciones y pérdida conjunta frente a los límites de 125 y 200 EUR. Sin esos importes no se puede validar la caída ni la caja. Sin gasto, alta o contacto.
+
+CONSULTAS REPRESENTATIVAS
+"explotación" "báscula municipal" contrato canon pesaje bascula pública concesión adjudicación 2025 2026
+"gestión de la báscula municipal" Jumilla adjudicación 2024 importe adjudicado licitación 2025
+"báscula municipal" "Jumilla" "recaudación" cesión cuentas gestión 20% transportista ayuntamiento cuota tasa pesaje automática 2025
+"báscula municipal" "recaudación" báscula pesajes camiones ayuntamiento "euros" pesadas acta ingresos año
+site:ayuntamientodebaza.es "báscula" Venta Ángulo pesajes euros
+site:transparencia.barbastro.org "Tasa servicio báscula municipal" LIQUIDACIÓN 2024 2025 2023 recaudacion

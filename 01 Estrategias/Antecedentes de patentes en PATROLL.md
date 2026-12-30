@@ -1,11 +1,13 @@
 ---
-estado: Pausado
+estado: Descartado para el objetivo
 revision: 2026-12-30
 tags: [estrategia]
 aliases: [ZitsPriorArt, Unified Patents, PATROLL, Búsqueda remunerada de antecedentes]
 confianza: baja
-filtro_1250: pendiente
-filtro_2000: pendiente
+filtro_1250: fuera
+filtro_2000: fuera
+motivo: Ningún premiado de la muestra sostiene 800 € en las tres métricas simuladas y no se acreditó ventaja propia en concursos
+reabrir: Dos series independientes de doce meses con liquidaciones, intentos, tiempo y costes compatibles y ventaja reproducible frente a Pearl más investigación manual
 ---
 # Antecedentes de patentes en PATROLL
 [[Mapa de estrategias]] · [[Método de selección]] · [[Premios y capital inmovilizado]]
@@ -33,3 +35,5 @@ Sin el mejor mes, media de 770,25 €. Con solo adjudicaciones individuales bajo
 - 30-12-2026 · Segunda revisión. Candidata para experimentación por decisión del usuario. [[Guía de ZitsPriorArt]] adelanta solo la comprobación técnica. [[Validación retrospectiva de ZitsPriorArt]] obtiene 0/20 entre cinco y 1/20 entre diez con ambos clasificadores. Sin ventaja ni nuevos abonos acreditados. Retirar la prioridad de volver a leer anuncios. Mantener una sola comprobación de cobertura documental, sin ampliar esta versión ni enviar trabajos. Filtros financieros pendientes.
 
 - 30-12-2026 · [[Segunda prueba de ZitsPriorArt]] pasa el proyecto a pausa. Cero casos en cien sobre veinte nuevos por ambos métodos, también con publicaciones de la misma solicitud. Mantener los dos filtros pendientes. No financiar más pruebas léxicas. Solo reabrir con mejora externa comprobada frente a herramientas disponibles y pruebas de cobro que incluyan horas e intentos.
+
+- 30-12-2026 · Revisión final en [[Viabilidad técnica y económica de ZitsPriorArt]]. Existe señal técnica externa y un caso comercial de dos premios. Con 30 € de fijos solo uno de veinte nombres superaría simultáneamente media, mediana y media sin mejor mes de 100 €, ninguno las de 800 €. Sustituye la pausa por descarte en ambas bancas. Sin tareas activas.

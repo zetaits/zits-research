@@ -4,6 +4,7 @@
 ## Cobertura y vías de entrada
 | Familia | Situación | Pregunta útil |
 |---|---|---|
+| Servicios municipales por uso | [[Gestión remota de básculas públicas]] | ¿Qué recaudación conserva el gestor y quién resuelve las incidencias? |
 | Incentivos por asignaciones nominales | [[Asignaciones por concurso en Quantiacs]] y [[Suscripción a DarwinIA Silver]] | ¿Qué se liquida después del periodo de selección y cuánto cuesta la espera? |
 | Posicionamiento de precisión | [[Estaciones GNSS con alojamiento delegado]] | ¿Se puede asegurar el emplazamiento con rescate dentro del límite? |
 | Recuperación por referencia | [[Cartuchos vacíos para remanufactura]] | ¿Qué queda por remesa tras protección, agrupación e inspección? |

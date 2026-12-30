@@ -1,0 +1,30 @@
+30-12-2026 · H44. Consultas representativas
+"Prior-Art Bench" patentmechanics results recall patent search recall@5 benchmark claims dataset US patent
+Rethinking patent retrieval CLEF BM25 github pdf table results recall abstracts claims
+PatentAgentBench Invalidity search PatSnap results Recall@All Patent agents arxiv patent invalidation prior art 2026
+Patent retrieval prior art search full text claim benchmark Recall@100 embeddings CLEF IP rejection patent 2025 2026
+"Unified Patents" "won" PATROLL winner contest experience site:linkedin.com/posts/
+site:unifiedpatents.com "Jake Winter" PATROLL "awarded"
+"AutoPat" "PatentPlusAI" win rate Unified prior art submissions accuracy price hours
+"PATROLL" "Unified Patents" prior art "$" how many submissions I won earnings prize per hour researcher Umesh Kumar 2026 case study
+
+Fuentes leídas por el equipo
+https://doi.org/10.1016/j.wpi.2026.102433
+https://uu.diva-portal.org/smash/get/diva2:2066893/FULLTEXT01.pdf
+https://arxiv.org/pdf/2610.35031 · Distintas herramientas y longitud de listas. Sin comparación con Pearl.
+https://arxiv.org/pdf/2604.22897 · Las citas en dos direcciones impiden interpretar el resultado como búsqueda de publicaciones anteriores elegibles.
+https://patentplus.ai/news/autopat-wins-unified-patents-contests/
+https://www.unifiedpatents.com/insights/2025/9/22/2000-awarded-for-proxense-authentication-patent-prior-art
+https://www.unifiedpatents.com/insights/2025/9/25/3000-awarded-for-cloud-native-heroes-challenge-prior-art-found-on-proxense-640
+https://support.unifiedpatents.com/hc/en-us/articles/115002498773-How-to-submit-a-PATROLL-Contest-response
+https://support.unifiedpatents.com/hc/en-us/articles/115002498733-Evaluation-Guidelines-for-Contest-Submissions
+https://support.unifiedpatents.com/hc/en-us/articles/46150191586839-How-to-Win-Prizes-with-PATROLL
+No se obtuvieron series con cobros, rechazos y horas de Winter, Kumar ni Aswal.
+
+Reproducción sin volver a entrenar
+Patent Mechanics, Prior-Art Bench v1 (US), CC BY 4.0, https://creativecommons.org/licenses/by/4.0/
+https://huggingface.co/datasets/patentmechanics/prior-art-bench-v1/blob/856ada40cd3db8b32ce35a5f9900d79d6b12f6ca/README.md
+URL base de entradas https://huggingface.co/datasets/patentmechanics/prior-art-bench-v1/resolve/856ada40cd3db8b32ce35a5f9900d79d6b12f6ca/
+Descargar los doce nombres de OrigenListas.csv en una sola carpeta externa, sin subdirectorios. Añadir a la URL el directorio de procedencia, una barra y el nombre de fichero. Directorios queries para queries.parquet, qrels para qrels.parquet, families para los cuatro part-*.parquet, runs para los seis restantes. Contrastar bytes y SHA-256 con el manifiesto original. No se distribuyen los binarios. Los CSV de salida son cálculos propios derivados de las listas del proveedor.
+Python 3.12 y duckdb 1.4.4. Desde el directorio de esta nota, python RecontarListas.py RUTA_ENTRADAS. El recuento inicial supuso que todas las listas tenían 4.837 filas y se detuvo. Se corrigió para cotejar las 6.161 del conjunto reducido antes de aplicar los filtros de relevancia y fecha. No interpretar las listas de sistemas como un modelo instalado.
+python ContrastarIngresos.py usa solo biblioteca estándar y las dos tablas de Disponibilidad 2026-12-30. Usa meses de anuncio, ceros sin mención, repartos estimados redondeados previamente a céntimos y no considera las horas como desembolso.

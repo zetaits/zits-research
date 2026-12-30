@@ -2,6 +2,9 @@
 **30 de diciembre de 2026** · Ingresos digitales · Banca de 1.250–2.000 €
 
 > [!summary] Última decisión
+> [[Cierre de ZitsPriorArt y pesaje municipal]] · 91 fichas, 28 descartes. Cerramos el desarrollo de ZitsPriorArt. No hay evidencia suficiente de ingresos regulares aun con mejoras técnicas. Siguiente comprobación, H55 en [[Banco de hipótesis]].
+
+> [!info] Decisión anterior del 30 de diciembre
 > [[Cobro por resultados y demanda cautiva]] · 90 fichas, 26 descartes. ZitsPriorArt sigue en pausa. [[Asignaciones por concurso en Quantiacs]] solo si se publican bases de Q26. Sin nueva actividad que acredite 800 € sostenibles. Siguientes vías de descubrimiento H55 y H56.
 
 > [!info] Decisión anterior del 30 de diciembre
@@ -67,12 +70,13 @@
 Gestión desde el ordenador, sin captar clientes ni manipular mercancía. Se admite negociar con proveedores y atender incidencias puntuales. Se admite ejecución manual siguiendo instrucciones o automatización autorizada. Evitar depender de predicciones personales. Priorizar márgenes verificables y liquidez frecuente.
 
 ## Proyectos
-- [[Guía de ZitsPriorArt]] · Prototipo pausado después de [[Segunda prueba de ZitsPriorArt]]. Se conserva la reproducción local.
+- [[Guía de ZitsPriorArt]] · Desarrollo cerrado tras [[Viabilidad técnica y económica de ZitsPriorArt]]. Se conserva la reproducción local.
 - [[ZitsArbitrage]] · Cuatro semanas de uso declaradas. Vigilar la duración y las limitaciones.
 - [[ZitsRecompras]] · Acciones y ofertas de adquisición. Simulación histórica.
 - [[ZitsKeepers - Cartera de protocolos]] · [[Liquity V2]], [[Compound III]] y seis protocolos adicionales. En pausa.
 
 ## Historial de decisiones
+- 30-12-2026 · [[Cierre de ZitsPriorArt y pesaje municipal]]
 - 30-12-2026 · [[Cobro por resultados y demanda cautiva]]
 - 30-12-2026 · [[Búsqueda en millones de títulos y decisiones de inversión]]
 - 30-12-2026 · [[ZitsPriorArt y productos con demanda]]
