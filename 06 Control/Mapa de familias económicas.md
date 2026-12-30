@@ -4,8 +4,11 @@
 ## Cobertura y vías de entrada
 | Familia | Situación | Pregunta útil |
 |---|---|---|
-| Revisión de resultados publicados | H49 de [[Banco de hipótesis]] | ¿Cuántas revisiones se pagan al año por experto admitido? |
-| Concesión de infraestructura instalada | H50 de [[Banco de hipótesis]] | ¿Qué queda por kWh tras canon, incidencias y operación delegada? |
+| Incentivos por asignaciones nominales | [[Asignaciones por concurso en Quantiacs]] y [[Suscripción a DarwinIA Silver]] | ¿Qué se liquida después del periodo de selección y cuánto cuesta la espera? |
+| Posicionamiento de precisión | [[Estaciones GNSS con alojamiento delegado]] | ¿Se puede asegurar el emplazamiento con rescate dentro del límite? |
+| Recuperación por referencia | [[Cartuchos vacíos para remanufactura]] | ¿Qué queda por remesa tras protección, agrupación e inspección? |
+| Revisión de resultados publicados | [[Revisión estadística en ERROR]] | ¿Cuántas revisiones se pagan al año por experto admitido? |
+| Concesión de infraestructura instalada | [[Operación delegada de recarga municipal]] | ¿Qué queda por kWh tras canon, incidencias y operación delegada? |
 | Material recuperado sin custodia | [[Recortes de cartón sin posesión]] | ¿Hay una compra firme por grado y quién absorbe el rechazo? |
 | Capacidad ociosa por franja | [[Aparcamiento por franjas]] | ¿Asume el titular el acceso y la sustitución sin exigir mínimo? |
 | Cesiones antes de la liquidación | [[Cesión de ahorros antes del CAE]] y [[Vales de europalets]] | ¿Se puede transferir directamente el derecho a un comprador con precio vinculante? |

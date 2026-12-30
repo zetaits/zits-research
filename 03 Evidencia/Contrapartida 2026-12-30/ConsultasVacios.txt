@@ -1,0 +1,49 @@
+30-12-2026 · H51 · EUR. Lectura puntual pública y manual de cifras. No se usaron robots de recopilación, API privadas, cuentas, encargos, contacto ni muestras físicas.
+
+Consultas de demanda y competencia
+España compramos cartuchos tinta vacíos lista de precios recogida gratis HP todas las referencias España empresas pago
+site:cartuchito.es condiciones generales de compra España cartuchos vacíos 20 euros rechazos profesionales pago propietario empresa
+site:btrsostenible.es "millones" cartuchos 2026 euros pagados cuántos recogidos toneladas entregados clientes datos recogida al año 2026 red local cartuchos ranking
+site:btrsostenible.es "HP 305" "Color" 3YM60AE "20" precio cartuchos más recogidos 305 España negros
+site:recologico.es HP 305 precio 3YM60AE HP 301 302 precio cartuchos vacíos
+site:cynkle.es 305 3YM60AE "305" "Color" HP "Negro" cartuchos vacíos precio
+https://www.cartuchito.es/themes/cartouche-vide/assets/img/grille_tarif_cartouchevide-es.pdf
+https://www.cartuchito.es/content/3-condiciones-generales-recoleccion
+https://www.cartuchito.es/faqs/
+https://www.cartuchito.es/content/9-envio-gratuito
+https://btrsostenible.es/cartuchos-vacios/
+https://btrsostenible.es/cartuchos-vacios-hp/
+https://btrsostenible.es/preguntas-frecuentes-sobre-cartuchos-vacios/
+https://btrsostenible.es/red-local/
+https://recologico.es/ompra-de-cartuchos-vacios-precio-y-condiciones/
+https://recologico.es/cartuchos_vacios/Tarifa_Cartuchos_Recologico.xls
+https://cynkle.es/calcula-tus-ganancias/
+
+TarifaVacios.csv manual de la tarifa Cartuchito de diciembre de 2026, solo originales corrientes negros o color, estándar o XL, que comparten precios dentro de cada fila. Superprecio del 1 al 30 de diciembre para las referencias HP 301 y 302. Sin bonificación en las demás filas seleccionadas. No se aplica a cartuchos reciclados ni de suscripción. La etiqueta prepagada descuenta 5 € por debajo de 20 €, truncando en cero el pago para favorecer la hipótesis. No suponer que la tarifa queda bloqueada al comprar. Recológico exige al menos 25 € para tinta, su tabla XLS no cargó. Cynkle sin coincidencia legible para 305. En BTR la página abierta de HP muestra 2,34 € negro y 2,46 € color para 301, 302 y sus XL. No se aplica precio de 305 de iniciación a 305 corriente. Hay discrepancias frente a vistas antiguas del buscador. Solo se toma la tarifa visible al abrir la página.
+
+Consultas de oferta, transporte y acceso
+site:es.wallapop.com/item/ lote "cartuchos" "vacíos" "HP" 10 12 20 24 30 302 301 304 305 precio impresora vacios 10
+site:es.wallapop.com/item/ "cartuchos" "vacíos" canon 545 546 540 originales lote 10 20 50 vacios
+"recepción" "preparación" pedidos "sin mínimos" tarifas fulfillment España precio euro unidad devolución almacen prep center precios España FBA reenvío
+site:about.wallapop.com condiciones fuera app envío gastos protección coste compradores 48 horas scraper robots extracción automatizado scraping
+https://about.wallapop.com/condiciones-de-uso/
+https://about.wallapop.com/condiciones-especificas-del-servicio-de-envio-de-wallapop/
+https://thefbaprep.com/es/Fulfilment-spain
+
+LotesVacios.csv. Muestra de conveniencia de anuncios españoles visibles con total y referencias valorables. Los enlaces individuales constan en cada fila. Los recuentos se contrastaron con el cuerpo del anuncio. Omitidos cinco ejemplos de la selección preliminar. Finales 1334457085 sin unidades, 1307573353 con 5 frente a 2, 1331783075 inaccesible, 1323932000 con seis piezas imprecisas, 1301253253 posibles compatibles. En C se supone al menos un 302 y un 305. En H se favorece al vendedor suponiendo cinco originales aunque solo se explicitan dos. No se verificaron propiedad, envío disponible en todos los casos ni ausencia de recarga. Excluir en operación cualquier referencia sin verificar. No construir un rastreador de Wallapop, que limita extracción y reutilización. Para automatizar harían falta catálogos permitidos de proveedores.
+
+Contraste local
+python "03 Evidencia/Contrapartida 2026-12-30/ContrasteVacios.py"
+Regenera MargenesVacios.csv en céntimos. Para cada uno de siete repartos del lote C compara los diez individuales, el conjunto y la mejor de 1.023 agrupaciones no vacías en un solo envío. Hay cuatro combinaciones de tarifa y gastos. No se compran dos veces lotes en una agrupación. Optimización retrospectiva sin disponibilidad probada. El escenario solo_etiqueta descuenta únicamente el coste de la etiqueta al enviar al comprador. En delegada, porte hipotético de 2,65 € por lote basado en el mínimo anunciado en C y D. Se aplican como sensibilidad 1,75 € por caja recibida y 1,25 € por pedido preparado de TheFbaPrep, sin IVA, suponiendo tamaño pequeño hasta 2 kg y 45 × 35 × 15 cm incluso para el conjunto. Sin confirmar encaje, servicio de entrega postal, habilitación ni aceptación de este material. No se cargan protección de comprador, recepción por unidad, suplementos por referencia, inspección, almacenaje, IVA, transportes especiales o rechazos. Es favorable salvo que se obtenga una logística distinta más barata.
+
+Consultas de clasificación
+site:miteco.gob.es cartuchos tinta vacíos residuos raee remanufacturación tóner reutilización cartuchos tinta
+site:boe.es "negociantes" "valor positivo" artículo 23 35 ley residuos 7/2022 comunicación previa
+site:boe.es ley traslado residuos 553/2020 negociante autorización escrita traslado operador contrato
+site:miteco.gob.es traslados transfronterizos de residuos 21 mayo 2026 DIWASS obligaciones traslados UE
+https://www.miteco.gob.es/content/dam/miteco/es/calidad-y-evaluacion-ambiental/temas/prevencion-y-gestion-residuos/faqsraeev5_tcm30-430277.pdf#page=18
+https://www.boe.es/eli/es/rd/2015/02/20/110/con
+https://www.boe.es/buscar/act.php?id=BOE-A-2022-5809
+https://www.boe.es/eli/es/rd/2020/06/02/553/con
+https://www.miteco.gob.es/es/calidad-y-evaluacion-ambiental/temas/prevencion-y-gestion-residuos/traslados/procedimiento_traslados_internacionales_residuos/procedimientos-autorizacion-traslados-internacionales-residuos.html
+Clasificar antes de cualquier envío. No identificar la sede del comprador con el destino físico de la etiqueta. Si hay traslado internacional de residuos, verificar por separado procedimiento y responsabilidades según origen, destino y clasificación.

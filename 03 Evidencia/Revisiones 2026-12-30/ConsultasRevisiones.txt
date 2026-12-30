@@ -1,0 +1,45 @@
+ERROR · H49 · 30-12-2026. Solo fuentes públicas. Sin bajar datos de participantes ni consultar expedientes de otras disciplinas. El recuento del programa entero usa solo indicadores de portada y longitud de listas. Los casos sociales seleccionados no pretenden ser un censo. Los contadores se leen del HTML porque aparecen vacíos al convertir la portada a texto. El primer intento local de acceso a ERROR y OSF no resolvió DNS. La lectura pública posterior sí funcionó. No se conserva copia de informes.
+
+Fuentes de selección y datos brutos mínimos
+https://error.reviews/  contadores del HTML data-value seguidos de sus rótulos: 9 pendientes, 151 artículos invitados, 6 con errores, 9050 CHF en Total Payouts sobre 250000 CHF. Sin desglose por mes, función ni persona.
+https://error.reviews/reviews-completed/  6 filas
+https://error.reviews/reviews-pending/  9 filas
+https://error.reviews/faq_general/  invitación de autores, selección, informe y réplica
+https://error.reviews/become-a-reviewer/  registro voluntario de expertos
+https://error.reviews/faq_reviewers/  competencias, contacto, autoría y licencia
+https://error.reviews/participation/  250-1000 CHF base y 0-2500 extra por tipo de resultado. Importes por caso. Bonificaciones también para autores.
+https://www.dig.psy.unibe.ch/research/current_projects/error_estimating_the_reliability_and_robustness_of_research/index_eng.html  duración febrero de 2024 a enero de 2028 y financiación de 250000 CHF
+https://cran.r-project.org/web/packages/statcheck/refman/statcheck.html  control automatizado disponible
+MuestraRevisiones.csv registra URL, estado, nombre de autoría pública y día local de article:published_time. No usar como fecha del encargo. Para reproducir con navegador leer código fuente de cada URL y buscar el metadato o los contadores.
+https://api.osf.io/v2/preprints/nqkvg_v1/
+https://api.osf.io/v2/preprints/hxnum_v1/
+https://api.osf.io/v2/preprints/hxnum_v2/
+Leer data.attributes.date_published por versión, hora UTC de OSF. Para Joel usar la primera aparición incluso si la cita sugerida por ERROR dice 2025 y versión 2. El segundo depósito, al día siguiente, no suma otro revisor ni encargo.
+https://osf.io/download/94umx/  informe social Cikara, v1, 45 páginas. Fecha del revisor 02-07-2025 en p.7, documento p.1 del 31-07-2025, depósito el 04-09-2025. Sumar campos numéricos Time spent de HorasRevisiones.csv. Los 840 minutos de p.10 corresponden al funcionamiento del código. No añadir de nuevo la descripción de ese trabajo en el resumen.
+https://osf.io/download/skh7a/  informe social Joel, v2, 29 páginas. Los campos Time spent se dejaron sin cuantificar. Estimación global mínima de 25 horas al final de p.24. No añadir tiempo por pausas. La extracción de texto con pypdf avisó de punteros internos incorrectos. Se recuperaron los campos, los números de página y la estimación. No se encontró tarifa individual ni justificante por expediente.
+Reproducción presencial de las cifras sin conexión desde esta carpeta: python CalculoRevisiones.py. Genera EscenariosRevisiones.csv. Cada escenario es una alternativa de un solo revisor. La columna horas_min usa el trabajo documentado, no incluye todas las interacciones necesariamente. Una caja final negativa indica déficit hipotético de mantener gastos sin interrumpir, no autorización de deuda ni operativa admisible. Modelo de 15 meses, publicación como fecha de cobro ficticia, tipos de cambio y fijos en la ficha. Los indicadores del sitio son una foto del día, no una serie de cobros.
+
+Consultas seleccionadas
+"error.reviews" "hours" "reviewer" ERROR University Bern reviewers social psychology time 2026 fee Pargent
+"error.reviews" CHF "paid" Pargent "ERROR" invited social psychology economics hours survey
+"ERROR" "Elson" 2026 re-check research "reviewers" Swiss francs authors invitation percent 2026 site:nature.com
+"error.reviews" social "fee" "reviewer" errors 250 hour ERROR participants payment "report" evidence 2026 social sciences
+"the ERROR project" "few" Malte Elson 2026 social psychology authors volunteers invitation response  "reviewers" percent editor
+site:error.reviews "fake news game" reviewer Roozenbeek van der linden
+"statcheck" detection errors social sciences what checks methodology psychology automatic results official CRAN
+economics published study correction replication bounty award money cash replication project social sciences find errors incentive data code Institute for replication $
+economics research journals "replication" honorarium code checking paid reproducibility economics reviewers $ economics journals
+"reproducibility" "replications" paid prizes economics finance researchers code conference cash prize journals replication 2026 economics study monetary awards
+"replication" "prize" economics cash replication paper prize social sciences 2026 JCRE replication awards prize economics nonexperimental
+"reproducibility" "$" "code reviewers" economics journal paid "honorarium" economics statistics data editor social science paid verification
+"R2E-Dev" "fellows" economics 2500 call for applications time commitment 2026 hours replication stipend
+"replication fellows" economics €2,500 data award deadline RWI 2026 development economics code economics deadline 2027
+
+Criba de otras vías de comprobación estadística
+R2E-Dev de I4R. Declaración de los organizadores del 07-10-2026. 66 estudios en economía del desarrollo con un encargo por investigador, unos 170 aspirantes, 2500 euros por replicación contratada y pagada con independencia del resultado. Sin nóminas conciliadas. La convocatoria histórica relacionada R2E (31-10-2023, RWI) requería doctorado cursado o en curso, econometría, Stata e inglés, trabajo remoto en equipo propio, hasta seis meses y 2500 euros brutos totales, posibles hitos. Expiró el 26-11-2023. No identificar automáticamente contratos de convocatorias distintas. Pista ante otra ronda con requisitos compatibles y prueba de plazo, horas, licencia y pago individual.
+https://www.i4replication.org/blog/reproducibility-and-robustness-in-development-economics
+https://www.rwi-essen.de/fileadmin/user_upload/RWI/Dokumente/Stellenanzeigen/43_70900-43-23_Replication_Fellows_31-10-2023.pdf
+Premio de replicación de Akademie für Soziologie. Convocatoria 24-11-2026 para el premio de 2027, 1500 euros, cierre 31-01-2027. Depende de ganar un premio aislado. No inferir elegibilidad ni flujo ordinario.
+https://www.akademie-soziologie.de/en/2026/11/24/ausschreibungen-2027/
+JCRE, Journal of Comments and Replications in Economics. La publicación de comentarios o réplicas no acredita honorarios por corrección ni demanda de pago repetida. No avanzar sin contrato.
+https://jcr-econ.org/aims-scope/

@@ -6,7 +6,7 @@ aliases: [AWS Marketplace DaaS, Snowflake Marketplace, AWS Data Exchange, Datos 
 confianza: baja
 filtro_1250: pendiente
 filtro_2000: pendiente
-prioridad: 1
+prioridad: 2
 prueba: Verificar abonos públicos DaaS de dos proveedores pequeños durante tres meses y coste de conciliar prórrogas británicas. Control 01-03-2027 o ante novedades
 ---
 # Licencias de datos empresariales

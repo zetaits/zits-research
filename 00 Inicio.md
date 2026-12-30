@@ -2,6 +2,9 @@
 **30 de diciembre de 2026** · Ingresos digitales · Banca de 1.250–2.000 €
 
 > [!summary] Última decisión
+> [[Cobro por resultados y demanda cautiva]] · 90 fichas, 26 descartes. ZitsPriorArt sigue en pausa. [[Asignaciones por concurso en Quantiacs]] solo si se publican bases de Q26. Sin nueva actividad que acredite 800 € sostenibles. Siguientes vías de descubrimiento H55 y H56.
+
+> [!info] Decisión anterior del 30 de diciembre
 > [[Búsqueda en millones de títulos y decisiones de inversión]] · 84 fichas y 21 descartes. Pausar ZitsPriorArt y Apify. Ninguna vía nueva acredita 800 € mensuales sostenibles. Esperar las ventas de AWS y abrir H49 y H50 en [[Banco de hipótesis]].
 
 > [!info] Decisión anterior del 30 de diciembre
@@ -70,6 +73,7 @@ Gestión desde el ordenador, sin captar clientes ni manipular mercancía. Se adm
 - [[ZitsKeepers - Cartera de protocolos]] · [[Liquity V2]], [[Compound III]] y seis protocolos adicionales. En pausa.
 
 ## Historial de decisiones
+- 30-12-2026 · [[Cobro por resultados y demanda cautiva]]
 - 30-12-2026 · [[Búsqueda en millones de títulos y decisiones de inversión]]
 - 30-12-2026 · [[ZitsPriorArt y productos con demanda]]
 - 30-12-2026 · [[Premios y capital inmovilizado]]

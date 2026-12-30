@@ -6,7 +6,7 @@ confianza: baja
 filtro_1250: pendiente
 filtro_2000: pendiente
 tags: [estrategia]
-prioridad: 4
+prioridad: 5
 prueba: Exigir préstamo confirmado, hora límite de ejercicio y precios cruzables por lote completo
 ---
 # Derechos de suscripción

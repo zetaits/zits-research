@@ -35,6 +35,11 @@ Cada ficha indica el nivel de evidencia y cuándo cambiar la decisión. Las menc
 - [[ZitsArbitrage]]
 
 ## Descartado para el objetivo
+- [[Revisión estadística en ERROR]]
+- [[Operación delegada de recarga municipal]]
+- [[Cartuchos vacíos para remanufactura]]
+- [[Suscripción a DarwinIA Silver]]
+- [[Estaciones GNSS con alojamiento delegado]]
 - [[Cesión de ahorros antes del CAE]]
 - [[Vales de europalets]]
 - [[Recortes de cartón sin posesión]]
@@ -65,6 +70,7 @@ Cada ficha indica el nivel de evidencia y cuándo cambiar la decisión. Las menc
 - [[Skins de CS2]]
 
 ## En validación
+- [[Asignaciones por concurso en Quantiacs]] · [[Asignaciones y cobros de algoritmos]]
 - [[Documentos en Canva Creators]] · Aislar regalías sin bonos ni promoción.
 - [[Licencias de datos empresariales]] · [[Control de licencias DaaS]]
 - [[Amazon FBA mayorista]]

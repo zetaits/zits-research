@@ -1,0 +1,94 @@
+H50 · Fuentes y consultas públicas, corte 30-12-2026. EUR. Sin presentación de ofertas, altas, gastos ni contacto.
+
+Estivella, expediente 906/2026
+https://contrataciondelestado.es/wps/poc?idEvl=XozPA9roA8gS7pcxhTeWOg%3D%3D&uri=deeplink%3Adetalle_licitacion
+Pliego único 34 páginas leído mediante descarga HTTPS del PDF público en memoria y extracción local con pypdf. SHA-256 04d5349085accb714d6ca78d11e51a68bff17f2da3502013ad50b6ff58f24458
+https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?DocumentIdParam=cX5SLGY9mazusr4%2Fjc996Cni3If6IeYYWPlcvUcgjpX5JmJGpuEMKPMReb%2FZwQvxpIT8EgUCBO6OWWngqKYcVwTBlAGLs9Umt3dqwF0GMmKB0nvVKRzfe4rpHcnlPhSZ&cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D
+La herramienta de consulta de páginas no pudo abrir el enlace. El PDF directo del pliego sí se pudo leer. La ficha directa de PLACSP, el acta y la memoria devolvieron HTML de rechazo. No se sortearon controles.
+Índices derivados de la misma plataforma, adjudicación comunicada el 10-12-2026, una oferta, Sapiens Energia Coop.V., 599 EUR sin IVA. Se leyó la ficha de El Vínculo y el extracto indexado de OpenDataLicit. Sin verificar firma ni inicio, cobros o kWh propios de este lote.
+https://el-vinculo.com/licitacion/concesion-demanial-de-uso-privativo-del-dominio-publico-viario-municipal-destina-5850400
+https://opendatalicit.com/licitaciones/20715621-concesion-demanial-de-uso-privativo-del-dominio-publico-viario-municipal
+Páginas PDF y datos extraídos
+4–5 | 2 emplazamientos. 44 kW por sitio, 2 conectores por sitio. Unidad indivisible. 5 años y posible prórroga expresa hasta 5 más.
+6–8 | 599 EUR/año mínimo, prorrata inicial. Autoliquidación cuando esté habilitada, primer ejercicio dentro de 30 días naturales del acta, después antes de 31 de marzo salvo plazos imperativos. Referencia 5.990 EUR por diez años, 11.980 EUR si se incorporaran otros dos puntos homogéneos durante todo el horizonte. No es facturación. Hasta 1.000 kWh/año gratis para toda la flota local, con prorrata aplicable. Coste real de publicación BOP repercutido una vez hasta 200 EUR.
+8–11 | Sin garantía provisional. Definitiva 270,16 EUR, efectivo o aval u otros instrumentos aceptados, hasta liquidación y comprobación. Solvencia económica de 20.000 EUR de volumen anual de negocios al menos un ejercicio de los tres últimos disponibles. Se admiten medios de terceros bajo condiciones. Para empresas de menos de cinco años se pueden documentar medios técnicos alternativos a la experiencia.
+16–18 | Riesgo y ventura, disponibilidad 24/365 con excepciones. Seguridad inmediata. Resto primera respuesta en 24 h. Cobro ad hoc, precio publicado, señalización en valenciano y castellano.
+20–24 | Subcontratación auxiliar permitida. Póliza de RC sin mínimo contractual. Informe antes del 31 de marzo del ejercicio posterior. Penalidad leve hasta 750 EUR, grave 751–1.500 y muy grave 1.501–3.000, daños aparte.
+
+Argentona · Expediente de ordenanzas 2026. PDF original SHA-256 d7201cb28887577b9160d9fcca3c311a99bef9ed4774ee74c34b1de85a97ba4b
+https://argentona.cat/ARXIUS/ordenances/fiscals/2026/aprovacio_inicial_OOFF_i_PP_2026.pdf
+Descarga en memoria y lectura visual con pypdfium2. Páginas 3–5 del PDF, memoria de costes. Primer punto 5.762 recargas y 57,4856 MWh acumulados hasta 2025, sin separar pago. Las dos ampliaciones entran el 15 de octubre de 2025. En CuentasArgentona.csv se transcriben las filas de cada año, coma decimal convertida a punto. Se conservan los saldos impresos aunque no cuadren. Texto de p. 4 con 14.496,39 EUR de ingresos frente a 12.871,21 en tabla. El saldo conjunto impreso es -9.105,76, y el de clientes -461,94. Páginas 6–8 son proyecciones. Los precios eléctricos de referencia no reconstruyen facturas históricas.
+Ejecutar python CalculoRecarga.py sin red desde esta carpeta. La hipótesis para Estivella es independiente de las cuentas de Argentona. El coste de energía supuesto es 0,15 EUR/kWh entregado, el margen de pago ya lo descuenta. Los clientes gratuitos aumentan el coste, no los kWh de pago exigidos como ventas reales. Se compara una cota favorable de gastos con 200 EUR mensuales hipotéticos de costes adicionales y el uso de todo el cupo municipal. La garantía inmovilizada no es gasto. El supuesto de prepago de energía por 30 días es una tensión de tesorería, no una condición contractual. Excluye gastos iniciales y desfases de IVA.
+
+Cáceres · 023/2024 SV PA. PCAP 22-05-2024, cláusulas 6 y 28, pp. 10–11, 50–51. Leído en versión indexada del PDF. El acceso directo por script no entregó el original.
+https://contrataciondelestado.es/wps/wcm/connect/PLACE_es/Site/area/docAccCmpnt?DocumentIdParam=47fdf599-0db7-41e2-9d11-38fb338c816c&cmpntname=GetDocumentsById&source=library&srv=cmpnt
+29 puntos y 36 + 7 internos, mínimo 6 EUR/mes por punto de uso público. Garantía del 5 % del canon ofertado por 5 años sin IVA. Adjudicación del lote 2 a Repsol el 23-07-2024, importe sin IVA 12.960 EUR.
+https://licitaciones.dip-caceres.es/licitacion/descargaAdjuntoPub?idAdjunto=297194#page=1
+Estudio de precio de la Diputación, pp. 3–6. Previsión 2024 de 15.213,48 kWh por punto, coste medio anual 2.022,99 de mantenimiento más 4.861,80 de suministro, tarifa redondeada de 0,45 IVA incluido. No atribuir a los costes reales de Repsol.
+https://bop.dip-caceres.es/bop/services/FichAnexos/contenidoPdfAnexo?idAnexo=6948#page=4
+
+Otras variantes y vías de operación
+Miraflores de la Sierra, la concesión comprende instalar cinco estaciones. Estimación de 250 MWh/año, no consumo acreditado.
+https://contrataciondelestado.es/wps/wcm/connect/PLACE_es/Site/area/docAccCmpnt?DocumentIdParam=2025-9fdef980-470c-4ebc-9637-ed6709bc4ea5&cmpntname=GetDocumentsById&source=library&srv=cmpnt#page=7
+Castelló, exp. 36089/2023, pliego julio de 2024, apartados 5 y 6. Canon inicial 0 EUR y 37.290 EUR sin IVA de control de accesos en Playa del Pinar. Asistencia y atención 24 h.
+https://contrataciondelestado.es/wps/wcm/connect/PLACE_es/Site/area/docAccCmpnt?DocumentIdParam=539479cb-fc8d-431b-91bf-fd6d85ec39bb&cmpntname=GetDocumentsById&source=library&srv=cmpnt#page=4
+Burgohondo, mayo de 2021, cláusulas cuarta y séptima y obligaciones de llaves y limpieza. Precio máximo 3 EUR/pesada, servicio 9–20 también festivos. Tàrrega, 11 de abril de 2011, servicio automático 24 h por convenio con Cartaes. No acredita licitación abierta ni ingreso para el gestor.
+https://burgohondo.es/wp-content/uploads/2021/05/Pliego-Bascula-Mayo-2021.pdf#page=1
+https://radiotarrega.cat/ca/b/historic-noticies/p/tarrega-posa-en-servei-la-nova-bascula-municipal-disponible-les-24-hores-del-dia-761
+RD 184/2022, arts. 3 y 6.4.e
+https://www.boe.es/eli/es/rd/2022/03/08/184/con
+Electromaps eManager, texto 02/2025, 2.2, 2.4 y 5.2. Línea de atención obligatoria para acceso público, lunes a viernes de 10 a 22. Autofactura mensual. Sin oferta específica para este lote.
+https://emanager.electromaps.com/eManager%20T%26Cs_ES_es.pdf#page=12
+Monta Advanced, segmento de más de 200 puntos, referencia desde 500 EUR de plataforma al mes, más conectores y 2 % de pago. No extrapolar al microlote.
+https://monta.com/en/pricing/
+El CSV de Valencia por zona no se pudo validar por error de certificado. No se emplearon volúmenes de Valencia.
+https://datos.gob.es/es/catalogo/l01462508-energia-total-por-dia-y-por-zona
+
+Consultas literales, incluidas las que no produjeron evidencia utilizable
+site:contrataciondelestado.es "puntos de recarga" "instalados" "canon" recarga municipal vehículo eléctrico gestión mantenimiento existentes concesión -Castalla
+site:contrataciondelestado.es recarga "puntos de recarga" "instalado" explotación "kWh" recarga ayuntamiento consumos 2025 concesión garantía pliego -castalla
+site:contractaciopublica.cat "punts de recàrrega" gestió "kWh" consums anuals plec concessió punts instal·lats manteniment gestió servei recàrrega vehicle elèctric
+site:contrataciondelestado.es "puntos de recarga" "explotación" "consumo" históricos kWh demanda recarga gestión explotación vehículo eléctrico 2026 canon
+concesión demanial explotación de los dos puntos de recarga instalados ayuntamiento canon municipal vehículo eléctrico mantenimiento 2025 kWh licitación concesión adjudicatario
+site:boe.es Real Decreto operador del punto de recarga incidencias atención cliente prestar servicios recarga obligaciones 2022
+site:datos.gob.es energía consumida puntos de recarga mensual kWh consumos vehículos eléctricos ayuntamiento operacionales csv recarga consumos por día
+site:contractaciopublica.cat licitació concessió "àrea d'autocaravanes" explotació cànon barrera gestió àrea municipal instal·lada plecs automatitzada
+site:contrataciondelestado.es "área de autocaravanas" concesión explotación mantenimiento barrera automatizada canon facturación consumos tarifas ayuntamiento
+municipio puntos de recarga Ayuntamiento dos puntos municipio 2025 kWh consumidos cargas eléctricas municipales kWh recargas 2025 año dos puntos de recarga municipales
+"punts de recàrrega" "kWh" recàrregues 2025 dos punts municipals consums punts municipals 2025 ajuntament balanç punts de càrrega kWh pagament
+"concessió" "punts de recàrrega" existents "cànon" explotació adjudicació municipals recàrrega vehicles elèctrics ja instal·lats
+"CON-SE/2024/62" explotación adjudicación adjudicatario provincial recarga ofertas
+"puntos de recarga" "instalados" concesión "gestión y explotación" Ayuntamiento puntos recarga adjudicación dos puntos de recarga explotación municipio ya existentes puntos recarga electrica licencia 2026 adjudicación -Castalla
+recarga "Miraflores de la Sierra" concesión recarga adjudicación adjudicatario canon instalación licitaciones ofertantes
+"energía total por día y por zona" Valencia vehículo eléctrico kWh csv recarga
+"diputación de Cáceres" concesión red de puntos de recarga adjudicatario empresa gestión explotación red adjudicacion 2024 2025 kwh recargas
+site:dip-caceres.es "kWh" recargas datos recargas red vehículos energía suministrada 2025 recargas ubicaciones
+site:dip-badajoz.es kwh recargas eléctricas red provincia energía suministrada recargas 2025 estaciones Badajoz
+"Servicio de explotación y mantenimiento de la red provincial" vehículos eléctricos adjudicatario Badajoz adjudicación 2024 licitadores ofertas -site:contrataciondelestado.es
+"recarga" concesión "gestión y explotación" infraestructura de recarga Cáceres 2024 adjudicataria adjudicación -site:contrataciondelestado.es
+"kwh" "recàrregues" "2025" carregadors públics recàrregues energia subministrada Ajuntament balanç xarxa recàrrega municipi recàrregues fetes
+site:licitaciones.dip-caceres.es "29 Pdr" "Adjudicatario" "023/2024 SV PA" "10.440"
+"023/2024 SV PA" "29" "recarga" REPSOL adjudicación formalización adjudicataria lote 1 ofertas participantes
+"dos puntos de recarga" "gestión y mantenimiento" adjudicado servicio recarga ayuntamiento ayuntamientos precio anual contrato -instalación
+"gestión y explotación" "ya instalados" "puntos de recarga" explotación concesión ayuntamiento vehículo eléctrico en funcionamiento recarga municipios canon
+"punts de recàrrega" "gestió i manteniment" adjudicació gestió cobrament servei dos municipals recàrrega punt contracte menor manteniment preu gestió cobrament
+"área de autocaravanas" "gestión" "automatizada" "canon" concesión explotación gestión área adjudicada ya existente sin obras 2025 ayuntamiento autocaravanas
+"Estivella" "906/2026" "recarga" PCAP pliego adjudicación concesión puntos recarga canon
+site:contrataciondelestado.es "Estivella" "recarga" "906/2026" gestión puntos de recarga eléctrica existentes "Ausiàs"
+site:estivella.es concesión demanial recarga puntos eléctricos Estivella 906/2026 carga pliego licitación eléctrica
+"Estivella" "puntos de recarga" canon solvencia adjudicatario kwh instalación estaciones recarga eléctrica 2026 importe adjudicación 906/2026
+"estivella" "recarga" dos puntos kwh 2026 gestión "pliego" garantía adjudicación lotes 2026 empresa mantenimiento
+site:contrataciondelsectorpublico.gob.es sindicacion licitaciones perfiles contratante atom licitaciones diciembre 2026 643 portal plataforma contratacion estado diarios atom 20261211 datos abiertos
+site:contrataciondelestado.es "licitacionesPerfilesContratanteCompleto3" archivos datos abiertos 2026 atom perfil contratante sindicacion
+"Estivella" "kWh" recàrregues "Sapiens" estacions recàrrega Estivella consums usuaris tarifa cobros electric vehicle recarga demanda
+"Sapiens Energia" puntos recarga vehículos eléctricos precios tarifas kwh puntos de recarga Valencia Estivella red 2026
+site:monta.com/es precios precio servicio empresa  tarifa gestión EV por kWh cargadores públicos España 24 7 comisiones tarifas gestión plataforma coste operador
+site:monta.com/es/precios "500" mensual Tarifa transacción plataforma 5 € Monta España
+site:monta.com help withdrawal wallet owner operator payout bank account timeframe days
+site:paythunder.com OR site:place-to-plug.com OR site:electromaps.com gestión precio recarga punto precio comercio España puntos públicos comisiones precio por estación precios plataforma precio cargadores gestión recarga cuota precio operador 4 cargadores
+site:chargecloud.de OR site:evcc.io OR site:chargeitmobility.com OR site:chargepilot.com OR site:chargelab.co OR site:chargebee.com OR site:chargemap.com OR site:chargepoint.com precio software gestión recarga puntos precio mensual euros pequeñas instalaciones 2026 operador carga pública
+"báscula municipal" gestión arrendamiento explotación adjudicatario "pesadas" ayuntamiento canon municipal báscula pública automatizada explotación mantenimiento
+"báscula" municipal "pesadas" "recaudación" báscula pública autoservicio 24 horas monedas gestión pesajes tarifa ayuntamiento 2025
+"bàscula" "concessió" explotació gestió bàscula municipal pesatges municipal automatitzada licitació ajuntament tarifes número pesades bàscula camions
+"arrendamiento" "báscula municipal" licitación explotación adjudicación pesaje báscula pública canon explotación municipio automático cooperativa arrendatario
+"licitación" "báscula municipal" explotación gestión báscula municipal "pesadas" gestión recaudación canon adjudicada ayuntamiento agrícola

@@ -1,10 +1,12 @@
 # Experimentos activos
 [[Panel de investigación]] · [[00 Inicio]]
 
-**Corte del 30 de diciembre de 2026** · [[Búsqueda en millones de títulos y decisiones de inversión]]. Sin mediciones en ejecución ni controles vencidos. Las capturas son puntuales y terminaron.
+**Corte del 30 de diciembre de 2026** · [[Cobro por resultados y demanda cautiva]]. Sin mediciones en ejecución ni controles vencidos. Las capturas son puntuales y terminaron.
 
 | Prueba | Estado | Inicio y próximo control | Dato decisivo |
 |---|---|---|---|
+| [[Asignaciones y cobros de algoritmos]] | Análisis cerrado, sin inscripciones | Solo al publicarse las bases de Q26 | Dos ediciones con liquidaciones verificables, España y coste real de espera |
+| [[Revisión estadística en ERROR]], [[Operación delegada de recarga municipal]] y [[Cartuchos vacíos para remanufactura]] | Cortes cerrados | Sin controles automáticos | Reabrir solo según las condiciones de cada ficha |
 | [[Segunda prueba de ZitsPriorArt]] | Terminada. Proyecto en pausa | 30-12-2026 · sin repetición programada | 0/20 en cien con dos métodos. Índice local temporal, no se deja en ejecución |
 | [[Criba de productos AWS]] | Corte cerrado | Mantener 01-03-2027 salvo novedades | Acreditar tres meses completos de abonos y compradores orgánicos |
 | [[Utilidades especializadas en Apify]] | Pausa | Sin seguimiento automático | Exigir lotes de pago, esfuerzo y ventas por utilidad |

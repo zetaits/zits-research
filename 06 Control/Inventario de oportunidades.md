@@ -3,7 +3,7 @@
 
 > Índice automático de [[actualizar.py]]. Edita las fichas o el diario para actualizarlo.
 
-84 fichas. Para pistas sin ficha consulta [[Banco de hipótesis]].
+90 fichas. Para pistas sin ficha consulta [[Banco de hipótesis]].
 
 | Estrategia | Estado de la ficha | Alias | Revisión |
 | --- | --- | --- | --- |
@@ -15,10 +15,12 @@
 | [[Aplicaciones Forge para Jira]] | Pendiente | Atlassian Marketplace, Forge Cloud, Listas de tareas en Jira | 2026-12-30 |
 | [[Aportaciones por dependencias en thanks.dev]] | Baja prioridad | thanks.dev, Financiación automática por dependencias | 2026-12-30 |
 | [[Arbitraje CEX y DEX]] | Pendiente | — | 2026-12-28 |
+| [[Asignaciones por concurso en Quantiacs]] | En validación | Quantiacs, Q23, Q25, Q26, Quantiacs Global Leaderboard | 2026-12-30 |
 | [[Aura Finance]] | Pausado | — | 2026-12-28 |
 | [[Aventuras en PDF en DriveThruRPG]] | Pendiente | DriveThruRPG, Dungeon Age, Aventuras de rol originales | 2026-12-30 |
 | [[Betfair Exchange]] | Excluido por usuario | — | 2026-12-28 |
 | [[Cartas en custodia]] | Descartado para el objetivo | Fanatics Collect, Reventa en Vault, Cartas PSA | 2026-12-29 |
+| [[Cartuchos vacíos para remanufactura]] | Descartado para el objetivo | Cartuchito, BTR Sostenible, Agrupación de cartuchos vacíos | 2026-12-30 |
 | [[Cash and carry]] | Descartado para el objetivo | — | 2026-12-28 |
 | [[Cesión de ahorros antes del CAE]] | Descartado para el objetivo | Primera cesión de ahorros energéticos, Intermediación antes del CAE | 2026-12-30 |
 | [[Comercio con logística delegada]] | Pendiente | Logística externalizada, Amazon FBA, Walmart WFS, Fulfillment | 2026-12-30 |
@@ -39,6 +41,7 @@
 | [[Economías virtuales]] | Pendiente | MTGO, Magic Online | 2026-12-29 |
 | [[Efectos de interfaz en Pond5]] | Baja prioridad | Pond5, SFX de interfaz, UI sound effects | 2026-12-30 |
 | [[Encargos de interfaz en Expensify]] | Fuera de foco | Expensify App, MelvinBot, Expensify Help Wanted | 2026-12-29 |
+| [[Estaciones GNSS con alojamiento delegado]] | Descartado para el objetivo | GEODNET, StableHex, Antenas de referencia GNSS, MobileCM | 2026-12-30 |
 | [[Excedentes de automatización]] | Descartado para el objetivo | Excedentes PLC, Recompra de autómatas, SPS Ankauf | 2026-12-29 |
 | [[Financiación de perpetuos]] | Descartado para el objetivo | — | 2026-12-28 |
 | [[Fondos con descuento]] | Pendiente | — | 2026-12-28 |
@@ -62,6 +65,7 @@
 | [[Microtareas y evaluación]] | Fuera de foco | — | 2026-12-28 |
 | [[Modelos exclusivos en MakerWorld]] | Baja prioridad | MakerWorld, Puntos exclusivos, Modelos STL gratuitos | 2026-12-30 |
 | [[Morpho Blue]] | Simulado | — | 2026-12-28 |
+| [[Operación delegada de recarga municipal]] | Descartado para el objetivo | Operación remota de puntos municipales de recarga, Concesión de recarga eléctrica, CPO municipal | 2026-12-30 |
 | [[Patrones de tejido en Ravelry]] | Baja prioridad | Ravelry, Patrones de punto en PDF, Tejido digital | 2026-12-30 |
 | [[Pawns.app]] | Descartado para el objetivo | IPRoyal Pawns, tráfico residencial, compartir ancho de banda | 2026-12-29 |
 | [[Plantillas web en Framer]] | Pendiente | Framer Marketplace, Plantillas de Framer, Framer Templates | 2026-12-30 |
@@ -76,6 +80,7 @@
 | [[Recompra por catálogo]] | Descartado para el objetivo | CeX por volumen, WeBuy España | 2026-12-29 |
 | [[Recortes de cartón sin posesión]] | Descartado para el objetivo | Negociante de cartón, Recortes de ondulado, recircular | 2026-12-30 |
 | [[Reventa física]] | Fuera de foco | — | 2026-12-28 |
+| [[Revisión estadística en ERROR]] | Descartado para el objetivo | Revisión estadística remunerada en ERROR, Recompensas de ERROR, Estimating the Reliability and Robustness of Research | 2026-12-30 |
 | [[Rocket Pool rETH]] | Pausado | — | 2026-12-28 |
 | [[Simulacros de certificación en Udemy]] | Baja prioridad | Cursos de práctica sin vídeo, Udemy Practice Tests, Simulacros MO-210 | 2026-12-30 |
 | [[Skins de CS2]] | Revisado por usuario | — | 2026-12-28 |
@@ -85,6 +90,7 @@
 | [[SparkLend]] | Simulado | — | 2026-12-28 |
 | [[Storj]] | Descartado para el objetivo | SNO, Storj DCS, nodo de almacenamiento | 2026-12-29 |
 | [[Subastas de botellas en depósito]] | Descartado para el objetivo | Whisky Hammer, Whisky Auctioneer, Reventa de botellas | 2026-12-29 |
+| [[Suscripción a DarwinIA Silver]] | Descartado para el objetivo | Darwinex Zero, DarwinIA SILVER, Asignación por suscripción | 2026-12-30 |
 | [[Tarjetas regalo]] | Baja prioridad | — | 2026-12-28 |
 | [[Triangular en Kraken]] | Pausado | — | 2026-12-28 |
 | [[Utilidades por uso en Apify]] | Pausado | Apify Store, Actors de pago por evento, Apify PPE | 2026-12-30 |

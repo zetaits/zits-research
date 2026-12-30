@@ -15,6 +15,9 @@ El vault debe estar disponible para el asistente. En otra sesión se puede indic
 Lee [[AGENTS]] y abre [[Panel de investigación]]. Revisa [[Experimentos activos]], [[Ranking de candidatas]], [[Registro de descartes]] y [[Historial de investigación]]. Aplica [[Método de selección]]. Usa las plantillas y ejecuta [[actualizar.py]] según las instrucciones del panel. Conserva los archivos previos y documenta cada cambio de criterio.
 
 ## Última revisión
+[[Cobro por resultados y demanda cautiva]] · 30-12-2026. Consultar [[Experimentos activos]]. Verificar si existen condiciones nuevas de Q26 en [[Asignaciones por concurso en Quantiacs]]. Si no las hay, pasar directamente a H55 y H56 de [[Banco de hipótesis]]. Comprobar lotes por peso con precio de salida, autorización de envío delegado y rechazo cubierto. Buscar una báscula en autoservicio que permita al gestor retener recaudación documentada sin trabajo físico. Antes de programar, contrastar demanda, horas y pérdida por operación. H57 y H58 dependen de acceso. Mantener el calendario de Superhive, DaaS y Canva. No reanudar ZitsPriorArt ni Apify.
+
+## Revisión anterior de la segunda prueba
 [[Búsqueda en millones de títulos y decisiones de inversión]] · 30-12-2026. La segunda fase de H44 cerró con 0/20 entre cien. No optimizar otra vez el buscador. H23 también en pausa hasta que existan lotes cobrados por utilidad. Consultar [[Experimentos activos]]. El primer control manual de Superhive es el 28-01-2027. Revisar AWS y Canva el 01-03 salvo novedades. Si aparecen liquidaciones válidas en DaaS, la prueba preferida son las 50 prórrogas de contratos británicos.
 
 Hasta entonces explorar H49 y H50 en [[CribaCesiones.txt]] y otras familias en paralelo. Acreditar admisión, frecuencia de cobro y horas por operador antes de programar. [[Ranking de candidatas]] es una lista de comprobaciones condicionadas. No implica invertir en el primer puesto.

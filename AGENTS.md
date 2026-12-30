@@ -18,7 +18,10 @@ ZitsKeepers y Liquity siguen en pausa. Antes de plantear su reapertura exige dat
 ## Autonomía
 Consulta información pública o legítimamente accesible, incluida la documentación pública de software comercial cerrado. Puedes crear programas locales, simuladores y recopiladores de lectura permitidos. Mantén separados el desarrollo y la operación. Sin autorización específica no gastes, contrates, abras cuentas, envíes comunicaciones, pidas presupuestos, publiques, conectes fondos ni operes. No almacenes secretos. Para observaciones largas documenta dónde se ejecutan, cómo parar y qué se ha registrado. No declares activa una prueba solo por haber escrito código.
 
-## Decisión vigente tras la fase II del 30-12-2026
+## Continuidad tras la sesión 18 del 30-12-2026
+[[Cobro por resultados y demanda cautiva]] conserva ZitsPriorArt y Apify en pausa. Es una parada por falta de ventaja acreditada. No borrar su historial ni reabrir por interés en el tema sin evidencia materialmente distinta. La sesión 18 usó como orientación 50 % mecanismos nuevos, 25 % intermediación, 15 % recompensas técnicas o científicas y 10 % seguimiento. Adaptar el esfuerzo a los datos disponibles. Quantiacs solo merece una comprobación sin gasto si se publican nuevas bases. Las prioridades de investigación no autorizan inscripción, envío, suscripción ni operación.
+
+## Decisión tras la fase II del 30-12-2026
 El usuario aceptó para la sesión 17 una dedicación orientativa de 35 % a ZitsPriorArt, 30 % a AWS DaaS, 15 % a Apify y 20 % a nichos nuevos. No son horas observadas ni cuotas permanentes. [[Búsqueda en millones de títulos y decisiones de inversión]] sustituye la orden anterior de desarrollo. ZitsPriorArt y Apify quedan en pausa por sus resultados. No consumir tiempo intentando ajustar el mismo conjunto. El control de AWS se mantiene para el 01-03-2027 salvo pruebas nuevas de venta. Reasignar el tiempo de líneas bloqueadas a las hipótesis abiertas y a otras familias. Ver [[Como continuar]].
 
 ## Orientación anterior del 30-12-2026

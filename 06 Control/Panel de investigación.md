@@ -2,6 +2,9 @@
 [[Panel de investigación]] · [[00 Inicio]]
 
 ## Para continuar
+[[Cobro por resultados y demanda cautiva]] · H49–H54 investigadas. H53 en observación sin gasto por un pago declarado y siete asignaciones visibles en otra edición. H55 y H56 para explorar. Sin pruebas activas. No repetir el experimento de títulos.
+
+## Corte anterior de títulos
 [[Búsqueda en millones de títulos y decisiones de inversión]] · H44 y H23 en pausa tras [[Segunda prueba de ZitsPriorArt]] y [[Utilidades especializadas en Apify]]. [[Criba de productos AWS]] conserva la prueba de marzo. H47 y H48 cerradas en las variantes estudiadas. Priorizar H49 y H50 sin operar ni contratar.
 
 ## Primera prueba anterior

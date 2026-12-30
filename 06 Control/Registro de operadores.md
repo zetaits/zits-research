@@ -3,6 +3,11 @@
 
 | Caso | Periodo y hecho verificable | Límite | Evidencia |
 |---|---|---|---|
+| Tim Bai | En noviembre de 2025 confirmó un pago de Q22 tras la espera | Importe final y liquidaciones recurrentes ND | [[Asignaciones por concurso en Quantiacs]] |
+| LSP | Dos menciones del promotor por 11.441,99 y 12.410,75 USD | Posible solapamiento. No sumar | [[AnunciosComisiones.csv]] |
+| Øystein Sørensen y Florian Pargent | Un informe cada uno en la ventana revisada, 21 h 40 min y al menos 25 h | Sin serie de ingresos por persona | [[Revisión estadística en ERROR]] |
+| Sapiens Energia Coop.V. | Adjudicación de Estivella del 10-12-2026 según dos extractos de la misma fuente | Canon a pagar, ventas ND | [[Operación delegada de recarga municipal]] |
+| Cartuchito | Tarifa de recompra observada el 30-12-2026 | Aceptación y margen del remitente sin demostrar | [[Cartuchos vacíos para remanufactura]] |
 | Novargi Industries | Adjudicatario de 207,05325 MWh estimados a 165,01 €/MWh el 09-11-2026 | Compite como sujeto delegado. Sin margen de intermediación acreditado | [[Cesión de ahorros antes del CAE]] |
 | CLP | Consulta del 30-12-2026. Compra vales en Italia y recoge palets | Precio firme, admisión y liquidación desde España ND | [[Vales de europalets]] |
 | dz_omar | 5.019 ejecuciones correctas de 5.170 en la ventana observada | Reparto e importe real por ejecución ND | [[VolumenEspecialidades.csv]] |

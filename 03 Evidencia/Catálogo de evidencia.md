@@ -1,6 +1,14 @@
 # Catálogo de evidencia
 [[00 Inicio]] · [[Liquity - Auditoria del operador]]
 
+## Cobro por resultados y demanda cautiva · 30-12-2026
+[[Cobro por resultados y demanda cautiva]] · Comprobaciones cerradas. Para reproducir los cálculos sin red, ejecutar cada comando desde la carpeta indicada con Python 3.10 o posterior. Los datos de entrada corresponden a los cortes archivados.
+
+- En `Asignaciones y estaciones 2026-12-30`, ejecutar `python ComprobarAsignaciones.py`. [[Asignaciones y cobros de algoritmos]] y [[Estaciones GNSS con alojamiento delegado]] comparten [[ConsultasAsignaciones.txt]] y [[ComprobarAsignaciones.py]]. Ver [[PosicionesQ23.csv]], [[SeleccionQ23.csv]], [[ExigenciaQ25.csv]], [[EjemploMarcaQ25.csv]], [[CajaAmpliadaQ25.csv]], [[RondasSilver.csv]], [[AnunciosComisiones.csv]], [[UmbralesSilver.csv]], [[PrecioEstacion.csv]] y [[TechoEstaciones.csv]]. Las series de caja de Q25 son hipotéticas.
+- En `Revisiones 2026-12-30`, ejecutar `python CalculoRevisiones.py`. [[Revisión estadística en ERROR]] · [[CalculoRevisiones.py]], [[ConsultasRevisiones.txt]], [[MuestraRevisiones.csv]], [[HorasRevisiones.csv]] y [[EscenariosRevisiones.csv]].
+- En `Recarga 2026-12-30`, ejecutar `python CalculoRecarga.py` para ver resultados en consola. [[Operación delegada de recarga municipal]] · [[CalculoRecarga.py]], [[CuentasArgentona.csv]] y [[FuentesRecarga.txt]].
+- En `Contrapartida 2026-12-30`, ejecutar `python ContrasteVacios.py`. [[Cartuchos vacíos para remanufactura]] · [[ContrasteVacios.py]], [[ConsultasVacios.txt]], [[CribaContrapartida.txt]], [[LotesVacios.csv]], [[TarifaVacios.csv]] y [[MargenesVacios.csv]].
+
 ## Segunda fase y cesiones · 30-12-2026
 [[Búsqueda en millones de títulos y decisiones de inversión]] · Pruebas puntuales y cerradas.
 

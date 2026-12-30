@@ -1,0 +1,86 @@
+30-12-2026. Solo fuentes públicas. No se contrató, operó ni envió código. Las cantidades asignadas y los saldos indicativos no se cuentan como caja propia.
+
+H52. site:darwinexzero.com/blog "Results of DarwinIA" 2026 SILVER allocation first ever, weekly bites "was paid" "performance fees", precio suscripción Europa calibración mensual HWM retirada.
+RondasSilver.csv. Doce meses cerrados previos, diciembre 2025–noviembre 2026. URLs por fila consultadas el 30 de diciembre. Agosto ND, tampoco se obtuvo la versión AMP ni traducción. Columnas de mediana del grupo de receptores según artículo. Verificar definiciones por mes. AnunciosComisiones.csv recoge cinco menciones publicitarias concretas sin sumar ni asignar su origen. Selección dirigida, sin cotejo bancario.
+https://www.darwinexzero.com/docs/en/how-much-does-it-cost
+https://www.darwinexzero.com/docs/es/darwinia-silver
+https://www.darwinexzero.com/docs/es/fase-inicial-entrenamiento
+https://www.darwinexzero.com/docs/es/performance-fees
+https://www.darwinexzero.com/docs/es/high-water-mark-hwm-monthly
+https://www.darwinexzero.com/docs/en/how-to-make-a-withdrawal
+https://www.darwinexzero.com/docs/es/lite-membership
+https://www.darwinexzero.com/docs/subscription-payments
+https://www.darwinexzero.com/blog/how-darwinia-works
+
+H53. Q23. Página dinámica, la apertura directa de algunas rutas devuelve solo una petición de JavaScript. Transcripción de filas indexadas de la clasificación pública de un único concurso. Consulta base y variantes para obtener tramos. La vista consultada no demuestra que todos los datos estuvieran disponibles al cierre ni que la exposición sea todo el universo.
+https://quantiacs.com/leaderboard/23
+site:quantiacs.com/leaderboard/23 "Contest Sharpe" Q23 Rank
+site:quantiacs.com/community "payout" competition allocation payout received system earnings payment bank wired Q23
+site:quantiacs.com/leaderboard/23 Q23 "Allocations" "$ 50,000"
+site:quantiacs.com/leaderboard/23 Q23 "3.12" "Robert_Dan"
+site:quantiacs.com/leaderboard/23 Q23 "9" "10" "11" "12"
+site:quantiacs.com/leaderboard/23 Q23 "13" "14" "15" "16"
+site:quantiacs.com/leaderboard/23 Q23 "17" "18" "19" "20"
+site:quantiacs.com/leaderboard/23 Q23 "$ 100,000" "Allocations"
+site:quantiacs.com/leaderboard/23 Q23 "Rejected from prize allocation" 2025
+site:quantiacs.com/leaderboard/23 Q23 "$ 250,000" "emaX.quant"
+site:quantiacs.com/leaderboard/23 33 37 45 57
+site:quantiacs.com/leaderboard/23 81 89 109 113
+site:quantiacs.com/leaderboard/23 117 121 125 129
+site:quantiacs.com/leaderboard/23 133 145 153 165
+site:quantiacs.com/leaderboard/23 177 185 189
+site:quantiacs.com/leaderboard/23 "Max Drawdown" "Instruments" "Turnover"
+site:quantiacs.com/leaderboard/23 "0.83" "OOS Sharpe" 110
+site:quantiacs.com/leaderboard/23 "Contest Sharpe Ratio" "Type" 152 165
+site:quantiacs.com/leaderboard/23 Q23 S&P "Avg Turnover" 119 130
+site:quantiacs.com/leaderboard/23 "User" 33 34 35 36
+site:quantiacs.com/leaderboard/23 "User" 37 38 39 40
+site:quantiacs.com/leaderboard/23 "User" 57 58 59 60
+site:quantiacs.com/leaderboard/23 "User" 177 178 179 180
+site:quantiacs.com/leaderboard/23 "User" 185 186 187 188
+site:quantiacs.com/leaderboard/23 "User" 189 190 191 192
+site:quantiacs.com/leaderboard/23 "rank" "33" "37" "57" "177" "185" "189"
+site:quantiacs.com/leaderboard/23 live contest rank performance
+site:quantiacs.com/leaderboard/23 contest sharpe 2025 leader board funding 1.99
+site:quantiacs.com/leaderboard/23 "stock" "Leaderboard" Test Sharpe S&P 500 "150 last days"
+Seleccionar bloques con URL exacta de la clasificación Q23. Filas con etiqueta de vista previa y campos estructurados de puesto, Sharpe, instrumentos, caída, rotación y asignación. Retirar separadores de miles de las asignaciones, conservar vacío si no hay importe. Se omiten títulos y gráficos. Unir por puesto, comprobar continuidad 1 a 200, los siete importes visibles, cuentas distintas y suma. Las repeticiones de una misma cuenta no son réplicas independientes.
+site:quantiacs.com/contest/25 “eligible” country jurisdiction resident eligibility 18 Spain international pay 30 days terms
+site:quantiacs.com/contest/25 Sponsor allocation reduce decrease sharpe contest suspended payout score
+Quantiacs payout received earnings bank quarterly payment winner Q22
+https://quantiacs.com/contest/25
+https://quantiacs.com/leaderboard
+https://quantiacs.com/faq
+https://quantiacs.com/community/topic/867/q26-news/1
+https://quantiacs.com/community/user/support/posts
+https://tim.bai.uno/quantiacs-discontinue-paying-out/
+Las condiciones de Q25 proceden del texto indexado de las bases y de soporte. La captura de Earnings de Q25 convivía con el estado running. Se excluye completa del cálculo de abonos.
+
+H54. GEODNET 2026 6 GEOD per day July halving triple band, StableHex reward eligibility, remote hosting miner revenue share site, GEOD to EUR December 29, 2026.
+https://store.geodnet.com/products/mobilecm-triple-band-gnss-base-station
+https://support.geodnet.com/how-often-do-tokens-get-distributed
+https://www.linkedin.com/posts/geodnet_geodnets-annual-halving-takes-effect-july-activity-7477893188075048961-16RG
+https://console.geodnet.com/stableHex
+https://docs.geodnet.com/geod-mining/token-reward-metrics
+https://docs.geodnet.com/geod-console-advanced/staking-faqs
+https://www.magpie3d.com.au/products/magpie3d-geodnet-base-station-managed-mining
+https://www.coingecko.com/en/coins/geodnet/eur
+PrecioEstacion.csv conserva siete marcas de la tabla inglesa indexada del 24–30 diciembre. El 30 es parcial. Se usa el último día anterior. El 28 de diciembre la vista española con captura de ese día daba 0,171345 frente a 0,172298 en el corte posterior. No mezclar series ni suponer que un indicador sea compraventa ejecutable. El programa y la reducción se leyeron en el texto indexado de la consola y del anuncio de la red. Falta liquidación por operador.
+
+Preselección adicional de mecanismos
+site:xometry.eu partners manufacturing partner subcontracting payment test order
+https://xometry.eu/en/partners/
+https://www.hubs.com/become-a-manufacturing-partner/
+Las redes de fabricación bajo pedido tienen pedidos distribuidos y talleres reales. Xometry ofrece prueba pagada o certificación admisible y asigna trabajos por máquinas y materiales. La logística y la gestión con el cliente delegadas resuelven parte del problema. No se acreditó que un intermediario sin taller pueda aceptar en nombre propio y trasladar toda la producción a otro taller. No confundir la posibilidad de que Xometry subcontrate con el permiso a su proveedor. Solo estudiar con autorización expresa, socio que responda por defectos y oferta de compra previa.
+site:worldquantbrain.com consultant program Spain eligible countries rewards quarterly
+https://worldquantbrain.com/consultant
+Programa de consultores de modelos cuantitativos. Describe importes potenciales según nivel, no pagos verificados. Falta acreditar acceso desde España, dedicación por modelo y condiciones individuales. No mezclar modelos predictivos presentados como consultoría con los resultados de concursos abiertos.
+https://www.magpie3d.com.au/products/magpie3d-geodnet-base-station-managed-mining
+Cesión de superficie de tejado por remuneración trimestral. El operador se ocupa del montaje. Sin inmueble disponible acreditado ni oferta para España.
+
+Control breve, no sustituye los cortes futuros. No se hallaron las dos series de abonos de proveedores DaaS, los dos historiales de regalías desglosadas de documentos ni ventas orgánicas atribuibles a generadores.
+"AWS Marketplace" "DaaS" first sale self service organic dataset sales December 2026 Shovels actual revenue seller payouts AWS Data Exchange
+https://aws.amazon.com/data-exchange/
+"Canva Creators" template creator income royalties actual monthly income 2026 Canva documents how much earn per month "royalties" bonus creator
+https://www.canva.com/help/canva-creators-program/
+"Superhive" creator income breakdown 2026 earnings Blender marketplace generator addon sales 2026 organic no ads
+https://support.superhivemarket.com/article/32-how-commission-earnings-are-calculated

@@ -3,6 +3,12 @@
 
 | Fuente y corte | Utilidad | Límite y enlace local |
 |---|---|---|
+| Quantiacs y testimonio Q22 · consulta del 30-12-2026 | Posiciones Q23, fórmula Q25 y relato de cobro | [[Asignaciones y cobros de algoritmos]] · ediciones distintas, sin serie bancaria |
+| Darwinex Zero · diciembre 2025 a noviembre 2026 | Once rondas y ejemplos de comisiones | [[RondasSilver.csv]] · falta agosto, sin cohorte individual |
+| GEODNET y precios de equipo y token · 30-12-2026 | Emisión y sensibilidad por ubicación | [[TechoEstaciones.csv]] · sin garantía de salida |
+| ERROR y OSF · 30-12-2026 | Registros de tiempo y entregas de revisores | [[MuestraRevisiones.csv]] · cobros individuales sin auditar |
+| Estivella y Argentona · consulta del 30-12-2026 | Condiciones del expediente 906/2026 y cuentas de otra instalación | [[FuentesRecarga.txt]] · demanda local sin medir |
+| Cartuchito y anuncios de lotes · 30-12-2026 | Precios por referencia y coste de agrupación | [[ConsultasVacios.txt]] · sin operaciones completadas |
 | USPTO en Zenodo y Patent Mechanics · consulta del 30-12-2026 | Once ficheros de títulos, fechas, solicitudes y familias | [[ArchivosII.csv]] · CC BY 4.0, archivos completos fuera de Git |
 | Unified y Google Patents · febrero–noviembre 2024 | Veinte casos y soluciones separadas | [[Segunda prueba de ZitsPriorArt]] · sin certificar las condiciones individuales |
 | AWS y DBT · 30-12-2026 | 17 ofertas y cinco cortes históricos | [[Criba de productos AWS]] · disponibilidad comercial y cobro sin verificar |
