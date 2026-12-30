@@ -1,0 +1,39 @@
+H23. Observación pública del 30-12-2026. Horas UTC en JSON.
+No se abrieron cuentas, ejecutaron Actors ni contactó con terceros. Coste desembolsado 0 €.
+Reproducir sin conexión desde el directorio de evidencia con Python 3
+python EscalaEspecialidades.py
+Imprime recuentos, resultado previo a fijos en tres controles optimistas y tamaño de lote de CheapAPI. Rehace VolumenEspecialidades.csv.
+Actualizar opcionalmente desde PowerShell 7
+./MuestreoEspecialidades.ps1
+./DetalleEspecialidades.ps1 -Snapshot "nombre_del_nuevo_SelecEspecialidades.json"
+No sustituir las instantáneas de la auditoría. El cálculo fija por nombre las dos capturas válidas.
+https://docs.apify.com/api/v2/store-get
+https://docs.apify.com/api/v2/actor-get
+https://docs.apify.com/actors/publishing/test
+El primer intento (SelecEspecialidades-20261230160057.json) falló al resolver el host. Reintento por la misma API satisfactorio. 3 búsquedas de 50 resultados con orden predeterminado. Términos y URLs completos en SelecEspecialidades-20261230160114.json, patrones exactos en MuestreoEspecialidades.ps1. Solo se guardaron coincidencias del slug. Pueden entrar lectores QR o escapar productos con otro nombre. Sin normalizar por antigüedad. Cinco primeros de cada grupo por usuarios a 30 días y desempate por URL. Detalle de usuarios, ejecuciones, memoria y últimas tarifas iniciadas en CorteEspecialidades-20261230160159.json. Valores de la API prevalecen para el cálculo si difiere la ficha web.
+
+Controles y consultas adicionales. Lectura manual de páginas enlazadas en la auditoría.
+site:apify.com "visual regression" screenshot visual comparison change detection viewport website monitor images own site
+https://apify.com/iklab/visual-diff 1 usuario histórico y 0 mensuales, ejemplo de comparación de una vista por 0,010 USD
+https://apify.com/swen_ai/screen-check 1 usuario histórico y 0 mensuales
+https://playwright.dev/docs/test-snapshots alternativa local
+site:docs.apify.com "apify-actor-start" "5 seconds" GB
+https://www.pr-1850.preview.docs.apify.com/actors/monetize/pay-per-event (vista previa con la regla de 5 s y el número de arranques según RAM, contrastar antes de vender)
+https://docs.apify.com/actors/monetize/pay-per-event
+https://docs.apify.com/actors/monetize/pricing-and-costs
+https://apify.com/pricing
+https://docs.apify.com/actors/monetize/monthly-payouts
+https://docs.apify.com/legal/store-publishing-terms-and-conditions
+
+Búsqueda de operadores y de evidencia negativa
+"helicto" "sec" "apify" revenue earned payout users creator publicly revenue "earnings"
+"XBRL" "Apify" "income" earnings creator my monthly revenue $ SEC EDGAR reports developer payout
+"Apify" "Actor revenue" "profit" export screenshot paid events individual monthly figures authors developer web screenshot online apify
+"cheapapi" "website-screenshot-api" monthly earnings dollar profits paid subscribers -site:apify.com
+"danitn11" OR "deapi" "background" Apify actor creator revenue $ profits -site:apify.com
+"moonweil" "apify" sales revenue payout screenshot price dashboard -site:apify.com
+Ampliación por autores dz_omar, Datacrate y por experiencias de nuevos editores de Apify. No se hallaron extractos verificables por utilidad durante tres meses. Las páginas de reseñas de dz_omar y CheapAPI no se pudieron verificar. La ausencia de prueba pública no implica ingresos nulos.
+https://whichscraper.com/tools/cheapapi/website-screenshot-api/ comparación sin extractos
+https://deapi.ai/blog/deapi-is-now-on-the-apify-store anuncio del proveedor
+https://apifystats.com/publishers/moonweil.html estimaciones
+https://www.reddit.com/r/apify/comments/1yoomyc/new_apify_developers_started_in_the_last_2_months/ hilo del 19-12-2026. Declaraciones sin recibos de 20-30 USD mensuales, unos 800 USD acumulados de unas doce herramientas y otra cuenta con dos clientes y 29 ejecuciones pagadas al cuarto día.

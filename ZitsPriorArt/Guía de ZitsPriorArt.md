@@ -1,4 +1,5 @@
 # Guía de ZitsPriorArt
+**En pausa tras [[Segunda prueba de ZitsPriorArt]].** El segundo índice mejoró la cobertura, sin recuperar referencias premiadas entre los cien primeros. No repetir sin evidencia que cambie la decisión. Las órdenes siguientes solo reproducen las pruebas.
 Prototipo local de búsqueda documental para [[Antecedentes de patentes en PATROLL]]. Estado del 30-12-2026 en [[Validación retrospectiva de ZitsPriorArt]]. Sin cuentas, descargas automáticas, comunicaciones ni servicios en segundo plano. No genera ni presenta propuestas. No determina la admisibilidad de un documento.
 
 ## Repetir el corte congelado
@@ -42,3 +43,25 @@ El importador conserva una captura preexistente y se detiene si ya hay candidato
 Guardar protocolo, entradas y salidas en un commit antes de abrir respuestas. Un evaluador independiente añade después `RespuestasZPA.csv` y `MetadatosPremiosZPA.csv` con los encabezados del corte y una fila por referencia para los metadatos, incluso cuando se desconoce la fecha. Ejecutar `python -B ZitsPriorArt/evaluar.py --datos lote --salida revision`. Se recalcula y coteja el orden antes de leer las respuestas. El control web se renumera sobre los supervivientes de la consulta principal. Las columnas `diag_` contienen respuestas introducidas deliberadamente para probar la clasificación. Nunca contarlas como recuperaciones. Los umbrales de 4 aciertos y 2 de ventaja son específicos del protocolo de 20 casos.
 
 Ver [[ProtocoloPrevio]], [[ConsultasZPA.txt]] y [[Catálogo de evidencia]]. Sin permisos para iniciar actividad económica.
+
+## Repetir la fase II sin descargas
+Desde la raíz, Python 3.11+ con SQLite FTS5. La ejecución original usó Python 3.12 y SQLite 3.53.1. No requiere DuckDB para comprobar las tablas publicadas. Elige un destino nuevo, porque el modo de reproducción copia las entradas archivadas y reemplaza salidas.
+
+```sh
+python -B ZitsPriorArt/contraste_ii.py --salida revision-ii
+python -B -m unittest discover -s ZitsPriorArt -v
+```
+
+Comprueba 40 búsquedas completas con 400 candidatos brutos y 100 conservados, fecha, orden, número y métricas exactas y con solicitud vinculada. Las pruebas comparan también las tablas publicadas con las calculadas. Ningún acceso de red.
+
+## Reconstrucción opcional del índice
+En un espacio temporal con varios GB libres, descargar los once archivos públicos de [[ArchivosII.csv]] en una carpeta llamada corpus conservando los nombres relativos. Verificar los SHA-256. No subir la carpeta a Git. Usar Python 3.12 con DuckDB 1.4.4 en un entorno desechable y SQLite con FTS5. Los módulos de Python no descargan dependencias. Los archivos de origen y licencias están atribuidos en [[Segunda prueba de ZitsPriorArt]]. Si hubo una interrupción trabajar sobre una copia nueva.
+
+```sh
+python -B ZitsPriorArt/indice.py corpus
+python -B ZitsPriorArt/buscar_ii.py corpus --salida reconstruccion-ii
+python -B ZitsPriorArt/contraste_ii.py --corpus corpus --salida reconstruccion-ii
+python -B ZitsPriorArt/diagnostico_ii.py corpus --salida reconstruccion-ii
+```
+
+El primer paso comprueba los MD5 del depositante, extrae las tres tablas y deja titulos.sqlite en corpus. El segundo genera OrdenII y TiemposII sin acceder a la clave. El tercero lee las soluciones y las cruza con los TSV, genera CoberturaII y las métricas. El último solo sirve para diagnóstico posterior. Comparar identificadores, puntuaciones y métricas, no esperar los mismos segundos. Una coincidencia de familia no confiere puntos. La clave numérica de SQLite codifica fecha de publicación por 100.000.000.000 más el número. Aplica exclusivamente a la selección US del protocolo. No usar estos scripts sobre otro esquema sin revisar límites, claves y formato. Los archivos de diagnóstico, clave y cobertura nunca deben alimentar consultas.

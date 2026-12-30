@@ -3,14 +3,14 @@
 
 > Índice automático de [[actualizar.py]]. Edita las fichas o el diario para actualizarlo.
 
-82 fichas. Para pistas sin ficha consulta [[Banco de hipótesis]].
+84 fichas. Para pistas sin ficha consulta [[Banco de hipótesis]].
 
 | Estrategia | Estado de la ficha | Alias | Revisión |
 | --- | --- | --- | --- |
 | [[Aave V3]] | Simulado | — | 2026-12-28 |
 | [[Alquiler de GPU]] | Descartado para el objetivo | — | 2026-12-28 |
 | [[Amazon FBA mayorista]] | En validación | FBA Wholesale, Amazon Wholesale, Reventa mayorista en Amazon | 2026-12-30 |
-| [[Antecedentes de patentes en PATROLL]] | En validación | ZitsPriorArt, Unified Patents, PATROLL, Búsqueda remunerada de antecedentes | 2026-12-30 |
+| [[Antecedentes de patentes en PATROLL]] | Pausado | ZitsPriorArt, Unified Patents, PATROLL, Búsqueda remunerada de antecedentes | 2026-12-30 |
 | [[Aparcamiento por franjas]] | Descartado para el objetivo | Mobypark, Parclick, Cupos de aparcamiento | 2026-12-30 |
 | [[Aplicaciones Forge para Jira]] | Pendiente | Atlassian Marketplace, Forge Cloud, Listas de tareas en Jira | 2026-12-30 |
 | [[Aportaciones por dependencias en thanks.dev]] | Baja prioridad | thanks.dev, Financiación automática por dependencias | 2026-12-30 |
@@ -20,6 +20,7 @@
 | [[Betfair Exchange]] | Excluido por usuario | — | 2026-12-28 |
 | [[Cartas en custodia]] | Descartado para el objetivo | Fanatics Collect, Reventa en Vault, Cartas PSA | 2026-12-29 |
 | [[Cash and carry]] | Descartado para el objetivo | — | 2026-12-28 |
+| [[Cesión de ahorros antes del CAE]] | Descartado para el objetivo | Primera cesión de ahorros energéticos, Intermediación antes del CAE | 2026-12-30 |
 | [[Comercio con logística delegada]] | Pendiente | Logística externalizada, Amazon FBA, Walmart WFS, Fulfillment | 2026-12-30 |
 | [[Complementos de JetBrains]] | Pendiente | JetBrains Marketplace, Plugins IntelliJ, IntelliJ IDEA Marketplace | 2026-12-29 |
 | [[Compound III]] | Simulado | — | 2026-12-28 |
@@ -86,6 +87,7 @@
 | [[Subastas de botellas en depósito]] | Descartado para el objetivo | Whisky Hammer, Whisky Auctioneer, Reventa de botellas | 2026-12-29 |
 | [[Tarjetas regalo]] | Baja prioridad | — | 2026-12-28 |
 | [[Triangular en Kraken]] | Pausado | — | 2026-12-28 |
-| [[Utilidades por uso en Apify]] | En validación | Apify Store, Actors de pago por evento, Apify PPE | 2026-12-30 |
+| [[Utilidades por uso en Apify]] | Pausado | Apify Store, Actors de pago por evento, Apify PPE | 2026-12-30 |
+| [[Vales de europalets]] | Descartado para el objetivo | Saldos transferibles de europalets, Buono pallet, PAKi e-Voucher | 2026-12-30 |
 | [[ZitsArbitrage]] | En uso | — | 2026-12-28 |
 | [[ZitsRecompras]] | Simulado | — | 2026-12-28 |

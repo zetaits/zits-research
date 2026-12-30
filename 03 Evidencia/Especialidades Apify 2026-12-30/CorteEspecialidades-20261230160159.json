@@ -1,0 +1,622 @@
+[
+  {
+    "query": "website screenshot",
+    "url": "https://api.apify.com/v2/acts/rGCyoaKTKhyMiiTvS",
+    "listing": "https://apify.com/apify/screenshot-url",
+    "utc": "2026-12-30T16:01:45.9361058+00:00",
+    "id": "rGCyoaKTKhyMiiTvS",
+    "listedAt": "2026-10-21T12:10:32.331Z",
+    "isListed": true,
+    "notice": "NONE",
+    "users30": 9347,
+    "reviews": 20,
+    "runs30": {
+      "ABORTED": 2778,
+      "FAILED": 48,
+      "SUCCEEDED": 155892,
+      "TIMED-OUT": 3402,
+      "TOTAL": 162120
+    },
+    "defaultMB": 2048,
+    "effective": null,
+    "model": null,
+    "events": []
+  },
+  {
+    "query": "website screenshot",
+    "url": "https://api.apify.com/v2/acts/wfjpX6F6cc9FxBogf",
+    "listing": "https://apify.com/cheapapi/website-screenshot-api",
+    "utc": "2026-12-30T16:01:47.0424173+00:00",
+    "id": "wfjpX6F6cc9FxBogf",
+    "listedAt": "2026-10-21T12:14:50.341Z",
+    "isListed": true,
+    "notice": "NONE",
+    "users30": 545,
+    "reviews": 1,
+    "runs30": {
+      "ABORTED": 178,
+      "FAILED": 0,
+      "SUCCEEDED": 10157,
+      "TIMED-OUT": 41,
+      "TOTAL": 10376
+    },
+    "defaultMB": 4096,
+    "effective": "2026-06-28T13:34:31.702Z",
+    "model": "PAY_PER_EVENT",
+    "events": [
+      {
+        "code": "apify-actor-start",
+        "flat": 1E-05,
+        "bronze": null,
+        "silver": null,
+        "gold": null,
+        "primary": null,
+        "once": true
+      },
+      {
+        "code": "screenshot",
+        "flat": null,
+        "bronze": 0.00083,
+        "silver": 0.00074,
+        "gold": 0.00061,
+        "primary": true,
+        "once": false
+      }
+    ]
+  },
+  {
+    "query": "website screenshot",
+    "url": "https://api.apify.com/v2/acts/4X8u4O2IIS8NiIxrM",
+    "listing": "https://apify.com/moonweil/url-screenshot-api",
+    "utc": "2026-12-30T16:01:47.9744728+00:00",
+    "id": "4X8u4O2IIS8NiIxrM",
+    "listedAt": "2026-10-21T11:59:22.97Z",
+    "isListed": true,
+    "notice": "NONE",
+    "users30": 118,
+    "reviews": 0,
+    "runs30": {
+      "ABORTED": 22,
+      "FAILED": 455,
+      "SUCCEEDED": 6798,
+      "TIMED-OUT": 0,
+      "TOTAL": 7275
+    },
+    "defaultMB": 1024,
+    "effective": "2026-07-14T08:28:27.227Z",
+    "model": "PAY_PER_EVENT",
+    "events": [
+      {
+        "code": "apify-actor-start",
+        "flat": 0.001,
+        "bronze": null,
+        "silver": null,
+        "gold": null,
+        "primary": null,
+        "once": true
+      },
+      {
+        "code": "apify-default-dataset-item",
+        "flat": 0.004,
+        "bronze": null,
+        "silver": null,
+        "gold": null,
+        "primary": true,
+        "once": false
+      }
+    ]
+  },
+  {
+    "query": "website screenshot",
+    "url": "https://api.apify.com/v2/acts/jz2cthiRraybrbmu8",
+    "listing": "https://apify.com/i-scraper/website-screenshot",
+    "utc": "2026-12-30T16:01:48.9087307+00:00",
+    "id": "jz2cthiRraybrbmu8",
+    "listedAt": "2026-10-21T12:08:59.374Z",
+    "isListed": true,
+    "notice": "NONE",
+    "users30": 60,
+    "reviews": 0,
+    "runs30": {
+      "ABORTED": 3,
+      "FAILED": 0,
+      "SUCCEEDED": 2584,
+      "TIMED-OUT": 12,
+      "TOTAL": 2599
+    },
+    "defaultMB": 256,
+    "effective": "2026-08-31T23:11:58.032Z",
+    "model": "PAY_PER_EVENT",
+    "events": [
+      {
+        "code": "apify-default-dataset-item",
+        "flat": 0.006,
+        "bronze": null,
+        "silver": null,
+        "gold": null,
+        "primary": true,
+        "once": false
+      }
+    ]
+  },
+  {
+    "query": "website screenshot",
+    "url": "https://api.apify.com/v2/acts/xmubUaYl4YC9fvvJi",
+    "listing": "https://apify.com/dz_omar/screenshot",
+    "utc": "2026-12-30T16:01:49.7966207+00:00",
+    "id": "xmubUaYl4YC9fvvJi",
+    "listedAt": "2026-10-21T12:15:07.233Z",
+    "isListed": true,
+    "notice": "NONE",
+    "users30": 16,
+    "reviews": 8,
+    "runs30": {
+      "ABORTED": 1,
+      "FAILED": 140,
+      "SUCCEEDED": 5019,
+      "TIMED-OUT": 10,
+      "TOTAL": 5170
+    },
+    "defaultMB": 1024,
+    "effective": "2026-09-10T22:46:59.078Z",
+    "model": "PAY_PER_EVENT",
+    "events": [
+      {
+        "code": "screenshot-captured",
+        "flat": null,
+        "bronze": 0.007,
+        "silver": 0.006,
+        "gold": 0.005,
+        "primary": true,
+        "once": false
+      },
+      {
+        "code": "actor-memory-gb-30seconds",
+        "flat": null,
+        "bronze": 0.002,
+        "silver": 0.0015,
+        "gold": 0.0005,
+        "primary": null,
+        "once": false
+      },
+      {
+        "code": "apify-actor-start",
+        "flat": null,
+        "bronze": 0.03,
+        "silver": 0.02,
+        "gold": 0.01,
+        "primary": null,
+        "once": true
+      }
+    ]
+  },
+  {
+    "query": "background remover",
+    "url": "https://api.apify.com/v2/acts/GOmCWT14ef1x2HrqE",
+    "listing": "https://apify.com/danitn11/birefnet-background-remover",
+    "utc": "2026-12-30T16:01:50.6682746+00:00",
+    "id": "GOmCWT14ef1x2HrqE",
+    "listedAt": "2026-10-21T12:01:58.184Z",
+    "isListed": true,
+    "notice": "NONE",
+    "users30": 23,
+    "reviews": 0,
+    "runs30": {
+      "ABORTED": 20,
+      "FAILED": 39,
+      "SUCCEEDED": 1196,
+      "TIMED-OUT": 0,
+      "TOTAL": 1255
+    },
+    "defaultMB": 4096,
+    "effective": "2026-06-20T16:01:45.517Z",
+    "model": "PAY_PER_EVENT",
+    "events": [
+      {
+        "code": "apify-actor-start",
+        "flat": 5E-05,
+        "bronze": null,
+        "silver": null,
+        "gold": null,
+        "primary": null,
+        "once": true
+      },
+      {
+        "code": "apify-default-dataset-item",
+        "flat": 1E-05,
+        "bronze": null,
+        "silver": null,
+        "gold": null,
+        "primary": null,
+        "once": false
+      },
+      {
+        "code": "background-removal",
+        "flat": null,
+        "bronze": 0.009,
+        "silver": 0.008,
+        "gold": 0.007,
+        "primary": true,
+        "once": false
+      }
+    ]
+  },
+  {
+    "query": "background remover",
+    "url": "https://api.apify.com/v2/acts/t7qVkWNVQfLDGBefV",
+    "listing": "https://apify.com/deapi/background-remover",
+    "utc": "2026-12-30T16:01:51.5872550+00:00",
+    "id": "t7qVkWNVQfLDGBefV",
+    "listedAt": "2026-10-27T15:12:19.598Z",
+    "isListed": true,
+    "notice": "NONE",
+    "users30": 11,
+    "reviews": 0,
+    "runs30": {
+      "ABORTED": 1,
+      "FAILED": 0,
+      "SUCCEEDED": 53,
+      "TIMED-OUT": 0,
+      "TOTAL": 54
+    },
+    "defaultMB": 512,
+    "effective": "2026-10-27T07:51:56Z",
+    "model": "PAY_PER_EVENT",
+    "events": [
+      {
+        "code": "apify-actor-start",
+        "flat": 5E-05,
+        "bronze": null,
+        "silver": null,
+        "gold": null,
+        "primary": null,
+        "once": null
+      },
+      {
+        "code": "image-processed",
+        "flat": 0.001,
+        "bronze": null,
+        "silver": null,
+        "gold": null,
+        "primary": true,
+        "once": null
+      },
+      {
+        "code": "output-megapixel",
+        "flat": 0.0003,
+        "bronze": null,
+        "silver": null,
+        "gold": null,
+        "primary": null,
+        "once": null
+      }
+    ]
+  },
+  {
+    "query": "background remover",
+    "url": "https://api.apify.com/v2/acts/XrQjA9OWAfovwlPSM",
+    "listing": "https://apify.com/brasspage/background-remover",
+    "utc": "2026-12-30T16:01:52.5048276+00:00",
+    "id": "XrQjA9OWAfovwlPSM",
+    "listedAt": "2026-10-29T22:39:30.694Z",
+    "isListed": true,
+    "notice": "NONE",
+    "users30": 2,
+    "reviews": 0,
+    "runs30": {
+      "ABORTED": 0,
+      "FAILED": 0,
+      "SUCCEEDED": 2,
+      "TIMED-OUT": 0,
+      "TOTAL": 2
+    },
+    "defaultMB": 4096,
+    "effective": "2026-10-27T21:46:03Z",
+    "model": "PAY_PER_EVENT",
+    "events": [
+      {
+        "code": "apify-actor-start",
+        "flat": 5E-05,
+        "bronze": null,
+        "silver": null,
+        "gold": null,
+        "primary": null,
+        "once": null
+      },
+      {
+        "code": "background-removed",
+        "flat": 0.005,
+        "bronze": null,
+        "silver": null,
+        "gold": null,
+        "primary": true,
+        "once": null
+      }
+    ]
+  },
+  {
+    "query": "background remover",
+    "url": "https://api.apify.com/v2/acts/MNktbLT3WAaGCjSVd",
+    "listing": "https://apify.com/dev00/adobe-express-background-remover-api",
+    "utc": "2026-12-30T16:01:53.4398133+00:00",
+    "id": "MNktbLT3WAaGCjSVd",
+    "listedAt": "2026-10-21T12:03:23.656Z",
+    "isListed": true,
+    "notice": "NONE",
+    "users30": 2,
+    "reviews": 0,
+    "runs30": {
+      "ABORTED": 0,
+      "FAILED": 0,
+      "SUCCEEDED": 2,
+      "TIMED-OUT": 0,
+      "TOTAL": 2
+    },
+    "defaultMB": 1024,
+    "effective": "2026-10-14T16:43:52.372Z",
+    "model": "PAY_PER_EVENT",
+    "events": [
+      {
+        "code": "adobe-bg-remover",
+        "flat": null,
+        "bronze": 0.005,
+        "silver": 0.005,
+        "gold": 0.005,
+        "primary": true,
+        "once": false
+      }
+    ]
+  },
+  {
+    "query": "background remover",
+    "url": "https://api.apify.com/v2/acts/Z92Kp4yYGdtybI9qJ",
+    "listing": "https://apify.com/digitalni.produkty.pro.zivot/background-remover",
+    "utc": "2026-12-30T16:01:54.3549653+00:00",
+    "id": "Z92Kp4yYGdtybI9qJ",
+    "listedAt": "2026-10-21T12:06:09.774Z",
+    "isListed": true,
+    "notice": "NONE",
+    "users30": 2,
+    "reviews": 0,
+    "runs30": {
+      "ABORTED": 0,
+      "FAILED": 1,
+      "SUCCEEDED": 29,
+      "TIMED-OUT": 0,
+      "TOTAL": 30
+    },
+    "defaultMB": 2048,
+    "effective": "2026-10-10T12:00:00Z",
+    "model": "PAY_PER_EVENT",
+    "events": [
+      {
+        "code": "apify-actor-start",
+        "flat": 5E-05,
+        "bronze": null,
+        "silver": null,
+        "gold": null,
+        "primary": null,
+        "once": true
+      },
+      {
+        "code": "background-removed",
+        "flat": 0.005,
+        "bronze": null,
+        "silver": null,
+        "gold": null,
+        "primary": true,
+        "once": false
+      }
+    ]
+  },
+  {
+    "query": "qr code generator",
+    "url": "https://api.apify.com/v2/acts/qcwdpNRc8mKl4bmEa",
+    "listing": "https://apify.com/alauddinburki/qr-codes",
+    "utc": "2026-12-30T16:01:55.2663977+00:00",
+    "id": "qcwdpNRc8mKl4bmEa",
+    "listedAt": "2026-11-19T16:48:45.034Z",
+    "isListed": true,
+    "notice": "NONE",
+    "users30": 1,
+    "reviews": 0,
+    "runs30": {
+      "ABORTED": 0,
+      "FAILED": 0,
+      "SUCCEEDED": 21,
+      "TIMED-OUT": 0,
+      "TOTAL": 21
+    },
+    "defaultMB": 256,
+    "effective": "2026-10-26T17:01:07.008Z",
+    "model": "PAY_PER_EVENT",
+    "events": [
+      {
+        "code": "apify-actor-start",
+        "flat": 0.0001,
+        "bronze": null,
+        "silver": null,
+        "gold": null,
+        "primary": null,
+        "once": true
+      },
+      {
+        "code": "apify-default-dataset-item",
+        "flat": 0.0005,
+        "bronze": null,
+        "silver": null,
+        "gold": null,
+        "primary": true,
+        "once": false
+      }
+    ]
+  },
+  {
+    "query": "qr code generator",
+    "url": "https://api.apify.com/v2/acts/gyhuLzFPysbbEI9xg",
+    "listing": "https://apify.com/badboxx_newlife/bulk-qr-code-generator",
+    "utc": "2026-12-30T16:01:56.1791689+00:00",
+    "id": "gyhuLzFPysbbEI9xg",
+    "listedAt": "2026-10-21T12:08:17.004Z",
+    "isListed": true,
+    "notice": "NONE",
+    "users30": 1,
+    "reviews": 0,
+    "runs30": {
+      "ABORTED": 0,
+      "FAILED": 0,
+      "SUCCEEDED": 28,
+      "TIMED-OUT": 0,
+      "TOTAL": 28
+    },
+    "defaultMB": 1024,
+    "effective": "2026-10-09T10:21:57.543Z",
+    "model": "PAY_PER_EVENT",
+    "events": [
+      {
+        "code": "apify-actor-start",
+        "flat": 5E-05,
+        "bronze": null,
+        "silver": null,
+        "gold": null,
+        "primary": null,
+        "once": true
+      },
+      {
+        "code": "apify-default-dataset-item",
+        "flat": 0.02,
+        "bronze": null,
+        "silver": null,
+        "gold": null,
+        "primary": true,
+        "once": false
+      }
+    ]
+  },
+  {
+    "query": "qr code generator",
+    "url": "https://api.apify.com/v2/acts/Uor39YybEqcdh0Siv",
+    "listing": "https://apify.com/eliai/qr-code-generator",
+    "utc": "2026-12-30T16:01:57.0535913+00:00",
+    "id": "Uor39YybEqcdh0Siv",
+    "listedAt": "2026-10-21T12:05:10.11Z",
+    "isListed": true,
+    "notice": "NONE",
+    "users30": 1,
+    "reviews": 0,
+    "runs30": {
+      "ABORTED": 0,
+      "FAILED": 0,
+      "SUCCEEDED": 1,
+      "TIMED-OUT": 0,
+      "TOTAL": 1
+    },
+    "defaultMB": 4096,
+    "effective": "2026-11-09T15:58:08.407Z",
+    "model": "PAY_PER_EVENT",
+    "events": [
+      {
+        "code": "qr-generated",
+        "flat": null,
+        "bronze": 0.00279,
+        "silver": 0.00261,
+        "gold": 0.0024,
+        "primary": true,
+        "once": false
+      }
+    ]
+  },
+  {
+    "query": "qr code generator",
+    "url": "https://api.apify.com/v2/acts/naLY4Sl5MRHi0dmec",
+    "listing": "https://apify.com/examsens.ai/qr-code-generator",
+    "utc": "2026-12-30T16:01:57.9397453+00:00",
+    "id": "naLY4Sl5MRHi0dmec",
+    "listedAt": "2026-11-02T12:00:07.54Z",
+    "isListed": true,
+    "notice": "NONE",
+    "users30": 1,
+    "reviews": 0,
+    "runs30": {
+      "ABORTED": 0,
+      "FAILED": 0,
+      "SUCCEEDED": 23,
+      "TIMED-OUT": 0,
+      "TOTAL": 23
+    },
+    "defaultMB": 4096,
+    "effective": "2026-10-18T15:08:04.327Z",
+    "model": "PAY_PER_EVENT",
+    "events": [
+      {
+        "code": "qr-code-generated",
+        "flat": 0.027,
+        "bronze": null,
+        "silver": null,
+        "gold": null,
+        "primary": true,
+        "once": null
+      },
+      {
+        "code": "apify-actor-start",
+        "flat": 5E-05,
+        "bronze": null,
+        "silver": null,
+        "gold": null,
+        "primary": null,
+        "once": null
+      }
+    ]
+  },
+  {
+    "query": "qr code generator",
+    "url": "https://api.apify.com/v2/acts/yvFuWaxjSri5jxWt2",
+    "listing": "https://apify.com/gazidev/qr-code-toolkit",
+    "utc": "2026-12-30T16:01:58.8576800+00:00",
+    "id": "yvFuWaxjSri5jxWt2",
+    "listedAt": "2026-11-19T16:49:06.516Z",
+    "isListed": true,
+    "notice": "NONE",
+    "users30": 1,
+    "reviews": 0,
+    "runs30": {
+      "ABORTED": 0,
+      "FAILED": 0,
+      "SUCCEEDED": 7,
+      "TIMED-OUT": 0,
+      "TOTAL": 7
+    },
+    "defaultMB": 4096,
+    "effective": "2026-11-19T16:04:47.28Z",
+    "model": "PAY_PER_EVENT",
+    "events": [
+      {
+        "code": "apify-actor-start",
+        "flat": 5E-05,
+        "bronze": null,
+        "silver": null,
+        "gold": null,
+        "primary": null,
+        "once": true
+      },
+      {
+        "code": "code-generated",
+        "flat": 0.0005,
+        "bronze": null,
+        "silver": null,
+        "gold": null,
+        "primary": true,
+        "once": false
+      },
+      {
+        "code": "image-decoded",
+        "flat": 0.001,
+        "bronze": null,
+        "silver": null,
+        "gold": null,
+        "primary": null,
+        "once": false
+      }
+    ]
+  }
+]

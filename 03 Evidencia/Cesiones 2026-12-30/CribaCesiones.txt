@@ -1,0 +1,23 @@
+30-12-2026 · Dos pistas fuera de las cesiones estudiadas
+Consultas y lectura pública únicamente. Comprobar elegibilidad, actividad efectiva y pagos antes de asumir cualquier dedicación.
+
+H49 · Revisión estadística remunerada en ERROR
+ERROR project crowdsource errors economics math mistakes published paper bounty money find errors research how much 2026
+https://error.reviews/become-a-reviewer/
+https://error.reviews/faq_reviewers/
+https://error.reviews/participation/
+https://error.reviews/reviews-completed/
+https://error.reviews/reviews-pending/
+https://error.reviews/reviews/joel-et-al-2017/
+
+Se retribuye una revisión aceptada incluso sin hallazgos. El programa anuncia 250 a 1.000 CHF de base según esfuerzo previsto y 250 a 2.500 CHF adicionales según errores. La lista consultada muestra seis revisiones completadas y nueve pendientes en total. El recuento refleja existencias de la lista, sin frecuencia ni pagos comprobados. El programa selecciona expertos y prevé interacción directa con autores e informe nominativo con licencia CC BY 4.0. No hay cola de libre acceso.
+Contraste propuesto exclusivamente con estudios sociales o económicos y material público autorizado. Contar encargos por revisor y mes, duración hasta el informe y retribución publicada. Verificar selección de expertos técnicos desde España, forma de cobro, horas incluidas las réplicas y permiso para herramientas locales. Solo después probar conciliación automática de cifras de tablas frente a revisión manual. Descartar como ingreso ordinario si los pagos son aislados o la interacción es incompatible.
+
+H50 · Operación remota de recarga municipal
+site:contrataciondelestado.es "recarga" "ya instalados" "mantenimiento" "explotación" puntos ayuntamiento "recarga" kWh
+site:monta.com "Revenue Share" "Partners" contracts fees partner get paid Spain
+https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?DocumentIdParam=vvKQteAPK1KPPylL4sIzQ2VDcYB0rxt%2FGqTt7ppQj39SQZ343VdzOwqqk8oe3XoBk8pz%2FZbqdid8%2B%2FmcMqZDnHfDGA3TLUAaQ8a3Zl8sgWx7QB3HKyQaFUExmUVQCerk&cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D#page=1
+https://monta.com/en/financial-operations/revenue-sharing/
+
+Buscar concesiones públicas de puntos ya instalados, donde se pueda delegar toda la operación física y la atención al conductor. La remuneración vendría del uso, sin venta de equipos. Monta ya permite repartir ingresos entre operador y propietario por sesión o kWh. Ejemplo comercial de 0,05 €/kWh para una parte, sin promesa de tarifa ni margen propio. A ese supuesto neto se necesitarían 2.000 / 16.000 kWh mensuales para 100 / 800 €. El caso de Castalla queda excluido. Pese a contar con dispositivos municipales, el pliego valora obras en 42.057,12 € y exige garantía definitiva de 7.030,94 €.
+Primera prueba de descarte. Revisar lotes de un punto sin obras ni solvencia histórica incompatible, con mantenimiento externalizable y pérdidas máximas acotadas incluyendo fianzas, incidencias y penalizaciones. Si alguno pasa, exigir datos de sesiones, límites tarifarios y coste eléctrico completo antes de contrastar asignación de potencia y conciliación con el sistema comercial existente. Parar si exige guardias propias o captación de propietarios.

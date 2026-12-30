@@ -6,7 +6,7 @@ aliases: [Canva Creators, Canva Template Creator, Regalías por plantillas]
 confianza: baja
 filtro_1250: pendiente
 filtro_2000: pendiente
-prioridad: 4
+prioridad: 2
 prueba: Buscar dos autores de documentos con seis meses de abonos, usos por formato, horas y regalías sin bonos ni promoción propia
 ---
 # Documentos en Canva Creators

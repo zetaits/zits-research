@@ -1,6 +1,14 @@
 # Catálogo de evidencia
 [[00 Inicio]] · [[Liquity - Auditoria del operador]]
 
+## Segunda fase y cesiones · 30-12-2026
+[[Búsqueda en millones de títulos y decisiones de inversión]] · Pruebas puntuales y cerradas.
+
+- [[Segunda prueba de ZitsPriorArt]] · [[ProtocoloII]], [[CohorteII.csv]], [[CitasII.csv]], [[DescriptoresII.csv]], [[ArchivosII.csv]], [[OrdenII.csv]] y [[TiemposII.csv]]. Cotejo posterior en [[ClaveII.csv]], [[FuentesClaveII.txt]], [[CoberturaII.csv]], [[EvaluacionII.csv]], [[MetricasII.csv]] y [[DiagnosticoII.csv]]. [[Guía de ZitsPriorArt]] explica [[indice.py]], [[buscar_ii.py]], [[contraste_ii.py]], [[diagnostico_ii.py]] y [[test_ii.py]]. La reproducción de métricas se ejecuta sin descargar el corpus.
+- [[Criba de productos AWS]] · [[CribarDatosAWS.py]], [[EscaparateDaaS.csv]], [[DoceVariantesAWS.csv]], [[CohorteDBT.csv]], [[TransicionesDBT.csv]] y [[ConsultasCribaAWS.txt]]. Sin argumentos se analizan los cinco cortes archivados. No sobrescribir con --obtener.
+- [[Utilidades especializadas en Apify]] · [[SelecEspecialidades-20261230160057.json]] conserva el fallo inicial. [[SelecEspecialidades-20261230160114.json]], [[CorteEspecialidades-20261230160159.json]], [[EscalaEspecialidades.py]], [[VolumenEspecialidades.csv]], [[ConsultasEspecialidades.txt]]. Captura pública opcional en [[MuestreoEspecialidades.ps1]] y [[DetalleEspecialidades.ps1]].
+- [[Cesión de ahorros antes del CAE]] y [[Vales de europalets]] · [[OfertasCAE.csv]], [[PreciosEPAL.csv]], [[ContrasteCesiones.py]], [[ResultadosCesiones.csv]], [[ConsultasCesiones.txt]] y [[CribaCesiones.txt]]. Ejecutar los tres cálculos económicos con Python sin argumentos desde su carpeta.
+
 ## ZitsPriorArt y productos con demanda · 30-12-2026
 [[ZitsPriorArt y productos con demanda]] · Cortes cerrados. Python 3.10+ sin red por defecto. Los cálculos de cada carpeta se ejecutan sin argumentos, salvo las instrucciones del prototipo.
 

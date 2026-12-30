@@ -15,6 +15,11 @@ El vault debe estar disponible para el asistente. En otra sesión se puede indic
 Lee [[AGENTS]] y abre [[Panel de investigación]]. Revisa [[Experimentos activos]], [[Ranking de candidatas]], [[Registro de descartes]] y [[Historial de investigación]]. Aplica [[Método de selección]]. Usa las plantillas y ejecuta [[actualizar.py]] según las instrucciones del panel. Conserva los archivos previos y documenta cada cambio de criterio.
 
 ## Última revisión
+[[Búsqueda en millones de títulos y decisiones de inversión]] · 30-12-2026. La segunda fase de H44 cerró con 0/20 entre cien. No optimizar otra vez el buscador. H23 también en pausa hasta que existan lotes cobrados por utilidad. Consultar [[Experimentos activos]]. El primer control manual de Superhive es el 28-01-2027. Revisar AWS y Canva el 01-03 salvo novedades. Si aparecen liquidaciones válidas en DaaS, la prueba preferida son las 50 prórrogas de contratos británicos.
+
+Hasta entonces explorar H49 y H50 en [[CribaCesiones.txt]] y otras familias en paralelo. Acreditar admisión, frecuencia de cobro y horas por operador antes de programar. [[Ranking de candidatas]] es una lista de comprobaciones condicionadas. No implica invertir en el primer puesto.
+
+## Revisión anterior de ZitsPriorArt
 [[ZitsPriorArt y productos con demanda]] · 30-12-2026. Consultar [[Experimentos activos]] y el reparto orientativo de [[AGENTS]]. Primera candidata para experimentación, [[Guía de ZitsPriorArt]]. Reproducir con las pruebas locales. El primer corte no pasó. Única pregunta antes de seguir con código, si una fuente permitida con fechas verificables y bases del caso mejora la cobertura. No entrenar ni cambiar el umbral sobre los veinte expedientes. Sin nueva fuente, dejarlo en pausa técnica.
 
 En paralelo buscar ventas y remesas de vendedores pequeños en [[Productos para AWS DaaS]] y [[Productos para Apify]]. No construir alertas genéricas. Si faltan ventas por canal, pasar a H47 y H48 en [[Banco de hipótesis]] y seguir buscando mecanismos distintos con contraparte identificada. Conservar los controles de Superhive, DaaS y Canva en sus fechas.

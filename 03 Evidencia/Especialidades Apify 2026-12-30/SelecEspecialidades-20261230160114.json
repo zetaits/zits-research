@@ -1,0 +1,608 @@
+[
+  {
+    "query": "website screenshot",
+    "utc": "2026-12-30T16:01:09.3099345Z",
+    "url": "https://api.apify.com/v2/store?search=website%20screenshot&limit=50",
+    "size": 50,
+    "items": [
+      {
+        "id": "rGCyoaKTKhyMiiTvS",
+        "url": "https://apify.com/apify/screenshot-url",
+        "users": 9328,
+        "model": "FREE"
+      },
+      {
+        "id": "wfjpX6F6cc9FxBogf",
+        "url": "https://apify.com/cheapapi/website-screenshot-api",
+        "users": 545,
+        "model": "PAY_PER_EVENT"
+      },
+      {
+        "id": "4X8u4O2IIS8NiIxrM",
+        "url": "https://apify.com/moonweil/url-screenshot-api",
+        "users": 118,
+        "model": "PAY_PER_EVENT"
+      },
+      {
+        "id": "jz2cthiRraybrbmu8",
+        "url": "https://apify.com/i-scraper/website-screenshot",
+        "users": 60,
+        "model": "PAY_PER_EVENT"
+      },
+      {
+        "id": "xmubUaYl4YC9fvvJi",
+        "url": "https://apify.com/dz_omar/screenshot",
+        "users": 16,
+        "model": "PAY_PER_EVENT"
+      },
+      {
+        "id": "xPZz7Tcz54hD2b1up",
+        "url": "https://apify.com/fetchbase/web-screenshot-pro",
+        "users": 14,
+        "model": "PAY_PER_EVENT"
+      },
+      {
+        "id": "zDSSqyEtzflhJOw2c",
+        "url": "https://apify.com/power_on/screenshot-url-pdf",
+        "users": 11,
+        "model": "PAY_PER_EVENT"
+      },
+      {
+        "id": "fi6BChInLJciOWmhI",
+        "url": "https://apify.com/autofacts/website-screenshot-api",
+        "users": 8,
+        "model": "PAY_PER_EVENT"
+      },
+      {
+        "id": "lwiXvPJBWP54NL1a9",
+        "url": "https://apify.com/leadsbrary/screenshot-html-file-from-url",
+        "users": 8,
+        "model": "PAY_PER_EVENT"
+      },
+      {
+        "id": "faSXjsNjCclXL5ORo",
+        "url": "https://apify.com/parseforge/screenshot-url",
+        "users": 6,
+        "model": "PAY_PER_EVENT"
+      },
+      {
+        "id": "kh95eG6uID9w8FxOo",
+        "url": "https://apify.com/spectre_scrape/website-screenshot-api",
+        "users": 5,
+        "model": "PAY_PER_EVENT"
+      },
+      {
+        "id": "DlbQTzWuJ9LxDV6wl",
+        "url": "https://apify.com/urameshi7k/website-screenshot-crawler",
+        "users": 4,
+        "model": "PAY_PER_EVENT"
+      },
+      {
+        "id": "2gDkWpB05zB7wY8ej",
+        "url": "https://apify.com/automation_craft/website-screenshot-scraper",
+        "users": 3,
+        "model": "PAY_PER_EVENT"
+      },
+      {
+        "id": "1t6UpULNFg4aAUeTR",
+        "url": "https://apify.com/fetch_cat/website-screenshot-generator",
+        "users": 3,
+        "model": "PAY_PER_EVENT"
+      },
+      {
+        "id": "Z4CBHHOcTStDoiXYW",
+        "url": "https://apify.com/birchwood-data/website-screenshot-api",
+        "users": 2,
+        "model": "FREE"
+      },
+      {
+        "id": "C9MmevAXhUDaYwBhI",
+        "url": "https://apify.com/gazidev/website-screenshot",
+        "users": 2,
+        "model": "PAY_PER_EVENT"
+      },
+      {
+        "id": "rtr6QQZHkObhekutQ",
+        "url": "https://apify.com/grit-77/website-screenshot-pdf-markdown",
+        "users": 2,
+        "model": "PAY_PER_EVENT"
+      },
+      {
+        "id": "OHXoLM7fTEQiIn37z",
+        "url": "https://apify.com/hermeskd/website-screenshot",
+        "users": 2,
+        "model": "PAY_PER_EVENT"
+      },
+      {
+        "id": "dsgu4h2yBvWRHvc8D",
+        "url": "https://apify.com/lintlab/screenshot-diff",
+        "users": 2,
+        "model": "PAY_PER_EVENT"
+      },
+      {
+        "id": "uvlAWjATvt9TPkaeD",
+        "url": "https://apify.com/reverend_sal/website-screenshot",
+        "users": 2,
+        "model": "PAY_PER_EVENT"
+      },
+      {
+        "id": "ZNb1DvfvhnucO3l7n",
+        "url": "https://apify.com/aster_data/website-screenshot-studio",
+        "users": 1,
+        "model": "PAY_PER_EVENT"
+      },
+      {
+        "id": "ApJ8i02nLIhsHx8f4",
+        "url": "https://apify.com/bepolabs/website-screenshot",
+        "users": 1,
+        "model": "PAY_PER_EVENT"
+      },
+      {
+        "id": "DUkSchwYyKEzvghV0",
+        "url": "https://apify.com/code-node-tools/website-screenshot-api",
+        "users": 1,
+        "model": "PAY_PER_EVENT"
+      },
+      {
+        "id": "hy1g8FV0snG7WyOYC",
+        "url": "https://apify.com/cprussin/website-screenshot",
+        "users": 1,
+        "model": "PAY_PER_EVENT"
+      },
+      {
+        "id": "pO6PWViIGsAOOYEcb",
+        "url": "https://apify.com/cybermax/website-screenshot",
+        "users": 1,
+        "model": "PAY_PER_EVENT"
+      },
+      {
+        "id": "ecGeWR34cyOfNdUHW",
+        "url": "https://apify.com/datlab/bulk-website-screenshot",
+        "users": 1,
+        "model": "PAY_PER_EVENT"
+      },
+      {
+        "id": "ccRX4POY2nZETfrTj",
+        "url": "https://apify.com/k-data-lab/website-screenshot",
+        "users": 1,
+        "model": "PAY_PER_EVENT"
+      },
+      {
+        "id": "asqnhK2kTdf8bHb5B",
+        "url": "https://apify.com/onescales/website-screenshot-pro",
+        "users": 1,
+        "model": "PAY_PER_EVENT"
+      },
+      {
+        "id": "iBoLlnJjUnBzKnn2j",
+        "url": "https://apify.com/sagnato/website-screenshot",
+        "users": 1,
+        "model": "FREE"
+      },
+      {
+        "id": "zHdrskDv86LM2aZmN",
+        "url": "https://apify.com/samer-samaha/site-screenshot-pro",
+        "users": 1,
+        "model": "PAY_PER_EVENT"
+      },
+      {
+        "id": "SNmkICgQjMX8W2S0Z",
+        "url": "https://apify.com/scrapewonder/website-screenshot",
+        "users": 1,
+        "model": "PAY_PER_EVENT"
+      },
+      {
+        "id": "QefC3keEAYpPdUgMw",
+        "url": "https://apify.com/scrapnel/website-screenshot-bulk",
+        "users": 1,
+        "model": "PAY_PER_EVENT"
+      },
+      {
+        "id": "NAZwAJUbZpPUjfGtW",
+        "url": "https://apify.com/steadyline/website-screenshot",
+        "users": 1,
+        "model": "PAY_PER_EVENT"
+      },
+      {
+        "id": "N7RntHWK3538QHfNq",
+        "url": "https://apify.com/tanod/website-screenshot",
+        "users": 1,
+        "model": "PAY_PER_EVENT"
+      },
+      {
+        "id": "aHKoTOLGnFnzHgHPI",
+        "url": "https://apify.com/tidytools/website-screenshot-pdf-markdown",
+        "users": 1,
+        "model": "PAY_PER_EVENT"
+      },
+      {
+        "id": "cUFuninK0o1rzRde1",
+        "url": "https://apify.com/urlwright/website-screenshot",
+        "users": 1,
+        "model": "PAY_PER_EVENT"
+      },
+      {
+        "id": "Z8AQdyKTTIWhCpu0h",
+        "url": "https://apify.com/vashiiq/website-screenshot",
+        "users": 1,
+        "model": "PAY_PER_EVENT"
+      },
+      {
+        "id": "O43ehMYJDqSyM1Hpa",
+        "url": "https://apify.com/vivid_astronaut/screenshot",
+        "users": 1,
+        "model": "PAY_PER_EVENT"
+      },
+      {
+        "id": "7JnzVkg90nKbB3UbH",
+        "url": "https://apify.com/adaptive_arbor_rtz/website-screenshot",
+        "users": 0,
+        "model": "PAY_PER_EVENT"
+      },
+      {
+        "id": "cMtwVo44ULeEB6vck",
+        "url": "https://apify.com/akash9078/website-screenshot-generator",
+        "users": 0,
+        "model": "PAY_PER_EVENT"
+      },
+      {
+        "id": "LtkqrpjYErIzougGb",
+        "url": "https://apify.com/datacolada/website-screenshot-monitor",
+        "users": 0,
+        "model": "PAY_PER_EVENT"
+      },
+      {
+        "id": "liTyoAxe0i1ukoY3a",
+        "url": "https://apify.com/eunit/website-screenshotter",
+        "users": 0,
+        "model": "PAY_PER_EVENT"
+      },
+      {
+        "id": "zxRr8PyiJB0vpgmAN",
+        "url": "https://apify.com/george.the.developer/screenshot-pdf-api",
+        "users": 0,
+        "model": "PAY_PER_EVENT"
+      },
+      {
+        "id": "XTCMNdMNiGox3KluW",
+        "url": "https://apify.com/hipersoft/url-screenshot",
+        "users": 0,
+        "model": "PAY_PER_EVENT"
+      },
+      {
+        "id": "hgb8gJZiUNlzOgbYk",
+        "url": "https://apify.com/lizaraco/website-screenshot-pdf",
+        "users": 0,
+        "model": "PAY_PER_EVENT"
+      },
+      {
+        "id": "3a8hDAqVdMwgRgHB7",
+        "url": "https://apify.com/locaihost/screenshot",
+        "users": 0,
+        "model": "PAY_PER_EVENT"
+      },
+      {
+        "id": "xZpAfJQawhad16hn6",
+        "url": "https://apify.com/logiover/bulk-website-screenshot-capture",
+        "users": 0,
+        "model": "PAY_PER_EVENT"
+      },
+      {
+        "id": "fALjoK1A85kPiGxxa",
+        "url": "https://apify.com/oldjard/screenshot-pdf",
+        "users": 0,
+        "model": "PAY_PER_EVENT"
+      },
+      {
+        "id": "JcqdDsew4QV1tS1pl",
+        "url": "https://apify.com/omao/website-screenshot",
+        "users": 0,
+        "model": "PAY_PER_EVENT"
+      }
+    ]
+  },
+  {
+    "query": "background remover",
+    "utc": "2026-12-30T16:01:11.3089501Z",
+    "url": "https://api.apify.com/v2/store?search=background%20remover&limit=50",
+    "size": 50,
+    "items": [
+      {
+        "id": "GOmCWT14ef1x2HrqE",
+        "url": "https://apify.com/danitn11/birefnet-background-remover",
+        "users": 23,
+        "model": "PAY_PER_EVENT"
+      },
+      {
+        "id": "t7qVkWNVQfLDGBefV",
+        "url": "https://apify.com/deapi/background-remover",
+        "users": 11,
+        "model": "PAY_PER_EVENT"
+      },
+      {
+        "id": "XrQjA9OWAfovwlPSM",
+        "url": "https://apify.com/brasspage/background-remover",
+        "users": 2,
+        "model": "PAY_PER_EVENT"
+      },
+      {
+        "id": "MNktbLT3WAaGCjSVd",
+        "url": "https://apify.com/dev00/adobe-express-background-remover-api",
+        "users": 2,
+        "model": "PAY_PER_EVENT"
+      },
+      {
+        "id": "Z92Kp4yYGdtybI9qJ",
+        "url": "https://apify.com/digitalni.produkty.pro.zivot/background-remover",
+        "users": 2,
+        "model": "PAY_PER_EVENT"
+      },
+      {
+        "id": "b105wA550RIgr3cam",
+        "url": "https://apify.com/superslowsloth/background-remover",
+        "users": 2,
+        "model": "PAY_PER_EVENT"
+      },
+      {
+        "id": "jVbnv0PncZ2D6E8AJ",
+        "url": "https://apify.com/ainz/background-remover",
+        "users": 1,
+        "model": "PAY_PER_EVENT"
+      },
+      {
+        "id": "keNm3Lwr5x8G8Z4hz",
+        "url": "https://apify.com/bossless/background-remover",
+        "users": 1,
+        "model": "PAY_PER_EVENT"
+      },
+      {
+        "id": "P6Ft0wdaaOrwKgtVo",
+        "url": "https://apify.com/conserving_celerytop/background-remover-api",
+        "users": 1,
+        "model": "PAY_PER_EVENT"
+      },
+      {
+        "id": "gNc1Awn6wUrSLLkEb",
+        "url": "https://apify.com/data-done-right/background-remover",
+        "users": 1,
+        "model": "PAY_PER_EVENT"
+      },
+      {
+        "id": "aojG0V3K0DN7Ua4s7",
+        "url": "https://apify.com/dev00/background-remover-api-instant-ai-cutouts",
+        "users": 1,
+        "model": "PAY_PER_EVENT"
+      },
+      {
+        "id": "efroxz5RbI1t6goyr",
+        "url": "https://apify.com/examsens.ai/background-remover",
+        "users": 1,
+        "model": "PAY_PER_EVENT"
+      },
+      {
+        "id": "hsqCZRM7PcP9JkQnL",
+        "url": "https://apify.com/fecklesspleb/image-upscaler-background-remover",
+        "users": 1,
+        "model": "PAY_PER_EVENT"
+      },
+      {
+        "id": "gilAr32zjrKEJ76pi",
+        "url": "https://apify.com/gazidev/background-remover",
+        "users": 1,
+        "model": "PAY_PER_EVENT"
+      },
+      {
+        "id": "6xhiSYQUV7laLaZD1",
+        "url": "https://apify.com/hermeskd/image-background-remover",
+        "users": 1,
+        "model": "PAY_PER_EVENT"
+      },
+      {
+        "id": "yqCrAUaiGhccqhHY9",
+        "url": "https://apify.com/klyve1/image-background-remover",
+        "users": 1,
+        "model": "PAY_PER_EVENT"
+      },
+      {
+        "id": "OTObiISG5ptZfN3fe",
+        "url": "https://apify.com/ohs999/image-background-remover",
+        "users": 1,
+        "model": "PAY_PER_EVENT"
+      },
+      {
+        "id": "5SPxoGAa42kdY54N2",
+        "url": "https://apify.com/plotpointtech/background-remover",
+        "users": 1,
+        "model": "PAY_PER_EVENT"
+      },
+      {
+        "id": "XenhJxl4iHjKAkKO4",
+        "url": "https://apify.com/ponderable_hydrometer/remove-background",
+        "users": 1,
+        "model": "PAY_PER_EVENT"
+      },
+      {
+        "id": "S8xrOIhEsysjvU7gU",
+        "url": "https://apify.com/seemuapps/image-background-remover",
+        "users": 1,
+        "model": "PAY_PER_EVENT"
+      },
+      {
+        "id": "RHJZM1FK6gqsTjWEg",
+        "url": "https://apify.com/sherwood/background-remover-batch",
+        "users": 1,
+        "model": "PAY_PER_EVENT"
+      },
+      {
+        "id": "lDvpEcHlPyDMUeA80",
+        "url": "https://apify.com/singgendarhan/ai-image-upscaler-background-remover",
+        "users": 1,
+        "model": "PAY_PER_EVENT"
+      },
+      {
+        "id": "j4j6LJdBdkDhjmexs",
+        "url": "https://apify.com/tidydata/background-remover",
+        "users": 1,
+        "model": "PAY_PER_EVENT"
+      },
+      {
+        "id": "Pv3pvr6huxB5hMfep",
+        "url": "https://apify.com/andrew_babo/video-background-remover",
+        "users": 0,
+        "model": "FREE"
+      },
+      {
+        "id": "zreJuKUahfSMh51sh",
+        "url": "https://apify.com/apivault_labs/background-remover",
+        "users": 0,
+        "model": "PAY_PER_EVENT"
+      },
+      {
+        "id": "zmA2LG4LVTg1xVskp",
+        "url": "https://apify.com/stefanie-rink/image-background-remover",
+        "users": 0,
+        "model": "PAY_PER_EVENT"
+      }
+    ]
+  },
+  {
+    "query": "qr code generator",
+    "utc": "2026-12-30T16:01:13.0592105Z",
+    "url": "https://api.apify.com/v2/store?search=qr%20code%20generator&limit=50",
+    "size": 50,
+    "items": [
+      {
+        "id": "qcwdpNRc8mKl4bmEa",
+        "url": "https://apify.com/alauddinburki/qr-codes",
+        "users": 1,
+        "model": "PAY_PER_EVENT"
+      },
+      {
+        "id": "gyhuLzFPysbbEI9xg",
+        "url": "https://apify.com/badboxx_newlife/bulk-qr-code-generator",
+        "users": 1,
+        "model": "PAY_PER_EVENT"
+      },
+      {
+        "id": "Uor39YybEqcdh0Siv",
+        "url": "https://apify.com/eliai/qr-code-generator",
+        "users": 1,
+        "model": "PAY_PER_EVENT"
+      },
+      {
+        "id": "naLY4Sl5MRHi0dmec",
+        "url": "https://apify.com/examsens.ai/qr-code-generator",
+        "users": 1,
+        "model": "PAY_PER_EVENT"
+      },
+      {
+        "id": "yvFuWaxjSri5jxWt2",
+        "url": "https://apify.com/gazidev/qr-code-toolkit",
+        "users": 1,
+        "model": "PAY_PER_EVENT"
+      },
+      {
+        "id": "GDWJeElOq9WmtALyX",
+        "url": "https://apify.com/helenisapi/qr-code-generator-reader",
+        "users": 1,
+        "model": "PAY_PER_EVENT"
+      },
+      {
+        "id": "4TjT9LyGHSF3aumXr",
+        "url": "https://apify.com/hipersoft/qr-code-generator",
+        "users": 1,
+        "model": "PAY_PER_EVENT"
+      },
+      {
+        "id": "9bp78knLgS11s4aFG",
+        "url": "https://apify.com/kotaro-project/qr-code-generator",
+        "users": 1,
+        "model": "PAY_PER_EVENT"
+      },
+      {
+        "id": "7U8sLbB1PIuzts3Pn",
+        "url": "https://apify.com/litezero/styled-qr-code-generator",
+        "users": 1,
+        "model": "PAY_PER_EVENT"
+      },
+      {
+        "id": "sy5MDLaFKPQhK3gUo",
+        "url": "https://apify.com/mediapro-tools/bulk-qr-code-generator",
+        "users": 1,
+        "model": "PAY_PER_EVENT"
+      },
+      {
+        "id": "SWM7vfw5jgmya1Int",
+        "url": "https://apify.com/nezucloud/bulk-barcode-qr-generator",
+        "users": 1,
+        "model": "PAY_PER_EVENT"
+      },
+      {
+        "id": "wnc4flmD64gOZ7qiU",
+        "url": "https://apify.com/onescales/bulk-qr-codes",
+        "users": 1,
+        "model": "PAY_PER_EVENT"
+      },
+      {
+        "id": "xwhJZGZR0eIngb1If",
+        "url": "https://apify.com/openregistry/qr-code-generator",
+        "users": 1,
+        "model": "PAY_PER_EVENT"
+      },
+      {
+        "id": "TJRKCIES7Wj41tK3m",
+        "url": "https://apify.com/plotpointtech/qr-code-generator-reader",
+        "users": 1,
+        "model": "PAY_PER_EVENT"
+      },
+      {
+        "id": "n4wzDWcfLHqIdbTCt",
+        "url": "https://apify.com/rambunctious_client/india-upi-link-qr-generator",
+        "users": 1,
+        "model": "PAY_PER_EVENT"
+      },
+      {
+        "id": "6SO5C0YJJfdSYDLiE",
+        "url": "https://apify.com/seemuapps/qr-code-generator-reader",
+        "users": 1,
+        "model": "PAY_PER_EVENT"
+      },
+      {
+        "id": "LqTIDGwt2dG30y8R2",
+        "url": "https://apify.com/smilemask/qr-code-generator",
+        "users": 1,
+        "model": "PAY_PER_EVENT"
+      },
+      {
+        "id": "4sfVYnwjCCxUK6Goe",
+        "url": "https://apify.com/tidydata/qr-code-generator",
+        "users": 1,
+        "model": "PAY_PER_EVENT"
+      },
+      {
+        "id": "KK1vs9sfFcA3of6jf",
+        "url": "https://apify.com/tiger19935/payment-qr-generator",
+        "users": 1,
+        "model": "PAY_PER_EVENT"
+      },
+      {
+        "id": "o8VqXUf0crra4mnYl",
+        "url": "https://apify.com/v0iddo/qr-code-generator",
+        "users": 1,
+        "model": "PAY_PER_EVENT"
+      },
+      {
+        "id": "WD0ZTsU8vwyHLT6z1",
+        "url": "https://apify.com/leadsbrary/qr-code-studio",
+        "users": 0,
+        "model": "PAY_PER_EVENT"
+      },
+      {
+        "id": "Y7uiTMs0Zp2r2kNQA",
+        "url": "https://apify.com/pink_comic/qr-code-generator",
+        "users": 0,
+        "model": "PAY_PER_EVENT"
+      }
+    ]
+  }
+]

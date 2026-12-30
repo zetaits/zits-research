@@ -1,0 +1,38 @@
+30-12-2026 · H47 y H48. Lectura pública, en EUR, sin solicitudes de oferta ni cuentas. Búsqueda dirigida de casos que distinguieran una primera transmisión documentada de una oferta reproducible de salida. Sin muestreo aleatorio. Los resultados vacíos no acreditan inexistencia de operaciones privadas.
+
+H47 · Ahorros españoles antes de emitir CAE
+"enajenación" "ahorros energéticos" "adjudicación" ayuntamiento CAE kWh precio adjudicado sujeto delegado 2026
+"San Esteban del Valle" "394/2026" "CAE" "Sujeto" garantía definitiva porcentaje 165,01 Novargi PCAP
+site:miteco.gob.es "Novargi" "sujetos delegados"
+"te pagamos" CAE 2026 sujeto delegado oferta particulares CAE "€/kWh" cuota intermediario España
+https://www.miteco.gob.es/es/energia/eficiencia/cae/preguntas-frecuentes.html
+https://www.boe.es/buscar/act.php?id=BOE-A-2023-2027
+https://www.miteco.gob.es/es/energia/eficiencia/cae/agentes.html
+https://www.sanestebandelvalle.es/anuncios.html
+https://www.sanestebandelvalle.es/pdf/perfil/7%20Acta%20mesa%20de%20subasta.pdf
+https://www.sanestebandelvalle.es/pdf/perfil/2026-11-09_adjudicacion_CAE_394-2026.pdf
+https://www.zaragoza.es/sede/servicio/agenda-institucional/attachment/6645
+https://www.sanwa.es/es/servicios/caes/preguntas-frecuentes/precio-pago-fiscalidad
+https://www.sanwa.es/es/glosario/sujeto-delegado
+
+OfertasCAE.csv transcribe las diez filas de la p. 3 del acta de San Esteban del Valle de octubre de 2026. Razones sociales normalizadas y totales en céntimos, incluido el redondeo de 33.749,67975 € indicado en el acta. Se conserva la oferta excluida, sin sustituir el precio de 0,15 por 150. Se comprueba coherencia aritmética para 207,05325 MWh. El anuncio de adjudicación confirma ganador y garantía. No se pudo comprobar en el pliego la admisión del perfil intermediario. El punto 14 de Zaragoza sirve de comparación externa. Sanwa declara trámite de particulares y pago en la semana de emisión, sin un precio automático para intermediarios. Se necesita un sujeto final habilitado y una sola intermediación. Dos precios de primera cesión de titulares distintos no constituyen una compraventa casada.
+
+H48 · Vales europeos
+"Palettenscheine" geld verkaufen "Ankauf von Palettenscheinen" Preis EPAL palettenguthaben
+site:conlegno.eu buono pallet cessione a terzi titolarità monetizzazione 2026 sei mesi
+site:gazzettaufficiale.it "buono pallet" "sei mesi" trasferimento valore
+"buoni pallet" "prezzo" "compravendita" piattaforma marketplace monetizzare buoni pallet Italia ceditore scambi valore
+buono pallet monetizza compra buoni pallet cessione pagamento immediato pallet Italia piattaforma EPAL
+https://www.paki-logistics.com/es/soluciones/e-voucher/
+https://www.paki-logistics.com/solutions/e-voucher/
+https://ilzhoefer-paletten.de/ankaufpalsch.htm
+https://www.clpsrl.it/buoni-pallet
+https://www.gazzettaufficiale.it/eli/gu/2025/12/03/281/sg/pdf#page=6
+https://sistemaepal.conlegno.eu/it/i-nostri-marchi/sistema-pallet-epal/q-a
+https://sistemaepal.conlegno.eu/ContentsFiles/1155-26%20_Calcolo%20Valore%20Medio%20Pallet_15092026.pdf
+
+PreciosEPAL.csv recoge las tres observaciones de la tabla de 15-09-2026, por mes, mezcla de palets nuevos y usados aptos. Sin interpolación. CLP declara comprar vales y retirar con sus medios. Falta precio pagado, clase de vale aceptado, descuento exigido y vía de adquisición inicial sin gestionar mercancía. No asignar saldo monetario garantizado a un vale reenviable.
+
+Reproducción desde la raíz
+python "03 Evidencia/Cesiones 2026-12-30/ContrasteCesiones.py"
+Solo biblioteca estándar. Sobrescribe ResultadosCesiones.csv. Los precios mínimos de reventa se redondean hacia arriba a céntimos. Para CAE se calcula (207,05325 × 165,02 + 30 + objetivo) / (207,05325 × fracción liquidada). Se supone un primer coste íntegro, sin recuperar parte proporcional. Los 30 € no son una tarifa observada. Para EPAL el margen supuesto por unidad es índice menos 8 €. Se exponen como máximo unidades enteras hasta el 10 % de la banca, sin reinversión ni gastos. Se redondean al alza las unidades para cobrar al menos el objetivo cada mes a régimen y se financian seis cohortes simultáneas. Ninguna serie es una simulación histórica de cobros.

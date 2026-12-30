@@ -20,6 +20,8 @@ Cada ficha indica el nivel de evidencia y cuándo cambiar la decisión. Las menc
 - [[ZitsRecompras]]
 
 ## Pausado
+- [[Utilidades por uso en Apify]] · [[Utilidades especializadas en Apify]]
+- [[Antecedentes de patentes en PATROLL]] · [[Segunda prueba de ZitsPriorArt]]
 - [[Sky - Subastas]] · [[ZitsKeepers - Cartera de protocolos]]
 - [[Aura Finance]] · [[ZitsKeepers - Cartera de protocolos]]
 - [[Curve PegKeepers]]
@@ -33,6 +35,8 @@ Cada ficha indica el nivel de evidencia y cuándo cambiar la decisión. Las menc
 - [[ZitsArbitrage]]
 
 ## Descartado para el objetivo
+- [[Cesión de ahorros antes del CAE]]
+- [[Vales de europalets]]
 - [[Recortes de cartón sin posesión]]
 - [[Aparcamiento por franjas]]
 - [[Dominios a plazos en Afternic]] · Compra de nombres ordinarios.
@@ -61,10 +65,8 @@ Cada ficha indica el nivel de evidencia y cuándo cambiar la decisión. Las menc
 - [[Skins de CS2]]
 
 ## En validación
-- [[Antecedentes de patentes en PATROLL]] · [[Contraste de premios por investigador]]
 - [[Documentos en Canva Creators]] · Aislar regalías sin bonos ni promoción.
 - [[Licencias de datos empresariales]] · [[Control de licencias DaaS]]
-- [[Utilidades por uso en Apify]] · Conversor genérico archivado
 - [[Amazon FBA mayorista]]
 - [[Generadores para Blender]]
 

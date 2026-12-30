@@ -18,7 +18,10 @@ ZitsKeepers y Liquity siguen en pausa. Antes de plantear su reapertura exige dat
 ## Autonomía
 Consulta información pública o legítimamente accesible, incluida la documentación pública de software comercial cerrado. Puedes crear programas locales, simuladores y recopiladores de lectura permitidos. Mantén separados el desarrollo y la operación. Sin autorización específica no gastes, contrates, abras cuentas, envíes comunicaciones, pidas presupuestos, publiques, conectes fondos ni operes. No almacenes secretos. Para observaciones largas documenta dónde se ejecutan, cómo parar y qué se ha registrado. No declares activa una prueba solo por haber escrito código.
 
-## Foco acordado el 30-12-2026
+## Decisión vigente tras la fase II del 30-12-2026
+El usuario aceptó para la sesión 17 una dedicación orientativa de 35 % a ZitsPriorArt, 30 % a AWS DaaS, 15 % a Apify y 20 % a nichos nuevos. No son horas observadas ni cuotas permanentes. [[Búsqueda en millones de títulos y decisiones de inversión]] sustituye la orden anterior de desarrollo. ZitsPriorArt y Apify quedan en pausa por sus resultados. No consumir tiempo intentando ajustar el mismo conjunto. El control de AWS se mantiene para el 01-03-2027 salvo pruebas nuevas de venta. Reasignar el tiempo de líneas bloqueadas a las hipótesis abiertas y a otras familias. Ver [[Como continuar]].
+
+## Orientación anterior del 30-12-2026
 Combina experimentación y descubrimiento. Orientación inicial de tiempo, ajustable por evidencia y sin cuotas de resultados. 35 % para [[Guía de ZitsPriorArt]], 30 % para productos concretos de [[Productos para AWS DaaS]] y [[Productos para Apify]], 25 % para otras familias económicas y 10 % para controles. Si falla la condición de una línea, pasa el tiempo disponible a la siguiente pregunta comprobable o a descubrimiento. Ver [[ZitsPriorArt y productos con demanda]] y [[Método de selección]].
 
 El usuario autorizó adelantar la prueba retrospectiva local de ZitsPriorArt. La primera versión no superó el umbral. Antes de programar más, comprobar cobertura y fechas según [[Validación retrospectiva de ZitsPriorArt]]. Mantener separado el contraste de cobros y horas. Ninguna prioridad autoriza gasto, cuentas, participación o publicación comercial.

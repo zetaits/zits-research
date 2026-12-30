@@ -2,6 +2,9 @@
 **30 de diciembre de 2026** · Ingresos digitales · Banca de 1.250–2.000 €
 
 > [!summary] Última decisión
+> [[Búsqueda en millones de títulos y decisiones de inversión]] · 84 fichas y 21 descartes. Pausar ZitsPriorArt y Apify. Ninguna vía nueva acredita 800 € mensuales sostenibles. Esperar las ventas de AWS y abrir H49 y H50 en [[Banco de hipótesis]].
+
+> [!info] Decisión anterior del 30 de diciembre
 > [[ZitsPriorArt y productos con demanda]] · 82 fichas. Arrancó [[Guía de ZitsPriorArt]] con 0/20 entre cinco. Comprobar cobertura antes de continuar. En paralelo, comprobar demanda pagada de conciliación de contratos británicos y datos contables por fecha. Siguiente familia, H47 y H48. Ninguna vía nueva acredita 800 € sostenibles.
 
 > [!info] Decisión anterior del 30 de diciembre
@@ -61,12 +64,13 @@
 Gestión desde el ordenador, sin captar clientes ni manipular mercancía. Se admite negociar con proveedores y atender incidencias puntuales. Se admite ejecución manual siguiendo instrucciones o automatización autorizada. Evitar depender de predicciones personales. Priorizar márgenes verificables y liquidez frecuente.
 
 ## Proyectos
-- [[Guía de ZitsPriorArt]] · Prototipo documental sin red. [[Validación retrospectiva de ZitsPriorArt]] y decisión de no escalar esta versión.
+- [[Guía de ZitsPriorArt]] · Prototipo pausado después de [[Segunda prueba de ZitsPriorArt]]. Se conserva la reproducción local.
 - [[ZitsArbitrage]] · Cuatro semanas de uso declaradas. Vigilar la duración y las limitaciones.
 - [[ZitsRecompras]] · Acciones y ofertas de adquisición. Simulación histórica.
 - [[ZitsKeepers - Cartera de protocolos]] · [[Liquity V2]], [[Compound III]] y seis protocolos adicionales. En pausa.
 
 ## Historial de decisiones
+- 30-12-2026 · [[Búsqueda en millones de títulos y decisiones de inversión]]
 - 30-12-2026 · [[ZitsPriorArt y productos con demanda]]
 - 30-12-2026 · [[Premios y capital inmovilizado]]
 - 30-12-2026 · [[Regalías y frecuencia de cobro]]

@@ -17,3 +17,5 @@ Si solo existen anuncios, o hay que captar clientes, parar. Superar la prueba de
 
 ## Producto seleccionado para contraste
 [[Productos para AWS DaaS]] · Si hay ventas y remesas de dos vendedores independientes durante tres meses por el canal, contrastar 50 contratos británicos con cambios contra la mejor fuente accesible. Diferenciar fin inicial, opción y ejercicio probado. Exigir menos falsas alarmas sin interpretación diaria. Sin evidencias nuevas, esperar al control manual del 01-03-2027. No financiar más lecturas del catálogo de baterías.
+
+- 30-12-2026 · [[Criba de productos AWS]] confirma que el canal lanzado el 19-11-2026 aún no ofrece tres meses naturales completos observables. Mantener el 01-03-2027 para cubrir diciembre, enero y febrero. Distinguir facturación y remesas que puedan demorarse más. Sin nuevas capturas del mismo escaparate.

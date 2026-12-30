@@ -3,6 +3,11 @@
 
 | Fuente y corte | Utilidad | Límite y enlace local |
 |---|---|---|
+| USPTO en Zenodo y Patent Mechanics · consulta del 30-12-2026 | Once ficheros de títulos, fechas, solicitudes y familias | [[ArchivosII.csv]] · CC BY 4.0, archivos completos fuera de Git |
+| Unified y Google Patents · febrero–noviembre 2024 | Veinte casos y soluciones separadas | [[Segunda prueba de ZitsPriorArt]] · sin certificar las condiciones individuales |
+| AWS y DBT · 30-12-2026 | 17 ofertas y cinco cortes históricos | [[Criba de productos AWS]] · disponibilidad comercial y cobro sin verificar |
+| Apify Store · 30-12-2026 | Fichas y tarifas por evento | [[Utilidades especializadas en Apify]] · las ejecuciones pueden ser gratuitas |
+| San Esteban del Valle, MITECO, CLP y Conlegno · 30-12-2026 | Adjudicación, cesión y precios de referencia | [[ConsultasCesiones.txt]] · sin salida vinculante de reventa |
 | Unified, Google Patents, Justia, USPTO · 30-12-2026 | Anuncios de 2024–25, fechas y títulos | [[Validación retrospectiva de ZitsPriorArt]] · captura posterior al concurso y fechas incompletas |
 | Find a Tender, Contracts Finder, DESNZ y REF · 30-12-2026 | Contratos y proyectos antes y después de prórrogas o plazos | [[Productos para AWS DaaS]] · demanda adyacente, atribución al canal ND |
 | Apify Store y SEC · 30-12-2026 | Actividad, precios y versiones de informes | [[Productos para Apify]] · una ejecución puede ser gratuita o automática |

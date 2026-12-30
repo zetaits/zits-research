@@ -12,3 +12,5 @@ Sin procesos ni recordatorios. Control complementario propuesto el 01-04-2027 so
 
 ## Revisión del 30-12-2026 tras la decisión de prototipar
 Búsqueda de historiales realizada, consultas en [[ConsultasZPA.txt]]. No se obtuvieron las dos series ni una conciliación independiente de Gaea. Seguir contando una sola vez. Las reglas de pago no son recibos. Finaliza la búsqueda inmediata de los mismos anuncios. H45 y H46 ya tienen ficha. El usuario adelantó la parte técnica de 3 con alcance limitado. [[Validación retrospectiva de ZitsPriorArt]] no alcanza el umbral ni establece ahorro frente a Pearl. Las condiciones 1 y 2 siguen vigentes para cualquier decisión económica. Revisar nuevas series solo si aportan los datos ausentes.
+
+- 30-12-2026 · [[Segunda prueba de ZitsPriorArt]] cierra también la prueba de cobertura. Ninguna nueva ronda de búsqueda o participación. No hay revisión económica periódica sin hechos nuevos.

@@ -1,0 +1,41 @@
+serie,escenario,medida,valor
+CAE,STRATENERGY SLU,total_coherente,1
+CAE,DYNEFF ESPAÑA SLU,total_coherente,1
+CAE,LETTER INGENIEROS SL,total_coherente,1
+CAE,Solvent Iniciativas Empresariales SL,total_coherente,1
+CAE,EFFICIENCY PROGRAM SA,total_coherente,1
+CAE,Vivendio Sostenibilidad Energética SL,total_coherente,0
+CAE,ELECNOR SERVICIOS Y PROYECTOS SAU,total_coherente,1
+CAE,GRECERT IBERIA SL,total_coherente,1
+CAE,NOVARGI INDUSTRIES,total_coherente,1
+CAE,SERTOGAL SL,total_coherente,1
+CAE,admitidas,mediana_eur_mwh,157.01
+CAE,contrafactual,compra_eur,34167.93
+CAE,aceptado_1_meta_100,min_eur_mwh,165.65
+CAE,aceptado_1_meta_800,min_eur_mwh,169.03
+CAE,aceptado_0.95_meta_100,min_eur_mwh,174.37
+CAE,aceptado_0.95_meta_800,min_eur_mwh,177.93
+EPAL,2026-01_1250,uds_expuestas,15
+EPAL,2026-01_1250,media_eur_mes_6m,2.20
+EPAL,2026-01_2000,uds_expuestas,25
+EPAL,2026-01_2000,media_eur_mes_6m,3.67
+EPAL,2026-01_meta_100,uds_mes,114
+EPAL,2026-01_meta_100,capital_6_cohortes,5472
+EPAL,2026-01_meta_800,uds_mes,910
+EPAL,2026-01_meta_800,capital_6_cohortes,43680
+EPAL,2026-05_1250,uds_expuestas,15
+EPAL,2026-05_1250,media_eur_mes_6m,1.85
+EPAL,2026-05_2000,uds_expuestas,25
+EPAL,2026-05_2000,media_eur_mes_6m,3.08
+EPAL,2026-05_meta_100,uds_mes,136
+EPAL,2026-05_meta_100,capital_6_cohortes,6528
+EPAL,2026-05_meta_800,uds_mes,1082
+EPAL,2026-05_meta_800,capital_6_cohortes,51936
+EPAL,2026-09_1250,uds_expuestas,15
+EPAL,2026-09_1250,media_eur_mes_6m,7.43
+EPAL,2026-09_2000,uds_expuestas,25
+EPAL,2026-09_2000,media_eur_mes_6m,12.38
+EPAL,2026-09_meta_100,uds_mes,34
+EPAL,2026-09_meta_100,capital_6_cohortes,1632
+EPAL,2026-09_meta_800,uds_mes,270
+EPAL,2026-09_meta_800,capital_6_cohortes,12960

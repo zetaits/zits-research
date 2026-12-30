@@ -1,0 +1,24 @@
+Segunda prueba ciega · consulta pública del 30-12-2026
+Fuente exclusiva de las soluciones: texto de los anuncios de Unified Patents (archivo por categoría y páginas de anuncios). Sin abrir enlaces de concursos, portales de patentes ni descargas. Los números corresponden a los rótulos visibles. Se retiran espacios, comas y tipos de publicación. Se conservan el prefijo USRE de la reedición en P02 y el prefijo de era con su cero en JPH de P16. Sin sustituir por familiares ni filtrar por fechas. La ausencia de una referencia en estos listados no invalida otros antecedentes.
+En P01, P05, P08, P12, P16 y P18 se toma únicamente el bloque cuyo número coincide con el objetivo. P12 contiene además de dos patentes un trabajo sobre orden de ejecución de procesos distribuidos con variables globales. La tercera fila se marca ND por tratarse de literatura no patente. No se identificaron otras lagunas en los bloques publicados.
+Fuentes por caso
+P01 https://www.unifiedpatents.com/insights/2024/11/3/6000-awarded-for-assia-networking-patents-prior-art
+P02 https://www.unifiedpatents.com/insights/2024/11/3/estech-system-voip-patent-prior-art-found
+P03 https://www.unifiedpatents.com/insights/2024/10/1/tg-2006-holdings-info-tracking-patent-prior-art-found
+P04 https://www.unifiedpatents.com/insights/2024/9/30/2000-awarded-for-disintermediation-services-web-communications-patent-prior-art
+P05 https://www.unifiedpatents.com/insights/2024/9/16/6000-awarded-for-autoconnect-vehicle-patents-prior-art
+P06 https://www.unifiedpatents.com/insights/2024/9/16/2000-awarded-for-emerald-lake-hills-operational-management-patent-prior-art
+P07 https://www.unifiedpatents.com/insights/2024/9/2/1000-awarded-for-dynaip-entity-cloud-systems-holdco-ip-data-management-patent-prior-art
+P08 https://www.unifiedpatents.com/insights/2024/9/2/4000-awarded-for-dominion-harbor-entity-columbia-peak-ventures-video-patents-prior-art
+P09 https://www.unifiedpatents.com/insights/2024/7/9/2000-awarded-for-ntech-multimedia-patent-prior-art
+P10 https://www.unifiedpatents.com/insights/2024/7/8/1000-awarded-for-key-patent-innovations-entity-malikie-innovations-video-encoding-patent-prior-art
+P11 https://www.unifiedpatents.com/insights/2024/6/21/2000-awarded-for-keysoft-information-sharing-patent-prior-art
+P12 https://www.unifiedpatents.com/insights/2024/6/19/intellectual-ventures-networking-patents-prior-art-found
+P13 https://www.unifiedpatents.com/insights/2024/5/13/2000-awarded-for-jeffrey-m-gross-entity-lightning-fitness-sensor-patent-prior-art
+P14 https://www.unifiedpatents.com/insights/2024/4/15/2000-awarded-for-vilox-search-engine-patent-prior-art
+P15 https://www.unifiedpatents.com/insights/2024/3/11/equitable-ip-entity-scale-video-coding-multicast-network-patent-prior-art-found
+P16 https://www.unifiedpatents.com/insights/2024/3/4/4000-awarded-for-vision-works-vehicle-sensor-patents-prior-art
+P17 https://www.unifiedpatents.com/insights/2024/3/4/1000-awarded-for-infogation-navigation-patent-prior-art
+P18 https://www.unifiedpatents.com/insights/2024/3/1/3500-awarded-for-mimzi-audio-recording-patents-prior-art
+P19 https://www.unifiedpatents.com/insights/2024/2/22/2000-awarded-for-technology-in-ariscale-wireless-patent-prior-art
+P20 https://www.unifiedpatents.com/insights/2024/2/21/2000-awarded-for-infogation-navigation-patent-prior-art

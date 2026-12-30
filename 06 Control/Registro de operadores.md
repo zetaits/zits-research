@@ -3,6 +3,10 @@
 
 | Caso | Periodo y hecho verificable | Límite | Evidencia |
 |---|---|---|---|
+| Novargi Industries | Adjudicatario de 207,05325 MWh estimados a 165,01 €/MWh el 09-11-2026 | Compite como sujeto delegado. Sin margen de intermediación acreditado | [[Cesión de ahorros antes del CAE]] |
+| CLP | Consulta del 30-12-2026. Compra vales en Italia y recoge palets | Precio firme, admisión y liquidación desde España ND | [[Vales de europalets]] |
+| dz_omar | 5.019 ejecuciones correctas de 5.170 en la ventana observada | Reparto e importe real por ejecución ND | [[VolumenEspecialidades.csv]] |
+| Shovels | En el escaparate DaaS revisado el 30-12-2026, ofrece plazo mensual | Sin contratos ni abonos verificables por este canal | [[EscaparateDaaS.csv]] |
 | Tussell y National Audit Office | Adjudicación de 81.000 GBP en 2024. Dos versiones con fechas de fin distintas | Servicios agrupados, desembolso y canal DaaS ND | [[Productos para AWS DaaS]] |
 | Barbour ABI y DESNZ | 110.800 GBP adjudicados en 2025 por dos bases | Compra de mantenimiento, no ventas de una alerta propia | [[ComprasDatosUK.csv]] |
 | Olivier Reynaud | Declara 15–20 h semanales para 98 utilidades | No atribuir el resultado de la cartera a una tarea | [[Productos para Apify]] |

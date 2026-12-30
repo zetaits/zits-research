@@ -5,6 +5,7 @@
 
 | Fecha | Sesión | Tipo | Resultado |
 | --- | --- | --- | --- |
+| 2026-12-30 | [[Búsqueda en millones de títulos y decisiones de inversión]] | investigación | Pausa de ZitsPriorArt y Apify. El nuevo índice no recupera aciertos en cien. Doce variantes AWS, dos descartes y dos pistas. |
 | 2026-12-30 | [[ZitsPriorArt y productos con demanda]] | investigación | ZitsPriorArt obtiene 0/20 entre cinco. Dos productos condicionados a ventas del canal, dos descartes nuevos y ninguna inversión. |
 | 2026-12-30 | [[Premios y capital inmovilizado]] | investigación | PATROLL pasa a primera comprobación por premios repetidos pero concentrados. Siete fichas nuevas, tres descartes y ningún ingreso nuevo acreditado. |
 | 2026-12-30 | [[Regalías y frecuencia de cobro]] | investigación | Canva pasa a segunda comprobación condicionada. Sin fuente nueva de 800 € verificada en las cinco vías. |

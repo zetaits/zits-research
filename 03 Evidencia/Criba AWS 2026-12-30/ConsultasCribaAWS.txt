@@ -1,0 +1,96 @@
+Criba H25 • Observaciones públicas del 30-12-2026 • Sin cuenta ni procesos activos
+
+Desde 03 Evidencia/Criba AWS 2026-12-30 ejecutar python CribarDatosAWS.py (3.9 o posterior, biblioteca estándar). Con --obtener descarga en memoria los cinco CSV completos por HTTPS, contrasta su SHA-256 y verifica los extractos o crea los ausentes. Si cambia un fichero de origen se detiene. Sin opción usa únicamente los CSV del repositorio. Saldo -1 significa que el saldo bajó. En los datos #NA equivale a ND. Tratar orden como texto para conservar el cero inicial. No agregar saldos de unidades distintas.
+
+Department for Business and Trade, UK trade quotas. Contains public sector information licensed under the Open Government Licence v3.0.
+https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/
+https://www.data.gov.uk/dataset/4a478c7e-16c7-4c28-ab9b-967bb79342e9/uk-trade-quotas
+https://www.api.gov.uk/dbt/uk-trade-quotas/
+Cada versión tiene 9.564 filas antes de filtrar. Fechas de los metadatos de publicación de versión, sin asumir hora precisa ni vigencia de cada asignación. URL exacta del informe en el script. Se retienen siete columnas, incluida versión y los primeros cuatro caracteres de la partida. Se conservan los extremos para todas las definiciones que empiezan el 01-07-2026 y los pasos intermedios solo para los dos casos de interés detectados al comparar los extremos.
+2026-07-02 https://data.api.trade.gov.uk/v1/datasets/uk-trade-quotas/versions/v1.0.929/metadata?format=html
+2026-07-03 https://data.api.trade.gov.uk/v1/datasets/uk-trade-quotas/versions/v1.0.930/metadata?format=html
+2026-07-05 https://data.api.trade.gov.uk/v1/datasets/uk-trade-quotas/versions/v1.0.931/metadata?format=html
+2026-07-06 https://data.api.trade.gov.uk/v1/datasets/uk-trade-quotas/versions/v1.0.932/metadata?format=html
+2026-07-09 https://data.api.trade.gov.uk/v1/datasets/uk-trade-quotas/versions/v1.0.933/metadata?format=html
+
+EscaparateDaaS.csv • Transcripción manual del escaparate de productos DaaS de https://aws.amazon.com/marketplace/solutions/data-as-a-service/ y cada enlace de producto del bloque (17 distintos en orden de página). Lectura mediante web.run. Verificar de nuevo el distintivo de entrega, reseñas, plazo y dimensiones de precio. ND indica que no se observa. El separador | distingue precios de la misma ficha, no se suman. El dólar de Aigen figura junto a una opción no disponible. El precio de Crunchbase corresponde a paquetes de usuarios. Las ofertas gratuitas y privadas carecen de duración pública usada en el contraste. No se descargan conjuntos de terceros.
+DoceVariantesAWS.csv • Recorte dirigido, primero hipótesis, luego filtro frente a fuente o sustituto público. Compradores y frecuencia son propuestas. Las diez variantes sin final son descartes preliminares. Las fuentes de contraste no otorgan por sí solas permiso de reventa. No se usaron datos de personas ni productos privados del catálogo.
+
+Prueba de atribución negativa. La búsqueda de Atlas United devuelve https://aws.amazon.com/marketplace/pp/prodview-3zmgsctr5mzhu como API-Based Agents & Tools en el fragmento recuperado, no se pudo verificar directamente como DaaS. No añadir a los 17 ni transferir cifras de otro mercado. La búsqueda por operadores no localizó conciliaciones mensuales verificables y públicas para esta muestra.
+https://docs.aws.amazon.com/marketplace/latest/userguide/collections-disbursement-dashboard.html
+https://docs.aws.amazon.com/marketplace/latest/userguide/listing-fees.html
+https://docs.aws.amazon.com/marketplace/latest/userguide/daas-publishing-requirements.html
+
+Contraste de uso comercial de datos de rayos. Fuente secundaria SpendQuery con datos USAspending al 09-12-2026. La API directa de USAspending agotó el tiempo de respuesta, tampoco se extrajo el importe de la página dinámica oficial. En las primeras pruebas se ensayó el sufijo 4730 que no es el del registro. Se reintentó con la referencia enlazada por SpendQuery (4732). Usar solo como indicio secundario. Las cifras son compromisos redondeados, no pagos ni ventas AWS.
+https://spendquery.com/award?id=CONT_AWD_1305M222FNWWG0018_1330_GS07F030DA_4732
+https://www.usaspending.gov/award/CONT_AWD_1305M222FNWWG0018_1330_GS07F030DA_4732/
+https://api.usaspending.gov/api/v2/awards/CONT_AWD_1305M222FNWWG0018_1330_GS07F030DA_4732/
+1305M222FNWWG0018 • NOAA • Vaisala • Datos CG y GLD360 • Opciones ejercidas en miles de USD
+2023-02-09 P23002 493,9
+2024-02-15 P24004 498,8
+2025-02-07 P25005 503,8
+2026-02-11 P26006 508,9
+Tres acciones a cero (07-12-2022, 12-04-2023, 13-05-2026). Total indicado 2,01 millones USD. El anuncio de Vaisala de 2017 es un antecedente distinto. Otras comparaciones y costes en la auditoría.
+
+Consultas literales web.run, incluidas búsquedas sin resultado útil
+"AWS Marketplace" "Data as a Service" "transactions" new DaaS vendors  "revenue" sales subscriptions December 2026 seller post B2B sales November 2026 disbursements
+"AWS Marketplace" "DaaS" "our first" data product sale subscription founder dataset revenue data as a service -desktop -VDI
+"AWS marketplace" "Data as a Service" "procurement" "Tussell" tender data contract renewal market intelligence UK -desktop
+"AWS Marketplace" "public" "DaaS" data "Shovels" AWS first bill Weatherbit launch seller DaaS earnings payouts
+site:aws.amazon.com/marketplace/pp/prodview- "Delivery method" "Data as a Service" "1-month contract" "data" -Shovels -Weatherbit -O-mega -ADX dataset price catalog
+"lightning data" "awarded" "Vaisala" "NOAA" national lightning detection network cost subscription public contracts commercial data monthly 2026 contract pricing data dollars USA lightning archive award
+"lightning detection data" award "Vaisala" data contract subscription NOAA site:usaspending.gov
+site:noaa.gov "GLM" lightning does not distinguish cloud ground detection NOAA GOES East total lightning data free download archive public domain data
+site:weather.gov terms public domain NOAA lightning weather data United States NOAA commercial use copyright data
+site:ec.europa.eu tariff quotas balance date quota database European customs api daily available data usage open data TARIC EU quota order number file
+EU tariff quota balance monitoring price subscription quotas historical data exhaustion tools importers fees alert prices european steel quotas 2026 data
+"LEI" "pricing" API paid historical links track ownership changes LEI notifications price successor entity GLEIF merger data public API customers pricing financial institutions changes feed GLEIF
+site:gleif.org API legal entity events successor entities CC0 copies mergers transfers historical data LEI parent entity monitoring changes data 2026
+site:gov.uk "quota" tariff quotas UK "balance" status data UK trade tariff API quotas first come first served quota order number download csv tariff quotas fill data import
+site:trade-tariff.service.gov.uk quotas UK quota order quotas critical status last allocation date CSV balance daily data documents quotas balances
+site:api.trade-tariff.service.gov.uk quotas search quota balance quota order UK tariff public api
+"quota" "tariff" monitoring UK steel UK trade import quota tracker import GB pricing quotas tariffs free UK subscription paid alerts 2026
+"tariff quota" tracker pricing monitoring steel EU notifications paid customs import quota balance alerts € price monthly EU TARIQ import duty remaining quota
+"lightning" "per report" lightning verification Xweather data report pricing cloud to ground report price lightning strike historical insurance cost price lightning event history
+site:xweather.com pricing lightning strike report cost price weather verification report lightning prices $
+"1305M222FNWWG0018" Vaisala NOAA site:usaspending.gov OR site:gov OR site:highergov.com awarded amount obligate 2026 NOAA cloud to ground lightning
+site:aws.amazon.com/marketplace/pp/prodview-3zmgsctr5mzhu "Storm History by Address" delivery method price cost storm dataset AWS storm price historical NOAA data API
+"Storm History by Address: Reported and Radar-Detected Events" AWS Marketplace launched company
+site:gov.uk "UK trade quotas" latest daily versions UK trade quotas balances DBT CSV API quota critical periods 2026 versions december 2026 quota UK trade
+"steel" "quota" "Tracker" notifications "price" paid plans quota exhausted tariff quotas tracker UK alerts subscription service intel price "£" import quota historic Brexit 2026 UK quota email alerts tariff steel paid pricing
+"Storm History by Address" "Data as a Service" "Atlas United" "AWS Marketplace" data 2026 Apify monthly user subscriber
+site:atlasunited.com "AWS Marketplace" revenue data as a service AWS Marketplace subscribers customer reports purchases leads product atlas United
+"Atlas United" "AWS Marketplace" data service DaaS "first" sale revenue Weather history sales retail site:reddit.com OR site:linkedin.com OR site:atlasunited.com OR site:medium.com
+site:aws.amazon.com/marketplace/pp/prodview "History report lines" "Data as a Service" Atlas United storm history "delivery method" reported radar storm $0.05
+site:usaspending.gov "GS07F030DA" VAISALA delivery order contract "1305" "N001" usa spending IDV obligation amount
+site:usaspending.gov "1305M2" _GS0 USASPENDING DOC NOAA award CONT_AWD agency code 1330
+site:usaspending.gov agency subtier NOAA code 1330 global NOAA contracts CONT_AWD amount
+site:usaspending.gov "N0018924" GS contracts navy code 1700 4730 award purchase USA spending
+site:aws.amazon.com/marketplace "lightning" real-time lightning data prediction XWeather marketplace lightning API pricing
+site:lightningapi.dev pricing monthly subscription "lightning" lightning data $ history insurance per month historical strike API
+site:eia.gov SAIDI table 861 annual utility data reliability outages downloadable
+site:eia.gov PADD refinery utilization weekly data download historical
+site:ams.usda.gov Grain transportation barge rates St Louis CSV weekly freight
+site:bts.gov on time departure data aviation airlines download database airport
+site:bts.gov border crossing Laredo commercial trucks data monthly Mexico download
+site:tidesandcurrents.noaa.gov CO OPS API water levels predictions API date tide data
+site:developer.imdb.com non commercial data IMDb cannot commercial license
+site:github.com Japanese synthetic text OCR image generator Japanese dataset free generator Japanese OCR
+site:gleif.org "successor" event data LEI merger free GLEIF legal entity events data
+site:aseadrones.com aerial image fields dataset public free AI field crop images raw open fields agronomic datasets aerial
+site:linkedin.com "AWS Marketplace" "DaaS" "first" seller launch first sale Weatherbit Shovels O-mega -VDI
+"AWS Marketplace" "DaaS" "disbursements" founder first sale 2026 dataset subscription revenue seller operator reddit
+"API" "tariff" UK customs duties data import API pricing subscription UK £ monthly price quota notification tariff data customs import UK duty
+site:eia.gov form 861 data reliability SAIDI downloads utility annual outage 2025
+site:transtats.bts.gov on time performance origin arrival delay airline data flights departures
+site:developer.imdb.com non-commercial datasets terms film free datasets personal
+site:gleif.org delta files change free data LEI historical transactions changes daily events
+site:taricsupport.com price plan subscription UK quotas active quota module cost monthly data tariff price
+site:registry.opendata.aws agriculture dataset satellite imagery geotiff crop USDA CDL dataset
+site:highergov.com Vaisala lightning 1305M222FNWWG0018 contract
+"National Lightning Detection Network" "Award" NOAA Vaisala data subscription 2026 federal award lightning data total obligation government site:gov OR site:highergov.com OR site:govtribe.com
+"1305M222FNWWG0018" contract value NOAA cloud-to-ground lightning Vaisala $ value award national weather dollars
+"DaaS" "AWS Marketplace" "Weatherbit" launch disbursement earnings marketplace AWS first customer operator after:2026-11-18
+"AWS Marketplace" "O-mega" DaaS customer first transaction payout data product seller after:2026-11-18
+site:docs.aws.amazon.com AWS DaaS disbursement report marketplace public private offer data dashboard payment marketplace
+site:gov.uk procurement customs tariff classification subscription data service import tariff consultancy data procurement customs price subscription UK supply data tariff quota delivery awarded data provider
