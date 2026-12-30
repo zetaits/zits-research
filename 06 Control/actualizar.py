@@ -52,11 +52,32 @@ def score(m,b):
         raise ValueError("se requieren ocho niveles enteros de 0 a 4")
     return sum(w*n for w,n in zip(weights,levels))/4,dd
 
+def method(m):
+    # Las fichas anteriores a la sesión 20 pueden carecer del bloque entero.
+    keys = ("fase", "via", "competencia", "capacidad")
+    if not any(k in m for k in keys):
+        return None
+    if not all(m.get(k) for k in keys):
+        raise ValueError("bloque de método incompleto")
+    if m["fase"] not in ("Descubierta", "En investigación", "Ventaja hipotética",
+                         "En medición", "Ventaja observada", "En desarrollo",
+                         "Validada", "Bloqueada", "Descartada"):
+        raise ValueError("fase no reconocida")
+    if m["via"] not in ("Competitiva", "Operativa", "Capacidad suficiente", "Por determinar"):
+        raise ValueError("vía de acceso no reconocida")
+    if (m["fase"] == "Descartada") != clean(m["estado"]).startswith("descartad"):
+        raise ValueError("descarte incompatible con el estado")
+    if m["fase"] == "Validada" and (clean(m.get("confianza","")) != "alta" or
+            not any(m.get("filtro_"+b)=="superado" for b in ("1250","2000"))):
+        raise ValueError("validación sin confianza alta y filtro superado")
+    return [m[k] for k in keys]
+
 def build():
     folder=root/"01 Estrategias"
     mapping=folder/"Mapa de estrategias.md"
     covered={clean(x.split("/")[-1].removesuffix(".md")) for x in targets(text(mapping))}
     inventory, rejected, queue, priorities, names=[],[],[],{},{}
+    methods=[]
     scores={"1250":[],"2000":[]}
     for f in sorted(folder.glob("*.md"),key=lambda p:clean(p.name)):
         if f==mapping:
@@ -71,6 +92,9 @@ def build():
             names[clean(title)]=f.stem
         try:
             state=m["estado"]
+            info=method(m)
+            if info:
+                methods.append([link(f),*info])
             date.fromisoformat(m["revision"])
             inventory.append([link(f),state,", ".join(aliases) or "—",m["revision"]])
             if clean(state).startswith("descartad"):
@@ -88,9 +112,9 @@ def build():
                     scores[b].append((pts,dd,link(f),m["confianza"],m["revision"]))
         except (KeyError,ValueError) as err:
             errors.append(f"{f.name} · revisar {err}")
-    generate("Inventario de oportunidades",f"{len(inventory)} fichas. Para pistas sin ficha consulta [[Banco de hipótesis]].\n\n"+table(["Estrategia","Estado de la ficha","Alias","Revisión"],inventory))
+    generate("Inventario de oportunidades",f"{len(inventory)} fichas. Para pistas sin ficha consulta [[Banco de hipótesis]].\n\n"+table(["Estrategia","Estado de la ficha","Alias", "Revisión"],inventory)+"\n\n## Revisiones por segmento\nSolo fichas con el bloque de [[Segmentos, competencia y capacidad]]. La fase refleja la evidencia disponible.\n\n"+table(["Ficha","Fase","Vía","Competencia","Capacidad o bloqueo"],methods))
     generate("Registro de descartes","Descartes para el objetivo individual. Las pausas, exclusiones y actividades fuera de foco se conservan por separado en [[Mapa de estrategias]].\n\n"+table(["Estrategia","Motivo","Reabrir si cambia","Revisión"],rejected))
-    body="## Próximas pruebas\nEste orden refleja qué conviene comprobar primero. No estima beneficios.\n\n"+table(["Orden","Ficha","Prueba decisiva"],sorted(queue))
+    body="## Próximas pruebas\nEste orden refleja qué conviene comprobar primero. No estima beneficios. La capacidad suficiente admite métodos comunes. Ver [[Segmentos, competencia y capacidad]].\n\n"+table(["Orden","Ficha","Prueba decisiva"],sorted(queue))
     for b,label in [("1250","1.250"),("2000","2.000")]:
         rows=[[f,format(p,".2f").replace(".",","),c,str(d).replace(".",",")+" %",rev] for p,d,f,c,rev in sorted(scores[b],key=lambda x:(-x[0],x[1],x[2]))]
         body+=f"\n\n## Comparables con {label} €\n\n"+(table(["Ficha","Sobre 100","Confianza","Caída evaluada","Revisión"],rows) if rows else "Ninguna ficha acredita todavía todos los filtros. Sin puntuaciones imputadas.")

@@ -3,6 +3,8 @@
 
 [[Inventario de oportunidades]] · [[Ranking de candidatas]] · [[Mapa de familias económicas]]
 
+La sección del mapa recoge el estado económico o de seguimiento. La fase de estudio y los límites de acceso se consultan en el inventario según [[Segmentos, competencia y capacidad]].
+
 Cada ficha indica el nivel de evidencia y cuándo cambiar la decisión. Las menciones conceptuales no cuentan como pruebas de rendimiento.
 
 ## Pagos verificados
@@ -34,6 +36,9 @@ Cada ficha indica el nivel de evidencia y cuándo cambiar la decisión. Las menc
 - [[ZitsArbitrage]]
 
 ## Descartado para el objetivo
+- [[Recompra de bloques por peso]]
+- [[Cómputo científico remunerado]]
+- [[Préstamo remunerado de acciones escasas]]
 - [[Antecedentes de patentes en PATROLL]] · [[Viabilidad técnica y económica de ZitsPriorArt]]
 - [[Gestión remota de básculas públicas]]
 - [[Revisión estadística en ERROR]]
@@ -78,6 +83,8 @@ Cada ficha indica el nivel de evidencia y cuándo cambiar la decisión. Las menc
 - [[Generadores para Blender]]
 
 ## Pendiente
+- [[Intermediación de cargas de retorno]] · Bloqueada
+- [[Rotación entre repartos de regalías]] · Bloqueada
 - [[Plantillas web en Framer]] · Atribuir licencias sin afiliación.
 - [[Aventuras en PDF en DriveThruRPG]] · Comparar ventas por título fuera del estreno.
 - [[Licencias AMI por hora]] · Horas de licencia tras la prueba y carga de soporte.

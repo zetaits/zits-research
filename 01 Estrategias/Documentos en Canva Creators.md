@@ -2,6 +2,10 @@
 estado: En validación
 revision: 2026-12-30
 tags: [estrategia]
+fase: En investigación
+via: Capacidad suficiente
+competencia: Reutilización de plantillas y reparto variable por uso
+capacidad: Falta conocer regalías sin bonos ni promoción por formato y mes
 aliases: [Canva Creators, Canva Template Creator, Regalías por plantillas]
 confianza: baja
 filtro_1250: pendiente

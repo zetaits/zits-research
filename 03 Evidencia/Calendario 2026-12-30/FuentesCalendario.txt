@@ -1,0 +1,24 @@
+H62 · 30-12-2026
+Punto de partida. CribaExterior.txt, apartado 7, calculó mantener una cartera al promedio de un índice. Pregunta distinta, ¿qué ocurre al rotar capital entre repartos concentrados y vender en el secundario?
+site:anotemusic.com real royalty payouts yield catalogue auction dividends 2026 fees secondary market
+site:support.anotemusic.com "before" payout date cut off share when buy royalties eligible distribution book suspended secondary
+site:anotemusic.com "Allison Kaplan" "€" raised auction 10000 2025 amount catalogue music price
+site:app.anotemusic.com "Allison Kaplan" "ID032" shares
+site:anotemusic.com auction "price per share" "Destiny" EUR 2026 catalogue
+site:support.anotemusic.com secondary markets restricted countries EU identity verification who can use ANote investors
+Fuentes de los 26 registros, filas de resumen por catálogo. Se normalizó el apóstrofo y se usó el importe aproximado por participación del emisor. No dividir el total por ese importe redondeado para inferir títulos.
+https://www.anotemusic.com/news/articles/royalty-payouts-october-2026
+https://www.anotemusic.com/news/articles/royalty-payouts-november-2026
+No mezclar ID035 con la página sobre otro reparto de 7.500 participaciones en abril. Comparar por titular, contrato y fecha. No inferir periodicidad de dos meses de anuncios.
+https://www.anotemusic.com/news/articles/anote-music-2025-performance-report-royalties-distributed-and-trading-volumes
+https://support.anotemusic.com/how-will-i-receive-royalties
+https://support.anotemusic.com/what-are-your-fees
+https://support.anotemusic.com/estimated-royalty-payout-date
+https://support.anotemusic.com/what-are-the-accepted-and-restricted-countries
+https://support.anotemusic.com/what-happens-when-i-purchase-royalty-interest
+https://support.anotemusic.com/what-is-the-order-book
+https://support.anotemusic.com/placing-a-trade-on-the-secondary-market
+https://support.anotemusic.com/why-doesnt-my-trading-order-get-executed
+https://support.anotemusic.com/when-and-why-is-the-market-closed
+No se obtuvieron cantidades y precios con sello temporal y contrapartida antes y después de un reparto, ni un calendario contractual de corte. El horario publicado en las dos últimas páginas usa 09–19 CET y 10–20 CEST con referencias UTC que requieren aclaración. Restricción IPP ligada al cálculo histórico, sin protección de capital inferible. Sin altas ni solicitudes.
+El simulador aplica el máximo de comisión por participación suponiendo un precio uniforme a efectos de capitalización y prorrateo. Los precios de entrada de la prueba de sensibilidad y los descuentos al salir son hipótesis. No son ofertas, precios medios ni previsiones. Saldo es variación tras vender más reparto neto de la comisión modelada, antes de costes desconocidos.

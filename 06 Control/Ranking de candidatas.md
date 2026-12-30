@@ -4,7 +4,7 @@
 > Índice automático de [[actualizar.py]]. Edita las fichas o el diario para actualizarlo.
 
 ## Próximas pruebas
-Este orden refleja qué conviene comprobar primero. No estima beneficios.
+Este orden refleja qué conviene comprobar primero. No estima beneficios. La capacidad suficiente admite métodos comunes. Ver [[Segmentos, competencia y capacidad]].
 
 | Orden | Ficha | Prueba decisiva |
 | --- | --- | --- |

@@ -1,6 +1,15 @@
 # Catálogo de evidencia
 [[00 Inicio]] · [[Liquity - Auditoria del operador]]
 
+## Capacidad disponible · 30-12-2026
+[[Capacidad disponible y mercados especializados]] · Cortes cerrados. En las siguientes carpetas de fecha 2026-12-30 ejecutar con Python 3.10+ cada script de cálculo sin argumentos para reproducir los CSV de salida con los datos locales. No se necesitan credenciales ni red.
+
+- Bloques · [[Recompra de bloques por peso]]. [[ConsultasPorPeso.txt]], [[LotesPorPeso.csv]], [[MedirBloques.py]] y [[MargenPorPeso.csv]].
+- Retornos · [[Intermediación de cargas de retorno]]. [[FuentesRetornos.txt]], [[CorteRetornos.csv]], [[MedirRetornos.py]], [[CuposRetornos.csv]] y [[UmbralesRetornos.csv]].
+- Cómputo · [[Cómputo científico remunerado]]. [[ConsultasCómputo.txt]], [[Magnitud3060.csv]], [[PreciosGRC.csv]], [[OfertaClore20261230180746.csv]] y [[OfertaClore20261230180816.csv]]. [[CalcularGRC.py]] genera [[RendimientosGRC.csv]], [[DilucionGRC.csv]] y [[ArranqueGRC.csv]]. [[LeerClore.ps1]] es la captura de red opcional y no interviene en la reproducción.
+- Préstamos · [[Préstamo remunerado de acciones escasas]]. [[FuentesPrestamo.txt]], [[VentanasCTB.csv]], [[ContrastePrestamo.py]] y [[SensibilidadPrestamo.csv]].
+- Calendario · [[Rotación entre repartos de regalías]]. [[FuentesCalendario.txt]], [[DistribucionesMes.csv]], [[ContrasteCalendario.py]] y [[EscenariosCalendario.csv]]. [[CribaCapacidad.txt]] conserva también el control de Q26, H57, H58 y las nuevas hipótesis.
+
 ## Revisión de viabilidad · 30-12-2026
 [[Cierre de ZitsPriorArt y pesaje municipal]] · [[Viabilidad técnica y económica de ZitsPriorArt]]. En `Viabilidad 2026-12-30`, [[ConsultasViabilidad.txt]] explica las fuentes, licencia, ubicación y reproducción de los doce archivos de [[OrigenListas.csv]]. [[RecontarListas.py]] con DuckDB recalcula [[AciertosExternos.csv]] y [[ComparacionPareada.csv]] a partir de listas externas. [[ContrastarIngresos.py]] sin dependencias externas procesa [[PremiosPublicados.csv]] y [[MesesPremios.csv]] para generar [[UmbralesPatroll.csv]]. [[CribaBasculas.txt]] registra el contraste de [[Gestión remota de básculas públicas]].
 

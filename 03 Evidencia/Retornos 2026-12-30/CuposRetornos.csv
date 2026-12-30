@@ -1,0 +1,5 @@
+grupo,cargas,rutas,ningun_contacto,plazas_teoricas,plazas_restantes,accesibles_para_una_empresa_nueva_por_cupo
+todas,9,8,8,36,35,9
+hasta_400_km,6,5,5,24,23,6
+mas_400_km,3,3,3,12,12,3
+corredor_repetido,2,1,2,8,8,2

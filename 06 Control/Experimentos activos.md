@@ -1,10 +1,13 @@
 # Experimentos activos
 [[Panel de investigación]] · [[00 Inicio]]
 
-**Corte del 30 de diciembre de 2026** · [[Cierre de ZitsPriorArt y pesaje municipal]]. Sin mediciones en ejecución ni controles vencidos. Las capturas son puntuales y terminaron.
+**Corte del 30 de diciembre de 2026** · [[Capacidad disponible y mercados especializados]]. Sin mediciones en ejecución ni controles vencidos. Las capturas son puntuales y terminaron.
 
 | Prueba | Estado | Inicio y próximo control | Dato decisivo |
 |---|---|---|---|
+| [[Recompra de bloques por peso]], [[Cómputo científico remunerado]] y [[Préstamo remunerado de acciones escasas]] | Mediciones cerradas sin operación | 30-12-2026 · sin seguimiento | Nuevas condiciones de compra, rendimiento o riesgo conforme a cada ficha |
+| [[Intermediación de cargas de retorno]] | Bloqueada, sin monitor | Solo con acceso específico y costes acreditados | Adjudicaciones, adelantos, garantía e impagos por corredor |
+| [[Rotación entre repartos de regalías]] | Bloqueada, sin monitor | Solo con datos de negociación y hora vinculante | Reventa ejecutable tras pago y saldo recuperable |
 | [[Asignaciones y cobros de algoritmos]] | Análisis cerrado, sin inscripciones | Solo al publicarse las bases de Q26 | Dos ediciones con liquidaciones verificables, España y coste real de espera |
 | [[Revisión estadística en ERROR]], [[Operación delegada de recarga municipal]] y [[Cartuchos vacíos para remanufactura]] | Cortes cerrados | Sin controles automáticos | Reabrir solo según las condiciones de cada ficha |
 | [[Segunda prueba de ZitsPriorArt]] | Terminada. Descarte tras [[Viabilidad técnica y económica de ZitsPriorArt]] | 30-12-2026 · sin repetición programada | 0/20 en cien con dos métodos. Índice local temporal, no se deja en ejecución |

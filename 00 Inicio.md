@@ -2,6 +2,9 @@
 **30 de diciembre de 2026** · Ingresos digitales · Banca de 1.250–2.000 €
 
 > [!summary] Última decisión
+> [[Capacidad disponible y mercados especializados]] · 96 fichas, 31 descartes. Medir el volumen accesible antes de decidir si hacen falta herramientas propias. Tres descartes acotados, dos bloqueos y ningún lanzamiento. Seguir con H63 y H65 de [[Banco de hipótesis]].
+
+> [!info] Decisión anterior del 30 de diciembre
 > [[Cierre de ZitsPriorArt y pesaje municipal]] · 91 fichas, 28 descartes. Cerramos el desarrollo de ZitsPriorArt. No hay evidencia suficiente de ingresos regulares aun con mejoras técnicas. Siguiente comprobación, H55 en [[Banco de hipótesis]].
 
 > [!info] Decisión anterior del 30 de diciembre
@@ -57,6 +60,7 @@
 ## Empezar por aquí
 | Pregunta | Nota |
 |---|---|
+| ¿Cómo evaluar la competencia y cuándo programar? | [[Segmentos, competencia y capacidad]] |
 | ¿Qué se ha investigado ya? | [[Mapa de estrategias]] |
 | ¿Qué hizo exactamente el operador? | [[Liquity - Auditoria del operador]] |
 | ¿Qué cambia con 5.000 € externos? | [[Capital propio y socio]] |
@@ -76,6 +80,7 @@ Gestión desde el ordenador, sin captar clientes ni manipular mercancía. Se adm
 - [[ZitsKeepers - Cartera de protocolos]] · [[Liquity V2]], [[Compound III]] y seis protocolos adicionales. En pausa.
 
 ## Historial de decisiones
+- 30-12-2026 · [[Capacidad disponible y mercados especializados]]
 - 30-12-2026 · [[Cierre de ZitsPriorArt y pesaje municipal]]
 - 30-12-2026 · [[Cobro por resultados y demanda cautiva]]
 - 30-12-2026 · [[Búsqueda en millones de títulos y decisiones de inversión]]

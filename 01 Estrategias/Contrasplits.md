@@ -6,6 +6,10 @@ confianza: baja
 filtro_1250: pendiente
 filtro_2000: pendiente
 tags: [estrategia]
+fase: Bloqueada
+via: Capacidad suficiente
+competencia: Elegibilidad por beneficiario según evento y custodia
+capacidad: Falta acreditar el tratamiento del intermediario y el abono efectivo
 prioridad: 4
 prueba: Verificar abono por beneficiario en un intermediario español o europeo antes del censo anual
 ---

@@ -3,6 +3,12 @@
 
 | Fuente y corte | Utilidad | Límite y enlace local |
 |---|---|---|
+| Catawiki, Wallapop, BrickRevive, KiSebA e InPost · 30-12-2026 | 25 lotes y costes por peso | [[ConsultasPorPeso.txt]] · precios y adjudicaciones distintos |
+| Administraciones de transporte, CompartiCarga y TIMOCOM · 30-12-2026 | Acceso, ofertas y plazos | [[FuentesRetornos.txt]] · canales distintos |
+| Gridcoinstats, BOINC y Clore · 29–30-12-2026 | Comparador y capacidad de alquiler | [[ConsultasCómputo.txt]] · sin equivalencia exacta de hardware |
+| ChartExchange, DEGIRO y Trading 212 · 30-12-2026 | 75 cambios de coste y condiciones | [[FuentesPrestamo.txt]] · sin asignaciones individuales |
+| ANote Music · consulta 30-12-2026 | Importes por título y comisiones | [[FuentesCalendario.txt]] · faltan órdenes ejecutables |
+| Shopify, Superteam y otros · 30-12-2026 | Controles previos y pistas | [[CribaCapacidad.txt]] · sin cobros propios |
 | Patent Mechanics y Chikkamath et al. · 30-12-2026 | Listas de evaluación y comparación independiente | [[Viabilidad técnica y económica de ZitsPriorArt]] · referencias en procedimientos distintos de PATROLL |
 | Unified y PatentPlusAI · 22 y 30-09 y 07-10 de 2025 | Dos adjudicaciones y testimonio comercial | [[ConsultasViabilidad.txt]] · sin horas ni remesas |
 | Baza, Jumilla y Barbastro · consulta del 30-12-2026 | Volumen, liquidaciones y condiciones | [[CribaBasculas.txt]] · centros y años distintos |

@@ -1,0 +1,40 @@
+H61 · 30-12-2026 · Lectura pública, sin cuenta, compra, préstamo, descarga de software ni conexión a un intermediario.
+Consultas
+site:degiro.es préstamo valores comisiones préstamo valores DEGIRO clientes 50% liquidación España
+site:degiro.es préstamo de valores "EE. UU." acciones estadounidenses se pueden prestar
+site:helpcentre.trading212.com Spain country trading 212 EU GmbH share lending Spain new accounts
+site:reddit.com/r/DEGIRO shares lent first payments actual income lending how much interest month DEGIRO 2026
+short borrow data top highest fees 2026 stocks December 2026 stock borrow rates history ibkr chart extreme
+site:tapeboard.com "Highest Borrow Fee Stocks" 1000% borrow 2026 900% expensive loan US
+
+Acceso y liquidación
+https://www.degiro.es/invertir/prestamo-de-valores
+Noviembre 2026, ejemplos de tipos medios anualizados ofrecidos a 100 clientes o más. Avantium y Chapters Group 27 %, Oryzon Genomics 20 %, Nueva Expresión Textil 15 % y Envipco 10 %. No se hace pasar la tasa publicitada por tasa garantizada sobre el saldo propio.
+https://www.degiro.es/data/pdf/es/SecuritiesLending_ExAnte.pdf
+p. 1 real/360, reparto 50 % después de costes externos. Los ejemplos no fijan los costes de una posición concreta.
+https://www.degiro.es/data/pdf/es/Condiciones_del_Prestamo_de_Valores.pdf
+https://www.degiro.es/helpdesk/prestamo-de-valores/puedo-elegir-que-valores-se-pueden-prestar
+https://www.degiro.es/helpdesk/prestamo-de-valores/esta-garantizado-que-se-presten-mis-valores
+https://www.degiro.es/helpdesk/prestamo-de-valores/sobre-el-prestamo-de-valores/como-funciona-el-servicio-de-prestamo-de-valores
+Sin garantía de asignación, cartera potencialmente elegible, compensación mensual. Quien presta mantiene el riesgo de precio. Sin cotización de préstamo ni adjudicación específica de los cinco valores de la simulación en este intermediario.
+https://helpcentre.trading212.com/hc/en-us/articles/12933782261917-What-are-the-supported-countries
+https://helpcentre.trading212.com/hc/en-us/articles/11014383832861-Get-interest-on-shares
+Alta española nueva bajo EU GmbH, excluida del préstamo en la página de ayuda. No inferir elegibilidad por la mera existencia de una página promocional en español.
+https://www.interactivebrokers.com/support/faq/content/stock-yield-enhancement-program-syep-740587175
+https://www.reddit.com/r/DEGIRO/comments/1oiz76d
+https://www.reddit.com/r/DEGIRO/comments/1r26qpq
+Primer testimonio de unos 3 % de cartera prestada y 23,6 % anual en Avantium antes de conocer el abono final. En el otro hilo hay participantes sin actividad. Muestras autoseleccionadas, no españolas verificadas.
+
+Selección exploratoria deliberadamente favorable. Tapeboard en resultados indexados, sin acceso directo al corte del 28. No se usaron sus cifras en los cálculos.
+https://tapeboard.com/short-squeeze-stocks/highest-borrow-fee/2026-09-09
+https://tapeboard.com/short-squeeze-stocks/highest-borrow-fee/2026-12-03
+https://tapeboard.com/short-squeeze-stocks/highest-borrow-fee/2026-12-24
+https://tapeboard.com/short-squeeze-stocks/highest-borrow-fee/2026-12-28
+Se tomaron los primeros quince cambios visibles en la tabla Changes por símbolo. Cada fila es una actualización, varias pueden corresponder a la misma oferta. EST, UTC−5. No son velas regulares ni préstamos cerrados. IBKR como acción de contraste. Las páginas son móviles. Se preservan hora, coste anual para el prestatario y cantidad disponible en VentanasCTB.csv.
+https://chartexchange.com/symbol/nasdaq-ibkr/borrow-fee/
+https://chartexchange.com/symbol/nasdaq-jz/borrow-fee/
+https://chartexchange.com/symbol/nasdaq-omsw/borrow-fee/
+https://chartexchange.com/symbol/nasdaq-biaf/borrow-fee/
+https://chartexchange.com/symbol/nasdaq-ezgo/borrow-fee/
+https://chartexchange.com/symbol/nasdaq-ezgo/historical/
+EZGO, cierres de 24 y 28 de diciembre, 4,41 USD y 3,75 USD. Prueba separada de sensibilidad al precio, anterior a los registros de tarifa. No se imputan simultáneamente. No se reconstruye una cartera negociada.

@@ -2,6 +2,10 @@
 estado: En validación
 revision: 2026-12-30
 tags: [estrategia]
+fase: Bloqueada
+via: Competitiva
+competencia: Clasificación por edición y resultados posteriores
+capacidad: Sin bases Q26 verificadas ni liquidaciones comparables de dos ediciones
 aliases: [Quantiacs, Q23, Q25, Q26, Quantiacs Global Leaderboard]
 confianza: baja
 filtro_1250: pendiente

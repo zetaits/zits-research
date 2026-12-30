@@ -3,6 +3,11 @@
 
 | Caso | Periodo y hecho verificable | Límite | Evidencia |
 |---|---|---|---|
+| BrickRevive y KiSebA | Tarifas por peso y categoría consultadas el 30-12-2026 | No se observó aceptación profesional de los lotes | [[Recompra de bloques por peso]] |
+| CompartiCarga y DSV Road | Nueve anuncios particulares en el corte y márgenes consolidados de 2025 en otra empresa | Sin adjudicaciones por ruta ni margen del recién llegado | [[Intermediación de cargas de retorno]] |
+| Clore y participantes de Gridcoin | Dos cortes de alquiler y crédito por proyecto | No vinculan una tarjeta con un cobro retirado | [[Cómputo científico remunerado]] |
+| DEGIRO y titular de Avantium | Ejemplos públicos de noviembre de 2026 y testimonio de préstamo parcial anterior | Sin tarifa y abono conciliados de las posiciones extremas | [[Préstamo remunerado de acciones escasas]] |
+| ANote Music | 26 distribuciones de octubre y noviembre de 2026 | No acredita reventa ni retiradas por titular | [[Rotación entre repartos de regalías]] |
 | Jake Winter | Septiembre de 2025, un premio compartido de 2.000 USD y otro individual de 3.000 USD | Mismo titular, sin historial de retiradas | [[Viabilidad técnica y económica de ZitsPriorArt]] |
 | Asociación vecinal de Venta Ángulo | Baza comunicó cerca de 900 € acumulados a diciembre de 2025 | Sin desglose de lo retenido | [[Gestión remota de básculas públicas]] |
 | Tim Bai | En noviembre de 2025 confirmó un pago de Q22 tras la espera | Importe final y liquidaciones recurrentes ND | [[Asignaciones por concurso en Quantiacs]] |

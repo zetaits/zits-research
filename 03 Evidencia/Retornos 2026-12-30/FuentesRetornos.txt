@@ -1,0 +1,50 @@
+H59 · Consultas del 30-12-2026. Solo lectura pública, sin solicitar contactos. Los textos relativos corresponden al rastreo y no a un reloj local de adjudicación.
+
+Acceso profesional y excepciones
+site:boe.es autorización intermediación transportes mercancías excepciones operadores transporte 60.000 euros paquetería carretera 119
+site:boe.es ROTT autorización operador transporte mercancías capital 60.000 euros reservas 160
+site:comunidad.madrid autorización operador transporte OT garantía 60000 crédito certificado
+site:gencat.cat autoritzacio operador transport 60000 aval crèdit 60000 euros OT asseguradora
+https://www.boe.es/buscar/act.php?id=BOE-A-1987-17803#a119
+Ley 16/1987, art. 119. Autorización OT y contratación en nombre propio. Excepciones tasadas para titulares de transporte y determinadas organizaciones que comercializan el transporte de sus socios.
+https://www.boe.es/buscar/act.php?id=BOE-A-1990-24442#a160
+https://www.boe.es/buscar/act.php?id=BOE-A-1990-24442#a121.
+RD 1211/1990, arts. 160 y 121. Umbral específico de 60.000 EUR para OT. No usar la regla del primer vehículo. Establecimiento, honorabilidad y competencia profesional.
+https://www.comunidad.madrid/transporte/autorizaciones-operador-transporte-mercancias-ot
+La Comunidad de Madrid confirma los 60.000 EUR.
+https://web.gencat.cat/es/seu-electronica/tramitacio/8918-autoritzacio-d-operador-de-transport--ot-/mod/1
+Generalitat de Catalunya, OT, apartados Requisitos y Documentación. En defecto de otras opciones, personas jurídicas y empresarios individuales pueden justificar capacidad mediante certificados de garantía solidaria o acceso a crédito por la cuantía requerida. Tasa de 65,90 EUR. Verificar procedimiento de la comunidad y el domicilio que correspondan. No se presume preaprobación ni se solicita financiación.
+
+Segmentación y competidores
+site:transportes.gob.es kilómetros en vacío intrarregional porcentaje público 2025 2026 interregional internacional observatorio actividad diciembre 2025 cargas
+https://publicaciones.transportes.gob.es/downloadcustom/sample/4051#page=7
+Ministerio de Transportes, Observatorio de actividad, diciembre de 2025, pág. 7. Órdenes de magnitud del porcentaje de kilómetros recorridos en vacío del servicio público pesado. Intrarregional 43–45 %, interregional 17–20 %, internacional alrededor del 10 %. No se usan como demanda ni tasa de adjudicación.
+site:investor.dsv.com "DSV Road" "EBIT" 2025 16,623 division EBIT 2025 Road 77,977 EBIT 2025 DKK
+https://investor.dsv.com/static-files/473ce9ab-291b-42fc-90d0-bff4ee07e4f6#page=29
+https://investor.dsv.com/static-files/452d9cee-09be-415c-ab4c-dd0341fbd4a7#page=31
+DSV Annual Report 2025, pág. impresa 29. Dos extractos indexados del mismo informe. La apertura directa del primer PDF falló. DSV Road FY2025 en millones de DKK, ingresos 77.977, beneficio bruto 16.623, EBIT previo a partidas especiales 2.735. Márgenes 21,3 % y 3,5 %. Indica mayor margen bruto de grupaje frente a carga completa o parcial. Cambio de mezcla por adquisición de Schenker. Sin evidencia de esos márgenes para un entrante en España.
+bolsa de cargas España retornar cargas vacías España bolsa cargas app API subcontratación tiempo medio segundos Teleroute Wtransnet Timocom
+https://www.timocom.es/servicios/ordenes-de-carga
+El proveedor ofrece generación de órdenes asistida por IA, interfaz e integración con el sistema de gestión. Atribuye a aproximadamente el 82 % de sus clientes adjudicación en menos de 15 minutos. Sin país, denominador de órdenes ni comparativa antes/después.
+https://www.wtransnet.com/es-es/operadores/operador-logistico/
+https://www.wtransnet.com/es-es/comunidad/faq/
+https://www.wtransnet.com/es-es/bolsa-de-cargas/precios/precios-para-operadores/
+Búsqueda de camiones, publicación simultánea y verificación de matrícula. Una carga publicada no otorga por sí sola autorización para volver a venderla. Sin precio numérico para el operador en el corte leído.
+
+Pista adyacente de particulares y grupaje
+España bolsa de cargas programa afiliados comisiones por reserva cashback de transporte sin flota Packlink envio intermediación no captar clientes comision
+site:comparticarga.es "contacto" términos condiciones transportista "terceros" licencia transportista intermediación
+https://comparticarga.es/cargas
+Único corte de las nueve tarjetas visibles sin filtros. Transcripción manual de campos del anuncio en CorteRetornos.csv, sin datos de contacto. Distancias mostradas, no cálculo de carretera. Los dos Madrid → Valencia se refieren a objetos distintos. Ninguna tarjeta mostraba día concreto o volumen. No sumar historial ni otras páginas del portal.
+https://comparticarga.es/cargas-de-retorno
+Control de cobertura. Indicaba once activas frente a nueve tarjetas en el listado anterior. No mezclar páginas con distinta cobertura o actualización. La ficha de San Sebastián indicaba 23 horas frente a «anteayer» del índice. Una ficha de Madrid no abrió. No se derivan duraciones continuas ni flujo mensual.
+https://comparticarga.es/bolsa-de-cargas/precios
+https://comparticarga.es/legal/terminos
+Condiciones actualizadas el 01-12-2026, apartados 4, 6 y 7bis. Licencia de transporte y seguro, cuatro empresas como máximo incluso con la cuota. Prohibida la cesión y la reventa de contactos. Revisión de vigencia por WhatsApp cada cuatro días. Una carga resuelta no garantiza devolución del pago. PRO 49,90 EUR/mes y avisos dos horas antes. Sin PRO, 9,90 EUR por contacto. IVA incluido. No considerar como recurrentes las dos consultas gratuitas de bienvenida.
+
+Alternativa sin cerrar contratos de transporte
+https://www.eurosender.com/es/programa-afiliacion
+Remuneración por atribución de ventas desde web, blog o vídeo. Último clic y plazo de seguimiento 45 días. El texto muestra 10 % para documentos y paquetes y también 3 % fijo. Incluso al 10 % serían 8.000 EUR en ventas aptas al mes antes de cualquier gasto para recibir 800 EUR. Requiere aportar compradores, fuera del encargo.
+
+Cálculo
+Python 3.10+ sin red. Ejecutar python MedirRetornos.py en esta carpeta. Regenera CuposRetornos.csv y UmbralesRetornos.csv y muestra los límites de caja. La distancia de 400 km es un corte descriptivo posterior. El corredor repetido se solapa con el grupo corto. PRO se incluye como escenario técnico de coste de contacto. No hay constancia de acceso para un operador sin flota ni de que el subcontratista pueda gestionar el encargo. No extrapolar un número mensual de trabajos a partir del corte.

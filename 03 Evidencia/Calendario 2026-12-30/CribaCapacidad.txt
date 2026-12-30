@@ -1,0 +1,47 @@
+30-12-2026 · Preguntas auxiliares, controles y primeras cribas. Sin altas ni compromisos.
+
+Control previo
+site:quantiacs.com Q26 contest new 2026 2027 dates Q26 registration
+https://quantiacs.com/community/topic/867/q26-news/1
+https://quantiacs.com/contest/26
+El foro contiene intención de convocar. No se obtuvo una ficha con bases utilizables en la segunda dirección. No inferir calendario por el anuncio genérico de la portada.
+site:i4replication.org 2026 R2E-Dev open application payment 2500 replication call 2027
+https://www.i4replication.org/projects/r2e-dev
+Se localizó la evaluación pasada de H57, sin nueva convocatoria acreditada.
+site:xometry.eu supplier partner subcontract work third parties EU prior written consent outsourcing manufacturing EU terms partner
+https://xometry.eu/es/partners/
+La prueba previa para socios no acredita que un intermediario sin taller pueda delegar. No confundir las condiciones del cliente con el permiso del proveedor. H58 pendiente.
+
+H63 · Conciliación de liquidaciones en tiendas pequeñas
+site:apps.shopify.com "payout" reconciliation csv export billing "reviews" Shopify fees payout bank reconciliation Europe invoice
+site:shopify.dev shopify app store revenue share free recurring partner billing
+https://apps.shopify.com/recount
+29 USD mensuales por debajo de 2.000 pedidos y 49 USD en el nivel superior. Dos reseñas visibles. Separar cierre mensual, devoluciones y disputas del simple aviso de fecha.
+https://apps.shopify.com/settled-payouts
+19, 39 y 79 USD al mes. Sin reseñas visibles. Tiene prueba gratuita. Ninguno de los dos contadores demuestra contratos pagados.
+https://shopify.dev/docs/apps/launch/distribution/revenue-share
+Registro 19 USD por cuenta de socio y procesamiento del 2,9 % en el momento del corte. Verificar elegibilidad del tramo sin participación adicional antes de asumirlo. Cambio ilustrativo de 0,90 €/USD. Con 19 o 29 USD, techo favorable por cliente de 16,60 o 25,34 € por 30 días tras solo procesamiento. Para 800 €, 49 o 32 cuentas. Para 100 €, 7 o 4. Faltan devoluciones, alojamiento, soporte, costes empresariales, altas, integración y captación orgánica. No se pagó registro. Distinguir cobro recurrente de la tienda de cobro propio.
+
+H64 · Premios por paneles de análisis
+site:superteam.fun/earn "Data" "Dashboard" bounties analytics dashboards prize USDC submissions awarded 2026
+https://superteam.fun/earn/listing/create-a-dashboardarticle
+Pine Analytics ofrecía 50 USDC al primer puesto.
+https://superteam.fun/earn/listing/submit-a-dashboard-and-become-a-glint-ambassador
+Glint reparte 200 USDT en puestos de 80, 65 y 55. La posibilidad de ser embajador no tiene valor atribuido. No convertir premios en retiros. Comparar adjudicaciones por entregable aceptado con clasificación de plazas limitadas. Excluir las que exijan audiencia o promoción.
+
+H65 · Licencias para conjuntos de datos creativos
+stock photography buyer briefs paid per accepted Wirestock AI datasets contributors terms
+https://wirestock.co/docs/terms-of-use.html
+https://techcrunch.com/2026/05/14/wirestock-raises-23m-to-supply-multi-modal-data-to-ai-labs/
+Extracto indexado de condiciones, apertura directa no confirmada. La mención de una fracción de un pago no fija una tarifa por unidad. Financiación del proveedor y regalía del colaborador son magnitudes distintas. Contrastar encargos pagados al aceptar frente a licencias futuras y separar tareas de ordenador de capturas físicas. Sin ventas demostradas.
+
+Otras alternativas preliminares
+paid open coding datasets dataset rewards for contributors public data bounties
+https://databounty.io/
+44 especificaciones abiertas en la lectura. Aceptación y crédito de publicación en puntos, sin canje por dinero acreditado.
+https://docs.open-reaction-database.org/en/latest/events/rewards.html
+Revisión exclusivamente económica del programa de documentación. Primer vale de 300 USD, segundo de 299, máximo dos, sujeto a elegibilidad y aprobación. No contar vales como caja ni repetir como ingreso mensual.
+https://www.momox.es/condiciones-de-compra/
+https://www.momox.es/preguntas-y-respuestas/
+Recompra por ISBN. Escala sujeta al estado individual de ejemplares. Mantener como alternativa de baja prioridad hasta contar con inspección delegada y canal profesional.
+Los demás segmentos, contraejemplos y fallos se detallan en las cinco ramas de la sesión.

@@ -5,6 +5,7 @@
 
 | Fecha | Sesión | Tipo | Resultado |
 | --- | --- | --- | --- |
+| 2026-12-30 | [[Capacidad disponible y mercados especializados]] | investigación | Se separan concurrencia y capacidad. Cinco fichas nuevas, tres descartes acotados y dos bloqueos. Ningún desarrollo aprobado. |
 | 2026-12-30 | [[Cierre de ZitsPriorArt y pesaje municipal]] | investigación | Descartar ZitsPriorArt tras contrastar búsquedas y cobros. El pesaje municipal tampoco alcanza el objetivo en los centros observados. |
 | 2026-12-30 | [[Cobro por resultados y demanda cautiva]] | investigación | Quantiacs queda en observación sin gasto. Seis fichas nuevas, cinco descartes y ZitsPriorArt en pausa. |
 | 2026-12-30 | [[Búsqueda en millones de títulos y decisiones de inversión]] | investigación | Pausa de ZitsPriorArt y Apify. El nuevo índice no recupera aciertos en cien. Doce variantes AWS, dos descartes y dos pistas. |

@@ -1,0 +1,63 @@
+H55 · Corte exploratorio cerrado, 30-12-2026. Sin consultas privadas, alta, cotización ni compra.
+
+Salida y condiciones
+https://www.brickrevive.com/es/
+https://www.brickrevive.com/es/terms
+https://www.brickrevive.com/es/sell
+El operador indica 7 EUR/kg o 9 con al menos doce minifiguras/kg y 3 en DUPLO. Su borrador limita las ventas a particulares propietarios y permite una rebaja de hasta el 10 % sin recabar aceptación adicional. Aprobación previa, 14 días de vigencia, 3 laborables de revisión y transferencia en un laborable desde aceptación. Cajas hasta 20 kg y 60 × 40 × 40 cm. La promesa de transporte gratuito en España desde 3 kg se refiere al envío al comprador, no al trayecto desde la subasta al almacén delegado. Se excluye crédito de tienda.
+https://kiseba.com/buyback
+En Alemania ofrece 13 EUR/kg solo para ciertos temas desmontados, clasificados y completos de figuras y accesorios. Categoría 2 a 8 con figuras o determinados Technic, 4 sin figuras o para DUPLO y Bionicle, 2 para ciertos lotes muy viejos o sucios. Admite envío desde la UE a cargo del remitente fuera de Alemania. Calcula sobre peso neto. Anuncia en cinco días laborables IBAN, PayPal o donativo. En la lectura no se verificó un acuerdo para intermediación o devolución delegada.
+https://www.inpost.es/envia-con-nosotros/envios-internacionales/alemania
+https://www.inpost.es/envia-con-nosotros/nuestras-tarifas-envio
+Entrega domiciliaria a Alemania, IVA incluido, tarifa pública con cobertura base de 25 EUR. Límites de 3/5/7/10/15/20/25 kg con 14,42/15,08/29,12/35,51/43,54/49,76/55,55 EUR. La ficha de destino limita a 25 kg y la general muestra también 30. Para 26,4 kg se divide en dos. Se ignoran peso del embalaje, sobreseguro, límites de dimensiones y portes de compra. Sin afirmar que sea la única tarifa o la más barata.
+https://www.catawiki.com/es/help/fees/how-does-the-buyer-protection-fee-work
+Copia indexada de ayuda del operador. Tarifa actual de 9 % del remate más 3 EUR, IVA incluido si procede. Aplicación contrafactual del coste actual al adjudicado. Sin verificar la tarifa cobrada a cada comprador ni el porte a España.
+https://bslbricks.nl/en/sell-lego/
+https://www.crocobricks.com/pages/sell-your-lego
+https://anticvaleri.com/catalog/juguetes-antiguos/compra-lotes-de-lego/
+Reciben propuestas y tasan cada lote. El primero menciona hasta cientos de kg, el segundo anuncia oferta en un laborable y pago tras revisión. No son pedidos firmes ni compromisos de repetición.
+
+Selección de precios de origen
+En LotesPorPeso.csv están los ID, enlaces, masas y precios. Muestra intencional de unidades distintas con referencia de al menos 3 kg. Abarca 18 subastas con puja final publicada y siete anuncios. No es un inventario completo ni una serie cronológica. Catawiki y DUPLO proceden de copias públicas indexadas, pues fallaron aperturas directas de páginas de ambos grupos. Remates de varias fechas de rastreo, sin asignar a un mes. Se deduplicaron traducciones por ID. Sin confirmación del envío a España, pago ni retirada bancaria del vendedor. Las cuatro ofertas mixtas Wallapop usan la ficha abierta y el peso del texto. No inferir el peso neto pagable a partir del campo de transporte. La tarifa de 9 EUR se ensaya incluso donde no corresponde como prueba de sensibilidad. Las composiciones no están verificadas y la segmentación de ruedas se hizo después de ver precios.
+La vista española de la subasta 107796026 mostraba puja en curso de 35 EUR. La portuguesa con el mismo ID registró 133 EUR finales. Se utilizó exclusivamente esta última.
+https://www.catawiki.com/es/l/107796026-lego-ladrillos-city-star-wars-speed-racer-minecraft-ninjago-castle-super-heroes-lotto-circa-14-kg-lego-con-molti-manuali
+https://es.wallapop.com/item/lote-de-mas-de-8kg-de-piezas-lego-1338171878
+Se excluye el anuncio de 1 EUR porque la descripción pide ofertas desde 180 EUR.
+https://es.wallapop.com/item/lote-de-piezas-lego-1271738568
+Se excluye el precio de 100 EUR con campo de envío 30 kg por faltar peso del lote en la descripción.
+https://es.wallapop.com/item/lote-de-lego-a-granel-1333188852
+Ofrece el precio por kilo y no acredita cantidad disponible. No se computa.
+
+Otras vías revisadas
+https://juegosdelamesaredonda.com/content/15-segunda-mano
+Recompra de juegos de mesa en lotes, precio a valorar por edición, idioma, estado y demanda. Cierre del 1 de noviembre al 25 de enero. Falta precio por edición, forma de cobro y responsabilidad sobre juegos incompletos.
+https://playmoingstore.com/es/content/7-compro-playmobil
+Compra por fotografías y decisión individual. Sin compromiso de compra por peso. Exigir tabla por referencia y gestión de faltantes antes de estimar el margen.
+
+Consultas representativas
+compramos legos al kilo españa "€/kg" usados tienda compramos LEGO a granel kilos piezas España
+compramos LEGO por kilos vender LEGO piezas España juguetes a granel recogida transferencia tienda profesional
+site:es.wallapop.com/item/ lego "kg" "5kg" lote lego piezas sueltas de segunda mano originales antes de 45 EUR
+site:es.wallapop.com/item/ LEGO "lote" "kg" piezas 8kg piezas sueltas 15 kg lote lego 6kg 4kg originales varios kilos
+site:es.wallapop.com/item/ lego duplo varios kilos 5 kg duplo peso piezas sueltas
+site:es.wallapop.com/item/ lote Lego Duplo 10 kilos vendido €
+site:es.wallapop.com/item/ "duplo" piezas lego 4kg lote "kg" originales 6 kg "DUPLO" 3,5 kg 8kg piezas 4 kilos
+LEGO bulk kilos subasta kilos Lego piezas vendido "vendido"  kg site:catawiki.com/es/l/
+lote LEGO mezcla kg "Vendido" site:todocoleccion.net -profesional subasta precio lego kg kilos
+Lego kilos piezas "vendido" site:es.wallapop.com/item/ lote Lego más kg 10 construcción kilos originales
+site:catawiki.com "losse LEGO" "gram" "Puja final" kilo
+site:catawiki.com "Lego" "kg" "Puja final" varios kilos lote lego piezas sueltas de lego Kg piezas vendido piezas a granel
+site:catawiki.com "Puja final" "KG" LEGO "bulk" "kg" "parts" especiales piezas LEGOs kilos lot pieces technic mixed wheels
+site:catawiki.com "Puja final" lote de piezas 7 KG LEGO 8 KG 10 KG "sin precio de reserva" a granel piezas sueltas
+site:catawiki.com "Puja final" "kg" "losse lego" 10000 gram 7kg kilos 5 kg 8kg piezas 12kg
+site:catawiki.com "Puja final" "KG" "wheels" LEGO tires kilos componentes ruedas lot Lego "vehicle"
+site:catawiki.com "Puja final" "kg" "ruedas" neumáticos piezas Lego a granel kilos lote ruedas lego ladrillos
+site:catawiki.com "Puja final" "wielen" banden kg Lego piezas vehículos Kg
+site:catawiki.com/es/help tarifa protección comprador 9% 3 euros IVA precio compra gastos de envío
+"Lego" "€/kg" ankauf europa versand europa Deutschland lego ankauf münchen auch ausland lego kilopreis aus EU Ankauf Preis schüttgut 2026
+legoankauf Kiloware Ankauf kg Preis lego ausland innerhalb EU nach Deutschland verkauf Händler verschiedene Sortierung akzeptiert
+España enviar paquete Alemania 10 kg precio tarifa España Alemania tarifa oficial inpost 10 kg envío peninsular a Alemania
+site:inpost.es enviar paquete a Alemania desde España 10 kg precio kg envío tarifas 2026 Alemania
+compra juegos de mesa usados recompra automática vender juegos de mesa recibimos España pago transferencia tienda segunda mano compra lotes
+ropa a kilo textil excedente compramos piezas juguete Playmobil al kilo recompramos precio kg España pago envío
+vendemos juguetes usados recompra playmobil tienda compramos playmobil a granel por kilos paga kg transferencia españa

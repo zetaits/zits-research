@@ -2,6 +2,10 @@
 estado: En validación
 revision: 2026-12-30
 tags: [estrategia]
+fase: Ventaja hipotética
+via: Operativa
+competencia: Licencia replicable con compradores que eligen proveedor
+capacidad: No se acreditan ventas orgánicas ni renovación por proveedor pequeño
 aliases: [AWS Marketplace DaaS, Snowflake Marketplace, AWS Data Exchange, Datos por suscripción]
 confianza: baja
 filtro_1250: pendiente

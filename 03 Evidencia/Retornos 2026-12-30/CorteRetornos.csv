@@ -1,0 +1,10 @@
+fila,origen,destino,km_indicados,fecha_fija,volumen_declarado,confirmacion_relativa,empresas_con_contacto
+1,Madrid,Valencia,303,no,no,7 horas,0
+2,Sevilla,Pamplona,707,no,no,anteayer,0
+3,Valencia,Maracena,379,no,no,anteayer,0
+4,Madrid,Valencia,303,no,no,anteayer,0
+5,San Sebastián,Madrid,353,no,no,anteayer,1
+6,Odivelas,Madrid,505,no,no,4 días,0
+7,Santander,Madrid,339,no,no,8 horas,0
+8,Villanueva de la Reina,Barcelona,642,no,no,5 días,0
+9,Leganés,Don Benito,236,no,no,3 días,0

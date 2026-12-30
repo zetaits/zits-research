@@ -1,0 +1,45 @@
+H60 · Investigación cerrada 30-12-2026
+Unidad de decisión. Alquilar por 30 días una máquina de una tarjeta, sin comprar ni poseer hardware, y evaluar el crédito por proyecto después de diluirse. Segmentar por proyecto, rendimiento y duración antes de descartar por precios agregados. Requerir que los pedidos quepan en la caja y que perder el mes no rebase el 10 %. Estudio exploratorio sin registro previo, sin operación y sin fase de producción.
+
+CONSULTAS REPRESENTATIVAS
+site:gridcoin.us magnitude 28000 GRC per project 2026 emission research rewards calculation 2026
+Gridcoin stats projects reward RAC magnitude per project 2026 researchers gridcoinstats.eu astronomy
+site:gridcoinstats.eu magnitude unit day 1.03 reward GRC
+site:gridcoin.us research rewards requesting MRC wait days fees 14 days payout GRC
+site:docs.clore.ai rental fee gpu rentals mining allowed 10% on demand workload marketplace
+site:docs.clore.ai mrl maximum rent length API hours mrl marketplace
+site:vast.ai terms crypto mining allowed possible bans for GPUs usage conditions
+site:cloud.vast.ai "1x RTX 3060" "On-Demand" gpu_option rtx 3060
+site:boinc.berkeley.edu volunteer computing BOINC what is RAC average credit decays half life
+
+REPARTO, INCIDENCIAS Y COMPETENCIA
+https://boinc.berkeley.edu/boinc_papers/credit/text.php · Crédito reciente ponderado. No comparar créditos brutos de proyectos distintos.
+https://gridcoin.us/wiki/magnitude.html · 115.000 unidades repartidas a partes iguales entre proyectos habilitados y proporcionales al crédito reciente de los participantes dentro de cada uno. Se actualiza aproximadamente cada 24 horas. Ejemplos con 16 proyectos y 0,25 GRC diarios por unidad.
+https://gridcoin.us/wiki/whitelist-process.html · Aún habla de 18 y 28.750 GRC de investigación al día. No usar esos números históricos juntos con el corte actual. Incentivos extraordinarios de terceros fuera del caso base.
+https://www.gridcoinstats.eu/protocol · Contrato en vigor del 01-06-2026. Unidad 103050/100000, equivalente a 1,0305 GRC por magnitud y día. Sustituye el valor por defecto de 0,25. Coherente con la estimación de la tabla de tarjetas.
+https://www.gridcoinstats.eu/project · 29-12-2026, superbloque 4.175.618. 14 proyectos remunerados y 4 en lista gris. Total teórico de 118.507,5 GRC/día con la unidad nueva, antes de redondeos y de los topes de cobro.
+https://www.gridcoinstats.eu/stats/rewards · 30-09 a 28-12-2026, 9.964.744 GRC emitidos como recompensa de investigación y media de 175 identificadores por día. Parte ya liquidada en cadena. Las fechas de generación de crédito y de cobro pueden divergir. No son euros retirados.
+https://www.gridcoinstats.eu/stats/research · 28-12-2026. Total 115.002, 1.199 identificadores, mayor magnitud 5.457, diez primeros 35.654 en conjunto. Las agrupaciones pueden compartir identificador.
+https://www.gridcoinstats.eu/cpid · 25-12-2026, danwat1234 primero con 6.020 de magnitud en 12 proyectos de 114.995 totales. No mezclar con el corte del 28. No se pudo conciliar su histórico individual de pagos ni el gasto.
+https://www.gridcoinstats.eu/hardware?q=RTX+3060 · Leído 30-12-2026, sin sello de observación preciso. 507 equipos activos de siete proyectos. Se transcriben en Magnitud3060.csv dos proyectos de astronomía y el mejor segmento anunciado. La tarjeta GeForce RTX 3060 figura separada de Ti y Laptop. La fuente calcula la aportación marginal de cada equipo incorporado de forma aislada y solo muestra proyectos con al menos cinco equipos activos en los últimos 30 días. Los equipos pueden dividir tiempo o llevar varias tarjetas. El máximo no prueba el rendimiento de una tarjeta individual. El propio comparador y las herramientas públicas reducen la ventaja de programar otro. La consulta de RTX 4090 no devolvió datos utilizables en la interfaz de lectura.
+https://www.gridcoinstats.eu/project/minecraft%40home · 29-12, 244 de 6.763 usuarios con identificador de Gridcoin. 12,6 de 61 millones de crédito reciente. 17 de 20 cortes sin subida del crédito acumulado, excepción administrativa que evita que pierda la retribución pese a ello. No convertir 3/20 en fracción lineal de horas facturables.
+https://minecraftathome.com/minecrafthome/server_status.php · 30-12-2026 a las 08:15:21 UTC. 1.398.464 tareas pendientes de envío agregadas, 1.907 en curso, 365 equipos con crédito reciente. La única fila de aplicación visible informaba de 95.324 sin enviar. No inferir disponibilidad mensual o compatibilidad individual de la cola agregada.
+
+PRECIOS, PERMISOS Y RETIRADA
+https://www.gridcoinstats.eu/stats/price · 86 precios diarios visibles entre 28-09 y 29-12 UTC. Transcripción en PreciosGRC.csv. Faltan 16–22 de diciembre. Sin rellenar días. El precio es indicativo, no una orden de compra. No se dispone de profundidad ni salida bancaria conciliada en España.
+https://gridcoin.us/wiki/beacons.html · En solitario, 0,5 GRC más transacción por anuncio del identificador y renovación semestral.
+https://gridcoin.us/wiki/faq.html · Primera solicitud manual a partir de 14 días. Comisión aproximada de 5,6 días de devengo y transacción adicional. La FAQ indica tope de 16.384 GRC por cobro en bloque y conserva ejemplos con unidad antigua. No extrapolar un giro ilimitado ni incluir la remuneración de validación.
+https://docs.clore.ai/for-renters/overview · Contempla tareas de cómputo y remuneración en criptomonedas. Sin permiso específico para cada proyecto, servidor y cliente desde España. No se supuso la admisibilidad de una orden.
+https://docs.clore.ai/guides/getting-started/pricing · Corte de 24-08-2026 para 32 servidores libres RTX 3060. Mediana 0,04 USD/h por tarjeta, percentiles 10 y 90 de 0,03 y 0,07. La guía publica el endpoint y la fórmula de conversión de servidor/día a GPU/hora. El 63 % del conjunto no tenía descuento al pasar a interrumpible. No presuponer rebaja ni continuidad.
+https://docs.clore.ai/help/faq · MRL en horas por contrato.
+https://docs.clore.ai/for-renters/fee-structure · Pago en moneda estable referida al dólar. 5 % de comisión del arrendatario sin descuentos más 0,10 USD de apertura, saldo mínimo de 1 USD. La tarifa adicional del anfitrión no se cuenta como gasto del cliente. El alojamiento factura por uso. Se presupuestan 720 h, sin afirmar pago anticipado obligatorio. No hay cifra para IVA aplicable, cambio, acceso al medio de pago, tiempo ni salida a euros.
+https://cloud.vast.ai/?gpu_option=RTX+3060 · Extracto dinámico indexado, oferta 61537936 en Henan de 0,062 USD/h más tráfico, máximo tres meses. La apertura directa no mostró ofertas. No se usa en los cálculos.
+https://vast.ai/terms y https://docs.vast.ai/guides/instances/pricing · Hay restricciones para minería al pagar con tarjeta y cargos por almacenamiento y red. No asumir permiso para esta modalidad ni extrapolar el coste anunciado.
+
+ARRANQUE
+https://www.gridcoinstats.eu/project/asteroids%40home?tab=hardware · La nota de metodología clasifica equipos con varias tarjetas según la primera. Un máximo por equipo puede sobrestimar el rendimiento por tarjeta.
+https://boinc.berkeley.edu/boinc_papers/credit/text.php · Semivida de una semana. En ArranqueGRC.csv se usa el valor al cierre de cada día, suponiendo crédito constante durante los 30 días y cero aportación después. Se calcula el decaimiento posterior en días 37, 44 y 60, fuera de contrato. La actualización real es discreta y depende de la validación. Dos interpretaciones de magnitud para no duplicar la dilución ya incorporada en la tabla. El escenario original_en_la_bolsa fue solicitado por revisión independiente.
+
+REPRODUCCIÓN
+https://clore.ai/webapi/marketplace/servers · Peticiones públicas sin autenticación. La primera consulta local no resolvió DNS. Se usó acceso de red autorizado. LeerClore.ps1 guarda solo los campos de los equipos con descripción exacta n x NVIDIA GeForce RTX 3060. No se conservan cuentas de propietarios. La conversión de precio por PowerShell conserva decimales residuales de coma flotante. Reservar un nombre nuevo por UTC y no sustituir capturas previas. La revisión de disponibilidad se limita a dos extremos separados por 30 s, sin garantizar reserva en el intervalo. Una oferta sin tarifa USD positiva no es gratuita.
+Ejecutar python CalcularGRC.py en esta carpeta sin red. En RendimientosGRC.csv, los días de equilibrio son días equivalentes de devengo necesarios para cubrir un solo contrato completo, aun si exceden su plazo. En DilucionGRC.csv, larga selecciona de menor a mayor coste los servidores libres en ambos cortes con una tarjeta y 720 h de duración posible. piso_ficticio replica el precio unitario más barato sin comisiones ni límite de oferta. Ambos incluyen la opción de no alquilar. La columna contratos_hasta_10pct supone un mes de gasto irrecuperable. Los máximos de beneficio usan la banca completa, no presuponen superar el filtro de pérdidas. Ningún escenario contempla ingresos propios, reinversión o uso de fondos.

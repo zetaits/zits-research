@@ -4,6 +4,11 @@
 ## Cobertura y vías de entrada
 | Familia | Situación | Pregunta útil |
 |---|---|---|
+| Recompra por peso | [[Recompra de bloques por peso]] | ¿Qué precio conserva el lote especial después de reclasificarlo? |
+| Consolidación de rutas | [[Intermediación de cargas de retorno]] | ¿Es plaza de contacto o encargo adjudicable? |
+| Crédito científico proporcional | [[Cómputo científico remunerado]] | ¿El rendimiento marginal cubre el arranque y el alquiler? |
+| Cesión temporal de inventario financiero | [[Préstamo remunerado de acciones escasas]] | ¿Qué se presta y a qué coste de exposición? |
+| Transmisión de derechos de cobro | [[Rotación entre repartos de regalías]] | ¿Hay profundidad y fecha de corte para volver a usar la caja? |
 | Servicios municipales por uso | [[Gestión remota de básculas públicas]] | ¿Qué recaudación conserva el gestor y quién resuelve las incidencias? |
 | Incentivos por asignaciones nominales | [[Asignaciones por concurso en Quantiacs]] y [[Suscripción a DarwinIA Silver]] | ¿Qué se liquida después del periodo de selección y cuánto cuesta la espera? |
 | Posicionamiento de precisión | [[Estaciones GNSS con alojamiento delegado]] | ¿Se puede asegurar el emplazamiento con rescate dentro del límite? |
@@ -53,6 +58,7 @@
 | Formación con corrección automática | [[Simulacros de certificación en Udemy]] | ¿Se venden cursos sin promoción propia tras el estreno? |
 
 ## Métodos independientes
+- Aplica [[Segmentos, competencia y capacidad]]. Busca mecanismos exclusivos, de velocidad, de cuota, con ventana amplia, de calidad, recurrentes y no excluyentes. Compara un segmento habitual con otro de cobertura deficiente y estima el efecto de otro operador.
 - Sigue pagos a terceros cuando existan registros, midiendo concentración, tamaño del participante pequeño y meses sin premio. La ausencia de pagos públicos no elimina una idea.
 - Examina repositorios, también abandonados, documentación de API, historiales de cambios, foros internacionales y demostraciones públicas de herramientas comerciales. La cuota de suscripción es una pista, no una ganancia demostrada.
 - Combina adquisición, ventaja operativa y canal de salida. Busca fricciones de información y mercados pequeños donde el software reduzca trabajo. Una regla nueva no recibe puntos extra por ser reciente.

@@ -12,9 +12,14 @@ El vault debe estar disponible para el asistente. En otra sesión se puede indic
 - No volver a interpretar ZitsRecompras como compraventa de productos. Es una estrategia bursátil.
 
 ## Flujo de investigación
+Aplicar [[Segmentos, competencia y capacidad]] y las plantillas revisadas. Buscar excepciones a la media, contrastar las herramientas que ya existen y medir cuánta demanda queda tras la actuación de terceros. Si cabe otro participante no exigir superioridad técnica. Antes de un desarrollo importante comprobar el acceso económico y someterlo a crítica independiente.
+
 Lee [[AGENTS]] y abre [[Panel de investigación]]. Revisa [[Experimentos activos]], [[Ranking de candidatas]], [[Registro de descartes]] y [[Historial de investigación]]. Aplica [[Método de selección]]. Usa las plantillas y ejecuta [[actualizar.py]] según las instrucciones del panel. Conserva los archivos previos y documenta cada cambio de criterio.
 
 ## Última revisión
+[[Capacidad disponible y mercados especializados]] · 30-12-2026. Consultar [[Experimentos activos]]. Siguiente criba H63 en [[Banco de hipótesis]]. Comparar cierres de liquidación frente a avisos de saldo, cuánto se paga, volumen orgánico y carga de soporte. En paralelo H65 y nuevas familias externas a los catálogos digitales. H64 requiere evidencia de trabajo aceptado y pagado. No desarrollar sin medir. H59 y H62 solo con nuevos datos. Q26 únicamente si aparecen bases oficiales.
+
+## Revisión anterior de cierre
 [[Cierre de ZitsPriorArt y pesaje municipal]] · Consultar [[Experimentos activos]]. H44 y H56 descartadas. El prototipo fue retirado a petición del usuario. Mantener el registro del descarte. Si no hay bases nuevas de Q26, seguir con H55 y confirmar que las condiciones de recompra permiten delegar inspección y devoluciones. Pasar a otra familia si hace falta manipular los lotes. H57 requiere convocatoria accesible.
 
 ## Revisión anterior de cobros

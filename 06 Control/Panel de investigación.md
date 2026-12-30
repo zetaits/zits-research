@@ -2,6 +2,11 @@
 [[Panel de investigación]] · [[00 Inicio]]
 
 ## Para continuar
+Usar [[Segmentos, competencia y capacidad]] en cada nueva evaluación. El [[Inventario de oportunidades]] resume fase, vía y límite de las fichas revisadas. Una línea bloqueada requiere identificar el dato que la desbloquea. No desarrollar servicios para suplir una incógnita económica.
+
+[[Capacidad disponible y mercados especializados]] · 96 fichas. Sin experimentos activos. H59 y H62 bloqueadas. Siguientes cribas H63 y H65. Sin nuevas actividades acreditadas para 800 € mensuales.
+
+## Corte anterior de cierre
 [[Cierre de ZitsPriorArt y pesaje municipal]] · Sin fase III ni control periódico de H44. H56 cerrada. H55 pendiente de logística delegada.
 
 ## Corte anterior de asignaciones
@@ -38,6 +43,7 @@
 | [[Historial de investigación]] | ¿Qué produjo cada sesión? | Automático desde el diario |
 
 ## Uso local
+Ejecutar también `python -B -m unittest discover -s "06 Control"` para comprobar los metadatos de [[Segmentos, competencia y capacidad]] con [[test_metodo.py]].
 Desde la raíz, `python "06 Control/actualizar.py"` regenera cuatro índices sin red. Añade `--comprobar` para revisar sin escribir. El programa comprueba destinos de enlaces internos, duplicados de títulos y alias de fichas, cobertura del mapa, campos de clasificación y vigencia de los índices. Revisa manualmente el significado y las fuentes. Los metadatos de las fichas usan un valor por línea y listas entre corchetes. Las notas marcadas como automáticas se sustituyen al regenerar.
 
 [[Plantilla de estrategia]] · [[Plantilla de experimento]] · [[Plantilla de sesión]] · [[Catálogo de evidencia]] · [[AGENTS]]

@@ -1,0 +1,625 @@
+mes,catalogo,precio_supuesto,banca,titulos,distribucion_neta_estimada,coste_salida_pct,saldo_operacion,titulos_necesarios_100,titulos_necesarios_800
+2026-11,Destiny Fulfilled - Destiny's Child Manager Catalogue,5,1250,250,353.75,0,353.75,71,566
+2026-11,Destiny Fulfilled - Destiny's Child Manager Catalogue,5,1250,250,353.75,5,291.25,86,687
+2026-11,Destiny Fulfilled - Destiny's Child Manager Catalogue,5,1250,250,353.75,10,228.75,110,875
+2026-11,Destiny Fulfilled - Destiny's Child Manager Catalogue,5,1250,250,353.75,20,103.75,241,1928
+2026-11,Destiny Fulfilled - Destiny's Child Manager Catalogue,5,2000,400,566.00,0,566.00,71,566
+2026-11,Destiny Fulfilled - Destiny's Child Manager Catalogue,5,2000,400,566.00,5,466.00,86,687
+2026-11,Destiny Fulfilled - Destiny's Child Manager Catalogue,5,2000,400,566.00,10,366.00,110,875
+2026-11,Destiny Fulfilled - Destiny's Child Manager Catalogue,5,2000,400,566.00,20,166.00,241,1928
+2026-11,Destiny Fulfilled - Destiny's Child Manager Catalogue,15,1250,83,113.30,0,113.30,74,587
+2026-11,Destiny Fulfilled - Destiny's Child Manager Catalogue,15,1250,83,113.30,5,51.04,163,1301
+2026-11,Destiny Fulfilled - Destiny's Child Manager Catalogue,15,1250,83,113.30,10,-11.20,sin margen,sin margen
+2026-11,Destiny Fulfilled - Destiny's Child Manager Catalogue,15,1250,83,113.30,20,-135.70,sin margen,sin margen
+2026-11,Destiny Fulfilled - Destiny's Child Manager Catalogue,15,2000,133,181.54,0,181.54,74,587
+2026-11,Destiny Fulfilled - Destiny's Child Manager Catalogue,15,2000,133,181.54,5,81.80,163,1301
+2026-11,Destiny Fulfilled - Destiny's Child Manager Catalogue,15,2000,133,181.54,10,-17.96,sin margen,sin margen
+2026-11,Destiny Fulfilled - Destiny's Child Manager Catalogue,15,2000,133,181.54,20,-217.46,sin margen,sin margen
+2026-11,Destiny Fulfilled - Destiny's Child Manager Catalogue,30,1250,41,54.32,0,54.32,76,604
+2026-11,Destiny Fulfilled - Destiny's Child Manager Catalogue,30,1250,41,54.32,5,-7.18,sin margen,sin margen
+2026-11,Destiny Fulfilled - Destiny's Child Manager Catalogue,30,1250,41,54.32,10,-68.68,sin margen,sin margen
+2026-11,Destiny Fulfilled - Destiny's Child Manager Catalogue,30,1250,41,54.32,20,-191.68,sin margen,sin margen
+2026-11,Destiny Fulfilled - Destiny's Child Manager Catalogue,30,2000,66,87.44,0,87.44,76,604
+2026-11,Destiny Fulfilled - Destiny's Child Manager Catalogue,30,2000,66,87.44,5,-11.56,sin margen,sin margen
+2026-11,Destiny Fulfilled - Destiny's Child Manager Catalogue,30,2000,66,87.44,10,-110.56,sin margen,sin margen
+2026-11,Destiny Fulfilled - Destiny's Child Manager Catalogue,30,2000,66,87.44,20,-308.56,sin margen,sin margen
+2026-11,Christmas & Singles - Destiny's Child Manager Catalogue,5,1250,250,103.75,0,103.75,241,1928
+2026-11,Christmas & Singles - Destiny's Child Manager Catalogue,5,1250,250,103.75,5,41.25,607,4849
+2026-11,Christmas & Singles - Destiny's Child Manager Catalogue,5,1250,250,103.75,10,-21.25,sin margen,sin margen
+2026-11,Christmas & Singles - Destiny's Child Manager Catalogue,5,1250,250,103.75,20,-146.25,sin margen,sin margen
+2026-11,Christmas & Singles - Destiny's Child Manager Catalogue,5,2000,400,166.00,0,166.00,241,1928
+2026-11,Christmas & Singles - Destiny's Child Manager Catalogue,5,2000,400,166.00,5,66.00,607,4849
+2026-11,Christmas & Singles - Destiny's Child Manager Catalogue,5,2000,400,166.00,10,-34.00,sin margen,sin margen
+2026-11,Christmas & Singles - Destiny's Child Manager Catalogue,5,2000,400,166.00,20,-234.00,sin margen,sin margen
+2026-11,Christmas & Singles - Destiny's Child Manager Catalogue,15,1250,83,33.60,0,33.60,248,1977
+2026-11,Christmas & Singles - Destiny's Child Manager Catalogue,15,1250,83,33.60,5,-28.65,sin margen,sin margen
+2026-11,Christmas & Singles - Destiny's Child Manager Catalogue,15,1250,83,33.60,10,-90.90,sin margen,sin margen
+2026-11,Christmas & Singles - Destiny's Child Manager Catalogue,15,1250,83,33.60,20,-215.40,sin margen,sin margen
+2026-11,Christmas & Singles - Destiny's Child Manager Catalogue,15,2000,133,53.84,0,53.84,248,1977
+2026-11,Christmas & Singles - Destiny's Child Manager Catalogue,15,2000,133,53.84,5,-45.91,sin margen,sin margen
+2026-11,Christmas & Singles - Destiny's Child Manager Catalogue,15,2000,133,53.84,10,-145.66,sin margen,sin margen
+2026-11,Christmas & Singles - Destiny's Child Manager Catalogue,15,2000,133,53.84,20,-345.16,sin margen,sin margen
+2026-11,Christmas & Singles - Destiny's Child Manager Catalogue,30,1250,41,16.60,0,16.60,248,1977
+2026-11,Christmas & Singles - Destiny's Child Manager Catalogue,30,1250,41,16.60,5,-44.90,sin margen,sin margen
+2026-11,Christmas & Singles - Destiny's Child Manager Catalogue,30,1250,41,16.60,10,-106.40,sin margen,sin margen
+2026-11,Christmas & Singles - Destiny's Child Manager Catalogue,30,1250,41,16.60,20,-229.40,sin margen,sin margen
+2026-11,Christmas & Singles - Destiny's Child Manager Catalogue,30,2000,66,26.72,0,26.72,248,1977
+2026-11,Christmas & Singles - Destiny's Child Manager Catalogue,30,2000,66,26.72,5,-72.28,sin margen,sin margen
+2026-11,Christmas & Singles - Destiny's Child Manager Catalogue,30,2000,66,26.72,10,-171.28,sin margen,sin margen
+2026-11,Christmas & Singles - Destiny's Child Manager Catalogue,30,2000,66,26.72,20,-369.28,sin margen,sin margen
+2026-11,Survivor - Destiny's Child Manager Catalogue,5,1250,250,343.75,0,343.75,73,582
+2026-11,Survivor - Destiny's Child Manager Catalogue,5,1250,250,343.75,5,281.25,89,712
+2026-11,Survivor - Destiny's Child Manager Catalogue,5,1250,250,343.75,10,218.75,115,915
+2026-11,Survivor - Destiny's Child Manager Catalogue,5,1250,250,343.75,20,93.75,267,2134
+2026-11,Survivor - Destiny's Child Manager Catalogue,5,2000,400,550.00,0,550.00,73,582
+2026-11,Survivor - Destiny's Child Manager Catalogue,5,2000,400,550.00,5,450.00,89,712
+2026-11,Survivor - Destiny's Child Manager Catalogue,5,2000,400,550.00,10,350.00,115,915
+2026-11,Survivor - Destiny's Child Manager Catalogue,5,2000,400,550.00,20,150.00,267,2134
+2026-11,Survivor - Destiny's Child Manager Catalogue,15,1250,83,109.98,0,109.98,76,604
+2026-11,Survivor - Destiny's Child Manager Catalogue,15,1250,83,109.98,5,47.72,174,1392
+2026-11,Survivor - Destiny's Child Manager Catalogue,15,1250,83,109.98,10,-14.52,sin margen,sin margen
+2026-11,Survivor - Destiny's Child Manager Catalogue,15,1250,83,109.98,20,-139.02,sin margen,sin margen
+2026-11,Survivor - Destiny's Child Manager Catalogue,15,2000,133,176.22,0,176.22,76,604
+2026-11,Survivor - Destiny's Child Manager Catalogue,15,2000,133,176.22,5,76.48,174,1392
+2026-11,Survivor - Destiny's Child Manager Catalogue,15,2000,133,176.22,10,-23.28,sin margen,sin margen
+2026-11,Survivor - Destiny's Child Manager Catalogue,15,2000,133,176.22,20,-222.78,sin margen,sin margen
+2026-11,Survivor - Destiny's Child Manager Catalogue,30,1250,41,52.81,0,52.81,78,622
+2026-11,Survivor - Destiny's Child Manager Catalogue,30,1250,41,52.81,5,-8.69,sin margen,sin margen
+2026-11,Survivor - Destiny's Child Manager Catalogue,30,1250,41,52.81,10,-70.19,sin margen,sin margen
+2026-11,Survivor - Destiny's Child Manager Catalogue,30,1250,41,52.81,20,-193.19,sin margen,sin margen
+2026-11,Survivor - Destiny's Child Manager Catalogue,30,2000,66,85.01,0,85.01,78,622
+2026-11,Survivor - Destiny's Child Manager Catalogue,30,2000,66,85.01,5,-13.99,sin margen,sin margen
+2026-11,Survivor - Destiny's Child Manager Catalogue,30,2000,66,85.01,10,-112.99,sin margen,sin margen
+2026-11,Survivor - Destiny's Child Manager Catalogue,30,2000,66,85.01,20,-310.99,sin margen,sin margen
+2026-11,Early Years - Destiny's Child Manager Catalogue,5,1250,250,146.25,0,146.25,171,1368
+2026-11,Early Years - Destiny's Child Manager Catalogue,5,1250,250,146.25,5,83.75,299,2389
+2026-11,Early Years - Destiny's Child Manager Catalogue,5,1250,250,146.25,10,21.25,1177,9412
+2026-11,Early Years - Destiny's Child Manager Catalogue,5,1250,250,146.25,20,-103.75,sin margen,sin margen
+2026-11,Early Years - Destiny's Child Manager Catalogue,5,2000,400,234.00,0,234.00,171,1368
+2026-11,Early Years - Destiny's Child Manager Catalogue,5,2000,400,234.00,5,134.00,299,2389
+2026-11,Early Years - Destiny's Child Manager Catalogue,5,2000,400,234.00,10,34.00,1177,9412
+2026-11,Early Years - Destiny's Child Manager Catalogue,5,2000,400,234.00,20,-166.00,sin margen,sin margen
+2026-11,Early Years - Destiny's Child Manager Catalogue,15,1250,83,46.58,0,46.58,179,1426
+2026-11,Early Years - Destiny's Child Manager Catalogue,15,1250,83,46.58,5,-15.67,sin margen,sin margen
+2026-11,Early Years - Destiny's Child Manager Catalogue,15,1250,83,46.58,10,-77.92,sin margen,sin margen
+2026-11,Early Years - Destiny's Child Manager Catalogue,15,1250,83,46.58,20,-202.42,sin margen,sin margen
+2026-11,Early Years - Destiny's Child Manager Catalogue,15,2000,133,74.64,0,74.64,179,1426
+2026-11,Early Years - Destiny's Child Manager Catalogue,15,2000,133,74.64,5,-25.11,sin margen,sin margen
+2026-11,Early Years - Destiny's Child Manager Catalogue,15,2000,133,74.64,10,-124.86,sin margen,sin margen
+2026-11,Early Years - Destiny's Child Manager Catalogue,15,2000,133,74.64,20,-324.36,sin margen,sin margen
+2026-11,Early Years - Destiny's Child Manager Catalogue,30,1250,41,23.01,0,23.01,179,1426
+2026-11,Early Years - Destiny's Child Manager Catalogue,30,1250,41,23.01,5,-38.49,sin margen,sin margen
+2026-11,Early Years - Destiny's Child Manager Catalogue,30,1250,41,23.01,10,-99.99,sin margen,sin margen
+2026-11,Early Years - Destiny's Child Manager Catalogue,30,1250,41,23.01,20,-222.99,sin margen,sin margen
+2026-11,Early Years - Destiny's Child Manager Catalogue,30,2000,66,37.04,0,37.04,179,1426
+2026-11,Early Years - Destiny's Child Manager Catalogue,30,2000,66,37.04,5,-61.96,sin margen,sin margen
+2026-11,Early Years - Destiny's Child Manager Catalogue,30,2000,66,37.04,10,-160.96,sin margen,sin margen
+2026-11,Early Years - Destiny's Child Manager Catalogue,30,2000,66,37.04,20,-358.96,sin margen,sin margen
+2026-11,Sterling Fox Catalogue,5,1250,250,181.25,0,181.25,138,1104
+2026-11,Sterling Fox Catalogue,5,1250,250,181.25,5,118.75,211,1685
+2026-11,Sterling Fox Catalogue,5,1250,250,181.25,10,56.25,445,3556
+2026-11,Sterling Fox Catalogue,5,1250,250,181.25,20,-68.75,sin margen,sin margen
+2026-11,Sterling Fox Catalogue,5,2000,400,290.00,0,290.00,138,1104
+2026-11,Sterling Fox Catalogue,5,2000,400,290.00,5,190.00,211,1685
+2026-11,Sterling Fox Catalogue,5,2000,400,290.00,10,90.00,445,3556
+2026-11,Sterling Fox Catalogue,5,2000,400,290.00,20,-110.00,sin margen,sin margen
+2026-11,Sterling Fox Catalogue,15,1250,83,57.27,0,57.27,145,1160
+2026-11,Sterling Fox Catalogue,15,1250,83,57.27,5,-4.98,sin margen,sin margen
+2026-11,Sterling Fox Catalogue,15,1250,83,57.27,10,-67.23,sin margen,sin margen
+2026-11,Sterling Fox Catalogue,15,1250,83,57.27,20,-191.73,sin margen,sin margen
+2026-11,Sterling Fox Catalogue,15,2000,133,91.77,0,91.77,145,1160
+2026-11,Sterling Fox Catalogue,15,2000,133,91.77,5,-7.98,sin margen,sin margen
+2026-11,Sterling Fox Catalogue,15,2000,133,91.77,10,-107.73,sin margen,sin margen
+2026-11,Sterling Fox Catalogue,15,2000,133,91.77,20,-307.23,sin margen,sin margen
+2026-11,Sterling Fox Catalogue,30,1250,41,28.29,0,28.29,145,1160
+2026-11,Sterling Fox Catalogue,30,1250,41,28.29,5,-33.21,sin margen,sin margen
+2026-11,Sterling Fox Catalogue,30,1250,41,28.29,10,-94.71,sin margen,sin margen
+2026-11,Sterling Fox Catalogue,30,1250,41,28.29,20,-217.71,sin margen,sin margen
+2026-11,Sterling Fox Catalogue,30,2000,66,45.54,0,45.54,145,1160
+2026-11,Sterling Fox Catalogue,30,2000,66,45.54,5,-53.46,sin margen,sin margen
+2026-11,Sterling Fox Catalogue,30,2000,66,45.54,10,-152.46,sin margen,sin margen
+2026-11,Sterling Fox Catalogue,30,2000,66,45.54,20,-350.46,sin margen,sin margen
+2026-11,Allison Kaplan Catalogue,5,1250,250,91.25,0,91.25,274,2192
+2026-11,Allison Kaplan Catalogue,5,1250,250,91.25,5,28.75,870,6957
+2026-11,Allison Kaplan Catalogue,5,1250,250,91.25,10,-33.75,sin margen,sin margen
+2026-11,Allison Kaplan Catalogue,5,1250,250,91.25,20,-158.75,sin margen,sin margen
+2026-11,Allison Kaplan Catalogue,5,2000,400,146.00,0,146.00,274,2192
+2026-11,Allison Kaplan Catalogue,5,2000,400,146.00,5,46.00,870,6957
+2026-11,Allison Kaplan Catalogue,5,2000,400,146.00,10,-54.00,sin margen,sin margen
+2026-11,Allison Kaplan Catalogue,5,2000,400,146.00,20,-254.00,sin margen,sin margen
+2026-11,Allison Kaplan Catalogue,15,1250,83,29.78,0,29.78,279,2230
+2026-11,Allison Kaplan Catalogue,15,1250,83,29.78,5,-32.47,sin margen,sin margen
+2026-11,Allison Kaplan Catalogue,15,1250,83,29.78,10,-94.72,sin margen,sin margen
+2026-11,Allison Kaplan Catalogue,15,1250,83,29.78,20,-219.22,sin margen,sin margen
+2026-11,Allison Kaplan Catalogue,15,2000,133,47.72,0,47.72,279,2230
+2026-11,Allison Kaplan Catalogue,15,2000,133,47.72,5,-52.03,sin margen,sin margen
+2026-11,Allison Kaplan Catalogue,15,2000,133,47.72,10,-151.78,sin margen,sin margen
+2026-11,Allison Kaplan Catalogue,15,2000,133,47.72,20,-351.28,sin margen,sin margen
+2026-11,Allison Kaplan Catalogue,30,1250,41,14.71,0,14.71,279,2230
+2026-11,Allison Kaplan Catalogue,30,1250,41,14.71,5,-46.79,sin margen,sin margen
+2026-11,Allison Kaplan Catalogue,30,1250,41,14.71,10,-108.29,sin margen,sin margen
+2026-11,Allison Kaplan Catalogue,30,1250,41,14.71,20,-231.29,sin margen,sin margen
+2026-11,Allison Kaplan Catalogue,30,2000,66,23.68,0,23.68,279,2230
+2026-11,Allison Kaplan Catalogue,30,2000,66,23.68,5,-75.32,sin margen,sin margen
+2026-11,Allison Kaplan Catalogue,30,2000,66,23.68,10,-174.32,sin margen,sin margen
+2026-11,Allison Kaplan Catalogue,30,2000,66,23.68,20,-372.32,sin margen,sin margen
+2026-11,Logan Mader Catalogue,5,1250,250,83.75,0,83.75,299,2389
+2026-11,Logan Mader Catalogue,5,1250,250,83.75,5,21.25,1177,9412
+2026-11,Logan Mader Catalogue,5,1250,250,83.75,10,-41.25,sin margen,sin margen
+2026-11,Logan Mader Catalogue,5,1250,250,83.75,20,-166.25,sin margen,sin margen
+2026-11,Logan Mader Catalogue,5,2000,400,134.00,0,134.00,299,2389
+2026-11,Logan Mader Catalogue,5,2000,400,134.00,5,34.00,1177,9412
+2026-11,Logan Mader Catalogue,5,2000,400,134.00,10,-66.00,sin margen,sin margen
+2026-11,Logan Mader Catalogue,5,2000,400,134.00,20,-266.00,sin margen,sin margen
+2026-11,Logan Mader Catalogue,15,1250,83,27.49,0,27.49,302,2416
+2026-11,Logan Mader Catalogue,15,1250,83,27.49,5,-34.76,sin margen,sin margen
+2026-11,Logan Mader Catalogue,15,1250,83,27.49,10,-97.01,sin margen,sin margen
+2026-11,Logan Mader Catalogue,15,1250,83,27.49,20,-221.51,sin margen,sin margen
+2026-11,Logan Mader Catalogue,15,2000,133,44.05,0,44.05,302,2416
+2026-11,Logan Mader Catalogue,15,2000,133,44.05,5,-55.70,sin margen,sin margen
+2026-11,Logan Mader Catalogue,15,2000,133,44.05,10,-155.45,sin margen,sin margen
+2026-11,Logan Mader Catalogue,15,2000,133,44.05,20,-354.95,sin margen,sin margen
+2026-11,Logan Mader Catalogue,30,1250,41,13.58,0,13.58,302,2416
+2026-11,Logan Mader Catalogue,30,1250,41,13.58,5,-47.92,sin margen,sin margen
+2026-11,Logan Mader Catalogue,30,1250,41,13.58,10,-109.42,sin margen,sin margen
+2026-11,Logan Mader Catalogue,30,1250,41,13.58,20,-232.42,sin margen,sin margen
+2026-11,Logan Mader Catalogue,30,2000,66,21.86,0,21.86,302,2416
+2026-11,Logan Mader Catalogue,30,2000,66,21.86,5,-77.14,sin margen,sin margen
+2026-11,Logan Mader Catalogue,30,2000,66,21.86,10,-176.14,sin margen,sin margen
+2026-11,Logan Mader Catalogue,30,2000,66,21.86,20,-374.14,sin margen,sin margen
+2026-11,Dante Klein Producer Catalogue,5,1250,250,323.75,0,323.75,78,618
+2026-11,Dante Klein Producer Catalogue,5,1250,250,323.75,5,261.25,96,766
+2026-11,Dante Klein Producer Catalogue,5,1250,250,323.75,10,198.75,126,1007
+2026-11,Dante Klein Producer Catalogue,5,1250,250,323.75,20,73.75,339,2712
+2026-11,Dante Klein Producer Catalogue,5,2000,400,518.00,0,518.00,78,618
+2026-11,Dante Klein Producer Catalogue,5,2000,400,518.00,5,418.00,96,766
+2026-11,Dante Klein Producer Catalogue,5,2000,400,518.00,10,318.00,126,1007
+2026-11,Dante Klein Producer Catalogue,5,2000,400,518.00,20,118.00,339,2712
+2026-11,Dante Klein Producer Catalogue,15,1250,83,103.34,0,103.34,81,643
+2026-11,Dante Klein Producer Catalogue,15,1250,83,103.34,5,41.08,203,1617
+2026-11,Dante Klein Producer Catalogue,15,1250,83,103.34,10,-21.16,sin margen,sin margen
+2026-11,Dante Klein Producer Catalogue,15,1250,83,103.34,20,-145.66,sin margen,sin margen
+2026-11,Dante Klein Producer Catalogue,15,2000,133,165.58,0,165.58,81,643
+2026-11,Dante Klein Producer Catalogue,15,2000,133,165.58,5,65.84,203,1617
+2026-11,Dante Klein Producer Catalogue,15,2000,133,165.58,10,-33.92,sin margen,sin margen
+2026-11,Dante Klein Producer Catalogue,15,2000,133,165.58,20,-233.42,sin margen,sin margen
+2026-11,Dante Klein Producer Catalogue,30,1250,41,49.79,0,49.79,83,659
+2026-11,Dante Klein Producer Catalogue,30,1250,41,49.79,5,-11.71,sin margen,sin margen
+2026-11,Dante Klein Producer Catalogue,30,1250,41,49.79,10,-73.21,sin margen,sin margen
+2026-11,Dante Klein Producer Catalogue,30,1250,41,49.79,20,-196.21,sin margen,sin margen
+2026-11,Dante Klein Producer Catalogue,30,2000,66,80.15,0,80.15,83,659
+2026-11,Dante Klein Producer Catalogue,30,2000,66,80.15,5,-18.85,sin margen,sin margen
+2026-11,Dante Klein Producer Catalogue,30,2000,66,80.15,10,-117.85,sin margen,sin margen
+2026-11,Dante Klein Producer Catalogue,30,2000,66,80.15,20,-315.85,sin margen,sin margen
+2026-11,Tunetown Recordings Catalogue,5,1250,250,136.25,0,136.25,184,1468
+2026-11,Tunetown Recordings Catalogue,5,1250,250,136.25,5,73.75,339,2712
+2026-11,Tunetown Recordings Catalogue,5,1250,250,136.25,10,11.25,2223,17778
+2026-11,Tunetown Recordings Catalogue,5,1250,250,136.25,20,-113.75,sin margen,sin margen
+2026-11,Tunetown Recordings Catalogue,5,2000,400,218.00,0,218.00,184,1468
+2026-11,Tunetown Recordings Catalogue,5,2000,400,218.00,5,118.00,339,2712
+2026-11,Tunetown Recordings Catalogue,5,2000,400,218.00,10,18.00,2223,17778
+2026-11,Tunetown Recordings Catalogue,5,2000,400,218.00,20,-182.00,sin margen,sin margen
+2026-11,Tunetown Recordings Catalogue,15,1250,83,43.53,0,43.53,191,1526
+2026-11,Tunetown Recordings Catalogue,15,1250,83,43.53,5,-18.72,sin margen,sin margen
+2026-11,Tunetown Recordings Catalogue,15,1250,83,43.53,10,-80.97,sin margen,sin margen
+2026-11,Tunetown Recordings Catalogue,15,1250,83,43.53,20,-205.47,sin margen,sin margen
+2026-11,Tunetown Recordings Catalogue,15,2000,133,69.75,0,69.75,191,1526
+2026-11,Tunetown Recordings Catalogue,15,2000,133,69.75,5,-30.00,sin margen,sin margen
+2026-11,Tunetown Recordings Catalogue,15,2000,133,69.75,10,-129.75,sin margen,sin margen
+2026-11,Tunetown Recordings Catalogue,15,2000,133,69.75,20,-329.25,sin margen,sin margen
+2026-11,Tunetown Recordings Catalogue,30,1250,41,21.50,0,21.50,191,1526
+2026-11,Tunetown Recordings Catalogue,30,1250,41,21.50,5,-40.00,sin margen,sin margen
+2026-11,Tunetown Recordings Catalogue,30,1250,41,21.50,10,-101.50,sin margen,sin margen
+2026-11,Tunetown Recordings Catalogue,30,1250,41,21.50,20,-224.50,sin margen,sin margen
+2026-11,Tunetown Recordings Catalogue,30,2000,66,34.61,0,34.61,191,1526
+2026-11,Tunetown Recordings Catalogue,30,2000,66,34.61,5,-64.39,sin margen,sin margen
+2026-11,Tunetown Recordings Catalogue,30,2000,66,34.61,10,-163.39,sin margen,sin margen
+2026-11,Tunetown Recordings Catalogue,30,2000,66,34.61,20,-361.39,sin margen,sin margen
+2026-11,Peter Hanna Violin Selection Catalogue,5,1250,250,23.00,0,23.00,1087,8696
+2026-11,Peter Hanna Violin Selection Catalogue,5,1250,250,23.00,5,-39.50,sin margen,sin margen
+2026-11,Peter Hanna Violin Selection Catalogue,5,1250,250,23.00,10,-102.00,sin margen,sin margen
+2026-11,Peter Hanna Violin Selection Catalogue,5,1250,250,23.00,20,-227.00,sin margen,sin margen
+2026-11,Peter Hanna Violin Selection Catalogue,5,2000,400,36.80,0,36.80,1087,8696
+2026-11,Peter Hanna Violin Selection Catalogue,5,2000,400,36.80,5,-63.20,sin margen,sin margen
+2026-11,Peter Hanna Violin Selection Catalogue,5,2000,400,36.80,10,-163.20,sin margen,sin margen
+2026-11,Peter Hanna Violin Selection Catalogue,5,2000,400,36.80,20,-363.20,sin margen,sin margen
+2026-11,Peter Hanna Violin Selection Catalogue,15,1250,83,7.64,0,7.64,1087,8696
+2026-11,Peter Hanna Violin Selection Catalogue,15,1250,83,7.64,5,-54.61,sin margen,sin margen
+2026-11,Peter Hanna Violin Selection Catalogue,15,1250,83,7.64,10,-116.86,sin margen,sin margen
+2026-11,Peter Hanna Violin Selection Catalogue,15,1250,83,7.64,20,-241.36,sin margen,sin margen
+2026-11,Peter Hanna Violin Selection Catalogue,15,2000,133,12.24,0,12.24,1087,8696
+2026-11,Peter Hanna Violin Selection Catalogue,15,2000,133,12.24,5,-87.51,sin margen,sin margen
+2026-11,Peter Hanna Violin Selection Catalogue,15,2000,133,12.24,10,-187.26,sin margen,sin margen
+2026-11,Peter Hanna Violin Selection Catalogue,15,2000,133,12.24,20,-386.76,sin margen,sin margen
+2026-11,Peter Hanna Violin Selection Catalogue,30,1250,41,3.77,0,3.77,1087,8696
+2026-11,Peter Hanna Violin Selection Catalogue,30,1250,41,3.77,5,-57.73,sin margen,sin margen
+2026-11,Peter Hanna Violin Selection Catalogue,30,1250,41,3.77,10,-119.23,sin margen,sin margen
+2026-11,Peter Hanna Violin Selection Catalogue,30,1250,41,3.77,20,-242.23,sin margen,sin margen
+2026-11,Peter Hanna Violin Selection Catalogue,30,2000,66,6.07,0,6.07,1087,8696
+2026-11,Peter Hanna Violin Selection Catalogue,30,2000,66,6.07,5,-92.93,sin margen,sin margen
+2026-11,Peter Hanna Violin Selection Catalogue,30,2000,66,6.07,10,-191.93,sin margen,sin margen
+2026-11,Peter Hanna Violin Selection Catalogue,30,2000,66,6.07,20,-389.93,sin margen,sin margen
+2026-10,Non-Interactive Digital - Destiny's Child Manager Catalogue,5,1250,250,123.75,0,123.75,203,1617
+2026-10,Non-Interactive Digital - Destiny's Child Manager Catalogue,5,1250,250,123.75,5,61.25,409,3266
+2026-10,Non-Interactive Digital - Destiny's Child Manager Catalogue,5,1250,250,123.75,10,-1.25,sin margen,sin margen
+2026-10,Non-Interactive Digital - Destiny's Child Manager Catalogue,5,1250,250,123.75,20,-126.25,sin margen,sin margen
+2026-10,Non-Interactive Digital - Destiny's Child Manager Catalogue,5,2000,400,198.00,0,198.00,203,1617
+2026-10,Non-Interactive Digital - Destiny's Child Manager Catalogue,5,2000,400,198.00,5,98.00,409,3266
+2026-10,Non-Interactive Digital - Destiny's Child Manager Catalogue,5,2000,400,198.00,10,-2.00,sin margen,sin margen
+2026-10,Non-Interactive Digital - Destiny's Child Manager Catalogue,5,2000,400,198.00,20,-202.00,sin margen,sin margen
+2026-10,Non-Interactive Digital - Destiny's Child Manager Catalogue,15,1250,83,39.71,0,39.71,210,1673
+2026-10,Non-Interactive Digital - Destiny's Child Manager Catalogue,15,1250,83,39.71,5,-22.54,sin margen,sin margen
+2026-10,Non-Interactive Digital - Destiny's Child Manager Catalogue,15,1250,83,39.71,10,-84.79,sin margen,sin margen
+2026-10,Non-Interactive Digital - Destiny's Child Manager Catalogue,15,1250,83,39.71,20,-209.29,sin margen,sin margen
+2026-10,Non-Interactive Digital - Destiny's Child Manager Catalogue,15,2000,133,63.63,0,63.63,210,1673
+2026-10,Non-Interactive Digital - Destiny's Child Manager Catalogue,15,2000,133,63.63,5,-36.12,sin margen,sin margen
+2026-10,Non-Interactive Digital - Destiny's Child Manager Catalogue,15,2000,133,63.63,10,-135.87,sin margen,sin margen
+2026-10,Non-Interactive Digital - Destiny's Child Manager Catalogue,15,2000,133,63.63,20,-335.37,sin margen,sin margen
+2026-10,Non-Interactive Digital - Destiny's Child Manager Catalogue,30,1250,41,19.61,0,19.61,210,1673
+2026-10,Non-Interactive Digital - Destiny's Child Manager Catalogue,30,1250,41,19.61,5,-41.89,sin margen,sin margen
+2026-10,Non-Interactive Digital - Destiny's Child Manager Catalogue,30,1250,41,19.61,10,-103.39,sin margen,sin margen
+2026-10,Non-Interactive Digital - Destiny's Child Manager Catalogue,30,1250,41,19.61,20,-226.39,sin margen,sin margen
+2026-10,Non-Interactive Digital - Destiny's Child Manager Catalogue,30,2000,66,31.57,0,31.57,210,1673
+2026-10,Non-Interactive Digital - Destiny's Child Manager Catalogue,30,2000,66,31.57,5,-67.43,sin margen,sin margen
+2026-10,Non-Interactive Digital - Destiny's Child Manager Catalogue,30,2000,66,31.57,10,-166.43,sin margen,sin margen
+2026-10,Non-Interactive Digital - Destiny's Child Manager Catalogue,30,2000,66,31.57,20,-364.43,sin margen,sin margen
+2026-10,Brian Tarquin Catalogue,5,1250,250,73.75,0,73.75,339,2712
+2026-10,Brian Tarquin Catalogue,5,1250,250,73.75,5,11.25,2223,17778
+2026-10,Brian Tarquin Catalogue,5,1250,250,73.75,10,-51.25,sin margen,sin margen
+2026-10,Brian Tarquin Catalogue,5,1250,250,73.75,20,-176.25,sin margen,sin margen
+2026-10,Brian Tarquin Catalogue,5,2000,400,118.00,0,118.00,339,2712
+2026-10,Brian Tarquin Catalogue,5,2000,400,118.00,5,18.00,2223,17778
+2026-10,Brian Tarquin Catalogue,5,2000,400,118.00,10,-82.00,sin margen,sin margen
+2026-10,Brian Tarquin Catalogue,5,2000,400,118.00,20,-282.00,sin margen,sin margen
+2026-10,Brian Tarquin Catalogue,15,1250,83,24.44,0,24.44,340,2718
+2026-10,Brian Tarquin Catalogue,15,1250,83,24.44,5,-37.81,sin margen,sin margen
+2026-10,Brian Tarquin Catalogue,15,1250,83,24.44,10,-100.06,sin margen,sin margen
+2026-10,Brian Tarquin Catalogue,15,1250,83,24.44,20,-224.56,sin margen,sin margen
+2026-10,Brian Tarquin Catalogue,15,2000,133,39.16,0,39.16,340,2718
+2026-10,Brian Tarquin Catalogue,15,2000,133,39.16,5,-60.59,sin margen,sin margen
+2026-10,Brian Tarquin Catalogue,15,2000,133,39.16,10,-160.34,sin margen,sin margen
+2026-10,Brian Tarquin Catalogue,15,2000,133,39.16,20,-359.84,sin margen,sin margen
+2026-10,Brian Tarquin Catalogue,30,1250,41,12.07,0,12.07,340,2718
+2026-10,Brian Tarquin Catalogue,30,1250,41,12.07,5,-49.43,sin margen,sin margen
+2026-10,Brian Tarquin Catalogue,30,1250,41,12.07,10,-110.93,sin margen,sin margen
+2026-10,Brian Tarquin Catalogue,30,1250,41,12.07,20,-233.93,sin margen,sin margen
+2026-10,Brian Tarquin Catalogue,30,2000,66,19.43,0,19.43,340,2718
+2026-10,Brian Tarquin Catalogue,30,2000,66,19.43,5,-79.57,sin margen,sin margen
+2026-10,Brian Tarquin Catalogue,30,2000,66,19.43,10,-178.57,sin margen,sin margen
+2026-10,Brian Tarquin Catalogue,30,2000,66,19.43,20,-376.57,sin margen,sin margen
+2026-10,Andreas Öberg Catalogue,5,1250,250,81.25,0,81.25,308,2462
+2026-10,Andreas Öberg Catalogue,5,1250,250,81.25,5,18.75,1334,10667
+2026-10,Andreas Öberg Catalogue,5,1250,250,81.25,10,-43.75,sin margen,sin margen
+2026-10,Andreas Öberg Catalogue,5,1250,250,81.25,20,-168.75,sin margen,sin margen
+2026-10,Andreas Öberg Catalogue,5,2000,400,130.00,0,130.00,308,2462
+2026-10,Andreas Öberg Catalogue,5,2000,400,130.00,5,30.00,1334,10667
+2026-10,Andreas Öberg Catalogue,5,2000,400,130.00,10,-70.00,sin margen,sin margen
+2026-10,Andreas Öberg Catalogue,5,2000,400,130.00,20,-270.00,sin margen,sin margen
+2026-10,Andreas Öberg Catalogue,15,1250,83,26.73,0,26.73,311,2485
+2026-10,Andreas Öberg Catalogue,15,1250,83,26.73,5,-35.52,sin margen,sin margen
+2026-10,Andreas Öberg Catalogue,15,1250,83,26.73,10,-97.77,sin margen,sin margen
+2026-10,Andreas Öberg Catalogue,15,1250,83,26.73,20,-222.27,sin margen,sin margen
+2026-10,Andreas Öberg Catalogue,15,2000,133,42.83,0,42.83,311,2485
+2026-10,Andreas Öberg Catalogue,15,2000,133,42.83,5,-56.92,sin margen,sin margen
+2026-10,Andreas Öberg Catalogue,15,2000,133,42.83,10,-156.67,sin margen,sin margen
+2026-10,Andreas Öberg Catalogue,15,2000,133,42.83,20,-356.17,sin margen,sin margen
+2026-10,Andreas Öberg Catalogue,30,1250,41,13.20,0,13.20,311,2485
+2026-10,Andreas Öberg Catalogue,30,1250,41,13.20,5,-48.30,sin margen,sin margen
+2026-10,Andreas Öberg Catalogue,30,1250,41,13.20,10,-109.80,sin margen,sin margen
+2026-10,Andreas Öberg Catalogue,30,1250,41,13.20,20,-232.80,sin margen,sin margen
+2026-10,Andreas Öberg Catalogue,30,2000,66,21.25,0,21.25,311,2485
+2026-10,Andreas Öberg Catalogue,30,2000,66,21.25,5,-77.75,sin margen,sin margen
+2026-10,Andreas Öberg Catalogue,30,2000,66,21.25,10,-176.75,sin margen,sin margen
+2026-10,Andreas Öberg Catalogue,30,2000,66,21.25,20,-374.75,sin margen,sin margen
+2026-10,Allison Kaplan Catalogue,5,1250,250,121.25,0,121.25,207,1650
+2026-10,Allison Kaplan Catalogue,5,1250,250,121.25,5,58.75,426,3405
+2026-10,Allison Kaplan Catalogue,5,1250,250,121.25,10,-3.75,sin margen,sin margen
+2026-10,Allison Kaplan Catalogue,5,1250,250,121.25,20,-128.75,sin margen,sin margen
+2026-10,Allison Kaplan Catalogue,5,2000,400,194.00,0,194.00,207,1650
+2026-10,Allison Kaplan Catalogue,5,2000,400,194.00,5,94.00,426,3405
+2026-10,Allison Kaplan Catalogue,5,2000,400,194.00,10,-6.00,sin margen,sin margen
+2026-10,Allison Kaplan Catalogue,5,2000,400,194.00,20,-206.00,sin margen,sin margen
+2026-10,Allison Kaplan Catalogue,15,1250,83,38.94,0,38.94,214,1706
+2026-10,Allison Kaplan Catalogue,15,1250,83,38.94,5,-23.31,sin margen,sin margen
+2026-10,Allison Kaplan Catalogue,15,1250,83,38.94,10,-85.56,sin margen,sin margen
+2026-10,Allison Kaplan Catalogue,15,1250,83,38.94,20,-210.06,sin margen,sin margen
+2026-10,Allison Kaplan Catalogue,15,2000,133,62.40,0,62.40,214,1706
+2026-10,Allison Kaplan Catalogue,15,2000,133,62.40,5,-37.35,sin margen,sin margen
+2026-10,Allison Kaplan Catalogue,15,2000,133,62.40,10,-137.10,sin margen,sin margen
+2026-10,Allison Kaplan Catalogue,15,2000,133,62.40,20,-336.60,sin margen,sin margen
+2026-10,Allison Kaplan Catalogue,30,1250,41,19.24,0,19.24,214,1706
+2026-10,Allison Kaplan Catalogue,30,1250,41,19.24,5,-42.26,sin margen,sin margen
+2026-10,Allison Kaplan Catalogue,30,1250,41,19.24,10,-103.76,sin margen,sin margen
+2026-10,Allison Kaplan Catalogue,30,1250,41,19.24,20,-226.76,sin margen,sin margen
+2026-10,Allison Kaplan Catalogue,30,2000,66,30.97,0,30.97,214,1706
+2026-10,Allison Kaplan Catalogue,30,2000,66,30.97,5,-68.03,sin margen,sin margen
+2026-10,Allison Kaplan Catalogue,30,2000,66,30.97,10,-167.03,sin margen,sin margen
+2026-10,Allison Kaplan Catalogue,30,2000,66,30.97,20,-365.03,sin margen,sin margen
+2026-10,I Love to Love Song Catalogue,5,1250,250,128.75,0,128.75,195,1554
+2026-10,I Love to Love Song Catalogue,5,1250,250,128.75,5,66.25,378,3019
+2026-10,I Love to Love Song Catalogue,5,1250,250,128.75,10,3.75,6667,53334
+2026-10,I Love to Love Song Catalogue,5,1250,250,128.75,20,-121.25,sin margen,sin margen
+2026-10,I Love to Love Song Catalogue,5,2000,400,206.00,0,206.00,195,1554
+2026-10,I Love to Love Song Catalogue,5,2000,400,206.00,5,106.00,378,3019
+2026-10,I Love to Love Song Catalogue,5,2000,400,206.00,10,6.00,6667,53334
+2026-10,I Love to Love Song Catalogue,5,2000,400,206.00,20,-194.00,sin margen,sin margen
+2026-10,I Love to Love Song Catalogue,15,1250,83,41.23,0,41.23,202,1611
+2026-10,I Love to Love Song Catalogue,15,1250,83,41.23,5,-21.02,sin margen,sin margen
+2026-10,I Love to Love Song Catalogue,15,1250,83,41.23,10,-83.27,sin margen,sin margen
+2026-10,I Love to Love Song Catalogue,15,1250,83,41.23,20,-207.77,sin margen,sin margen
+2026-10,I Love to Love Song Catalogue,15,2000,133,66.07,0,66.07,202,1611
+2026-10,I Love to Love Song Catalogue,15,2000,133,66.07,5,-33.68,sin margen,sin margen
+2026-10,I Love to Love Song Catalogue,15,2000,133,66.07,10,-133.43,sin margen,sin margen
+2026-10,I Love to Love Song Catalogue,15,2000,133,66.07,20,-332.93,sin margen,sin margen
+2026-10,I Love to Love Song Catalogue,30,1250,41,20.37,0,20.37,202,1611
+2026-10,I Love to Love Song Catalogue,30,1250,41,20.37,5,-41.13,sin margen,sin margen
+2026-10,I Love to Love Song Catalogue,30,1250,41,20.37,10,-102.63,sin margen,sin margen
+2026-10,I Love to Love Song Catalogue,30,1250,41,20.37,20,-225.63,sin margen,sin margen
+2026-10,I Love to Love Song Catalogue,30,2000,66,32.79,0,32.79,202,1611
+2026-10,I Love to Love Song Catalogue,30,2000,66,32.79,5,-66.21,sin margen,sin margen
+2026-10,I Love to Love Song Catalogue,30,2000,66,32.79,10,-165.21,sin margen,sin margen
+2026-10,I Love to Love Song Catalogue,30,2000,66,32.79,20,-363.21,sin margen,sin margen
+2026-10,Ever Ever Music Catalogue,5,1250,250,6.90,0,6.90,3624,28986
+2026-10,Ever Ever Music Catalogue,5,1250,250,6.90,5,-55.60,sin margen,sin margen
+2026-10,Ever Ever Music Catalogue,5,1250,250,6.90,10,-118.10,sin margen,sin margen
+2026-10,Ever Ever Music Catalogue,5,1250,250,6.90,20,-243.10,sin margen,sin margen
+2026-10,Ever Ever Music Catalogue,5,2000,400,11.04,0,11.04,3624,28986
+2026-10,Ever Ever Music Catalogue,5,2000,400,11.04,5,-88.96,sin margen,sin margen
+2026-10,Ever Ever Music Catalogue,5,2000,400,11.04,10,-188.96,sin margen,sin margen
+2026-10,Ever Ever Music Catalogue,5,2000,400,11.04,20,-388.96,sin margen,sin margen
+2026-10,Ever Ever Music Catalogue,15,1250,83,2.29,0,2.29,3624,28986
+2026-10,Ever Ever Music Catalogue,15,1250,83,2.29,5,-59.96,sin margen,sin margen
+2026-10,Ever Ever Music Catalogue,15,1250,83,2.29,10,-122.21,sin margen,sin margen
+2026-10,Ever Ever Music Catalogue,15,1250,83,2.29,20,-246.71,sin margen,sin margen
+2026-10,Ever Ever Music Catalogue,15,2000,133,3.67,0,3.67,3624,28986
+2026-10,Ever Ever Music Catalogue,15,2000,133,3.67,5,-96.08,sin margen,sin margen
+2026-10,Ever Ever Music Catalogue,15,2000,133,3.67,10,-195.83,sin margen,sin margen
+2026-10,Ever Ever Music Catalogue,15,2000,133,3.67,20,-395.33,sin margen,sin margen
+2026-10,Ever Ever Music Catalogue,30,1250,41,1.13,0,1.13,3624,28986
+2026-10,Ever Ever Music Catalogue,30,1250,41,1.13,5,-60.37,sin margen,sin margen
+2026-10,Ever Ever Music Catalogue,30,1250,41,1.13,10,-121.87,sin margen,sin margen
+2026-10,Ever Ever Music Catalogue,30,1250,41,1.13,20,-244.87,sin margen,sin margen
+2026-10,Ever Ever Music Catalogue,30,2000,66,1.82,0,1.82,3624,28986
+2026-10,Ever Ever Music Catalogue,30,2000,66,1.82,5,-97.18,sin margen,sin margen
+2026-10,Ever Ever Music Catalogue,30,2000,66,1.82,10,-196.18,sin margen,sin margen
+2026-10,Ever Ever Music Catalogue,30,2000,66,1.82,20,-394.18,sin margen,sin margen
+2026-10,Dynoro - Lithuania HQ Catalogue,5,1250,250,76.25,0,76.25,328,2623
+2026-10,Dynoro - Lithuania HQ Catalogue,5,1250,250,76.25,5,13.75,1819,14546
+2026-10,Dynoro - Lithuania HQ Catalogue,5,1250,250,76.25,10,-48.75,sin margen,sin margen
+2026-10,Dynoro - Lithuania HQ Catalogue,5,1250,250,76.25,20,-173.75,sin margen,sin margen
+2026-10,Dynoro - Lithuania HQ Catalogue,5,2000,400,122.00,0,122.00,328,2623
+2026-10,Dynoro - Lithuania HQ Catalogue,5,2000,400,122.00,5,22.00,1819,14546
+2026-10,Dynoro - Lithuania HQ Catalogue,5,2000,400,122.00,10,-78.00,sin margen,sin margen
+2026-10,Dynoro - Lithuania HQ Catalogue,5,2000,400,122.00,20,-278.00,sin margen,sin margen
+2026-10,Dynoro - Lithuania HQ Catalogue,15,1250,83,25.20,0,25.20,330,2636
+2026-10,Dynoro - Lithuania HQ Catalogue,15,1250,83,25.20,5,-37.05,sin margen,sin margen
+2026-10,Dynoro - Lithuania HQ Catalogue,15,1250,83,25.20,10,-99.30,sin margen,sin margen
+2026-10,Dynoro - Lithuania HQ Catalogue,15,1250,83,25.20,20,-223.80,sin margen,sin margen
+2026-10,Dynoro - Lithuania HQ Catalogue,15,2000,133,40.38,0,40.38,330,2636
+2026-10,Dynoro - Lithuania HQ Catalogue,15,2000,133,40.38,5,-59.37,sin margen,sin margen
+2026-10,Dynoro - Lithuania HQ Catalogue,15,2000,133,40.38,10,-159.12,sin margen,sin margen
+2026-10,Dynoro - Lithuania HQ Catalogue,15,2000,133,40.38,20,-358.62,sin margen,sin margen
+2026-10,Dynoro - Lithuania HQ Catalogue,30,1250,41,12.45,0,12.45,330,2636
+2026-10,Dynoro - Lithuania HQ Catalogue,30,1250,41,12.45,5,-49.05,sin margen,sin margen
+2026-10,Dynoro - Lithuania HQ Catalogue,30,1250,41,12.45,10,-110.55,sin margen,sin margen
+2026-10,Dynoro - Lithuania HQ Catalogue,30,1250,41,12.45,20,-233.55,sin margen,sin margen
+2026-10,Dynoro - Lithuania HQ Catalogue,30,2000,66,20.04,0,20.04,330,2636
+2026-10,Dynoro - Lithuania HQ Catalogue,30,2000,66,20.04,5,-78.96,sin margen,sin margen
+2026-10,Dynoro - Lithuania HQ Catalogue,30,2000,66,20.04,10,-177.96,sin margen,sin margen
+2026-10,Dynoro - Lithuania HQ Catalogue,30,2000,66,20.04,20,-375.96,sin margen,sin margen
+2026-10,Lucky Luke - Lithuania HQ Catalogue,5,1250,250,39.10,0,39.10,640,5116
+2026-10,Lucky Luke - Lithuania HQ Catalogue,5,1250,250,39.10,5,-23.40,sin margen,sin margen
+2026-10,Lucky Luke - Lithuania HQ Catalogue,5,1250,250,39.10,10,-85.90,sin margen,sin margen
+2026-10,Lucky Luke - Lithuania HQ Catalogue,5,1250,250,39.10,20,-210.90,sin margen,sin margen
+2026-10,Lucky Luke - Lithuania HQ Catalogue,5,2000,400,62.56,0,62.56,640,5116
+2026-10,Lucky Luke - Lithuania HQ Catalogue,5,2000,400,62.56,5,-37.44,sin margen,sin margen
+2026-10,Lucky Luke - Lithuania HQ Catalogue,5,2000,400,62.56,10,-137.44,sin margen,sin margen
+2026-10,Lucky Luke - Lithuania HQ Catalogue,5,2000,400,62.56,20,-337.44,sin margen,sin margen
+2026-10,Lucky Luke - Lithuania HQ Catalogue,15,1250,83,12.98,0,12.98,640,5116
+2026-10,Lucky Luke - Lithuania HQ Catalogue,15,1250,83,12.98,5,-49.27,sin margen,sin margen
+2026-10,Lucky Luke - Lithuania HQ Catalogue,15,1250,83,12.98,10,-111.52,sin margen,sin margen
+2026-10,Lucky Luke - Lithuania HQ Catalogue,15,1250,83,12.98,20,-236.02,sin margen,sin margen
+2026-10,Lucky Luke - Lithuania HQ Catalogue,15,2000,133,20.80,0,20.80,640,5116
+2026-10,Lucky Luke - Lithuania HQ Catalogue,15,2000,133,20.80,5,-78.95,sin margen,sin margen
+2026-10,Lucky Luke - Lithuania HQ Catalogue,15,2000,133,20.80,10,-178.70,sin margen,sin margen
+2026-10,Lucky Luke - Lithuania HQ Catalogue,15,2000,133,20.80,20,-378.20,sin margen,sin margen
+2026-10,Lucky Luke - Lithuania HQ Catalogue,30,1250,41,6.41,0,6.41,640,5116
+2026-10,Lucky Luke - Lithuania HQ Catalogue,30,1250,41,6.41,5,-55.09,sin margen,sin margen
+2026-10,Lucky Luke - Lithuania HQ Catalogue,30,1250,41,6.41,10,-116.59,sin margen,sin margen
+2026-10,Lucky Luke - Lithuania HQ Catalogue,30,1250,41,6.41,20,-239.59,sin margen,sin margen
+2026-10,Lucky Luke - Lithuania HQ Catalogue,30,2000,66,10.32,0,10.32,640,5116
+2026-10,Lucky Luke - Lithuania HQ Catalogue,30,2000,66,10.32,5,-88.68,sin margen,sin margen
+2026-10,Lucky Luke - Lithuania HQ Catalogue,30,2000,66,10.32,10,-187.68,sin margen,sin margen
+2026-10,Lucky Luke - Lithuania HQ Catalogue,30,2000,66,10.32,20,-385.68,sin margen,sin margen
+2026-10,Dieter Kranenburg Catalogue,5,1250,250,136.25,0,136.25,184,1468
+2026-10,Dieter Kranenburg Catalogue,5,1250,250,136.25,5,73.75,339,2712
+2026-10,Dieter Kranenburg Catalogue,5,1250,250,136.25,10,11.25,2223,17778
+2026-10,Dieter Kranenburg Catalogue,5,1250,250,136.25,20,-113.75,sin margen,sin margen
+2026-10,Dieter Kranenburg Catalogue,5,2000,400,218.00,0,218.00,184,1468
+2026-10,Dieter Kranenburg Catalogue,5,2000,400,218.00,5,118.00,339,2712
+2026-10,Dieter Kranenburg Catalogue,5,2000,400,218.00,10,18.00,2223,17778
+2026-10,Dieter Kranenburg Catalogue,5,2000,400,218.00,20,-182.00,sin margen,sin margen
+2026-10,Dieter Kranenburg Catalogue,15,1250,83,43.53,0,43.53,191,1526
+2026-10,Dieter Kranenburg Catalogue,15,1250,83,43.53,5,-18.72,sin margen,sin margen
+2026-10,Dieter Kranenburg Catalogue,15,1250,83,43.53,10,-80.97,sin margen,sin margen
+2026-10,Dieter Kranenburg Catalogue,15,1250,83,43.53,20,-205.47,sin margen,sin margen
+2026-10,Dieter Kranenburg Catalogue,15,2000,133,69.75,0,69.75,191,1526
+2026-10,Dieter Kranenburg Catalogue,15,2000,133,69.75,5,-30.00,sin margen,sin margen
+2026-10,Dieter Kranenburg Catalogue,15,2000,133,69.75,10,-129.75,sin margen,sin margen
+2026-10,Dieter Kranenburg Catalogue,15,2000,133,69.75,20,-329.25,sin margen,sin margen
+2026-10,Dieter Kranenburg Catalogue,30,1250,41,21.50,0,21.50,191,1526
+2026-10,Dieter Kranenburg Catalogue,30,1250,41,21.50,5,-40.00,sin margen,sin margen
+2026-10,Dieter Kranenburg Catalogue,30,1250,41,21.50,10,-101.50,sin margen,sin margen
+2026-10,Dieter Kranenburg Catalogue,30,1250,41,21.50,20,-224.50,sin margen,sin margen
+2026-10,Dieter Kranenburg Catalogue,30,2000,66,34.61,0,34.61,191,1526
+2026-10,Dieter Kranenburg Catalogue,30,2000,66,34.61,5,-64.39,sin margen,sin margen
+2026-10,Dieter Kranenburg Catalogue,30,2000,66,34.61,10,-163.39,sin margen,sin margen
+2026-10,Dieter Kranenburg Catalogue,30,2000,66,34.61,20,-361.39,sin margen,sin margen
+2026-10,IRMA Records Publishing Catalogue,5,1250,250,25.30,0,25.30,989,7906
+2026-10,IRMA Records Publishing Catalogue,5,1250,250,25.30,5,-37.20,sin margen,sin margen
+2026-10,IRMA Records Publishing Catalogue,5,1250,250,25.30,10,-99.70,sin margen,sin margen
+2026-10,IRMA Records Publishing Catalogue,5,1250,250,25.30,20,-224.70,sin margen,sin margen
+2026-10,IRMA Records Publishing Catalogue,5,2000,400,40.48,0,40.48,989,7906
+2026-10,IRMA Records Publishing Catalogue,5,2000,400,40.48,5,-59.52,sin margen,sin margen
+2026-10,IRMA Records Publishing Catalogue,5,2000,400,40.48,10,-159.52,sin margen,sin margen
+2026-10,IRMA Records Publishing Catalogue,5,2000,400,40.48,20,-359.52,sin margen,sin margen
+2026-10,IRMA Records Publishing Catalogue,15,1250,83,8.40,0,8.40,989,7906
+2026-10,IRMA Records Publishing Catalogue,15,1250,83,8.40,5,-53.85,sin margen,sin margen
+2026-10,IRMA Records Publishing Catalogue,15,1250,83,8.40,10,-116.10,sin margen,sin margen
+2026-10,IRMA Records Publishing Catalogue,15,1250,83,8.40,20,-240.60,sin margen,sin margen
+2026-10,IRMA Records Publishing Catalogue,15,2000,133,13.46,0,13.46,989,7906
+2026-10,IRMA Records Publishing Catalogue,15,2000,133,13.46,5,-86.29,sin margen,sin margen
+2026-10,IRMA Records Publishing Catalogue,15,2000,133,13.46,10,-186.04,sin margen,sin margen
+2026-10,IRMA Records Publishing Catalogue,15,2000,133,13.46,20,-385.54,sin margen,sin margen
+2026-10,IRMA Records Publishing Catalogue,30,1250,41,4.15,0,4.15,989,7906
+2026-10,IRMA Records Publishing Catalogue,30,1250,41,4.15,5,-57.35,sin margen,sin margen
+2026-10,IRMA Records Publishing Catalogue,30,1250,41,4.15,10,-118.85,sin margen,sin margen
+2026-10,IRMA Records Publishing Catalogue,30,1250,41,4.15,20,-241.85,sin margen,sin margen
+2026-10,IRMA Records Publishing Catalogue,30,2000,66,6.68,0,6.68,989,7906
+2026-10,IRMA Records Publishing Catalogue,30,2000,66,6.68,5,-92.32,sin margen,sin margen
+2026-10,IRMA Records Publishing Catalogue,30,2000,66,6.68,10,-191.32,sin margen,sin margen
+2026-10,IRMA Records Publishing Catalogue,30,2000,66,6.68,20,-389.32,sin margen,sin margen
+2026-10,Gaullin Catalogue,5,1250,250,251.25,0,251.25,100,797
+2026-10,Gaullin Catalogue,5,1250,250,251.25,5,188.75,133,1060
+2026-10,Gaullin Catalogue,5,1250,250,251.25,10,126.25,199,1585
+2026-10,Gaullin Catalogue,5,1250,250,251.25,20,1.25,20000,160000
+2026-10,Gaullin Catalogue,5,2000,400,402.00,0,402.00,100,797
+2026-10,Gaullin Catalogue,5,2000,400,402.00,5,302.00,133,1060
+2026-10,Gaullin Catalogue,5,2000,400,402.00,10,202.00,199,1585
+2026-10,Gaullin Catalogue,5,2000,400,402.00,20,2.00,20000,160000
+2026-10,Gaullin Catalogue,15,1250,83,79.26,0,79.26,105,838
+2026-10,Gaullin Catalogue,15,1250,83,79.26,5,17.02,488,3903
+2026-10,Gaullin Catalogue,15,1250,83,79.26,10,-45.24,sin margen,sin margen
+2026-10,Gaullin Catalogue,15,1250,83,79.26,20,-169.74,sin margen,sin margen
+2026-10,Gaullin Catalogue,15,2000,133,127.02,0,127.02,105,838
+2026-10,Gaullin Catalogue,15,2000,133,127.02,5,27.26,488,3903
+2026-10,Gaullin Catalogue,15,2000,133,127.02,10,-72.48,sin margen,sin margen
+2026-10,Gaullin Catalogue,15,2000,133,127.02,20,-271.98,sin margen,sin margen
+2026-10,Gaullin Catalogue,30,1250,41,38.85,0,38.85,106,845
+2026-10,Gaullin Catalogue,30,1250,41,38.85,5,-22.65,sin margen,sin margen
+2026-10,Gaullin Catalogue,30,1250,41,38.85,10,-84.15,sin margen,sin margen
+2026-10,Gaullin Catalogue,30,1250,41,38.85,20,-207.15,sin margen,sin margen
+2026-10,Gaullin Catalogue,30,2000,66,62.54,0,62.54,106,845
+2026-10,Gaullin Catalogue,30,2000,66,62.54,5,-36.46,sin margen,sin margen
+2026-10,Gaullin Catalogue,30,2000,66,62.54,10,-135.46,sin margen,sin margen
+2026-10,Gaullin Catalogue,30,2000,66,62.54,20,-333.46,sin margen,sin margen
+2026-10,MRI Selection Catalogue,5,1250,250,113.75,0,113.75,220,1759
+2026-10,MRI Selection Catalogue,5,1250,250,113.75,5,51.25,488,3903
+2026-10,MRI Selection Catalogue,5,1250,250,113.75,10,-11.25,sin margen,sin margen
+2026-10,MRI Selection Catalogue,5,1250,250,113.75,20,-136.25,sin margen,sin margen
+2026-10,MRI Selection Catalogue,5,2000,400,182.00,0,182.00,220,1759
+2026-10,MRI Selection Catalogue,5,2000,400,182.00,5,82.00,488,3903
+2026-10,MRI Selection Catalogue,5,2000,400,182.00,10,-18.00,sin margen,sin margen
+2026-10,MRI Selection Catalogue,5,2000,400,182.00,20,-218.00,sin margen,sin margen
+2026-10,MRI Selection Catalogue,15,1250,83,36.65,0,36.65,227,1812
+2026-10,MRI Selection Catalogue,15,1250,83,36.65,5,-25.60,sin margen,sin margen
+2026-10,MRI Selection Catalogue,15,1250,83,36.65,10,-87.85,sin margen,sin margen
+2026-10,MRI Selection Catalogue,15,1250,83,36.65,20,-212.35,sin margen,sin margen
+2026-10,MRI Selection Catalogue,15,2000,133,58.73,0,58.73,227,1812
+2026-10,MRI Selection Catalogue,15,2000,133,58.73,5,-41.02,sin margen,sin margen
+2026-10,MRI Selection Catalogue,15,2000,133,58.73,10,-140.77,sin margen,sin margen
+2026-10,MRI Selection Catalogue,15,2000,133,58.73,20,-340.27,sin margen,sin margen
+2026-10,MRI Selection Catalogue,30,1250,41,18.11,0,18.11,227,1812
+2026-10,MRI Selection Catalogue,30,1250,41,18.11,5,-43.39,sin margen,sin margen
+2026-10,MRI Selection Catalogue,30,1250,41,18.11,10,-104.89,sin margen,sin margen
+2026-10,MRI Selection Catalogue,30,1250,41,18.11,20,-227.89,sin margen,sin margen
+2026-10,MRI Selection Catalogue,30,2000,66,29.15,0,29.15,227,1812
+2026-10,MRI Selection Catalogue,30,2000,66,29.15,5,-69.85,sin margen,sin margen
+2026-10,MRI Selection Catalogue,30,2000,66,29.15,10,-168.85,sin margen,sin margen
+2026-10,MRI Selection Catalogue,30,2000,66,29.15,20,-366.85,sin margen,sin margen
+2026-10,"MRI Gospel, Funk and R&B Catalogue",5,1250,250,106.25,0,106.25,236,1883
+2026-10,"MRI Gospel, Funk and R&B Catalogue",5,1250,250,106.25,5,43.75,572,4572
+2026-10,"MRI Gospel, Funk and R&B Catalogue",5,1250,250,106.25,10,-18.75,sin margen,sin margen
+2026-10,"MRI Gospel, Funk and R&B Catalogue",5,1250,250,106.25,20,-143.75,sin margen,sin margen
+2026-10,"MRI Gospel, Funk and R&B Catalogue",5,2000,400,170.00,0,170.00,236,1883
+2026-10,"MRI Gospel, Funk and R&B Catalogue",5,2000,400,170.00,5,70.00,572,4572
+2026-10,"MRI Gospel, Funk and R&B Catalogue",5,2000,400,170.00,10,-30.00,sin margen,sin margen
+2026-10,"MRI Gospel, Funk and R&B Catalogue",5,2000,400,170.00,20,-230.00,sin margen,sin margen
+2026-10,"MRI Gospel, Funk and R&B Catalogue",15,1250,83,34.36,0,34.36,242,1933
+2026-10,"MRI Gospel, Funk and R&B Catalogue",15,1250,83,34.36,5,-27.89,sin margen,sin margen
+2026-10,"MRI Gospel, Funk and R&B Catalogue",15,1250,83,34.36,10,-90.14,sin margen,sin margen
+2026-10,"MRI Gospel, Funk and R&B Catalogue",15,1250,83,34.36,20,-214.64,sin margen,sin margen
+2026-10,"MRI Gospel, Funk and R&B Catalogue",15,2000,133,55.06,0,55.06,242,1933
+2026-10,"MRI Gospel, Funk and R&B Catalogue",15,2000,133,55.06,5,-44.69,sin margen,sin margen
+2026-10,"MRI Gospel, Funk and R&B Catalogue",15,2000,133,55.06,10,-144.44,sin margen,sin margen
+2026-10,"MRI Gospel, Funk and R&B Catalogue",15,2000,133,55.06,20,-343.94,sin margen,sin margen
+2026-10,"MRI Gospel, Funk and R&B Catalogue",30,1250,41,16.97,0,16.97,242,1933
+2026-10,"MRI Gospel, Funk and R&B Catalogue",30,1250,41,16.97,5,-44.53,sin margen,sin margen
+2026-10,"MRI Gospel, Funk and R&B Catalogue",30,1250,41,16.97,10,-106.03,sin margen,sin margen
+2026-10,"MRI Gospel, Funk and R&B Catalogue",30,1250,41,16.97,20,-229.03,sin margen,sin margen
+2026-10,"MRI Gospel, Funk and R&B Catalogue",30,2000,66,27.32,0,27.32,242,1933
+2026-10,"MRI Gospel, Funk and R&B Catalogue",30,2000,66,27.32,5,-71.68,sin margen,sin margen
+2026-10,"MRI Gospel, Funk and R&B Catalogue",30,2000,66,27.32,10,-170.68,sin margen,sin margen
+2026-10,"MRI Gospel, Funk and R&B Catalogue",30,2000,66,27.32,20,-368.68,sin margen,sin margen
+2026-10,Cadillac Records Soundtrack,5,1250,250,268.75,0,268.75,94,745
+2026-10,Cadillac Records Soundtrack,5,1250,250,268.75,5,206.25,122,970
+2026-10,Cadillac Records Soundtrack,5,1250,250,268.75,10,143.75,174,1392
+2026-10,Cadillac Records Soundtrack,5,1250,250,268.75,20,18.75,1334,10667
+2026-10,Cadillac Records Soundtrack,5,2000,400,430.00,0,430.00,94,745
+2026-10,Cadillac Records Soundtrack,5,2000,400,430.00,5,330.00,122,970
+2026-10,Cadillac Records Soundtrack,5,2000,400,430.00,10,230.00,174,1392
+2026-10,Cadillac Records Soundtrack,5,2000,400,430.00,20,30.00,1334,10667
+2026-10,Cadillac Records Soundtrack,15,1250,83,85.08,0,85.08,98,781
+2026-10,Cadillac Records Soundtrack,15,1250,83,85.08,5,22.82,364,2910
+2026-10,Cadillac Records Soundtrack,15,1250,83,85.08,10,-39.42,sin margen,sin margen
+2026-10,Cadillac Records Soundtrack,15,1250,83,85.08,20,-163.92,sin margen,sin margen
+2026-10,Cadillac Records Soundtrack,15,2000,133,136.32,0,136.32,98,781
+2026-10,Cadillac Records Soundtrack,15,2000,133,136.32,5,36.58,364,2910
+2026-10,Cadillac Records Soundtrack,15,2000,133,136.32,10,-63.18,sin margen,sin margen
+2026-10,Cadillac Records Soundtrack,15,2000,133,136.32,20,-262.68,sin margen,sin margen
+2026-10,Cadillac Records Soundtrack,30,1250,41,41.49,0,41.49,99,791
+2026-10,Cadillac Records Soundtrack,30,1250,41,41.49,5,-20.01,sin margen,sin margen
+2026-10,Cadillac Records Soundtrack,30,1250,41,41.49,10,-81.51,sin margen,sin margen
+2026-10,Cadillac Records Soundtrack,30,1250,41,41.49,20,-204.51,sin margen,sin margen
+2026-10,Cadillac Records Soundtrack,30,2000,66,66.79,0,66.79,99,791
+2026-10,Cadillac Records Soundtrack,30,2000,66,66.79,5,-32.21,sin margen,sin margen
+2026-10,Cadillac Records Soundtrack,30,2000,66,66.79,10,-131.21,sin margen,sin margen
+2026-10,Cadillac Records Soundtrack,30,2000,66,66.79,20,-329.21,sin margen,sin margen
+2026-10,Gia Koka Catalogue,5,1250,250,108.75,0,108.75,230,1840
+2026-10,Gia Koka Catalogue,5,1250,250,108.75,5,46.25,541,4325
+2026-10,Gia Koka Catalogue,5,1250,250,108.75,10,-16.25,sin margen,sin margen
+2026-10,Gia Koka Catalogue,5,1250,250,108.75,20,-141.25,sin margen,sin margen
+2026-10,Gia Koka Catalogue,5,2000,400,174.00,0,174.00,230,1840
+2026-10,Gia Koka Catalogue,5,2000,400,174.00,5,74.00,541,4325
+2026-10,Gia Koka Catalogue,5,2000,400,174.00,10,-26.00,sin margen,sin margen
+2026-10,Gia Koka Catalogue,5,2000,400,174.00,20,-226.00,sin margen,sin margen
+2026-10,Gia Koka Catalogue,15,1250,83,35.13,0,35.13,237,1891
+2026-10,Gia Koka Catalogue,15,1250,83,35.13,5,-27.12,sin margen,sin margen
+2026-10,Gia Koka Catalogue,15,1250,83,35.13,10,-89.37,sin margen,sin margen
+2026-10,Gia Koka Catalogue,15,1250,83,35.13,20,-213.87,sin margen,sin margen
+2026-10,Gia Koka Catalogue,15,2000,133,56.29,0,56.29,237,1891
+2026-10,Gia Koka Catalogue,15,2000,133,56.29,5,-43.46,sin margen,sin margen
+2026-10,Gia Koka Catalogue,15,2000,133,56.29,10,-143.21,sin margen,sin margen
+2026-10,Gia Koka Catalogue,15,2000,133,56.29,20,-342.71,sin margen,sin margen
+2026-10,Gia Koka Catalogue,30,1250,41,17.35,0,17.35,237,1891
+2026-10,Gia Koka Catalogue,30,1250,41,17.35,5,-44.15,sin margen,sin margen
+2026-10,Gia Koka Catalogue,30,1250,41,17.35,10,-105.65,sin margen,sin margen
+2026-10,Gia Koka Catalogue,30,1250,41,17.35,20,-228.65,sin margen,sin margen
+2026-10,Gia Koka Catalogue,30,2000,66,27.93,0,27.93,237,1891
+2026-10,Gia Koka Catalogue,30,2000,66,27.93,5,-71.07,sin margen,sin margen
+2026-10,Gia Koka Catalogue,30,2000,66,27.93,10,-170.07,sin margen,sin margen
+2026-10,Gia Koka Catalogue,30,2000,66,27.93,20,-368.07,sin margen,sin margen
+2026-10,Zero Assoluto Catalogue,5,1250,250,34.50,0,34.50,725,5798
+2026-10,Zero Assoluto Catalogue,5,1250,250,34.50,5,-28.00,sin margen,sin margen
+2026-10,Zero Assoluto Catalogue,5,1250,250,34.50,10,-90.50,sin margen,sin margen
+2026-10,Zero Assoluto Catalogue,5,1250,250,34.50,20,-215.50,sin margen,sin margen
+2026-10,Zero Assoluto Catalogue,5,2000,400,55.20,0,55.20,725,5798
+2026-10,Zero Assoluto Catalogue,5,2000,400,55.20,5,-44.80,sin margen,sin margen
+2026-10,Zero Assoluto Catalogue,5,2000,400,55.20,10,-144.80,sin margen,sin margen
+2026-10,Zero Assoluto Catalogue,5,2000,400,55.20,20,-344.80,sin margen,sin margen
+2026-10,Zero Assoluto Catalogue,15,1250,83,11.45,0,11.45,725,5798
+2026-10,Zero Assoluto Catalogue,15,1250,83,11.45,5,-50.80,sin margen,sin margen
+2026-10,Zero Assoluto Catalogue,15,1250,83,11.45,10,-113.05,sin margen,sin margen
+2026-10,Zero Assoluto Catalogue,15,1250,83,11.45,20,-237.55,sin margen,sin margen
+2026-10,Zero Assoluto Catalogue,15,2000,133,18.35,0,18.35,725,5798
+2026-10,Zero Assoluto Catalogue,15,2000,133,18.35,5,-81.40,sin margen,sin margen
+2026-10,Zero Assoluto Catalogue,15,2000,133,18.35,10,-181.15,sin margen,sin margen
+2026-10,Zero Assoluto Catalogue,15,2000,133,18.35,20,-380.65,sin margen,sin margen
+2026-10,Zero Assoluto Catalogue,30,1250,41,5.66,0,5.66,725,5798
+2026-10,Zero Assoluto Catalogue,30,1250,41,5.66,5,-55.84,sin margen,sin margen
+2026-10,Zero Assoluto Catalogue,30,1250,41,5.66,10,-117.34,sin margen,sin margen
+2026-10,Zero Assoluto Catalogue,30,1250,41,5.66,20,-240.34,sin margen,sin margen
+2026-10,Zero Assoluto Catalogue,30,2000,66,9.11,0,9.11,725,5798
+2026-10,Zero Assoluto Catalogue,30,2000,66,9.11,5,-89.89,sin margen,sin margen
+2026-10,Zero Assoluto Catalogue,30,2000,66,9.11,10,-188.89,sin margen,sin margen
+2026-10,Zero Assoluto Catalogue,30,2000,66,9.11,20,-386.89,sin margen,sin margen
