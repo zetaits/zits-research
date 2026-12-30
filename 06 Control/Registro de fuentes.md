@@ -3,6 +3,11 @@
 
 | Fuente y corte | Utilidad | Límite y enlace local |
 |---|---|---|
+| [FAQ Avenza](https://store.avenza.com/pages/avenza-map-store-publisher-faq) · 30-12-2026 | Admisión de mapas y editores | [[ConsultasAvenza.txt]] · sin calendario de reapertura |
+| [AWS](https://docs.aws.amazon.com/marketplace/latest/userguide/listing-fees.html) · 30-12-2026 | Tarifa por modalidad pública | [[ConsultasAMI.txt]] · horas reales ND |
+| [Unity](https://unity.com/legal/provider) · 30-12-2026 | Liquidación, disputas y soporte | [[ConsultasUnity.txt]] · sin historial bancario |
+| [Open Collective](https://opencollective.com/thanks-dev) · 30-12-2026 | Débitos por destinatario | [[LibroThanks.csv]] · solo esta vía |
+| [Python Software Foundation](https://mail.python.org/archives/list/pypa-committers%40python.org/thread/VVXJOZEMH72OWXNAUIIPVKTXD2YDZJFJ/) · 14-12-2026 | Notificación de fin del programa | [[FuentesDistribución.txt]] · solo Lifter |
 | [Acuerdo Atlassian](https://www.atlassian.com/licensing/marketplace/partneragreement) · 30-12-2026 | Pagos y soporte | [[Instalaciones y ventas en Jira]] · separar sitios y licencias |
 | [DaaS público](https://docs.aws.amazon.com/marketplace/latest/userguide/daas-create-product.html) · 30-12-2026 | Compra autónoma y ofertas privadas | [[Cobros y continuidad en AWS]] · sin demanda atribuida |
 | [CrazyGames](https://docs.crazygames.com/payouts/) · 30-12-2026 | Umbrales de pago | [[Juegos web con reparto publicitario]] · plazo bancario sin medir |

@@ -2,6 +2,9 @@
 **30 de diciembre de 2026** · Ingresos digitales · Banca de 1.250–2.000 €
 
 > [!summary] Última decisión
+> [[Distribución y cobros recurrentes]] · Cerrar Avenza y Tidelift. AMI y Unity esperan evidencia de ventas. Explorar H33 y H34 sin gasto. Mantener [[Control de licencias DaaS]]. Ninguna de 68 fichas acredita todos los filtros.
+
+> [!info] Decisión anterior del 30 de diciembre
 > [[Canales con demanda propia]] · Seguir explorando H28 y H29. Reservar [[Control de licencias DaaS]] para comprobar ventas y renovaciones en AWS. Sin desarrollo ni capital comprometido. Ninguna de 63 fichas supera aún todos los filtros.
 
 > [!info] Decisión anterior del 30 de diciembre
@@ -54,6 +57,7 @@ Gestión desde el ordenador, sin captar clientes ni manipular mercancía. Se adm
 - [[ZitsKeepers - Cartera de protocolos]] · [[Liquity V2]], [[Compound III]] y seis protocolos adicionales. En pausa.
 
 ## Historial de decisiones
+- 30-12-2026 · [[Distribución y cobros recurrentes]]
 - 30-12-2026 · [[Canales con demanda propia]]
 - 30-12-2026 · [[Explorar o profundizar]]
 - 29-12-2026 · [[Amazon FBA y ventaja competitiva]]

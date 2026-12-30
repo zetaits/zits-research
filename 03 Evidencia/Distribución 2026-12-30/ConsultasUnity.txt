@@ -1,0 +1,75 @@
+H30 · Unity Asset Store · 30-12-2026 · España
+Corte manual de documentación, catálogo y declaraciones públicas. Sin altas, gasto, contactos, desarrollo, automatización, pruebas activas ni cobros propios. USD salvo indicación distinta. Muestra dirigida de herramientas de edición y, por separado, testimonios de software próximo para contrastar cobro y promociones. No es una muestra aleatoria. Sin serie mensual desglosada recuperable. No repartir los totales en meses ficticios.
+
+HERRAMIENTAS
+https://assetstore.unity.com/packages/tools/modeling/thick-sprite-mesh-295851
+Thick Sprite Mesh. Extensión a 10 USD por puesto antes de impuestos, fecha de versión 02-06-2025. Añade volumen a sprites.
+https://medium.com/@zzxiang/i-stopped-trading-and-started-creating-my-2025-side-hustle-report-eae54f0ce647
+Zhixiang Zhu, 08-01-2026. Lanzado a finales de 2024. En 2025 declara 38 copias y 292,53 USD de beneficio, principalmente Unity pero también itch.io y BOOTH. Varias mejoras por consultas. Cada actualización requiere pruebas en dos versiones y tres sistemas de renderizado, seis configuraciones. Las 567,5 horas incluyen otras actividades, no se imputan.
+https://medium.com/@zzxiang/the-reality-of-passive-income-from-my-first-software-product-b36cbdef70ff
+Mismo autor, 24-05-2026. Enero a mayo parcial, 15 copias y aproximadamente 90 USD en todos los canales. En Unity, su pie de gráfico indica 120 USD en ventas y 84 USD tras el 70 %. No sumar estos 84 a los 90. El autor considera la demanda casi orgánica y menciona publicaciones en Medium. Afirma que seguía vendiendo al menos una o dos copias por mes, sin aislar el canal. Sin liquidaciones. Extractos indexados de los dos informes. La apertura directa de Medium fue limitada y no se pudieron reconstruir barras mensuales. El dato de ventas se refiere a los textos del autor.
+Escenario de cambio 0,90 EUR/USD y 3 % por conversión de saldo, factor 0,873. Media 2025 en todos los canales 292,53 × 0,873 / 12 = 21,28 EUR. Unity enero a mayo 84 × 0,873 = 73,33 EUR en total, 14,67 EUR por periodo al dividir entre cinco incluyendo el mes parcial. No aplicar el 70 % dos veces. Aun concentrando todo el importe de esos cinco periodos en uno, ninguno aportaría 100 EUR de esas ventas a ese cambio. No se conocen gastos del autor ni su conversión real.
+
+https://www.reddit.com/r/Unity3D/comments/1khnki3/has_anyone_here_built_and_sold_custom_unity_tools/
+https://assetstore.unity.com/packages/tools/level-design/tremble-map-importer-277805
+https://github.com/radiatoryang/scopa
+https://github.com/radiatoryang/scopa/blob/main/Documentation~/Index.md
+javawag declara unas 8 ventas al mes de Tremble a 10 USD con meses de 6 a 12 y promoción propia en Discord. Usuarios piden más videotutoriales. Sin periodo exacto, fecha de consulta indicada arriba. La ficha de Tiny Goose anuncia importación de mapas .map, 9,20 EUR por puesto en la vista consultada, actualización 23-06-2026. Se usan 10 USD del testimonio, no el precio regional. Escenario a tarifa plena 36,67–73,33 EUR/mes, 48,89 a 8 licencias antes de fijos. Scopa (MIT) ya importa mapas, genera prefabs, gestiona colisiones y exporta definiciones para TrenchBroom. La mera importación tiene sustituto gratuito. Exigir un ahorro medido en configuraciones reales de materiales y prefabs antes de crear otro importador.
+En el mismo hilo CreepGin, autor de OneJS, considera habituales unas diez ventas mensuales y posibles picos a cien en grandes promociones. Es una apreciación sectorial sin historial ni precio efectivo. No imputar cien ventas regulares.
+
+COBRO Y PROMOCIÓN · CONTRASTES DE SOFTWARE AFÍN, NO VENTAS DE LAS DOS EXTENSIONES ANTERIORES
+https://zenn.dev/fig_codefactory/articles/b9cf6f2c4c7c7e
+https://note.com/huge_garlic3156/n/naf60ab680db0?hl=en
+Fig Code Factory, 20-12-2025, Japón. SelectableScroll (interfaz) 5 ventas en 8 meses y Simpleton (inyección de dependencias) 2 en 4. Si se toman los periodos declarados, al menos 3 y 2 sin ventas de cada producto respectivamente, sin asignar fechas ni sumarlos. Primer abono declarado a PayPal de 45,09 USD, convertido en 6.798 JPY y mantenido allí. No equivale a transferencia a banco español ni concilia las siete operaciones. Sin extracto verificado.
+https://www.reddit.com/r/Unity3D/comments/1uvaiov/my_launch_sale_ended_here_are_my_results_after_2/
+PrototoolsDev. Economy Engine, dos semanas, 20 USD menos 30 % = 14 USD. Declara 7 ventas y otras 8 entregas sin cobrar, promoción en redes, contactos directos, más de ocho meses de desarrollo y gasto no cuantificado en imágenes y promoción. A ese precio uniforme, 98 USD brutos y 59,89 EUR tras participación y cambio simulado, sin extrapolar. Fecha absoluta no visible, consulta 30-12-2026.
+
+REGLAS Y ESPAÑA
+https://assetstore.unity.com/publishing/publish-and-sell-assets
+https://docs.unity.com/en-us/asset-store/publishing/create-account
+https://assetstore.unity.com/publishing/submission-guidelines
+Sin tarifa de publicación. Alta con Unity ID y perfil de editor, web o portfolio profesional con contacto y soporte, revisión del paquete. No suponer cuotas recurrentes, ver 1.4.a sobre restricciones y suscripciones.
+https://unity.com/legal/provider
+https://docs.unity.com/en-us/engine/6000.3/manual/assets-and-media/asset-store/publishing/publishing/revenue/payouts
+Acuerdo actualizado 13-04-2026, apartados 4.3, 4.6.4 y 4.7. 70 % del precio efectivo sujeto a deducciones, gastos y tributos aplicables. Perfil de pago del propietario, doble factor y datos fiscales. USD, PayPal mensual o transferencia trimestral para saldos superiores a 250 USD, con gastos. Reembolsos automáticos en operaciones elegibles solicitados dentro de 14 días. El editor asume mantenimiento, soporte y reclamaciones. Disputas por menos de 50 USD pueden repercutirle el precio íntegro más gastos del procesador.
+https://kronnect.com/company/blog/kronnect-nominated-for-publisher-of-the-year-at-the-17th-unity-awards/
+Kronnect, 10-11-2025, El Puerto de Santa María. Precedente español de editor consolidado desde 2015. Sin prueba de acceso personal, ingresos o costes del nuevo editor.
+https://www.paypal.com/es/business/paypal-business-fees
+Convertir saldo de cuenta Business, 3 % sobre tipo base. Aplicar como aproximación multiplicativa en escenario español. No afirmar que sea el único coste ni aplicarlo a la transferencia directa.
+
+SENSIBILIDAD REPRODUCIBLE PARA 1.250 Y 2.000 EUR
+Margen parcial por puesto = precio efectivo en USD × 0,70 × 0,90 × 0,97. Ventas = techo((objetivo + fijos mensuales) / margen). Cambio supuesto y fijos hipotéticos de 30 EUR, sin impuestos personales, ingresos por reinversión, horas imputadas ni gastos adicionales de cobro, mantenimiento o negocio. La banca no crea demanda.
+Precio USD  EUR/puesto  Para 100/800 sin fijos  Con 30 EUR
+10          6,1110      17/131                 22/136
+ 7          4,2777      24/188                 31/195
+ 5          3,0555      33/262                 43/272
+Estrés desde máximo, no frecuencia observada. Si se carga íntegro el precio de 10 USD por disputa, 9 EUR por cargo a cambio supuesto antes de comisiones, 14 o 23 cargos simultáneos restan 126 o 207 EUR, más que 125 o 200. No confundir con pérdida desde antes de la venta ni duplicar reembolsos. A cero ventas y 30 EUR/mes, pérdida de 150 al mes cinco o 210 al siete. Saldo a la espera de abono no equivale a pérdida. Sin serie de patrimonio, recuperación, mantenimiento diario, horas de lanzamiento ni neto propio.
+Parar antes de construir otra utilidad genérica. Exigir dos autores comparables con seis meses desglosados, procedencia de demanda, promociones, abonos y tiempo de incidencias, y 100 EUR mensuales defendibles tras gastos fuera de estreno. Demostrar ventaja frente a sustitutos gratuitos. Sin sumar canales ni extrapolar ventas de campañas.
+
+CONSULTAS
+"Unity Asset Store" "editor tools" sales revenue "my" postmortem monthly income 2026 tools sold numbers
+"unity asset store" editor extension monthly sales "income report" copies results per month asset developer publisher
+"Unity Asset Store" sales numbers monthly breakdown yearly earnings tools income editor 2025 2026 sales report blog realistic sales developer
+site:unity.com/legal "Asset Store" provider agreement support payment 70% 2026 PayPal threshold
+site:support.unity.com asset store publisher payment payout Spain PayPal no minimum fees Wire transfer 2026
+site:assetstore.unity.com "OneJS" "Tremble" Trenchbroom price editor extensions Unity tools packages Javawag
+site:unity.com asset store publisher verification asset store guidelines tool support docs Unity editor version 2026
+"unity" "Tremble" TrenchBroom Javawag unity asset store tools price Unity free alternative github importer
+site:assetstore.unity.com "Thick Sprite Mesh" Zhixiang price Unity extension
+site:github.com unity Quake maps TrenchBroom Unity importer open source free .map TrenchBroom
+site:unity.com payout countries Spain Asset Store payout profile fees PayPal Spain Unity publisher
+site:paypal.com/es PayPal España tarifa conversión divisas pagos comerciales saldo recibir USD cuenta bancaria UE nacional euros 3%
+site:unity.com "Asset Store" publisher fees "free" support verification minimum price tools unity 2026 personal free $200000
+"Unity Asset Store" "January" "February" "monthly" sold sales editor tools breakdown income reports "asset" indie dev revenue history
+"Unity Asset Store" "zero sales" "tool" editor tool no sales after launch indie developer site:reddit.com
+"Unity Asset Store" "sales" zero "copies" editor extension monthly "0 sales" site:discussions.unity.com
+Unityアセットストア 売上 公開 エディタ拡張 販売 売上 1月 2月 3月 本 2025 アセットストア 月別 売上報告
+"Unity Asset Store" income revenue "months" tool "no sales" editor tooling developer releasing extension sales numbers site:medium.com OR site:reddit.com OR site:itch.io
+site:assetstore.unity.com/publishers "Spain" Editor Unity Tools based in Spain Unity Madrid Málaga Barcelona Tools publisher
+site:assetstore.unity.com "Simpleton" "SelectableScroll" fig code factory tools editor extension
+"Fig Code Factory" "Simpleton" Unity Asset Store SelectableScroll editor Unity エディタ拡張
+site:kronnect.com "Spain" assets Unity team publisher Spain Málaga About Us
+site:medium.com "2025" Zhixiang "Thick Sprite Mesh" "292.53" first plugin support updates Unity sales 2025 profit sales
+site:medium.com "Thick Sprite Mesh" "120" "84" Zhu sale 2026 Unity Mesh support Unity
+"Thick Sprite Mesh" Unity plugin monthly sales sales 2026 Zhixiang earnings 2026 "profit" after:2026-06-01
+site:github.com unity "extrude" sprite mesh Sprite extrusion free Unity pixel sprites mesh generation MIT sprite extruder

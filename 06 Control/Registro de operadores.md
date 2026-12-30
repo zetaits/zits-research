@@ -3,6 +3,11 @@
 
 | Caso | Periodo y hecho verificable | Límite | Evidencia |
 |---|---|---|---|
+| Map the Xperience y HokkaidoWilds | 2018–2025 parcial y 2023–24 · desglose de Avenza | Canales previos, gastos comunes | [[ConsultasAvenza.txt]] |
+| Ant Media, OvenMediaEngine y Wowza | 30-12-2026 · doce precios de cuatro productos | Sin horas cobradas | [[PreciosAMI.csv]] |
+| Zhixiang Zhu y Fig Code Factory | 2025–26 · ventas del primero y 45,09 USD declarados en PayPal por el segundo | Productos distintos, sin serie por mes | [[ConsultasUnity.txt]] |
+| Servo, urllib3 y Sentry | Dic 2025–nov 2026 · 10, 6 y 1 meses con aportaciones del pagador | Sin asignación personal | [[ProyectosThanks.csv]] |
+| Adam Johnson y Cucumber | 2023 y 2026 · 450 USD y más de 4.000 USD al mes declarados | Empresa y equipo bajo programa en cierre | [[FuentesDistribución.txt]] |
 | Going Stellar y LeanZero | Octubre 2026 · cuatro apps públicas cada uno, sin instalaciones externas declaradas en el primero y con pruebas propias en el segundo | Sin remesas verificadas | [[Instalaciones y ventas en Jira]] |
 | O-mega | Diciembre 2026 · ofrece un mes por 490 USD y venta directa paralela | Precio sin clientes observados | [[Cobros y continuidad en AWS]] |
 | Zayid Hasan | 28-11-2026 · 94,96 € declarados en 84.616 partidas | Sin comprobante bancario | [[CortesJuegos.csv]] |

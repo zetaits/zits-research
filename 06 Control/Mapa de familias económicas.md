@@ -4,6 +4,9 @@
 ## Cobertura y vías de entrada
 | Familia | Situación | Pregunta útil |
 |---|---|---|
+| Cartografía digital especializada | [[Mapas en Avenza]] | ¿Admite editores y mapas de España? |
+| Licencia por hora en infraestructura del comprador | [[Licencias AMI por hora]] | ¿Cuántas horas se cobran tras pruebas y descuentos? |
+| Financiación por adopción de dependencias | [[Aportaciones por dependencias en thanks.dev]] y [[Mantenimiento con Tidelift]] | ¿Qué recibe una persona y qué ocurre si cierra el programa? |
 | Comercio con operadores logísticos | [[Comercio con logística delegada]] · [[Amazon FBA mayorista]] · [[Lote de papelería y recompra]] · [[Ventas registradas de bloques]] | ¿Quién recibe la compra y las devoluciones sin intervención física? |
 | Abastecimiento B2B y recompra | [[Recompra por catálogo]] · CeX sin precio firme por volumen · [[Excedentes de automatización]] | ¿Hay precios firmes de compra y salida para el mismo lote? |
 | Producción bajo demanda | [[Impresión bajo demanda]] · demanda pendiente | ¿Hay catálogo con compradores existentes y demanda verificable sin crear audiencia? |
@@ -16,7 +19,7 @@
 | Servicios y microtareas | [[Microtareas y evaluación]], [[Software por suscripción]] | Mantener fuera si dependen de clientes propios o juicio diario |
 | Reventa sin movimiento de inventario | [[Cartas en custodia]] · [[Subastas de botellas en depósito]] | ¿Hay series económicas con reventa demostrada del mismo ejemplar? |
 | Licencias de contenido original | [[Licencias de ilustraciones]] y [[Licencias tipográficas]] | ¿Cuántas licencias genera un catálogo nuevo? |
-| Herramientas descargables | [[Generadores para Blender]] y [[Complementos de JetBrains]] | ¿Hay demanda sin cupones ni audiencia previa? |
+| Herramientas descargables | [[Generadores para Blender]], [[Complementos de JetBrains]] y [[Herramientas de edición en Unity]] | ¿Hay demanda sin cupones ni audiencia previa? |
 | Reparto publicitario del catálogo | [[Recompensas de Modrinth]] | ¿Qué cuota liberada llega a autores recientes? |
 | Mantenimiento de software abierto remunerado | [[Recompensas de software abierto]] · [[Encargos de interfaz en Expensify]] | ¿Qué parte del pago depende de aprobación discrecional y competencia? |
 | Compra de catálogos digitales | [[Compra de aplicaciones Android]] | ¿Sobreviven distribución y cobros al traspaso dentro del riesgo admisible? |

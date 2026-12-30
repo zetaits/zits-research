@@ -1,10 +1,11 @@
 # Experimentos activos
 [[Panel de investigación]] · [[00 Inicio]]
 
-**Corte del 30 de diciembre de 2026** · [[Canales con demanda propia]]. Sin mediciones en ejecución ni controles vencidos. Las capturas son puntuales y terminaron.
+**Corte del 30 de diciembre de 2026** · [[Distribución y cobros recurrentes]]. Sin mediciones en ejecución ni controles vencidos. Las capturas son puntuales y terminaron.
 
 | Prueba | Estado | Inicio y próximo control | Dato decisivo |
 |---|---|---|---|
+| [[Contraste de distribución]] | Captura cerrada | Libro de diciembre de 2025 a noviembre de 2026, sin revisión programada | 90 débitos a 38 cuentas, sin atribución personal |
 | [[Control de licencias DaaS]] | Propuesta sin iniciar | Manual el 01-03-2027 salvo datos anteriores | Dos proveedores con tres meses de ventas públicas y abonos |
 | [[Instalaciones y ventas en Jira]] | Captura cerrada | Sin control programado | 16 fichas, 14 contadores, sin liquidaciones verificables |
 | [[Seguimiento de generadores]] | Corte inicial cerrado, seguimiento propuesto | 29-12-2026 · revisión manual propuesta 28-01-2027 | [[Autores y atribución]] · exigir origen, precio y horas, sin inferir por ausencia de afiliados |

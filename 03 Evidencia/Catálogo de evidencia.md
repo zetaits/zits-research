@@ -1,6 +1,12 @@
 # Catálogo de evidencia
 [[00 Inicio]] · [[Liquity - Auditoria del operador]]
 
+## Distribución y cobros recurrentes · 30-12-2026
+[[Distribución y cobros recurrentes]] · [[Contraste de distribución]] · Desde `Distribución 2026-12-30` ejecutar `python MedirDistribución.py` sin red. [[MedirDistribución.py]] verifica los precios y genera [[UmbralesDistribución.csv]] y [[ProyectosThanks.csv]].
+
+- [[ConsultasAvenza.txt]] · [[ConsultasAMI.txt]] · [[PreciosAMI.csv]] · [[ConsultasUnity.txt]] · [[FuentesDistribución.txt]].
+- [[LibroThanks.csv]] · [[ConsultaThanks.ps1]] permite repetir el corte con red en PowerShell 7.6. Escribe una captura aparte sin sustituir el original. Si cambia el número de filas, revisar la ventana y la paginación antes de recalcular.
+
 ## Canales con demanda propia · 30-12-2026
 [[Canales con demanda propia]] · Desde `Canales 2026-12-30` ejecutar `python ContrasteCanales.py` sin red. [[ContrasteCanales.py]] genera [[EscalaCanales.csv]] y [[CajaDatos.csv]] con hipótesis separadas por canal. [[CriteriosCanales.txt]] guarda consultas adicionales, fuentes y limitaciones.
 

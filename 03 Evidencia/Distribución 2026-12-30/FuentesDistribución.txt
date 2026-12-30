@@ -1,0 +1,51 @@
+30-12-2026 · Complemento de ConsultasAvenza.txt, ConsultasAMI.txt y ConsultasUnity.txt
+Consultas de contraste
+site:store.avenza.com Spain mapa España senderismo Madrid Pirineos gratis CNIG Avenza España pdf
+site:ign.es mapas datos abiertos licencia CC BY 4.0 uso comercial mapas IGN CNIG España productos derivados
+site:medium.com "Thick Sprite Mesh" "120" "84" Zhu sale 2026 Unity Mesh support Unity
+thanks.dev "received" earnings per month open source maintainer payout distribution $ github sponsors dependency monthly thanks.dev 2026
+site:opencollective.com "thanks.dev" account transaction payouts thanks.dev funding contributor open collective
+"thanks.dev" "dependencies" "Canonical" 10,000 donations open source monthly thanks dev
+site:thanks.dev payout threshold 2026 earnings $ GitHub fees minimum Open Collective how to claim
+site:graphql-docs-v2.opencollective.com transactions account dateFrom amount netAmount source graphql v2 public api OpenCollective
+site:opencollective.com/sentry "THANKS.DEV" "27,000" thanks dev refund sentry
+Tidelift maintainer income how much monthly blog "my" payment 2026 earnings Tidelift packages income monthly $ active maintainers
+Tidelift lifter program end closing 2026 maintainer payments Sonar December blog ending Cucumber funding packages
+
+H28 · Hoja gratuita de Canfranc como alternativa. Revisar atribución, capas y derechos para cada fuente. No se confeccionó obra derivada.
+https://store.avenza.com/products/canfranc-estacion-0145-3-instituto-geografico-nacional-de-espana-map
+https://www.ign.es/resources/licencia/Condiciones_licenciaUso_IGN.pdf
+H29 · Comprobación independiente sobre una instancia gratis por comprador, periodo de 14 días de OvenMediaEngine y conciliación.
+https://docs.aws.amazon.com/marketplace/latest/userguide/pricing-ami-products.html
+https://aws.amazon.com/marketplace/pp/prodview-66xy6t4xk56xs
+https://docs.aws.amazon.com/marketplace/latest/userguide/billed-revenue-dashboard.html
+H30 · Búsqueda directa del texto de mayo de Zhu sin recuperar serie mensual completa. Conservar como declaración secundaria al cálculo de umbrales.
+
+H31 · Financiación basada en dependencias
+https://thanks.dev/home
+La portada describe análisis de dependencias, presupuesto y distribución. La segunda ejecución de ConsultaThanks.ps1 reprodujo los 90 débitos sin diferencias en PowerShell 7.7.0 el 30-12-2026.
+https://canonical.com/blog/canonical-thanks-dev-giving-back-to-open-source-developers
+Compromiso anunciado en 2025 de 120.000 USD en 12 meses con distribución por dependencias según el texto indexado. No se imputa al libro.
+https://thanks.dev/static/how
+No recuperable en esta consulta. Mínimo, comisiones y habilitación española del receptor directo pendientes.
+https://www.joshuakgoldberg.com/blog/2025-finances-in-review
+12-02-2026. Ejercicio 2025. En sus proyectos, 90 USD por thanks.dev y 2.900 por Tidelift. Su desglose alternativo por servicios incluye proyectos de equipo y no cuadra entre texto y tabla (thanks.dev 3.177 y 2.347 USD, también difiere Tidelift). No sumar dimensiones ni usar el desglose por servicio para inferir ingresos personales.
+https://opencollective.com/thanks-dev
+https://graphql-docs-v2.opencollective.com/queries/account
+Consulta pública íntegra en ConsultaThanks.ps1. LibroThanks.csv conserva los campos usados del lado pagador con fecha UTC al segundo, importe firmado en céntimos y proyecto. Todos los débitos visibles devueltos en la ventana, sin filtrar por éxito. El último día se cierra a las 23:59:59 UTC. Se omite diciembre de 2026, aún incompleto. La API puede recibir rectificaciones.
+https://opencollective.com/sentry/transactions
+Crédito a Sentry el 14-01-2026, 27.000 USD, aportación 917195. Débito de origen 11493315. El fondo también aporta a otros proyectos. Sin asignar un destino al dinero.
+https://opencollective.com/urllib3/transactions
+Control fuera de muestra, 24-12-2026, 197,87 USD con signo opuesto en ambos perfiles. No duplicar.
+https://documentation.opencollective.com/expenses-and-getting-paid/submitting-expenses
+El gasto de una persona exige tramitación separada. Cuenta bancaria o PayPal según condiciones. No se ha comprobado el derecho del mantenedor español a percibir el saldo de un proyecto.
+
+H32 · Contrato Lifter
+https://support.tidelift.com/for-maintainers/getting-started/how-we-pay-lifters/
+Asignación por uso y peso, reparto entre mantenedores y monedero. Guía histórica frente al aviso de terminación.
+https://adamj.eu/tech/2023/01/09/tidelift-for-five-packages-i-maintain/
+09-01-2023. Adam's Web Services, 4 participaciones completas más una mitad a 100 USD, 450 USD al mes declarados al incorporarse. Sin serie posterior.
+https://cucumber.io/blog/open-source/tidelift-support-for-cucumber-is-ending/
+03-12-2026. Más de 4.000 USD al mes del equipo y fin de financiación.
+https://mail.python.org/archives/list/pypa-committers%40python.org/thread/VVXJOZEMH72OWXNAUIIPVKTXD2YDZJFJ/
+14-12-2026. Python Software Foundation publica la comunicación del programa. Fecha de fin 31-12-2026. No se extiende esta conclusión al resto de servicios de Sonar.

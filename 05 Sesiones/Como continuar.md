@@ -15,6 +15,9 @@ El vault debe estar disponible para el asistente. En otra sesión se puede indic
 Lee [[AGENTS]] y abre [[Panel de investigación]]. Revisa [[Experimentos activos]], [[Ranking de candidatas]], [[Registro de descartes]] y [[Historial de investigación]]. Aplica [[Método de selección]]. Usa las plantillas y ejecuta [[actualizar.py]] según las instrucciones del panel. Conserva los archivos previos y documenta cada cambio de criterio.
 
 ## Última revisión
+[[Distribución y cobros recurrentes]] · 30-12-2026. Seguir explorando H33 y H34 de [[Banco de hipótesis]]. Comprobar primero que Pond5 admite efectos originales de interfaz de un editor en España y buscar dos historiales por catálogo. Si no se aísla ese canal, pasar a plantillas de documentos en Canva. Mantener [[Seguimiento de generadores]] propuesto 28-01 y 27-02 de 2027 y [[Control de licencias DaaS]] manual el 01-03-2027 salvo evidencia anterior. No hay medición en curso ni capital comprometido.
+
+## Revisión anterior de distribución
 [[Canales con demanda propia]] · 30-12-2026. H24 y H25 estudiadas. Explorar H28 y, si falta evidencia de pagos, H29 de [[Banco de hipótesis]]. La prueba de una ficha existente con mayor interés es [[Control de licencias DaaS]], manual propuesta 01-03-2027 salvo datos anteriores. Exigir dos proveedores con renovaciones, costes, horas y abonos atribuibles a venta pública. [[Seguimiento de generadores]] propuesto 28-01 y 27-02 de 2027. Nada programado. Sin compras ni desarrollo.
 
 ## Decisión anterior sobre el rumbo

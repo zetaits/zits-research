@@ -3,7 +3,7 @@
 
 > Índice automático de [[actualizar.py]]. Edita las fichas o el diario para actualizarlo.
 
-63 fichas. Para pistas sin ficha consulta [[Banco de hipótesis]].
+68 fichas. Para pistas sin ficha consulta [[Banco de hipótesis]].
 
 | Estrategia | Estado de la ficha | Alias | Revisión |
 | --- | --- | --- | --- |
@@ -11,6 +11,7 @@
 | [[Alquiler de GPU]] | Descartado para el objetivo | — | 2026-12-28 |
 | [[Amazon FBA mayorista]] | En validación | FBA Wholesale, Amazon Wholesale, Reventa mayorista en Amazon | 2026-12-30 |
 | [[Aplicaciones Forge para Jira]] | Pendiente | Atlassian Marketplace, Forge Cloud, Listas de tareas en Jira | 2026-12-30 |
+| [[Aportaciones por dependencias en thanks.dev]] | Baja prioridad | thanks.dev, Financiación automática por dependencias | 2026-12-30 |
 | [[Arbitraje CEX y DEX]] | Pendiente | — | 2026-12-28 |
 | [[Aura Finance]] | Pausado | — | 2026-12-28 |
 | [[Betfair Exchange]] | Excluido por usuario | — | 2026-12-28 |
@@ -33,14 +34,18 @@
 | [[Fondos con descuento]] | Pendiente | — | 2026-12-28 |
 | [[Fusiones]] | Baja prioridad | — | 2026-12-28 |
 | [[Generadores para Blender]] | En validación | Superhive, Blender Market, Generadores procedurales | 2026-12-29 |
+| [[Herramientas de edición en Unity]] | Pendiente | Unity Asset Store, Unity Editor Extensions, Herramientas para Unity | 2026-12-30 |
 | [[Impresión bajo demanda]] | Pendiente | Amazon KDP, Kindle Direct Publishing, Pasatiempos impresos | 2026-12-29 |
 | [[Juegos web con reparto publicitario]] | Pendiente | CrazyGames, Poki, Portales HTML5 | 2026-12-30 |
 | [[Kraken y Bitstamp]] | Pausado | — | 2026-12-28 |
+| [[Licencias AMI por hora]] | Pendiente | AWS Marketplace AMI, Amazon Machine Image, AMI de vídeo | 2026-12-30 |
 | [[Licencias de datos empresariales]] | En validación | AWS Marketplace DaaS, Snowflake Marketplace, AWS Data Exchange, Datos por suscripción | 2026-12-30 |
 | [[Licencias de ilustraciones]] | Pendiente | Adobe Stock, Microstock vectorial, Diagramas técnicos | 2026-12-29 |
 | [[Licencias tipográficas]] | Pendiente | MyFonts, Monotype, Fundición tipográfica digital | 2026-12-29 |
 | [[Liquity V1]] | Complemento | — | 2026-12-28 |
 | [[Liquity V2]] | Pagos verificados | — | 2026-12-28 |
+| [[Mantenimiento con Tidelift]] | Descartado para el objetivo | Tidelift Lifter Program, Sonar Lifter | 2026-12-30 |
+| [[Mapas en Avenza]] | Descartado para el objetivo | Avenza Maps, Avenza Map Store, Mapas georreferenciados | 2026-12-30 |
 | [[Market making]] | Pendiente | — | 2026-12-28 |
 | [[Metales multidivisa]] | Pausado | — | 2026-12-28 |
 | [[Microtareas y evaluación]] | Fuera de foco | — | 2026-12-28 |

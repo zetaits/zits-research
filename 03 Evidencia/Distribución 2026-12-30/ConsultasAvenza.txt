@@ -1,0 +1,63 @@
+H28 · Mapas temáticos propios para Avenza Maps · 30-12-2026
+Lectura pública. Sin contacto, registro, ventas propias, procesos en marcha ni dinero comprometido.
+
+Consultas representativas
+Avenza maps vendor store payment threshold commission fee sales publisher terms payout royalties
+site:avenzamaps.com "payment" map store vendor sales commission payout paypal geospatial pdf
+site:avenza.com vendor program pricing direct sales map publisher sell maps terms map store vendor agreement
+site:bluemarblegeo.com Avenza Map Store closing date closure 2027
+site:avenzamaps.com closing map store Avenza Map Store date publishers merger shutdown 2027
+site:store.avenza.com "closes" map store dates "2027"
+"Avenza" "sales" "maps" "income" $ paid vendor maps sales annual report pdf royalties publisher sold maps maps sold site:org
+"Avenza" "map sales" maps sold payment Avenza paid number maps sold trail club receipts annual report
+site:hokkaidowilds.org "Avenza" "sales" annual reports 2024 2025 map sales Avenza balance
+site:cartahaven.com Spain EU supported countries publishers Stripe fees cartahaven purchase sale VAT payout maps
+site:cartahaven.com/publishers/faq "United States" "sell" payouts Stripe phone map outside US
+
+Resultado decisivo
+https://store.avenza.com/pages/avenza-map-store-publisher-faq
+FAQ oficial para editores consultada el 30-12-2026. Avenza rechaza nuevas altas y nuevas cargas de mapas. Los anteriores siguen disponibles por ahora, con liquidación conforme a contratos existentes. Indica que el acceso al portal terminará al cierre de la tienda, sin fijar fecha. La aplicación continuará. Las instrucciones antiguas de alta no habilitan esta vía.
+https://www.bluemarblegeo.com/newsroom/blue-marble-geographics-and-avenza-systems-unite-to-bring-together-complementary-products-in-a-field-to-office-geospatial-platform/
+Blue Marble Geographics anunció la integración de las compañías el 07-04-2026. Esa fecha es la del anuncio corporativo, no la del cese de altas.
+
+Operadores que separan Avenza en sus cuentas
+https://www.bizquest.com/shared/listings/234/2342059/604e8803-f2b6-4666-a628-f1f071ad3aae.pdf
+Map the Xperience — The Story Behind the Prospectus. Memoria comercial del propio vendedor para el traspaso del negocio, con cifras hasta 2025 parcial. Contexto estadounidense, símbolo $ interpretado como USD. El promotor venía de una década en pesca y guías, varios colaboradores, venta física y otros canales. Más de 1.100 mapas en Avenza al acabar 2018, sin denominador de mapas activos mensuales. El relato distingue la parte tras comisiones de los ingresos brutos de mapas móviles. Se transcribe la línea de Avenza por año sin considerar conciliadas las cuentas. Los totales globales de negocio y sus componentes no cuadran siempre. No se asignan las partidas no imputadas.
+año | bruto declarado $ | neto declarado $ | neto anual × 0,90 / 12 en EUR, cambio supuesto
+2018 | 25697 | 8565 | 642,38
+2019 | 15000 | 5000 | 375,00
+2020 | 28000 | 9300 | 697,50
+2021 | 38000 | 12806 | 960,45
+2022 | 22500 | 7500 | 562,50
+2023 | 58647 | 19549 | 1466,18
+2024 | 7831 | 2610 | 195,75
+2025 parcial | 5500 | 1858 | ND
+El descenso del ingreso neto declarado del canal entre 2023 y 2024 fue 100 × (1 − 2610 / 19549) = 86,65 %. El vendedor lo relaciona con cambios en el buscador. Sin causalidad comprobada. Es variación de ingresos, no caída de patrimonio. Solo dos de siete años completos rebasarían 800 EUR de promedio mensual antes de los demás costes en la conversión supuesta. Sin serie por mes, precio efectivo por mapa, horas, origen orgánico, devoluciones ni extractos bancarios.
+
+https://hokkaidowilds.org/hokkaidowilds-org-2023-annual-report
+Informe del ejercicio 2023, actualizado el 07-01-2025. En la cuenta de operaciones de abril de 2023 a marzo de 2024 constan ingresos por mapas de 51.058 JPY de Avenza, 904.717 de mayoristas y 165.177 de Amazon. La asociación tenía web, rutas y otros canales. Gastos sin reparto por plataforma. Sin conversión ni atribución del beneficio total a Avenza.
+https://store.avenza.com/pages/tom-harrison-maps-get-confidence-outdoors
+El caso destacado por la plataforma menciona 10.000 descargas sin importes conciliables. Negocio de dos personas desde 1976, con mapas impresos y comprobaciones de campo. No se toma como modelo íntegramente remoto.
+
+Condiciones históricas para entender el rendimiento del canal
+https://store.avenza.com/pages/map-store-publisher-agreement
+El editor tiene que poder vender y distribuir, entregar datos a su cargo y responder por precisión, derechos y georreferenciación. El acuerdo atribuye al editor 50 % tras impuestos, reembolsos, créditos, comisiones, afiliación, costes del procesador y otras deducciones. Umbral de 100 USD sobre saldo conciliado. La retirada de un mapa no extingue obligaciones existentes.
+https://support.avenzamaps.com/hc/en-us/article_attachments/34593274308372#page=2
+Folleto de captación anterior. Alta gratuita, venta y entrega digital por la plataforma. Ilustra 30 % de Apple, Google o Shopify y reparto del resto por igual, con 35 % para el editor antes de otras deducciones. La antigua invitación a registrarse queda superada por el aviso específico de la tienda.
+https://store.avenza.com/blogs/publishers/new-pricing-strategies-to-boost-map-sales
+03-06-2024. Tarifas efectivas el 01-08-2024. Ejemplos de precios en euros 1,99, 4,99 y 9,99. Unificación de la tarifa de plataforma entre web y móvil.
+https://support.avenzamaps.com/hc/en-us/articles/360035603151-Accounting
+15-10-2025. Las ventas preliminares pueden ajustarse por reembolsos o divisas. La columna de pagos separa giros del saldo. Esta guía dice superar los 100 USD. Se sigue el mínimo inclusivo del acuerdo y de la guía posterior.
+https://support.avenzamaps.com/hc/en-us/articles/360035603171-Publisher-Payment-Options
+05-06-2026. A partir de 100 USD conciliados el editor solicita la remesa. ACH, transferencia con costes, factura de PayPal en USD o crédito en software. No se acredita cobro en España ni plazo concreto.
+https://support.avenzamaps.com/hc/en-us/articles/360035242812-Avenza-Map-Store-Submission-Guidelines
+04-02-2026. Formatos georreferenciados, una página y un solo marco georreferenciado. Aplanar capas. Preparación y control de precisión a cargo del editor.
+https://store.avenza.com/pages/frequently-asked-questions
+Devolución o intercambio durante 30 días. Revisión previa a publicación. Sin horas medidas de incidencias del vendedor.
+
+Sensibilidad histórica y decisión
+Referencia de 9,99 EUR. Con solo la detracción de plataforma, 9,99 × 0,70 × 0,50 = 3,4965 EUR por venta antes de otros costes. Redondear 100 / 3,4965 y 800 / 3,4965 hacia arriba da 29 y 229 ventas mensuales. No se mide conversión USD, IVA, devoluciones, afiliación, costes profesionales ni horas en este ejemplo. No usarlo para presupuestar ingresos. Hoy, cero mapas nuevos admisibles tanto con 1.250 como con 2.000 EUR. No iniciar producción ni comprometer 125 o 200 EUR de margen de pérdida. No hay serie de riesgo propio. Reabrir solo ante alta y carga de mapas de nuevo disponibles, con salida a España y ventas orgánicas de nuevos operadores verificables.
+
+Comprobación de otra salida
+https://cartahaven.com/publishers
+Texto oficial indexado en búsquedas. Solo editores en Estados Unidos, aunque se admita a compradores de otros países. 20 % de comisión con mínimo de 0,50 USD y abono por Stripe. La apertura directa de esta página y de su FAQ falló en la herramienta. No contarla como alternativa española hasta verificar admisión directa.

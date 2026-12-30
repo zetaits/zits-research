@@ -13,6 +13,8 @@ Descartes para el objetivo individual. Las pausas, exclusiones y actividades fue
 | [[Concursos de optimización]] | Santa concentra los premios en un cierre y AHC no acredita efectivo accesible desde España | Serie con premios recurrentes retirables desde España y resultados repetidos de participantes comparables | 2026-12-29 |
 | [[Excedentes de automatización]] | Ninguno de siete programas documenta salida pública firme por revisión, grado y cantidad antes de comprar | Orden vigente accesible desde España con precio por lote, inspección objetiva y rechazo delegado | 2026-12-29 |
 | [[Financiación de perpetuos]] | Potencial insuficiente incluso con selección retrospectiva | Nueva fuente de rendimiento o rotación ejecutable | 2026-12-28 |
+| [[Mantenimiento con Tidelift]] | Fin anunciado del programa Lifter el 31 de diciembre de 2026 | Programa sucesor disponible en España con cobros recurrentes verificables | 2026-12-30 |
+| [[Mapas en Avenza]] | Avenza no admite nuevos editores ni nuevos mapas | Alta y carga disponibles, cobro desde España y demanda sin distribución previa | 2026-12-30 |
 | [[Pawns.app]] | Demanda insuficientemente acreditada por IP | Volumen y retiradas repetidas que cubran el objetivo | 2026-12-29 |
 | [[Recompensas de software abierto]] | Sin canal actual de retirada comprobado en Algora y pago directo a coordinar en Opire | Canal admisible en España con aceptación objetiva y pagos repetidos sin negociación individual | 2026-12-29 |
 | [[Recompra de objetivos fotográficos]] | Tasaciones revisables tras inspección o entrega en tienda en los canales estudiados | Oferta firme previa por referencia, estado y cantidad con inspección y rechazos delegados | 2026-12-30 |

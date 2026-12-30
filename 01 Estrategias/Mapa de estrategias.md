@@ -33,6 +33,8 @@ Cada ficha indica el nivel de evidencia y cuándo cambiar la decisión. Las menc
 - [[ZitsArbitrage]]
 
 ## Descartado para el objetivo
+- [[Mapas en Avenza]] · Alta y nuevas cargas cerradas.
+- [[Mantenimiento con Tidelift]] · Fin anunciado del programa Lifter.
 - [[Recompra de objetivos fotográficos]] · Tasación previa sin compromiso
 - [[Excedentes de automatización]]
 - [[Recompensas de software abierto]]
@@ -60,6 +62,8 @@ Cada ficha indica el nivel de evidencia y cuándo cambiar la decisión. Las menc
 - [[Generadores para Blender]]
 
 ## Pendiente
+- [[Licencias AMI por hora]] · Horas de licencia tras la prueba y carga de soporte.
+- [[Herramientas de edición en Unity]] · Faltan remesas y ventas regulares sin promoción.
 - [[Aplicaciones Forge para Jira]]
 - [[Juegos web con reparto publicitario]]
 - [[Recompensas de Modrinth]]
@@ -78,6 +82,7 @@ Cada ficha indica el nivel de evidencia y cuándo cambiar la decisión. Las menc
 - [[Economías virtuales]]
 
 ## Baja prioridad
+- [[Aportaciones por dependencias en thanks.dev]] · Pagos al proyecto con escasa continuidad.
 - [[Modelos exclusivos en MakerWorld]]
 - [[Simulacros de certificación en Udemy]]
 - [[Compra de aplicaciones Android]]

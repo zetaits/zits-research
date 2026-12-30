@@ -1,0 +1,67 @@
+H29 · 30-12-2026 · AMI pública con licencia de servidor de vídeo por hora
+Muestra dirigida de cuatro ofertas de tres vendedores y tres instancias por oferta en PreciosAMI.csv. Contraste de tres ofertas en c5.xlarge, una de ellas de empaquetado. Las funciones y el soporte difieren. Datos de precios publicados, no ventas cerradas. Las vistas indexadas tienen antigüedades distintas y no verifican precios de una cuenta. No se contrató, publicó ni ejecutó nada.
+
+Requisitos desde España
+https://docs.aws.amazon.com/marketplace/latest/userguide/seller-eligibility.html
+Los Estados de la UE son elegibles bajo requisitos de ciudadanía, residencia permanente o entidad en jurisdicción admitida. Alta de vendedor, datos tributarios, W-8 para no estadounidenses, verificación bancaria y KYC al vender en EMEA. Producto listo para producción con proceso de soporte y mantenimiento. Sin elegibilidad personal confirmada.
+https://docs.aws.amazon.com/marketplace/latest/userguide/provide-bank-information.html
+https://docs.aws.amazon.com/marketplace/latest/userguide/set-disbursement-preferences.html
+Oferta pública en USD. Para vendedor en España cuenta bancaria admisible del titular fiscal con SWIFT y recepción de USD.
+https://docs.aws.amazon.com/marketplace/latest/userguide/product-and-ami-policies.html
+Revisión al publicar y continua. AMI de máximo dos años desde creación y componentes con soporte vigente. Pueden suspender nuevas altas si el producto deja de cumplir. No estimar horas de mantenimiento por el mero límite de antigüedad.
+https://docs.aws.amazon.com/marketplace/latest/userguide/refunds.html
+El vendedor debe publicar política y contacto para solicitudes de devolución y respetar los términos. No hay serie de abonos o anulaciones.
+
+Cobro
+https://docs.aws.amazon.com/marketplace/latest/userguide/pricing-ami-products.html
+Licencia horaria configurable por tipo de instancia, consumo redondeado hacia arriba a horas completas. Prueba opcional de 5–31 días en una instancia. La tarifa de infraestructura del cliente depende de la región y recursos, se factura aparte y no es ingreso del vendedor. No se valora EC2 como trabajo propio. Sí faltan las instancias de prueba del desarrollador y otros costes de operación. La cuota mensual puede combinarse con el uso y se prorratea.
+https://docs.aws.amazon.com/marketplace/latest/userguide/listing-fees.html
+Comisión estándar de oferta pública de servidor AMI 20 %. Posibles recargos regionales excluidos. El 3 % de DaaS no aplica.
+https://docs.aws.amazon.com/marketplace/latest/userguide/usage-dashboard.html
+Consumo e ingresos del panel del vendedor estimados hasta cierre del mes. Factura al cliente el día 2 o 3 siguiente al mes de uso. Separar consumo por dimensión y oferta, factura y desembolso.
+https://docs.aws.amazon.com/marketplace/latest/userguide/managing-disbursements.html
+AWS transfiere después de recibir fondos del cliente. Programa diario si hay saldo positivo, mensual o cada 2–14 días. Tránsito bancario orientativo 1–2 días hábiles desde el desembolso. Sin duración hasta cobro verificada.
+
+Competencia y revisión de fuentes
+https://antmedia.io/frequently-asked-questions/
+https://github.com/ant-media/Ant-Media-Server
+Ant Community autoinstalado sin coste de licencia y con prestaciones limitadas. La infraestructura sigue costando. La AMI comercial cobra por preparación y mantenimiento. En https://aws.amazon.com/marketplace/pp/prodview-okmynlgwgvq6w la copia de hace cinco meses indica c5.xlarge 0,09 USD/h, t2.large 0,07 y m5.24xlarge 0,25. El índice de la misma página de hace cinco días marca 0,12, 0,12 y 0,35, que se usan en la tabla. No sumar capturas. Revalidar antes de considerar un lanzamiento.
+https://github.com/OvenMediaLabs/OvenMediaEngine
+Otra alternativa abierta bajo AGPL-3.0. No se asume permiso de redistribución sin condiciones ni equivalencia con Enterprise.
+Las fichas del CSV son la fuente de las cifras y del soporte. Ant Enterprise anuncia correo, Slack y chat con compromisos de respuesta. OvenMediaEngine ofrece soporte básico y programas adicionales. Wowza distingue asistencia estándar de 48 horas entre semana y planes con disponibilidad continua. No inferir que AWS obliga a dar guardias ni que se pueda competir con atención puntual. Las reseñas de AWS y las externas se separan. No se traducen en horas pagadas. Sin dos pequeños operadores con ingresos del canal público conciliados.
+
+Cálculo reproducible
+Hipótesis comunes de 0,90 EUR/USD y 30 EUR de fijos mensuales ilustrativos. En la tabla P es software USD por hora y S la cuota por una sola suscripción de mes completo en USD. Neto parcial EUR = (horas × P + S) × 0,90 × 0,80 − 30. Horas mínimas = techo(((objetivo + 30)/0,72 − S)/P). Supone pago completo, horas fuera de prueba, sin descuentos, un solo suscriptor para el fijo de Wowza y sin cargar otro fijo si despliega varias instancias. Los 720 h equivalen a 30 días de uso continuo, no al límite de horas redondeadas ni a demanda probada. Las filas son alternativas, no se suman. Faltan desarrollo, pruebas, soporte, empresa, licencias, cambio, impuestos de operación y ajustes.
+A 0,19 USD/h hacen falta 6068 horas para 800 EUR. Nueve instancias de 720 h dejarían 856,46 EUR, ocho dejarían 757,97 EUR. Si cada una paga solo 40 h mensuales se precisan 152 para 800 y 24 para 100. Contar instancias no equivale a contar clientes.
+Mismas exigencias con 1250 y 2000 EUR. Seis meses a cero ventas a 30 EUR al mes perderían 180 EUR, 14,4 % y 9 % respectivamente antes de costes iniciales. Sin otros gastos se cruza el filtro de 125 en mes 5 y 200 en mes 7. Bajo el segundo límite quedarían 20 EUR para costes de arranque y contingencias en seis meses. A 0,19 USD una reversión del ingreso neto de 720 horas supondría 98,50 EUR si se revierte también la comisión, dos simultáneas 196,99 EUR. No es pérdida directa del capital inicial. No hay curva de patrimonio ni pasivo máximo medido.
+Parar sin evidencia de horas de pago atribuibles a venta pública, liquidaciones, carga real y ventaja frente a autoinstalación. Reabrir tras dos proveedores pequeños que documenten esos datos por mes, distinguiendo promociones, altas de prueba, contratos y venta directa. Exigir al menos 100 EUR mensuales defendibles tras costes y soporte puntual antes de programar.
+
+Consultas efectuadas, además de navegación por documentación y fichas
+site:aws.amazon.com/marketplace/pp/prodview- "FFmpeg" video "Cost/hour" AMI c5.large Amazon machine image video conversion
+site:aws.amazon.com/marketplace/pp/prodview- image compression server resize "Cost/hour" AMI aws media conversion FFmpeg
+site:aws.amazon.com/marketplace/pp/prodview- PDF "Cost/hour" conversion server PDF OCR on Amazon machine image AMI
+site:aws.amazon.com/marketplace/pp/prodview- streaming "Cost/hour" Wowza Nimble AMI transcoding EC2 software pricing m5.large
+site:docs.aws.amazon.com AWS Marketplace seller AMI product hourly pricing model customer hourly EC2 software fees maintenance support obligations monthly reports AMI seller
+site:docs.aws.amazon.com AWS Marketplace AMI seller publishing requirements policies support maintenance product updates business days 2026
+site:ovenmediaengine.com open source edition free OvenMediaEngine licensing feature WebRTC pay no fees AGPLv3
+site:antmedia.io community edition server cost free open source license community streaming version comparison
+site:aws.amazon.com/marketplace/pp/prodview- "OvenMediaEngine" "Cost/hour" instance 0.19 C5.xlarge price enterprise Linux 2026
+site:aws.amazon.com/marketplace/pp/prodview- "streaming" "Cost/hour" c5.xlarge media server live streaming AMI rtsp server "c5.xlarge" paid
+"AWS Marketplace" "AMI" indie founder selling AMIs "revenue" first paid AMI revenue sales volume monthly EC2 bootstrapped independent small ISV reports
+"AWS Marketplace" AMI "revenue" actual my AMI earnings how much selling aws AMIs revenues software payments AMI site:reddit.com -security
+site:aws.amazon.com/marketplace/pp/prodview-okmynlgwgvq6w "c5.xlarge" "$0.09" "Cost/hour" Ant Media Server Community 2026 fee software
+site:aws.amazon.com/marketplace/pp/prodview-66xy6t4xk56xs "c5.xlarge" "$0.19" OvenMedia "Cost/hour"
+site:docs.aws.amazon.com AWS Marketplace seller AMI usage reports hours product usage disbursement report usage metered charged unit hours dashboard
+site:docs.aws.amazon.com seller AWS Marketplace free trials refunds 48 hours hourly subscription AMI costs seller support 2026 primary
+site:aws.amazon.com/marketplace EC2 c5.xlarge region USD on demand software charges $0.17 US East Virginia non AWS computing pricing linux OR site:aws.amazon.com/ec2/c5 "0.17" c5.xlarge
+site:aws.amazon.com AWS marketplace ISV vendor partners customer success story ant media server AWS marketplace annual monthly subscriber customers sold licenses
+site:aws.amazon.com "c5.xlarge" "$0.17" Linux EC2 On-Demand US East pricing hourly cost
+site:docs.aws.amazon.com AWS Marketplace seller refund policy AMI any buyer free trial first software fee within 48 hours AWS Marketplace 2026 seller
+site:aws.amazon.com/marketplace/pp/prodview-okmynlgwgvq6w "Cost/hour" "Recommended" pricing
+site:aws.amazon.com/marketplace/pp/prodview-66xy6t4xk56xs "Cost/hour" "Recommended" pricing
+site:aws.amazon.com/marketplace/pp/prodview-464ritgzkzod6 "Cost/hour" "Recommended" pricing
+site:aws.amazon.com/marketplace/pp/prodview-nqvjwn3d6ouqa "Cost/hour" "Recommended" pricing
+site:aws.amazon.com/marketplace/pp/prodview-okmynlgwgvq6w "Cost/hour" Ant Media Server Community
+site:aws.amazon.com/marketplace/pp/prodview-66xy6t4xk56xs "Cost/hour" OvenMediaEngine Enterprise Sub-second
+site:aws.amazon.com/marketplace/pp/prodview-464ritgzkzod6 "Cost/hour" Ant Media Server Enterprise c5.xlarge
+site:aws.amazon.com/marketplace/pp/prodview-nqvjwn3d6ouqa "Cost/hour" Wowza Streaming Engine Linux PAID
