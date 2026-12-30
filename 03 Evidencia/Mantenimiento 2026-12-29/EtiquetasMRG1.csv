@@ -1,0 +1,27 @@
+https://github.com/tscircuit/3d-viewer/issues/535,2025-10-22T01:39:22Z,2025-10-23T20:09:42Z,"Fix the context menu to not go off-screen, adopt more conventional dropdown appearance (it is very custom looking)",💎 Bounty 💰 Rewarded $60
+https://github.com/tscircuit/3d-viewer/issues/523,2025-10-14T19:22:02Z,2025-10-17T18:38:39Z,Allow configuring viewable layers / objects,💎 Bounty 💰 Rewarded $75
+https://github.com/tscircuit/3d-viewer/issues/512,2025-10-06T22:16:52Z,2025-10-11T21:01:41Z,Manifold/jscad 3d viewers don't chop off things outside the board outline,💎 Bounty 💰 Rewarded $75
+https://github.com/tscircuit/3d-viewer/issues/507,2025-10-01T19:30:38Z,2026-02-16T22:47:35Z,glb 3d models appear too dark,💎 Bounty 💰 Rewarded $40
+https://github.com/tscircuit/3d-viewer/issues/493,2025-09-17T10:25:19Z,2025-09-18T16:00:53Z,Fix zoom in 3d view,💎 Bounty 💰 Rewarded $20
+https://github.com/tscircuit/3d-viewer/issues/479,2025-09-12T22:17:01Z,2025-09-13T00:10:20Z,Fix orbiting to be (by default) at the board bounds center,💎 Bounty 💰 Rewarded $25
+https://github.com/tscircuit/3d-viewer/issues/466,2025-09-09T20:58:10Z,2025-09-11T00:22:44Z,Fix toolbar hovering over components on 3d-viewer/tscircuit.com,💎 Bounty 💰 Rewarded $75
+https://github.com/tscircuit/3d-viewer/issues/454,2025-09-04T22:40:09Z,2025-09-05T18:07:13Z,Support OBJ files that come from OpenCASCADE,💎 Bounty 💰 Rewarded $150
+https://github.com/tscircuit/3d-viewer/issues/434,2025-08-31T03:07:00Z,2025-08-31T15:09:10Z,"Add ""Download GLTF"" to the right-click menu",💎 Bounty 💰 Rewarded $50
+https://github.com/tscircuit/3d-viewer/issues/433,2025-08-31T03:06:15Z,2025-08-31T07:37:12Z,Hover tooltip for components is broken,💎 Bounty 💰 Rewarded $50
+https://github.com/tscircuit/3d-viewer/issues/424,2025-08-27T21:27:24Z,2025-08-29T19:27:32Z,"Remove jscad-fiber, use jscad-electronics. Make it so we aren't dependent on jscad-fiber react version",💎 Bounty 💰 Rewarded $100
+https://github.com/tscircuit/3d-viewer/issues/422,2025-08-24T19:43:34Z,2025-09-04T08:14:52Z,Holes are not being drilled through pads in some cases,💎 Bounty 💰 Rewarded $60
+https://github.com/tscircuit/3d-viewer/issues/232,2025-04-02T02:06:58Z,2025-04-03T06:20:34Z,"Add `clickToInteract` prop, same as PCB Viewer",💎 Bounty 💰 Rewarded
+https://github.com/tscircuit/3d-viewer/issues/214,2025-03-18T10:56:14Z,2025-03-22T14:00:35Z,The 3D viewer shouldn't be blank when the board's dimensions are 0,💎 Bounty 💰 Rewarded
+https://github.com/tscircuit/3d-viewer/issues/207,2025-03-04T04:18:47Z,2025-04-17T14:50:42Z,silkscreen text rotation should always follow the pcb viewer,💎 Bounty 💰 Rewarded $20
+https://github.com/tscircuit/3d-viewer/issues/139,2025-01-30T06:59:54Z,2025-04-17T14:31:23Z,`fr1` board,💎 Bounty 💰 Rewarded $20
+https://github.com/tscircuit/3d-viewer/issues/103,2025-01-08T21:20:37Z,2025-01-30T13:41:08Z,Disable rotation with prop `autoRotateDisabled`,💎 Bounty 💰 Rewarded
+https://github.com/tscircuit/3d-viewer/issues/91,2024-12-31T07:08:07Z,2025-01-02T21:17:20Z,Add support for exporting to gltf,💎 Bounty 💰 Rewarded
+https://github.com/tscircuit/3d-viewer/issues/61,2024-12-13T08:52:37Z,2024-12-14T02:57:28Z,Add typechecking and formatting to CI,💎 Bounty 💰 Rewarded
+https://github.com/tscircuit/3d-viewer/issues/60,2024-12-12T13:09:46Z,2024-12-14T06:27:31Z,implement silkscreen text,💎 Bounty 💰 Rewarded
+https://github.com/tscircuit/3d-viewer/issues/51,2024-12-01T23:57:55Z,2024-12-04T06:04:18Z,Fix a ton of tooltips popping up in 3d viewer,💎 Bounty 💰 Rewarded
+https://github.com/tscircuit/3d-viewer/issues/45,2024-11-24T11:32:19Z,2025-04-09T14:43:52Z,`<pinheader />` component breaks 3d viewer,💎 Bounty 💰 Rewarded
+https://github.com/tscircuit/3d-viewer/issues/43,2024-11-18T20:27:09Z,2024-11-19T15:48:19Z,plated hole pill shape only allows width to be bigger than height,💎 Bounty 💰 Rewarded
+https://github.com/tscircuit/3d-viewer/issues/36,2024-11-14T20:01:21Z,2024-11-15T18:35:30Z,Support for QFN models in `FootprinterModel.ts`,💎 Bounty 💰 Rewarded
+https://github.com/tscircuit/3d-viewer/issues/35,2024-11-13T17:47:59Z,2025-01-21T17:17:10Z,Hover labels don't appear under mouse,💎 Bounty 💰 Rewarded
+https://github.com/tscircuit/3d-viewer/issues/30,2024-11-01T16:45:30Z,2024-11-07T04:51:24Z,Allow hovering over elements and showing their reference designator,💎 Bounty 💰 Rewarded
+https://github.com/tscircuit/3d-viewer/issues/28,2024-10-25T21:59:36Z,2024-11-15T17:05:10Z,Pill/Slots Support (board cutout),💎 Bounty 💰 Rewarded

@@ -1,0 +1,20 @@
+# Registro de descartes
+[[Panel de investigación]] · [[Método de selección]] · [[Mapa de estrategias]]
+
+> Índice automático de [[actualizar.py]]. Edita las fichas o el diario para actualizarlo.
+
+Descartes para el objetivo individual. Las pausas, exclusiones y actividades fuera de foco se conservan por separado en [[Mapa de estrategias]].
+
+| Estrategia | Motivo | Reabrir si cambia | Revisión |
+| --- | --- | --- | --- |
+| [[Alquiler de GPU]] | Estimación insuficiente incluso antes de electricidad | Equipo ya disponible, consumo y demanda medidos | 2026-12-28 |
+| [[Cartas en custodia]] | Cuatro señales concentradas y pérdidas superiores al 10 % con dos cartas en estrés | Referencias de menor coste con salidas por certificado repetidas y riesgo agregado medido | 2026-12-29 |
+| [[Cash and carry]] | Escenario hipotético insuficiente con 2.000 € | Cambio sustancial de capital o del mecanismo | 2026-12-28 |
+| [[Concursos de optimización]] | Santa concentra los premios en un cierre y AHC no acredita efectivo accesible desde España | Serie con premios recurrentes retirables desde España y resultados repetidos de participantes comparables | 2026-12-29 |
+| [[Excedentes de automatización]] | Ninguno de siete programas documenta salida pública firme por revisión, grado y cantidad antes de comprar | Orden vigente accesible desde España con precio por lote, inspección objetiva y rechazo delegado | 2026-12-29 |
+| [[Financiación de perpetuos]] | Potencial insuficiente incluso con selección retrospectiva | Nueva fuente de rendimiento o rotación ejecutable | 2026-12-28 |
+| [[Pawns.app]] | Demanda insuficientemente acreditada por IP | Volumen y retiradas repetidas que cubran el objetivo | 2026-12-29 |
+| [[Recompensas de software abierto]] | Sin canal actual de retirada comprobado en Algora y pago directo a coordinar en Opire | Canal admisible en España con aceptación objetiva y pagos repetidos sin negociación individual | 2026-12-29 |
+| [[Recompra por catálogo]] | El precio unitario público de CeX no fija la salida del lote | Oferta vinculante por cantidad y condición con transporte y rechazo delegados | 2026-12-29 |
+| [[Storj]] | Escala insuficiente para 800 € incluso con ocupación plena | Capacidad existente y tráfico remunerado medido | 2026-12-29 |
+| [[Subastas de botellas en depósito]] | Sin circuito íntegro confirmado y solo una de 23 comparaciones deja margen con incremento y gastos simulados | Reventa interna permitida desde España con estado verificado, costes completos y demanda repetida | 2026-12-29 |

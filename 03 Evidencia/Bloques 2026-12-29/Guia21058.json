@@ -1,0 +1,193 @@
+{
+ "fecha": "2026-12-29",
+ "consultas": [
+  "site:bricklink.com seller terms third party warehouse physical possession dropshipping seller inventory",
+  "site:bricklink.com seller verification Spain eligibility positive feedback PayPal fees",
+  "site:bricklink.com price guide past six months sold new quantity price set 10311",
+  "site:brickset.com 10311 bricklink new value price sales quantity",
+  "site:bricklink.com 10311 sold \"Times Sold\" LEGO orchid six months",
+  "site:bricklink.com catalog price guide orders sales tax price excludes shipping seller fee rates",
+  "site:bricklink.com \"in your possession\" terms inventory selling policies 103 dropshipping",
+  "site:bricklink.com \"Spain\" available countries EU sale BrickLink marketplace December 2025",
+  "site:bricklink.com catalogpg.asp?S= Price Guide Set LEGO \"Times Sold\" Set 2025",
+  "site:bricklink.com Bricklink seller fees commission 3% 500 help fees",
+  "LEGO 21058 España \"IVA\" en stock compra precio 21058 pirámide de Guiza España 2026 €",
+  "site:bricklink.com help \"PayPal\" onsite European sellers Spain merchant required",
+  "site:bricklink.com help third party warehouse location physical inventory seller third party physical location",
+  "site:lego.com/es-es 21058 Giza € precio"
+ ],
+ "fuentes": [
+  "https://www.bricklink.com/help.asp?helpID=85",
+  "https://www.bricklink.com/help.asp?helpID=18",
+  "https://www.castroelectronica.es/es/product/lego-architecture-grande-piramide-de-gize--lego",
+  "https://www.lego.com/es-es/product/great-pyramid-of-giza-21058"
+ ],
+ "sets": [
+  "BrickLink Price Guide - Set 21058-1 (https://www.bricklink.com/catalogpg.asp?s=21058-1)",
+  "BrickLink Price Guide - Set 40565-1 (https://www.bricklink.com/catalogpg.asp?s=40565-1)",
+  "BrickLink Price Guide - Set 8519-1 (https://www.bricklink.com/catalogpg.asp?s=8519-1)",
+  "BrickLink Price Guide - Set 10304-1 (https://www.bricklink.com/catalogpg.asp?s=10304-1)",
+  "BrickLink Price Guide - Set 75243-1 (https://www.bricklink.com/catalogpg.asp?s=75243-1)",
+  "BrickLink Price Guide - Set 30611-1 (https://www.bricklink.com/catalogpg.asp?s=30611-1)",
+  "BrickLink Price Guide - Set 75276-1 (https://www.bricklink.com/catalogPG.asp?S=75276-1)",
+  "BrickLink Price Guide - Set 4563-1 (https://www.bricklink.com/catalogPG.asp?S=4563-1)",
+  "BrickLink Price Guide - Set 60228-1 (https://www.bricklink.com/catalogpg.asp?s=60228-1)",
+  "BrickLink Price Guide - Set 42181-1 (https://www.bricklink.com/catalogPG.asp?S=42181-1)",
+  "BrickLink Price Guide - Set 21360-1 (https://www.bricklink.com/catalogPG.asp?S=21360-1)",
+  "BrickLink Price Guide - Set 41738-1 (https://www.bricklink.com/catalogpg.asp?s=41738-1)",
+  "BrickLink Price Guide - Set 42153-1 (https://www.bricklink.com/catalogPG.asp?S=42153-1)"
+ ],
+ "guia": "https://www.bricklink.com/catalogpg.asp?s=21058-1",
+ "fecha_indice": "ayer según buscador",
+ "EAN_comercio": "5702017152349",
+ "euros_iva": 151.39,
+ "agregados": [
+  "40",
+  "50",
+  "83.78",
+  "117.76",
+  "117.55",
+  "157.31",
+  "23",
+  "23",
+  "25.00",
+  "72.01",
+  "72.01",
+  "96.39",
+  "106",
+  "321",
+  "95.81",
+  "151.02",
+  "158.71",
+  "249.99",
+  "28",
+  "31",
+  "59.99",
+  "93.65",
+  "93.34",
+  "160.41"
+ ],
+ "meses": {
+  "October": [
+   [
+    "1",
+    "~",
+    "83.78"
+   ],
+   [
+    "1",
+    "~",
+    "100.10"
+   ],
+   [
+    "1",
+    "~",
+    "118.21"
+   ]
+  ],
+  "November": [
+   [
+    "1",
+    "~",
+    "116.52"
+   ],
+   [
+    "1",
+    "~",
+    "123.80"
+   ],
+   [
+    "1",
+    "",
+    "123.99"
+   ],
+   [
+    "1",
+    "~",
+    "124.91"
+   ],
+   [
+    "1",
+    "~",
+    "125.99"
+   ],
+   [
+    "2",
+    "~",
+    "133.31"
+   ],
+   [
+    "1",
+    "~",
+    "138.04"
+   ],
+   [
+    "1",
+    "~",
+    "154.09"
+   ]
+  ],
+  "December": [
+   [
+    "1",
+    "~",
+    "97.92"
+   ],
+   [
+    "1",
+    "~",
+    "103.67"
+   ],
+   [
+    "1",
+    "~",
+    "115.55"
+   ],
+   [
+    "3",
+    "~",
+    "115.61"
+   ],
+   [
+    "2",
+    "~",
+    "115.95"
+   ],
+   [
+    "4",
+    "~",
+    "115.95"
+   ],
+   [
+    "1",
+    "",
+    "119.99"
+   ],
+   [
+    "1",
+    "",
+    "119.99"
+   ],
+   [
+    "1",
+    "",
+    "119.99"
+   ],
+   [
+    "1",
+    "",
+    "120.00"
+   ],
+   [
+    "1",
+    "",
+    "129.99"
+   ],
+   [
+    "1",
+    "~",
+    "133.24"
+   ]
+  ]
+ }
+}

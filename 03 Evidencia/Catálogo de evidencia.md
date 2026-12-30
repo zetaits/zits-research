@@ -1,0 +1,57 @@
+# Catálogo de evidencia
+[[00 Inicio]] · [[Liquity - Auditoria del operador]]
+
+## Liquity
+- [[Pagos27.csv]] · Una fila por ejecución del operador, 2025 y 2026.
+- [[Meses.csv]] · Actividad, flujo después del gas y devoluciones posibles de 2026.
+- [[Rivales52.csv]] · Todos los eventos V2 observados en 2026 y desfases de precio.
+- [[Extractos.zip]] · Recibos, acciones, trazas seleccionadas, datos de oráculo y rivales.
+- [[verificar.py]] · Comprobación local con Python 3, sin acceso a red. Desde la carpeta Liquity, ejecutar `python verificar.py`.
+
+## Estudios previos
+- [[Arbitrajes-digitales-2026.zip]] · Investigación inicial de liquidaciones, garantías, estabilización de moneda, metales y premios. En Liquity, dar prioridad a la auditoría posterior.
+- [[Estudio-arbitraje.zip]] · Kraken, Bitstamp y financiación de futuros.
+- [[resumen.csv]] · Saldos de ZitsRecompras. [[calendario-5.csv]] · detalle a cinco sesiones. [[Informe.md.txt]] · límites de la simulación.
+- [[investigacion-reth-rocket-pool.md.txt]] · Investigación del canje simple.
+
+Las copias de informes externos se guardan como texto para conservar el original sin mezclar sus enlaces relativos con los del vault. Para abrir tipos que Obsidian no muestra, usar el explorador de archivos. Importar CSV en UTF-8 con separador punto y coma.
+
+## Nueva repetición histórica
+[[Método y comprobaciones]] · [[Oportunidades.csv]] · [[Latencia.csv]] · [[Estados.zip]] · [[Simulador.html]]
+
+## ZitsKeepers combinado
+- [[ZitsKeepers - Cartera de protocolos]] · [[Método de la cartera]] · [[RegistrosEthereum.zip]].
+- [[Deudas.csv]] · [[SubastasSky.csv]] · [[Cosechas.csv]] · [[MuestraPagos.csv]] · [[ConvexPrueba.csv]].
+- [[Candidatas.csv]] · [[recalcular.py]] · [[CalendarioCombinado.csv]] · [[ResultadosCombinados.csv]] · [[Turnos.csv]].
+
+## Recursos domésticos · 29 de diciembre de 2026
+[[Fuentes y cálculo de recursos]] · [[EscenariosStorj.csv]] · [[EscenariosPawns.csv]] · [[Recursos.py]] · [[Disco y tráfico residencial]]
+
+## Canales y operaciones corporativas · 29 de diciembre de 2026
+- [[Lote de papelería y recompra]] · [[CribaBic.csv]] · [[VueltaBic.csv]] · [[LotesBic.py]] · [[FuentesCanales.zip]]
+- [[Prueba de escala KDP]] · [[EscenariosKDP.csv]] · [[KDPfuentes.zip]]
+- [[Fracciones en Nasdaq]] · [[CasosFracciones.csv]] · [[UmbralFracciones.csv]]
+- [[Derechos españoles y lotes]] · [[EscenariosEZE.csv]]
+
+## Licencias, concursos y custodia · 29 de diciembre de 2026
+- [[Demanda de herramientas 3D]] · [[PanelModelos.csv]] · [[EscalaModelos.csv]] · [[Seguimiento de generadores]]
+- [[Subasta y reventa del mismo certificado]] · [[LotesCustodia.csv]] · [[CruceCustodia.py]] · [[CajaCustodia.csv]]
+- [[Prueba de concursos]] · [[SerieAHC.csv]] · [[CierresConcursos.csv]]
+- [[Demanda y regalías de vectores]] · [[StockLecturas.zip]] · [[EscalaStock.csv]]
+- [[Límites de IBKR Irlanda]] · [[PruebaMargenIBKR.csv]] · [[BusquedaCustodia.txt]] · [[ConsultasSalida.txt]]
+
+## Repartos y licencias · 29 de diciembre de 2026
+- [[Reparto diario y autores recientes]] · [[03 Evidencia/Modrinth 2026-12-29/RepartoMR.json|Reparto del periodo]] · [[CalculoMR.py]] · [[MesesMR.csv]] · [[LimitesMR.csv]] · [[CohorteMR.csv]] · [[ResumenMR.csv]]
+- [[Demanda de tipografías]] · [[TiposObservados.json]] · [[EscalaTipografica.csv]]
+- [[Ventas y soporte en IntelliJ]] · [[UmbralesIntelliJ.csv]]
+- [[Autores y atribución]] · [[DatosAutores.csv]] · [[SensibilidadAutores.csv]]
+
+## 29-12-2026 · [[Selección y salidas verificables]]
+- [[Ofertas industriales bajo inspección]] · [[CompraPLC.csv]] · [[RiesgoPLC.py]] · [[RiesgoPLC.csv]]
+- [[Premios de mantenimiento]] · [[PremiosUI.csv]] · [[ContrasteUI.csv]] · [[BalanceUI.py]]
+- [[Ventas registradas de bloques]] · [[Guia21058.json]] · [[Prueba21058.py]] · [[Salida21058.csv]]
+- [[Encargos de interfaz en Expensify]] · [[ControlEncargos.txt]] · [[ComentariosUI.json]] · [[EventosEncargos.py]] · [[ResumenEncargos.py]] · [[EtiquetasEncargos.csv]] · [[EconomiaEncargos.csv]] · [[SeguimientoEncargos.json]]
+- [[Pujas frente a ventas]] · [[MedianasWH.py]] · [[ComparacionesWH.csv]] · [[VentasWH.csv]] · [[ConsultasRemates.txt]] · [[ContrastesAdicionales.txt]]
+
+## 29-12-2026 · [[Amazon FBA y ventaja competitiva]]
+- [[Caja y ventaja en Amazon FBA]] · [[ModeloBancaFBA.py]] · [[EscenariosFBA.csv]] · [[CrucesFBA.csv]] · [[ExtractosFBA.txt]]

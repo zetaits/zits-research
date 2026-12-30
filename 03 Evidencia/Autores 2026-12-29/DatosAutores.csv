@@ -1,0 +1,11 @@
+fuente,periodo,variable,valor,unidad
+afiliados,2024-01/09,referidas_aprox,2000000,USD
+afiliados,2025-01/09,referidas_aprox,1700000,USD
+afiliados,2026-01/09,referidas_aprox,1150000,USD
+afiliados,2024-2026_enero_septiembre,cambio_total_aprox,-22,porcentaje
+comisiones,2026_hasta_septiembre,perceptores,3792,usuarios
+comisiones,2026_hasta_septiembre,grupo_redondeado_creador_100,3600,usuarios
+campanas,2020-2026,numero,26,eventos
+campanas,8_semanas_previas,minimo,10,ventas
+campanas,2020-2026,factor_tipico_participa,3,ingreso_diario_relativo
+campanas,2020-2026,factor_tipico_fuera,1.8,ingreso_diario_relativo

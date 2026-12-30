@@ -1,0 +1,30 @@
+# Verificación de ZitsRecompras
+
+La ejecución de referencia usa el estudio del 26/12/2024 al 25/12/2026. La base publicada y la original tienen el mismo SHA-256. Se validaron la integridad SQLite, el esquema 1, las seis políticas, 180 aperturas, 180 precios de venta y las 155 predicciones. Se cotejaron 1.979 registros CSV. Los 20 escenarios originales de 1.200 € se reproducen dentro de la tolerancia de 0,02 €.
+
+## Comparación a cinco sesiones
+
+| Cartera | Saldo EUR | Neto EUR | Compras | Días ocupados | Señales frágiles |
+|---|---:|---:|---:|---:|---:|
+| A · prioridad | 1.375,70 | 175,70 | 2 | 34 | 1 |
+| B · 5 % | 1.241,27 | 41,27 | 2 | 34 | 1 |
+| C · 10 % | 1.238,36 | 38,36 | 2 | 34 | 0 |
+| D · 25 % | 1.236,35 | 36,35 | 2 | 34 | 0 |
+| E · libre | 1.642,77 | 442,77 | 3 | 51 | 0 |
+| F · manual | 1.200,00 | 0,00 | 0 | 0 | 0 |
+
+Cada cartera partió de 1.200 €. F quedó sin decisiones. Las tres ventanas de E con al menos 309 € entre 711 intervalos se solapan y corresponden a una misma compra de OPTU. Toda la muestra tiene elegibilidad pendiente. No se registraron ejecuciones reales.
+
+El control original de prioridad obtuvo 175,70 € y con compra encarecida, 101,98 €. En el control mixto al 5 % se compraron 199 ANEB y se obtuvieron 41,12 € en total. B optimizó la cantidad a 198. El control libre obtuvo 442,52 € y compró 1.215 OPTU, con 590 aceptadas, 338,88 € en 17 días y estrés de 604,77 €. E eligió 455 ANEB en lugar de 456, después 702 RBNE y 1.216 OPTU. Los nuevos cálculos liquidan en céntimos. La cantidad menor puede ganar el desempate porque el redondeo hacia abajo da el mismo número previsto de aceptadas.
+
+Los códigos A y D del histórico representan subastas. La distancia penaliza comparar subasta y precio fijo. Solo se entrenó con operaciones disponibles antes de la fecha de decisión. Hubo 24 predicciones a cinco sesiones en 2026 con error medio absoluto de 24,31 puntos. La prueba con precio final alterado conservó las señales. Dos bases independientes generaron exportaciones idénticas.
+
+## Evidencia y límites
+
+- pruebas.txt recoge la ejecución Release y filtros.txt las clases individuales. arranque.txt recoge el diagnóstico y firmas. historico.png es la vista WPF renderizada a 120 ppp. El diagnóstico recorre las pestañas con desplazamiento de foco programático. No se hizo una sesión manual con teclado físico.
+- calendario-N.csv contiene decisiones, saldo, sensibilidad y liquidaciones. cronologia-N.csv separa los acontecimientos por expediente. Cuando falta la fecha de revisión se indica la conciliación al resultado. controles.csv contiene las réplicas originales. resumen.csv contiene los 30 saldos independientes.
+- Las pruebas HTTP usan respuestas sintéticas con rutas del estudio para ANEB, OPTU y MLCI, una retirada y datos incompletos. La secuencia de ANEB produjo una alta, cero duplicados, una enmienda, un error de red y cero duplicados al reintentar. Se simuló también el código 429. Se aplicó un máximo de dos solicitudes por segundo y contacto configurable según [acceso SEC](https://www.sec.gov/search-filings/edgar-search-assistance/accessing-edgar-data). No había correo configurado para efectuar una captura SEC identificada. La consulta al XML diario del BCE obtuvo HTTP 200 en 0,283 s. El adaptador de precios se comprobó localmente sin suscripción externa.
+- El análisis de texto es heurístico. Exige revisión documental y alta manual para operar en directo. El usuario suministra festivos, costes, confirmación y divisa ejecutable. La sensibilidad en directo convierte el mínimo de 10 USD a la divisa indicada. Las operaciones históricas ejecutadas son en USD. El efectivo reutilizable se contabiliza en EUR, con reservas y pendientes en la moneda de origen. El cambio de valoración de posiciones abiertas es el de entrada.
+- La muestra contiene 37 ofertas cerradas y 35 valores. Faltan cuatro entradas de CFNB y una de GPUS. No se completaron artificialmente. Faltan profundidad, plazos históricos de IBKR, parte de las cancelaciones y cobertura internacional exhaustiva. La simulación no acredita rendimientos futuros.
+
+

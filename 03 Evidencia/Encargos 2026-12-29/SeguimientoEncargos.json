@@ -1,0 +1,223 @@
+{
+ "fecha": "2026-12-29",
+ "consultas": [
+  "repo:Expensify/App is:issue \"danlopes18-ctrl\" \"paid\" \"via Upwork\" in:comments created:2025-12-01..2026-11-30",
+  "repo:Expensify/App is:issue assignee:danlopes18-ctrl created:2025-12-01..2026-12-29",
+  "repo:Expensify/App is:issue \"Contributor:\" \"paid\" \"via Upwork\" in:comments \"button\" in:title,comments closed:2026-09-01..2026-12-29"
+ ],
+ "resultados": [
+  [
+   [
+    107766,
+    "[Due for payment 2026-12-08] [$175] [Sentry: APP-PGS] TypeError: undefined is not a function in DynamicReviewDescriptionPage",
+    "2026-11-23T19:29:19Z",
+    "2026-12-08T22:37:09Z"
+   ],
+   [
+    107675,
+    "[Due for payment 2026-12-08] [$175] Missing 'More' button after create an Invoice and tap 'View' button",
+    "2026-11-21T21:05:56Z",
+    "2026-12-08T22:39:46Z"
+   ],
+   [
+    106940,
+    "[Due for payment 2026-12-17] [$250] Tooltip incorrectly overlaps the fixed filter toolbar",
+    "2026-11-15T06:52:08Z",
+    "2026-12-22T20:40:07Z"
+   ]
+  ],
+  [
+   [
+    106940,
+    "[Due for payment 2026-12-17] [$250] Tooltip incorrectly overlaps the fixed filter toolbar",
+    "2026-11-15T06:52:08Z",
+    "2026-12-22T20:40:07Z"
+   ]
+  ],
+  [
+   [
+    110687,
+    "[Due for payment 2026-12-29] iPhone Duo - Rules - Scroller appears in the middle of Rules tabs",
+    "2026-12-19T21:03:56Z",
+    "2026-12-29T16:13:18Z"
+   ],
+   [
+    110686,
+    "[Due for payment 2026-12-29] iPhone Duo - Scroller is in the middle of test modal",
+    "2026-12-19T21:02:57Z",
+    "2026-12-29T16:13:15Z"
+   ],
+   [
+    110339,
+    "[Due for payment 2026-12-29] iPhone Duo - Create button in the background is tappable during onboarding",
+    "2026-12-17T06:09:58Z",
+    "2026-12-29T16:16:11Z"
+   ],
+   [
+    109616,
+    "[Due for payment 2026-12-23] fix: list taking input's keyboard focus",
+    "2026-12-10T15:46:27Z",
+    "2026-12-24T15:23:47Z"
+   ],
+   [
+    109577,
+    "[Due for payment 2026-12-21] [$175] Workflows – Adjust spacing around the approval workflow search input",
+    "2026-12-10T11:16:32Z",
+    "2026-12-22T20:04:53Z"
+   ],
+   [
+    109426,
+    "[Due for payment 2026-12-26] iPhone Duo - FAB & Scan button are missing liquid glass briefly after returning from create",
+    "2026-12-09T14:02:57Z",
+    "2026-12-28T16:11:12Z"
+   ],
+   [
+    109326,
+    "[Due for payment 2026-12-21] Distance rates - Tax reclaimable on field is hidden behind keyboard after selecting tax rate",
+    "2026-12-08T20:07:58Z",
+    "2026-12-22T18:21:48Z"
+   ],
+   [
+    109214,
+    "[Due for payment 2026-12-21] Android & iOS - Distance rates - Tax list is hardly visible without scrolling",
+    "2026-12-08T05:05:00Z",
+    "2026-12-22T18:22:18Z"
+   ],
+   [
+    109162,
+    "[Due for payment 2026-12-23] [$175] Search - Thin hairline stroke/outline visible around the green dot on the Display options button when display options are set on Expenses/Reports",
+    "2026-12-07T21:47:12Z",
+    "2026-12-24T15:03:28Z"
+   ],
+   [
+    109048,
+    "[Due for payment 2026-12-21] iPhone Duo - mweb - Columns list cannot be scrolled, columns are not applied",
+    "2026-12-07T04:01:09Z",
+    "2026-12-28T14:08:22Z"
+   ],
+   [
+    108954,
+    "[Due for payment 2026-12-26] [$175] Back button + title is shown on the success screen after upgrade",
+    "2026-12-04T21:24:57Z",
+    "2026-12-29T00:37:37Z"
+   ],
+   [
+    108839,
+    "[$175] [Due for payment 2026-12-15] Android – Inbox tooltip causes continuous redraws and excessive battery drain",
+    "2026-12-03T20:23:18Z",
+    "2026-12-18T01:01:40Z"
+   ],
+   [
+    108813,
+    "[Due for payment 2026-12-23] [$175] iOS Safari - Exposed filter input and Apply button move off-screen when keyboard opens",
+    "2026-12-03T16:14:13Z",
+    "2026-12-24T15:03:12Z"
+   ],
+   [
+    108812,
+    "[Due for payment 2026-12-26] iPhone Duo - Onboarding - Back button does not appear on vertical control area",
+    "2026-12-03T16:07:58Z",
+    "2026-12-28T15:34:49Z"
+   ]
+  ]
+ ],
+ "comentarios": [
+  [
+   107766,
+   18,
+   []
+  ],
+  [
+   107675,
+   22,
+   []
+  ],
+  [
+   106940,
+   62,
+   [
+    [
+     "https://github.com/Expensify/App/issues/106940#issuecomment-7928581332",
+     "2026-12-21T22:21:45Z",
+     "Contributor: @danlopes18-ctrl  paid $250 via Upwork"
+    ],
+    [
+     "https://github.com/Expensify/App/issues/106940#issuecomment-7966886337",
+     "2026-12-22T20:40:07Z",
+     "@danlopes18-ctrl paid, summary updated above. Thx."
+    ]
+   ]
+  ],
+  [
+   110687,
+   15,
+   []
+  ],
+  [
+   110686,
+   15,
+   []
+  ],
+  [
+   110339,
+   16,
+   []
+  ],
+  [
+   109616,
+   8,
+   []
+  ],
+  [
+   109577,
+   13,
+   []
+  ],
+  [
+   109426,
+   17,
+   []
+  ],
+  [
+   109326,
+   15,
+   []
+  ],
+  [
+   109214,
+   15,
+   []
+  ],
+  [
+   109162,
+   17,
+   []
+  ],
+  [
+   109048,
+   29,
+   []
+  ],
+  [
+   108954,
+   36,
+   []
+  ],
+  [
+   108839,
+   15,
+   []
+  ],
+  [
+   108813,
+   16,
+   []
+  ],
+  [
+   108812,
+   23,
+   []
+  ]
+ ],
+ "criterio": "Primer centenar por creación descendente. Tercera búsqueda solo títulos con tooltip|button|layout|truncat|overlap|align|spacing|scroll|style|text size|padding|keyboard. Campos caso, total de comentarios, coincidencias [URL, fecha, línea]. Líneas <180 caracteres con paid antes o después del importe y Upwork, o el alias buscado con paid, due o contributor:. No captura otras formas de liquidación."
+}

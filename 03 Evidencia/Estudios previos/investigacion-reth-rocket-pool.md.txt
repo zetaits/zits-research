@@ -1,0 +1,139 @@
+# Arbitraje rETH → ETH en Rocket Pool
+
+## Resultado de la auditoría
+
+Período del **6 al 24 de diciembre de 2026**, ambos días incluidos, en UTC. Se analizó Ethereum mainnet. El objetivo era comprobar si una banca de **750 €** podía acercarse a **309 € de beneficio en 19 días**, el resultado de referencia del usuario en arbitraje deportivo. Allí operó 5.746 €, equivalentes a 7,66 vueltas de la banca.
+
+**La ruta simple dejó 2,81 € después del gas y de los pagos directos al beneficiario del bloque que se pudieron verificar**, repartidos en 7 operaciones positivas con 454,78 € de compras acumuladas y **0,61 rotaciones equivalentes**. Las operaciones adicionales parcialmente verificadas elevan esa selección, en el supuesto favorable de que no tuvieran más pagos, a **2,81 € y 0,89 rotaciones**. Son reproducciones retrospectivas de transacciones de terceros. La inclusión al precio observado estaba disputada.
+
+El filtro de liquidez previa produjo **13 casos positivos tras gas, por 5,21 € sobre 714,25 €**, antes de revisar los pagos directos. La cantidad disponible cambia mucho dentro de una transacción. Los mayores canjes reales aparecieron en condiciones distintas de las que captaría un aviso basado en la liquidez visible al cierre del bloque anterior.
+
+Dejaría en pausa el escáner de compra y canje contra el saldo visible. La variante que merece otra medición es la que libera o captura liquidez dentro de una misma transacción. Para decidir sobre ella hacen falta trazas y beneficio retenido por los operadores, además de evidencia de que otro operador podría obtener inclusión a un coste comparable.
+
+## Cómo funciona
+
+Compras rETH pagando ETH o WETH en un mercado descentralizado. El contrato de Rocket Pool permite quemar rETH con `burn(uint256)` y recibir ETH según `getEthValue(uint256)`, siempre que `getTotalCollateral()` cubra la salida. El tipo de cambio del protocolo es variable. El total que puede salir ahora combina el ETH en el contrato de rETH y el exceso disponible del pool de depósitos por encima de las necesidades de sus colas. En una transacción atómica pueden quedar ejecutadas juntas la compra y la quema. El gas de un intento revertido puede seguir siendo un coste si el intento se incluye en bloque. [Documentación de canje](https://docs.rocketpool.net/liquid-staking/via-rp.html) · [Código de RocketTokenRETH](https://github.com/rocket-pool/rocketpool/blob/master/contracts/contract/token/RocketTokenRETH.sol) · [Código de RocketDepositPool](https://github.com/rocket-pool/rocketpool/blob/master/contracts/contract/deposit/RocketDepositPool.sol)
+
+## Liquidez observada
+
+Las 456 lecturas al final de bloques separados normalmente por 300 bloques cubren aproximadamente una lectura por hora. La mayor fue **0,00192413 ETH**, aproximadamente **2,61 €**, el 12 de diciembre a las 11:42:35 UTC. En los bloques anteriores a las compras y canjes emparejados, el mayor saldo visible fue **0,10092561 ETH**, equivalente a **134,84 €**, antes de una operación del 18 de diciembre a las 13:21:11 UTC. Ninguna de las dos muestras mostró liquidez suficiente para canjear 750 € de una vez. Son muestras al cierre de los bloques, con resolución adicional en los bloques de las operaciones observadas. [Bloque de la lectura horaria máxima](https://etherscan.io/block/26613925) · [Bloque del mayor saldo previo](https://etherscan.io/block/26657499)
+
+La cadena sí registró **9.092 canjes** por **7.165,06 ETH** en esos 19 días. **241** canjes individuales, repartidos en **211 bloques y 15 días**, pagaron un equivalente a 750 € o más al precio horario de referencia. El mayor pagó **168,02610 ETH** el 21 de diciembre a las 02:47:23 UTC. Estos datos acreditan capacidad utilizada en esas transacciones. El comprador que llega después solo dispone de la liquidez que queda. [Mayor canje observado](https://etherscan.io/tx/0xd0d69eb3cb5666e8fd371d8b542b309cb88047e2ebe95f582392e6b6c49b3877)
+
+| Día de diciembre (UTC) | Canjes registrados | Canjes de ≥750 € | Primer y último canje de ≥750 € | Compras y canjes con 750 € y margen tras gas, antes de pagos directos |
+|---|---:|---:|---|---:|
+| 06 | 311 | 3 | 06:23:23 a 08:52:35 | 100 |
+| 07 | 887 | 7 | 02:59:35 a 20:04:23 | 312 |
+| 08 | 818 | 3 | 05:46:59 a 20:15:59 | 402 |
+| 09 | 328 | 0 | — | 138 |
+| 10 | 260 | 2 | 06:22:23 a 17:50:35 | 147 |
+| 11 | 162 | 0 | — | 92 |
+| 12 | 289 | 0 | — | 82 |
+| 13 | 564 | 3 | 17:47:59 a 23:36:35 | 47 |
+| 14 | 1.159 | 0 | — | 68 |
+| 15 | 357 | 1 | 10:43:47 | 61 |
+| 16 | 304 | 3 | 06:41:47 a 19:07:23 | 54 |
+| 17 | 196 | 16 | 06:35:59 a 23:59:35 | 23 |
+| 18 | 450 | 75 | 04:19:47 a 17:29:59 | 52 |
+| 19 | 521 | 16 | 00:26:59 a 22:29:59 | 31 |
+| 20 | 1.249 | 18 | 01:21:59 a 21:40:23 | 99 |
+| 21 | 390 | 8 | 02:47:23 a 23:04:23 | 10 |
+| 22 | 293 | 8 | 05:38:47 a 22:43:11 | 8 |
+| 23 | 170 | 20 | 00:10:59 a 23:01:47 | 17 |
+| 24 | 384 | 58 | 10:10:23 a 18:21:59 | 25 |
+
+Los extremos horarios indican transacciones concretas. Entre ambas horas la capacidad podía volver a cero.
+
+## Tres lecturas del volumen y del beneficio
+
+Las rotaciones equivalentes se calculan dividiendo por 750 € el valor acumulado de las compras. Muchas transacciones pequeñas pueden sumar una rotación equivalente aunque ninguna mueva toda la banca en un solo envío.
+
+| Criterio retrospectivo | Operaciones | Compras acumuladas | Rotaciones equivalentes | Margen retenido |
+|---|---:|---:|---:|---:|
+| Canje con liquidez previa, gas y pagos directos al bloque verificados, solo resultados positivos | 7 | 454,78 € | 0,61 | 2,81 € |
+| Liquidez previa y resultados positivos, imputando cero pagos a las trazas que faltan | 12 | 665,30 € | 0,89 | Hasta 2,81 € |
+| Todos los pares observados que cabían en la banca y dejaban margen tras gas, antes de pagos directos e ignorando cómo se consiguió la liquidez | 1.768 | 97.334,50 € | 129,78 | 1.600,21 € después de gas |
+
+La última fila mide el margen histórico previo a competir por el bloque. Copiar retrospectivamente sus ejecuciones exigiría entrar en las mismas condiciones que los operadores originales. La compra mediana fue de **28,78 €** y la mayor que cabía en 750 € y dejaba margen tras gas fue de **396,10 €**. El mejor retorno relativo observado tras gas fue **3,98 %** sobre una compra de **29,01 €**, con liquidez visible inferior a 0,000000001 ETH al inicio de su bloque. [Transacción del 3,98 % antes de pagos directos](https://etherscan.io/tx/0x40a6a36e71554920f87d98d3ebcbe6561f3ef42981c301284196cd26b2be70db)
+
+En cuatro de las ocho operaciones de mayor margen después de gas que entraban en la banca, la traza mostró **39,51 €** después del gas y **38,33 €** pagados directamente al beneficiario del bloque. El resto conjunto fue **1,19 €** sobre **1.441,22 €** de compras acumuladas. Es una muestra dirigida de operaciones grandes. Aplicar su porcentaje de pagos al resto requeriría más trazas.
+
+Si se incluyen los 15 casos de liquidez previa, también los que acabaron en pérdida, el saldo tras gas y pagos directos detectados baja a **−1,58 €**. Este cómputo atribuye el gas y el pago completo de cada transacción a la compra-canje y asigna cero pagos adicionales donde falta la traza.
+
+## Ejemplos con trazas
+
+| Fecha y hora UTC | Compra | Margen tras gas | Pago directo al bloque | Resto imputado a la ruta |
+|---|---:|---:|---:|---:|
+| 12-18 16:53:23 · [0xf39cec62…](https://etherscan.io/tx/0xf39cec6258ed8e5f52267a59c59c0d193c87e2274fad2d59c8ecf1e0d8a269c5) | 138,22 € | 2,759 € | 0,000 € | 2,759 € |
+| 12-24 11:11:47 · [0xa640a4ec…](https://etherscan.io/tx/0xa640a4ecf01ccab7215a1ea79ef74cdc2c6b097d863df060b942ec439cfb94d7) | 146,04 € | 1,275 € | 1,265 € | 0,009 € |
+| 12-08 06:25:47 · [0x5c3e5ceb…](https://etherscan.io/tx/0x5c3e5ceb92318029270945bcf5315687c64bf27d706c49f395da6e020243fc3a) | 48,95 € | 0,768 € | 4,865 € | -4,098 € |
+| 12-06 06:20:11 · [0x4ee41948…](https://etherscan.io/tx/0x4ee419483a0523f00b31216ab658d7d38f2e0632bb2d22dc7038faff47c4a2bf) | 396,10 € | 10,875 € | 10,548 € | 0,327 € |
+| 12-22 22:43:11 · [0x3d15c7ec…](https://etherscan.io/tx/0x3d15c7ecfbd16c983103b56a029c8e178fcc51d7acd4bf308358ab21d8caa498) | 22.990,09 € | 172,395 € | 169,323 € | 3,073 € |
+
+Los pagos se imputan a la compra-canje cuando la transacción agrupa otros movimientos. Por eso el resto de la tabla es una atribución conservadora a esta ruta, especialmente en el caso con saldo negativo. El pago directo es adicional a la propina por unidad de gas ya incluida en `effectiveGasPrice`.
+
+El 10 de diciembre a las 07:12:11 UTC, una transacción llamó a **15 minipools** para distribuir saldo antes de comprar rETH en Uniswap y canjearlo. La compra costó **364,46 €** y el margen aislado después de imputarle todo el gas fue **6,87 €**. El bot añadió liquidez al contrato en la propia transacción. La venta funcionó porque el ETH quedó disponible antes de ejecutar el canje. Este mecanismo explica por qué una señal basada únicamente en el saldo del bloque previo se pierde parte de lo que realmente se negocia. [Transacción con las distribuciones](https://etherscan.io/tx/0x0b054cbb9933380688257dcef37ce00d8fb0d994d5de02f73cb8951eb4045a33) · [Distribución de recompensas en Rocket Pool](https://docs.rocketpool.net/node-staking/skimming.html)
+
+## Cómo se obtuvo la muestra
+
+1. Se tomaron los bloques **26.567.425 a 26.703.669**, con sellos de tiempo **2026-12-06 00:00:11** y **2026-12-24 23:59:59 UTC**. Se descargó `TokensBurned(address,uint256,uint256,uint256)` del contrato oficial de rETH mediante `eth_getLogs`. [Primer bloque](https://etherscan.io/block/26567425) · [Último bloque](https://etherscan.io/block/26703669) · [Contratos oficiales de Rocket Pool](https://docs.rocketpool.net/en/protocol/contracts-integrations.html)
+2. Se buscaron compras directas rETH/ETH o rETH/WETH en Uniswap V3 y V4, PancakeSwap V3, Curve y Balancer V2. Se verificó el orden de monedas de Curve consultando `coins(0)` y `coins(1)`. Se unieron compras y quemas por hash de transacción y orden de logs. La cantidad comprada debía coincidir con la quemada con tolerancia relativa de 0,001 %. Se agruparon tramos si todos juntos coincidían. Se obtuvieron **1.916 pares con recibo confirmado**. Rutas indirectas por otros tokens, otros mercados y otras redes quedan fuera del recuento.
+3. El gas se calculó como `gasUsed × effectiveGasPrice`. Para la ruta simple se exigió que el cierre del bloque anterior cubriese el canje después de descontar las quemas previas observadas en ese mismo bloque. Esta decisión favorece las operaciones que pueden comenzar con liquidez visible desde fuera del bloque. En las trazas disponibles se restaron además los pagos nativos directos al beneficiario que figura en la cabecera del bloque. [Métodos JSON-RPC de Ethereum](https://ethereum.org/en/developers/docs/apis/json-rpc/)
+4. El capital se trató como ETH ya disponible en mainnet. **750 € / 1.231,19 € = 0,609167 ETH** al inicio. Cada compra más gas debía caber tanto en ese saldo como en 750 € a la hora de la compra. Cada operación se valoró al cierre de la última vela horaria ETH/EUR terminada de Kraken. Se sumó el beneficio de la ruta sin incluir la revalorización del ETH utilizado como capital. Las cifras están antes de costes de entrada desde euros, retiros, impuestos y gas de intentos fallidos. [Datos históricos de Kraken](https://docs.kraken.com/exchange/guides/general/historical-data)
+5. Las trazas completas se verificaron en una muestra dirigida de **16 transacciones**, por ejemplo las operaciones simples de mayor importe y los mayores márgenes aparentes de la variante dentro del bloque. El RPC público limitó la descarga exhaustiva de trazas. Los casos sin traza cuentan solo en el escenario favorable de la ruta simple o en el total previo a pagos directos. El estudio es histórico y no incluyó envío de transacciones.
+
+### Datos para repetir la extracción
+
+- RocketTokenRETH en mainnet. `0xae78736cd615f374d3085123a210448e74fc6393`.
+- RocketDepositPool resuelto desde RocketStorage al principio y al final del período. `0xce15294273cfb9d9b628f4d61636623decdf4fdc`.
+- Pools V3 rastreados. `0x553e9c493678d8606d6a5ba284643db2110df823`, `0xa4e0faa58465a2d369aa21b3e42d43374c6f9613`, `0xf0e02cf61b31260fd5ae527d58be16312bda59b1` y `0x2201d2400d30bfd8172104b4ad046d019ca4e7bd`.
+- Pools de Curve. `0x9efe1a1cbd6ca51ee8319afc4573d253c3b732af` y `0x0f3159811670c117c372428d4e69ac32325e4d0f`.
+- PoolManager de Uniswap V4. `0x000000000004444c5dc75cb358380d2e3de08a90`. Los seis identificadores de pools rETH/ETH comienzan por `3db9ec3a`, `c1acf514`, `ee74bb87`, `e29dbd61`, `e8cd99d0` y `70946c97`.
+- Balancer V2 Vault. `0xba12222222228d8ba445958a75a0704d566bf2c8`. Filtro de entrada WETH y salida rETH.
+
+## Qué medir en la próxima sesión
+
+1. Medir el beneficio retenido de los operadores más activos a partir de trazas completas y flujos de ETH y WETH. Distinguir el gas, el pago directo por inclusión, cualquier financiación y los movimientos ajenos agrupados en la misma transacción. Las cifras brutas de los mercados de Curve del 6 y 7 de diciembre merecen esa comprobación primero.
+2. Identificar cuándo la distribución de saldo está disponible para cualquier operador y cuánto ETH puede liberar en ese estado concreto. Usar estados anteriores a la transacción y agrupar compras y distribuciones en una simulación histórica coherente.
+3. Probar fuera de estas fechas y registrar de antemano qué capacidad observable, mínimo de beneficio y coste de inclusión habrían motivado cada intento. Contar intentos, ejecuciones, revertidos, beneficio realizado en ETH y equivalente en euros, capital único y volumen girado.
+4. Mantener el criterio de decisión de **309 € netos en 19 días con 750 €**. Con **5 % neto** serían necesarios **6.180 €** de compras acumuladas, unas **8,24 vueltas**. Si la ejecución deja céntimos después de pagar el bloque o solo funciona en dos días atípicos, la rotación teórica pierde valor.
+
+## Seguimiento de las distribuciones en la misma transacción
+
+Este seguimiento usa el mismo tramo del 6 al 24 de diciembre de 2026 y amplía la medición del saldo visible del apartado anterior. Busca compras de rETH que reciben ETH de un minipool o megapool y canjean el rETH en la propia transacción.
+
+**Veredicto. La variante es técnicamente viable con 750 € y dejó beneficios reales a operadores, pero los resultados de esta muestra quedan por debajo de 309 €.** La ventaja depende de lograr inclusión antes de que el saldo se distribuya y se consuma. El principal cuello de botella observado fue el pago por inclusión en el bloque.
+
+### Quién puede distribuir
+
+En minipools clásicos que están en staking, `distributeBalance(true)` distribuye las recompensas elegibles cuando el saldo distribuible está por debajo de 8 ETH. Cualquiera puede llamar a esa rama. El argumento `true` evita que la llamada trate una retirada completa como reparto de recompensas. En los megapools, la llamada pública `distribute()` reparte recompensas si el estado del validador lo permite. El reparto abona a los destinatarios del protocolo. El margen del operador del arbitraje sale de comprar rETH por debajo de lo que recibe al canjearlo. [Minipool clásico](https://github.com/rocket-pool/rocketpool/blob/master/contracts/contract/minipool/RocketMinipoolDelegate.sol) · [Megapool](https://github.com/rocket-pool/rocketpool/blob/master/contracts/contract/megapool/RocketMegapoolDelegate.sol) · [Delegado verificado en Ethereum](https://etherscan.io/address/0xca3DD4bee7C174903dBF66c3897c27E9ADaAEBdD)
+
+### Qué quedó después de pagar el bloque
+
+De los **1.916** pares de compra y canje del estudio, **1.826** recibieron ETH antes del canje en esa misma transacción y cabían en 750 €. Se comprobaron los pagos en **1.793** operaciones. Los pagos directos en ETH y WETH al beneficiario de cada bloque se restaron además del gas, que ya incluye la propina por unidad de gas. La suma documentada de esos pagos fue **1.309,33 €**.
+
+| Variante | Casos que cabían en 750 € | Con pagos revisados | Ganadoras revisadas | Compras acumuladas de las ganadoras | Rotaciones equivalentes | Neto de las ganadoras | Techo favorable de esta muestra |
+|---|---:|---:|---:|---:|---:|---:|---:|
+| Minipools clásicos | 1.453 | 1.425 | 1.281 | 61.976,87 € | 82,64 | 156,52 € | 162,99 € |
+| Megapools | 296 | 295 | 282 | 26.535,54 € | 35,38 | 40,42 € | 40,42 € |
+| Ambos tipos en una transacción | 3 | 3 | 3 | 194,54 € | 0,26 | 0,06 € | 0,06 € |
+| Emisor sin clasificar por completo | 74 | 70 | 67 | 1.348,96 € | 1,80 | 0,95 € | 0,97 € |
+| Total | 1.826 | 1.793 | 1.633 | 90.055,91 € | 120,07 | 197,95 € | 204,45 € |
+
+El techo suma las mejores operaciones ya verificadas y concede **cero pagos adicionales** a los **33** registros pendientes. Supone que el operador consigue todas las ejecuciones ganadoras a las mismas condiciones que los operadores históricos y que evita las perdedoras. Si se incluyen también las pérdidas del conjunto revisado, el saldo es **81,11 €** para minipools clásicos y **121,61 €** para toda la muestra revisada. La mediana de beneficio entre las ganadoras clásicas fue **0,010 €**. El mayor gasto observado entre todas las ganadoras, incluida compra, gas y pago directo, fue **406,73 €**.
+
+El cálculo no incluye operaciones que quedaron sin ejecutar, intentos revertidos, pagos externos que no aparecen en la transacción, conversión inicial desde euros, retiradas ni impuestos. Tampoco mide la cuota de operaciones que conseguiría un nuevo participante. El techo se refiere a esta muestra de compras directas en los pools estudiados.
+
+### Reproducción sin enviar transacciones
+
+Se utilizó `eth_call` sobre el bloque anterior a cada operación, con un contrato temporal en una cuenta ajena a los validadores y un saldo simulado limitado a la banca. Se hicieron los repartos permitidos, una compra en Curve o Uniswap V3 y la quema de rETH en el mismo cálculo. Para comparar con el operador se valoró el gas simulado al precio efectivo de la operación histórica y se restó su pago directo observado. No se envió ninguna transacción ni se usaron permisos del nodo. [Simulación de estado en Geth](https://geth.ethereum.org/docs/interacting-with-geth/rpc/objects)
+
+- **10 de diciembre, 07:12:11 UTC.** El reparto de **15 minipools** llevó el saldo canjeable de **0,000593 ETH** a **0,272176 ETH**. La prueba compró por **364,46 €**, cobró **371,40 €** al canjear y dejó **6,87 €** tras aproximadamente **0,067 €** de gas y cero pago directo adicional en la operación original. El operador real retuvo **6,87 €** según el mismo criterio de costes. [Transacción en Ethereum](https://etherscan.io/tx/0x0b054cbb9933380688257dcef37ce00d8fb0d994d5de02f73cb8951eb4045a33)
+- **6 de diciembre, 06:20:11 UTC.** Dos megapools liberaron la liquidez para una compra de **396,10 €**. El operador real pagó **10,55 €** directamente al beneficiario del bloque y retuvo **0,33 €** tras el gas y el pago. [Transacción en Ethereum](https://etherscan.io/tx/0x4ee419483a0523f00b31216ab658d7d38f2e0632bb2d22dc7038faff47c4a2bf)
+- Salieron adelante **8 de 8** reproducciones dirigidas de minipools clásicos con Uniswap V3. Los ocho casos habían sido seleccionados por su margen histórico y también conservaron margen con el gas estimado de la reproducción. En otra tanda dirigida, con Curve y ambos tipos de pool, se reprodujeron **23 de 29**. **16** quedaron positivos al imputar las condiciones históricas de gas y pago directo. Estas selecciones comprueban viabilidad técnica y carecen de valor como tasa de inclusión futura.
+
+### Decisión para una prueba práctica
+
+El capital alcanza. La cartera puede reciclar ETH dentro del mismo bloque. Hay evidencia de que se puede ganar dinero si se obtienen las ejecuciones, incluso con un contrato sencillo en la reproducción histórica. Queda por resolver qué proporción de las órdenes ganaría un nuevo operador y cuál sería su coste de inclusión.
+
+Dejaría en pausa la construcción de un bot con el objetivo de replicar los 309 €. Si se retoma la investigación, la siguiente medición sería observar en tiempo real los repartos públicos y registrar antes de cada bloque la compra propuesta, el mínimo de beneficio y el pago máximo tolerado. Después se contrastaría qué orden entró y cuánto pagó. Esto mediría la ventaja propia sin arriesgar la banca. [Cómo se compite por la inclusión de transacciones](https://docs.flashbots.net/flashbots-auction/advanced/bundle-pricing)

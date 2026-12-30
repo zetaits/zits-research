@@ -1,0 +1,17 @@
+site:topcoder.com marathon match 2026 prizes topcoder marathon match 2026 marathon match results
+site:atcoder.jp heuristic contest 2026 prizes international money AHC prize Japan abroad
+site:kaggle.com competitions santa 2025 prizes rules winners 2026
+site:topcoder.com marathon 2026 topcoder challenge API public v5 type MM
+site:topcoder.com topcoder payment winning country Spain prize tax forms 2026 days pay
+site:kaggle.com/competitions/santa-2025/ "Prizes" "Rudolph" teams Jan 2026
+site:kaggle.com/competitions/santa-2025/ rules eligibility payment 30 days competitors country Spain
+site:kaggle.com "Santa 2025" winners announcement 2026 podium prizes
+"Santa 2025" "1st place" Kaggle github solution time hours compute months winners writeup tree 2026
+"Santa 2025" "Rudolph Prize" Kaggle winner team solution github 2026 packing
+site:atcoder.jp/contests "Heuristic Contest" "residents" "prizes" 2026 outside Japan prize sponsored
+site:atcoder.jp "Heuristic" 2026 "prizes" prize money overseas prizes AHC 2026 Japan Amazon
+site:kaggle.com "Santa 2025" "time" "GPU" "hours" "Jeroen" hours costs GPU day algorithm first santa Christmas
+site:kaggle.com/kaggle "prize" forms money payment eligibility competitions Kaggle winner payment 2026
+https://api.topcoder.com/v5/challenges?status=Completed&perPage=5&track=Data+Science HTTP 404. Sin serie. No contabilizar como cero.
+https://www.kaggle.com/competitions/santa-2025/rules y https://www.kaggle.com/competitions/santa-2026/rules sin texto legible en la consulta directa. Sin extrapolar bases de terceros.
+Captura HTTP de AtCoder y búsqueda en el texto japonés de 賞金, Amazon, ギフト, 国内, 居住, 在住. Relectura manual si hay indicios.

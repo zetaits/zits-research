@@ -1,0 +1,26 @@
+# Panel de investigación
+[[Panel de investigación]] · [[00 Inicio]]
+
+## Para continuar
+1. [[Como continuar]] da la última decisión y la siguiente prueba.
+2. [[Mapa de familias económicas]] y [[Banco de hipótesis]] guían el descubrimiento.
+3. [[Método de selección]] define los filtros y el orden de comparación.
+4. [[Experimentos activos]] indica qué mediciones hay que revisar.
+
+## Registros
+| Registro | Pregunta que resuelve | Mantenimiento |
+|---|---|---|
+| [[Inventario de oportunidades]] | ¿Existe ya la ficha o un alias? | Automático desde fichas |
+| [[Ranking de candidatas]] | ¿Qué hipótesis merece la siguiente prueba? | Automático desde fichas |
+| [[Registro de descartes]] | ¿Qué tendría que cambiar para reabrir? | Automático desde fichas |
+| [[Mapa de familias económicas]] | ¿Qué mecanismos quedan sin explorar? | Al cubrir una familia |
+| [[Registro de fuentes]] | ¿Dónde están los datos y sus límites? | Al verificar una fuente reutilizable |
+| [[Banco de hipótesis]] | ¿Qué idea concreta queda por probar? | Al descubrir o resolver una pista |
+| [[Experimentos activos]] | ¿Qué se mide y cuándo se revisa? | Al cambiar el estado real de una prueba |
+| [[Registro de operadores]] | ¿Qué se ha comprobado sobre terceros? | Cuando haya evidencia atribuible |
+| [[Historial de investigación]] | ¿Qué produjo cada sesión? | Automático desde el diario |
+
+## Uso local
+Desde la raíz, `python "06 Control/actualizar.py"` regenera cuatro índices sin red. Añade `--comprobar` para revisar sin escribir. El programa comprueba destinos de enlaces internos, duplicados de títulos y alias de fichas, cobertura del mapa, campos de clasificación y vigencia de los índices. Revisa manualmente el significado y las fuentes. Los metadatos de las fichas usan un valor por línea y listas entre corchetes. Las notas marcadas como automáticas se sustituyen al regenerar.
+
+[[Plantilla de estrategia]] · [[Plantilla de experimento]] · [[Plantilla de sesión]] · [[Catálogo de evidencia]] · [[AGENTS]]

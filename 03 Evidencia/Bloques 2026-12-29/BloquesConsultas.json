@@ -1,0 +1,25 @@
+{
+  "consultas": [
+    "site:bricklink.com seller terms third party warehouse physical possession dropshipping seller inventory",
+    "site:bricklink.com seller verification Spain eligibility positive feedback PayPal fees",
+    "site:bricklink.com price guide past six months sold new quantity price set 10311",
+    "site:brickset.com 10311 bricklink new value price sales quantity",
+    "site:bricklink.com 10311 sold \"Times Sold\" LEGO orchid six months",
+    "site:bricklink.com catalog price guide orders sales tax price excludes shipping seller fee rates",
+    "site:bricklink.com \"in your possession\" terms inventory selling policies 103 dropshipping",
+    "site:bricklink.com \"Spain\" available countries EU sale BrickLink marketplace December 2025",
+    "site:bricklink.com catalogpg.asp?S= Price Guide Set LEGO \"Times Sold\" Set 2025",
+    "site:bricklink.com Bricklink seller fees commission 3% 500 help fees"
+  ],
+  "urls": {
+    "id103": "https://www.bricklink.com/help.asp?helpID=103",
+    "id2440": "https://www.bricklink.com/help.asp?helpID=2440",
+    "id177": "https://www.bricklink.com/help.asp?helpID=177",
+    "id38": "https://www.bricklink.com/help.asp?helpID=38",
+    "id31": "https://www.bricklink.com/help.asp?helpID=31",
+    "id2687": "https://www.bricklink.com/help.asp?helpID=2687",
+    "sets": "https://www.bricklink.com/catalogStatsSold.asp?itemType=S&orderNew=N",
+    "orquidea": "https://www.bricklink.com/catalogPG.asp?S=10311-1",
+    "navidad": "https://www.bricklink.com/catalogpg.asp?s=40565-1"
+  }
+}

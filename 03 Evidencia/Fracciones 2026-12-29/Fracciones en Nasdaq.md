@@ -1,0 +1,17 @@
+# Fracciones en Nasdaq
+[[Contrasplits]] · Consulta 29-12-2026 · [[consultas_fracciones.txt]] · [[CasosFracciones.csv]]
+
+## Qué se puede comprobar
+Muestra intencional de tres tratamientos entre diciembre de 2025 y noviembre de 2026. Extracción manual de hechos y enlaces originales. No usar la proporción como frecuencia. Diferencio fecha legal estadounidense y primera sesión ajustada. No cuento los documentos duplicados.
+
+| Valor y sesión ajustada | Regla y contraste |
+|---|---|
+| [LGVN 27-08-2026](https://m.nasdaqtrader.com/TraderNews.aspx?id=eca2026-600) | [Anuncio](https://www.sec.gov/Archives/edgar/data/1721484/000121390026093028/ea030309701ex99-1.htm) y [reporte CIK 1721484](https://www.sec.gov/Archives/edgar/data/1721484/000119312526458450/R24.htm). Una por diez. El participante de DTC recibe el redondeo, sin derecho individual probado. |
+| [IPDN 14-09-2026](https://www.nasdaqtrader.com/TraderNews.aspx?id=eca2026-659) | [Anuncio](https://www.sec.gov/Archives/edgar/data/1546296/000143774926030185/ex_1013478.htm) de alza 1 por 30. El [10-Q del trimestre a septiembre](https://www.sec.gov/Archives/edgar/data/1546296/000143774926037029/ipdn20260930_10q.htm) confirma 34.162 acciones extra. 34.137 vía DTC para beneficiarios y 25 para titulares registrados. La cifra es de acciones, sin identificar cuentas, ventas ni dinero cobrado. El 10-Q solo sirve para auditar a posteriori. |
+| [WHLR 22-09-2026](https://www.nasdaqtrader.com/TraderNews.aspx?id=ECA2026-666) | [8-K](https://www.sec.gov/Archives/edgar/data/1527541/000152754126000357/areversestocksplitseptembe.htm). Una por nueve. Efectivo proporcional al cierre ajustado del 21, sin prima mecánica. |
+
+## Canal y límites
+Trading 212 asigna [nuevas cuentas de residentes en España a EU GmbH](https://helpcentre.trading212.com/hc/en-us/articles/12933782261917-What-are-the-supported-countries). Su [ejemplo Invest](https://helpcentre.trading212.com/hc/en-us/articles/360007139378-What-is-stock-split-and-reverse-stock-split-Invest-ISA) conserva fracciones en una agrupación. No garantiza la acción entera ni excluye excepciones del emisor. [Cambio](https://helpcentre.trading212.com/hc/en-us/articles/360018909758-What-is-the-FX-fee-Invest-Stocks-ISA) 0,15 % por conversión de operaciones en otra moneda. [Retirada](https://helpcentre.trading212.com/hc/en-us/articles/360007081377-How-to-withdraw-funds-from-my-account) por método disponible, hasta tres días hábiles de tramitación aparte de la disponibilidad previa. Sin verificación personal, permisos de automatización, mínimos por orden, momento de abono o acceso a estos símbolos. [IBKR](https://www.interactivebrokers.com/support/faq/content/received-message-stock-split-need-35814923) indica procesamiento en fecha efectiva o a recepción, insuficiente para inferir redondeo.
+
+## Reproducción
+Ejecutar python UmbralFracciones.py en esta carpeta. [[UmbralFracciones.py]] genera [[UmbralFracciones.csv]]. Para aislar la prima, una antigua, precio ajustado constante P equivalente en euros, posición inicial P/30 y venta de una entera tras abono. Prima 29P/30 frente a cero si queda la fracción. Sin diferencial, comisiones, retrasos ni variación del USD, escenarios favorables sin cotizaciones históricas. A 5 € y convirtiendo en ambos sentidos al 0,15 % se restarían 0,00775 € antes de otros costes. Un solo redondeo por evento y cuenta. Comprar más no mejora el máximo. Fallaron las rutas de censo estático registradas. Ninguna inferencia de techo anual.

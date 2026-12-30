@@ -1,0 +1,60 @@
+# Zits Research
+**29 de diciembre de 2026** · Ingresos digitales · Banca de 1.250–2.000 €
+
+> [!summary] Última decisión
+> [[Amazon FBA y ventaja competitiva]] · FBA pendiente en ambas bancas. Buscar condiciones de compra, demanda capturable y salida antes de desarrollar. Cambio de método para contrastar alternativas desde la criba.
+
+> [!info] Revisión de estrategias
+> [[Selección y salidas verificables]] · Mantener Superhive en observación sin desarrollar. Próxima comprobación de cesión de catálogos digitales H20. Sin nueva fuente de 800 € acreditada.
+
+> [!info] Revisión de repartos
+> [[Repartos y licencias de catálogo]] · Ningún cobro nuevo verificado. Antes del control de Superhive explorar compradores industriales con precios firmes y recompensas de mantenimiento de software abierto.
+
+> [!info] Revisión de catálogos
+> [[Licencias concursos y custodia]] · Verificar demanda independiente en [[Generadores para Blender]]. Antes del control del 28 de enero explorar tipografías. Sin ingresos nuevos acreditados.
+
+> [!info] Sesión previa
+> [[Canales de venta y fracciones]] · Sin nuevas vías validadas. Conservar ambas bancas. Buscar ventas cerradas por EAN y destino de retiradas antes de probar otro lote. Si falta evidencia, pasar a concursos internacionales.
+
+> [!info] Método anterior
+> [[Nuevo método de investigación]] · Se admite logística delegada y soporte puntual. Primera prueba en [[Comercio con logística delegada]]. Sin ingresos nuevos acreditados.
+
+[[Panel de investigación]] · [[Ranking de candidatas]] · [[Experimentos activos]] · [[Método de selección]]
+
+> [!info] Investigación previa
+> [[Redes de recursos domésticos]] · Descartar [[Storj]] y [[Pawns.app]] para 800 €/mes. Conservar la banca. [[Contrasplits]] queda como segunda prioridad.
+
+> [!info] Decisión anterior
+> [[ZitsKeepers - Cartera de protocolos]] · Ocho protocolos con banca compartida. Con 2.000 € y todo el margen del escenario con mantenimiento comprobado, 472,44 €/mes de media y dos meses de 800 €. Pausar y explorar otros nichos. [[Cartera de ZitsKeepers]] · [[Método de la cartera]].
+
+## Empezar por aquí
+| Pregunta | Nota |
+|---|---|
+| ¿Qué se ha investigado ya? | [[Mapa de estrategias]] |
+| ¿Qué hizo exactamente el operador? | [[Liquity - Auditoria del operador]] |
+| ¿Qué cambia con 5.000 € externos? | [[Capital propio y socio]] |
+| ¿Dónde están los cálculos? | [[Catálogo de evidencia]] |
+| ¿Cómo continúo en otra sesión? | [[Como continuar]] |
+| ¿Cómo añado una idea nueva? | [[Plantilla de estrategia]] |
+
+## Objetivo del proyecto
+800 € por mes como mínimo o 200 € semanales. La segunda referencia equivale a unos 867 € por mes de media. Se busca dinero efectivamente retirable después de costes de operación. Separar impuestos personales hasta confirmar residencia y circunstancias.
+
+Gestión desde el ordenador, sin captar clientes ni manipular mercancía. Se admite negociar con proveedores y atender incidencias puntuales. Se admite ejecución manual siguiendo instrucciones o automatización autorizada. Evitar depender de predicciones personales. Priorizar márgenes verificables y liquidez frecuente.
+
+## Proyectos
+- [[ZitsArbitrage]] · Cuatro semanas de uso declaradas. Vigilar la duración y las limitaciones.
+- [[ZitsRecompras]] · Acciones y ofertas de adquisición. Simulación histórica.
+- [[ZitsKeepers - Cartera de protocolos]] · [[Liquity V2]], [[Compound III]] y seis protocolos adicionales. En pausa.
+
+## Historial de decisiones
+- 29-12-2026 · [[Amazon FBA y ventaja competitiva]]
+- 29-12-2026 · [[Selección y salidas verificables]] · Tres descartes y un canal fuera de foco.
+- [[Repartos y licencias de catálogo]] · [[Reparto diario y autores recientes]]
+- [[Licencias concursos y custodia]] · [[Seguimiento de generadores]]
+- [[Canales de venta y fracciones]] · [[Lote de papelería y recompra]]
+- [[Nuevo método de investigación]] · [[Panel de investigación]]
+- [[Redes de recursos domésticos]] · [[Disco y tráfico residencial]]
+- [[Cartera de ZitsKeepers]] · Combinación de liquidaciones y mantenimiento.
+- [[Repetición de ZitsKeepers]] · Prueba de Liquity. Plazos reales de elegibilidad y escenarios de captura.
+- [[Sesión inicial]] · Inventario de estudios previos y auditoría de Liquity.

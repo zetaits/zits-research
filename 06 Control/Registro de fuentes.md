@@ -1,0 +1,33 @@
+# Registro de fuentes
+[[Panel de investigación]] · [[00 Inicio]]
+
+| Fuente y corte | Utilidad | Límite y enlace local |
+|---|---|---|
+| [Tarjeta FBA España](https://m.media-amazon.com/images/G/02/sell/images/261014-FBA-Rate-Card-ES.pdf) · 29-12-2026 | Tramos de gestión, retirada y almacén | [[Caja y ventaja en Amazon FBA]] · Revalidar 2027 |
+| [Seller Assistant](https://www.sellerassistant.app/es/tools/price-list-analyzer/) · 29-12-2026 | Funciones declaradas del analizador comercial | Sin prueba en cuenta · [[Caja y ventaja en Amazon FBA]] |
+| [Expensify](https://github.com/Expensify/App/issues/106940#issuecomment-7928581332) · 29-12-2026 | Pago declarado por el proyecto | [[Encargos de interfaz en Expensify]] · sin extracto |
+| [Algora](https://algora.io/claims/2RvEEKqnnsX3QLs3) · 29-12-2026 | Estado de premio | [[Premios de mantenimiento]] · pendiente en el corte |
+| [BrickLink](https://www.bricklink.com/catalogpg.asp?s=21058-1) · 29-12-2026 | Ventas agregadas | [[Ventas registradas de bloques]] · sin conciliación por vendedor |
+| [UniqueParts](https://www.uniqueparts.de/ankauf.html) · 29-12-2026 | Pausa de compras | [[Ofertas industriales bajo inspección]] · sin precio firme |
+| [Whisky Hammer](https://www.whiskyhammer.com/buying-and-selling/terms-and-conditions) · 29-12-2026 | Comisiones y liquidación | [[Pujas frente a ventas]] · depósito sin reventa garantizada |
+| [Magic Online](https://www.mtgo.com/eula) · 29-12-2026 | Restricciones de venta externa | [[Economías virtuales]] |
+| [Modrinth](https://modrinth.com/legal/cmp-info) · 29-12-2026 | 365 días y 2.790 proyectos | Sin puntos individuales. [[Reparto diario y autores recientes]] |
+| [Monotype](https://foundrysupport.monotype.com/hc/en-us/articles/360048861171-Monotype-Distribution-Agreement) · 29-12-2026 | Regalías publicadas | Sin ventas por fundición. [[Demanda de tipografías]] |
+| [JetBrains](https://plugins.jetbrains.com/docs/marketplace/revenue-sharing-and-fees.html) · 29-12-2026 | Comisión y giro | Sin clientes de pago acreditados. [[Ventas y soporte en IntelliJ]] |
+| [Superhive Creator Hub](https://creators.superhivemarket.com/2026/11/our-affiliate-program-needs-to-be-better-for-affiliates/) · 29-12-2026 | Ventas generales y referidas | [[Autores y atribución]] |
+| [Superhive](https://superhivemarket.com/market-stats) · 29-12-2026 | Contadores acumulados, sin precio efectivo | [[Demanda de herramientas 3D]] |
+| [Fanatics Collect](https://support.fanaticscollect.com/en_us/buy-now-fees-ry33QCXaxe) · 29-12-2026 | Cierres con certificado, no liquidaciones | [[Subasta y reventa del mismo certificado]] |
+| AtCoder y Kaggle · 29-12-2026 | Calendario y premios, no abonos | [[Prueba de concursos]] |
+| Adobe · 29-12-2026 | Tarifas y testimonios sin banco | [[Demanda y regalías de vectores]] |
+| IBKR y Banco de España · 29-12-2026 | Reglas generales, sin cuenta individual | [[Límites de IBKR Irlanda]] |
+| eBay y SpainBOX · 29-12-2026 | Acceso a datos y devoluciones | [[Comercio con logística delegada]] |
+| [Amazon España](https://sell.amazon.es/precios) y [CeX](https://es.support.webuy.com/) · 29-12-2026 | Tarifas y condiciones, sin ventas | [[Lote de papelería y recompra]] |
+| [KDP](https://kdp.amazon.com/es_ES/help/topic/G201834330) · 29-12-2026 | Regalías sin volumen | [[Prueba de escala KDP]] |
+| SEC, Nasdaq, BME y BORME · 29-12-2026 | Condiciones sin abono individual | [[Fracciones en Nasdaq]] · [[Derechos españoles y lotes]] |
+| [AtCoder](https://atcoder.jp/contests/ahc074?lang=en) y [Adobe](https://helpx.adobe.com/es/stock/contributor/payments-earnings/payment-taxes/payment-requirements.html) · 29-12-2026 | Pistas H04 y H06 | [[ConsultasCanales.txt]] · sin ingresos acreditados |
+| [Estadísticas Storj](https://stats.storjshare.io/) · 29-12-2026 | Tráfico y ocupación agregados | Sin cuota individual. [[Fuentes y cálculo de recursos]] |
+| [Condiciones Pawns](https://pawns.app/terms-of-use/) · 29-12-2026 | Restricciones de red y tráfico | Tarifa y disponibilidad por comprobar por cuenta. [[Fuentes y cálculo de recursos]] |
+| Registros de Ethereum · 28-12-2026 | Pagos, competencia y secuencia | La captura propia sigue sin medir. [[Método y comprobaciones]] y [[Método de la cartera]] |
+| Archivos de operaciones corporativas · inventario 28-12-2026 | Simulación de prioridades y capital | Elegibilidad pendiente. [[ZitsRecompras]] y [[Catálogo de evidencia]] |
+
+Para nuevas entradas anota autoridad, URL o ruta, consulta y fecha, cobertura, restricciones de uso, posibles errores y evidencia local. Distingue fuentes comerciales de datos primarios. Revalida reglas cambiantes antes de usarlas.

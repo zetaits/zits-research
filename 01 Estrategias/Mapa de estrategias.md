@@ -1,0 +1,85 @@
+# Mapa de estrategias
+[[00 Inicio]] · [[Como continuar]] · [[Plantilla de estrategia]]
+
+[[Inventario de oportunidades]] · [[Ranking de candidatas]] · [[Mapa de familias económicas]]
+
+Cada ficha indica el nivel de evidencia y cuándo cambiar la decisión. Las menciones conceptuales no cuentan como pruebas de rendimiento.
+
+## Pagos verificados
+- [[Liquity V2]] · Tercero verificado. [[ZitsKeepers - Ventanas de liquidacion]] terminada. En pausa.
+
+## Complemento
+- [[Liquity V1]]
+
+## Simulado
+- [[Aave V3]] · [[ZitsKeepers - Cartera de protocolos]]
+- [[SparkLend]] · [[ZitsKeepers - Cartera de protocolos]]
+- [[Morpho Blue]] · [[ZitsKeepers - Cartera de protocolos]]
+- [[Convex Finance]] · [[ZitsKeepers - Cartera de protocolos]]
+- [[Compound III]]
+- [[ZitsRecompras]]
+
+## Pausado
+- [[Sky - Subastas]] · [[ZitsKeepers - Cartera de protocolos]]
+- [[Aura Finance]] · [[ZitsKeepers - Cartera de protocolos]]
+- [[Curve PegKeepers]]
+- [[PoolTogether en Base]]
+- [[Metales multidivisa]]
+- [[Rocket Pool rETH]]
+- [[Triangular en Kraken]]
+- [[Kraken y Bitstamp]]
+
+## En uso
+- [[ZitsArbitrage]]
+
+## Descartado para el objetivo
+- [[Excedentes de automatización]]
+- [[Recompensas de software abierto]]
+- [[Subastas de botellas en depósito]]
+- [[Cartas en custodia]] · Solo el tamaño estudiado
+- [[Concursos de optimización]] · AHC y Santa
+- [[Recompra por catálogo]] · Solo lotes CeX al precio público
+- [[Storj]] · [[Disco y tráfico residencial]]
+- [[Pawns.app]] · [[Disco y tráfico residencial]]
+- [[Financiación de perpetuos]]
+- [[Cash and carry]]
+- [[Alquiler de GPU]]
+
+## Excluido por usuario
+- [[Betfair Exchange]]
+- [[Polymarket]]
+
+## Revisado por usuario
+- [[Skins de CS2]]
+
+## En validación
+- [[Amazon FBA mayorista]]
+- [[Generadores para Blender]]
+
+## Pendiente
+- [[Recompensas de Modrinth]]
+- [[Licencias tipográficas]]
+- [[Complementos de JetBrains]]
+- [[Licencias de ilustraciones]]
+- [[Impresión bajo demanda]]
+- [[Comercio con logística delegada]]
+- [[Market making]]
+- [[Arbitraje CEX y DEX]]
+- [[Contrasplits]]
+- [[Derechos de suscripción]]
+- [[SPAC y reembolsos]]
+- [[Convertibles]]
+- [[Fondos con descuento]]
+- [[Economías virtuales]]
+
+## Baja prioridad
+- [[Fusiones]]
+- [[Promociones con cobertura]]
+- [[Tarjetas regalo]]
+
+## Fuera de foco
+- [[Encargos de interfaz en Expensify]]
+- [[Pruebas de software remuneradas]]
+- [[Microtareas y evaluación]]
+- [[Reventa física]]
+- [[Software por suscripción]]

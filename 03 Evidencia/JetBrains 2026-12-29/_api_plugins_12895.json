@@ -1,0 +1,20 @@
+{
+  "id": 12895,
+  "name": "Better Highlights",
+  "downloads": 1049159,
+  "pricingModel": "FREEMIUM",
+  "purchaseInfo": {
+    "productCode": "PBETTERHIGHLIGH",
+    "buyUrl": null,
+    "purchaseTerms": null,
+    "optional": true,
+    "trialPeriod": 30
+  },
+  "link": "/plugin/12895-better-highlights",
+  "vendor": {
+    "countryCode": "ES",
+    "country": "Spain (Mainland)",
+    "isVerified": true,
+    "isTrader": true
+  }
+}

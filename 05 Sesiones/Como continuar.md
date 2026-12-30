@@ -1,0 +1,39 @@
+# Como continuar
+[[00 Inicio]] · [[Mapa de estrategias]] · [[Sesión inicial]]
+
+## Instrucción para una sesión nueva
+> Abre el vault Zits Research. Lee AGENTS.md, 00 Inicio.md, el mapa y la última sesión. Respeta las exclusiones. Antes de buscar otra estrategia, comprueba si existe una ficha o un alias. Conserva los archivos anteriores. Guarda los resultados y actualiza la ficha, el mapa y el diario.
+
+El vault debe estar disponible para el asistente. En otra sesión se puede indicar la carpeta directamente. La existencia de notas locales no garantiza que una sesión sin acceso las lea.
+
+## Exclusiones expresas
+- [[Betfair Exchange]] y [[Polymarket]]. No investigar ni proponer salvo petición expresa.
+- No repetir [[Skins de CS2]]. No partir de cero con estudios ya medidos. Registrar la nueva hipótesis que justifica cualquier revisión.
+- No volver a interpretar ZitsRecompras como compraventa de productos. Es una estrategia bursátil.
+
+## Flujo de investigación
+Lee [[AGENTS]] y abre [[Panel de investigación]]. Revisa [[Experimentos activos]], [[Ranking de candidatas]], [[Registro de descartes]] y [[Historial de investigación]]. Aplica [[Método de selección]]. Usa las plantillas y ejecuta [[actualizar.py]] según las instrucciones del panel. Conserva los archivos previos y documenta cada cambio de criterio.
+
+## Última revisión
+[[Amazon FBA y ventaja competitiva]] · Buscar datos autorizados de dos proveedores y logística de preparación y retirada. Si no hay coste ni salida verificables, pasar a H20 o H21 en [[Banco de hipótesis]]. La prueba de software compara contra herramienta comercial más hoja. [[Seguimiento de generadores]] queda como observación manual de baja prioridad.
+
+## Revisión anterior de estrategias
+[[Selección y salidas verificables]] · Empezar por H20 en [[Banco de hipótesis]]. Verificar permiso de cesión, continuidad de la distribución y doce meses liquidados antes de valorar precios. Después H21 si existe oferta vinculante. [[Seguimiento de generadores]] el 28-01 y 27-02 de 2027, manual sin programar. Exigir dos autores con ventas orgánicas, costes y horas comprobables.
+
+## Revisión anterior de repartos
+[[Repartos y licencias de catálogo]] · 29-12-2026. Sin observación en curso. Antes del 28-01-2027 probar H15 y H16 de [[Banco de hipótesis]]. Exigir oferta de compra vigente de componentes industriales con revisión, grado y cantidad, o pagos históricos por incidencias ordinarias de software abierto. Si no hay datos, cambiar de familia. En [[Seguimiento de generadores]] se mantienen los controles propuestos del 28-01 y 27-02. Ver [[Autores y atribución]] antes de interpretar el origen de ventas.
+
+## Revisión anterior de licencias
+[[Licencias concursos y custodia]] · 29-12-2026. Nada en ejecución. Buscar exportaciones públicas de ventas orgánicas de autores nuevos para [[Generadores para Blender]]. Control manual propuesto 28-01 y 27-02 de 2027, sin repetir la captura automatizada bloqueada. Antes de esas fechas estudiar H12, licencias tipográficas, y otra fuente de ventas cerradas con código de producto. Retomar las vías bursátiles solo con otra política de abono o préstamo documentado.
+
+## Revisión anterior de canales
+[[Canales de venta y fracciones]] · 29 de diciembre de 2026. Nada en ejecución. En [[Comercio con logística delegada]] localizar ventas cerradas por EAN en 30 días y receptor de stock no vendible. Sin eso pasar a H04 con concursos internacionales, premios liquidados y meses vacíos. En paralelo comprobar abono individual en [[Contrasplits]] y préstamo en [[Derechos de suscripción]] antes de ampliar muestras. No repetir BIC sin nueva salida o coste.
+
+## Método anterior
+[[Nuevo método de investigación]] · 29 de diciembre de 2026. Primero acceso, costes y devoluciones en [[Comercio con logística delegada]]. Después [[Contrasplits]] y [[Derechos de suscripción]]. Si se agota una vía, probar una nueva del [[Banco de hipótesis]].
+
+## Investigación anterior
+[[Redes de recursos domésticos]] · 29 de diciembre de 2026. Prioridad para [[Contrasplits]], después [[Derechos de suscripción]]. Ver el diario para la prueba concreta.
+
+## Revisión anterior
+[[Cartera de ZitsKeepers]] · 28 de diciembre de 2026. Revisar [[ZitsKeepers - Cartera de protocolos]] antes de abrir otra hipótesis.

@@ -1,0 +1,189 @@
+Logitech ▫️ Rato M185 2,4 GHz mini-receptor USB em Promoção — 7.97€ (-48%) | Poupa 7€ | Dibbs (https://www.dibbs.pt/deal/1798487236253)
+【turn899626730view0】 [wordlim: 200] Crawled: today; Content type: text/html; Source: find({"ref_id":"https://www.dibbs.pt/deal/1798487236253","pattern":"7,97"}); is_stale_for_shopping=false; Total lines: 75
+L16: # Logitech ▫️ Rato M185 2,4 GHz mini-receptor USB
+L17: 
+L18: AMAZON MÍNIMO DO ÚLTIMO ANO
+L19: 
+L20: 【17†Informática】【35†Ratos】【36†Logitech】
+L21: 
+L22: 7,97€15,24€
+L23: 
+L24: 【37†Ir para Amazon†www.amazon.es】
+L25: 
+L26: ASIN: B00552K0GM EAN: 5099206027275
+L27: 
+L28: Partilhar Terminou?
+L29: 
+L30: Preço na Amazon.es registado a 29 de dezembro de 2026 às 11:17.
+L31: 
+L32: Comparação de preços
+L33: 
+L34: 【38†Image】Amazon
+L35: 
+L36: 7,97€Melhor preço
+L37: 
+L38: 【37†Ver na loja†www.amazon.es】
+L39: 
+L40: 【39†Image】Globaldata 8,90€ 【40†Ver na loja†www.awin1.com】
+L41: 
+L42: 【41†Image】PcComponentes 10,99€ 【42†Ver na loja†www.awin1.com】
+
+--------------------------------------------------------------------------------
+Internal Error ()
+【turn899626730view1】 [wordlim: 200] Source: find({"ref_id":"https://www.euroviane.es/informatica-perifericos-ratones/raton-logitech-m185-inalambrico-1000-dpi-ambidiestro-910-002235","pattern":"9,05"}); 
+URL https://www.euroviane.es/informatica-perifericos-ratones/raton-logitech-m185-inalambrico-1000-dpi-ambidiestro-910-002235 is not accessible via this tool.
+--------------------------------------------------------------------------------
+Internal Error ()
+【turn899626730view2】 [wordlim: 200] Source: find({"ref_id":"https://www.megacity.es/4549526615665-calculadora-casio-fx-82sp-cw-iberia-classwiz-cientifica---300-funciones-9-memo","pattern":"15,46"}); 
+URL https://www.megacity.es/4549526615665-calculadora-casio-fx-82sp-cw-iberia-classwiz-cientifica---300-funciones-9-memo is not accessible via this tool.
+--------------------------------------------------------------------------------
+Casio ClassWiz FX-82SP CW desde 16,95 € · Historial de precios · PrecioReal (https://precioreal.com/comparador/productos/casio-classwiz-fx-82sp-cw-5bb4739a)
+【turn899626730view3】 [wordlim: 200] Crawled: today; Content type: text/html; Source: find({"ref_id":"https://precioreal.com/comparador/productos/casio-classwiz-fx-82sp-cw-5bb4739a","pattern":"20,93"}); is_stale_for_shopping=false; Total lines: 747
+L213: Casio FX-82SP CW - Calculadora Científica, Recomendada para el Curriculum Español y Portugués, 5 Idiomas, más de 300 Funciones, Color Gris Oscuro
+L214: 
+L215: Gris
+L216: 
+L217: Nuevo 20,93 €Amazon: 28/12/2026, 11:44 CET · Detalles
+L218: 
+L219: Los precios y la disponibilidad corresponden a la fecha y hora indicadas y pueden cambiar. Se aplicarán el precio y la disponibilidad de Amazon.es en el momento de la compra.
+L220: 
+L221: 【132†Ir a la tienda】
+L222: 
+L223: El【133†Image】
+L224: 
+L225: 【134†El Corte Inglés】
+L226: 
+L227: Calculadora científica fx-82SP CW CASIO - Sin especificar
+
+--------------------------------------------------------------------------------
+Start a Wholesale Search | Tactical Arbitrage Help Center (https://tacticalarbitrage.threecolts.support/en/articles/11925208-start-a-wholesale-search)
+【turn899626730view4】 [wordlim: 200] Crawled: 3 days ago; Content type: text/html; Source: find({"ref_id":"https://tacticalarbitrage.threecolts.support/en/articles/11925208-start-a-wholesale-search","pattern":"manifest"}); is_stale_for_shopping=true; Total lines: 123
+L51:        * Custom: Gives you full control to fine-tune how the scan runs based on your own settings.
+L52: ​
+L53: 
+L54:     2. Sourcing From / Selling At
+L55: 
+L56: Select where you want to source products from and where you plan to sell them.
+L57: ​
+L58: Once this is done, click Next Step in the bottom-right corner.
+L59: ​
+L60: 
+L61:   3. Wholesale Form
+L62: You’ll see three options:
+L63: ​
+L64: 
+L65:     1. Wholesalers: Upload a catalog or manifest from your supplier or distributor to scan for profitable products.
+
+--------------------------------------------------------------------------------
+Getting Started with SP-API for Private Developers - Amazon Selling Partner API (https://developer.amazonservices.com/start/getting-started-for-private-developers)
+【turn899626730view5】 [wordlim: 200] Crawled: today; Content type: text/html; Source: find({"ref_id":"https://developer.amazonservices.com/start/getting-started-for-private-developers","pattern":"professional"}); is_stale_for_shopping=false; Total lines: 454
+L283: ### 【53†Step 1: Register as an Amazon Seller】
+L284: 
+L285: 【70†Image: Two women working†d1b0pyy5gnszu8.cloudfront.net】
+L286: 
+L287: Before creating a private application, you must first be registered as an Amazon Seller using 【71†Amazon Seller Central†sellercentral.amazon.com】. Only Professional Selling Accounts can register to develop or integrate with Selling Partner API. Individual accounts are not eligible. You can upgrade your account to a professional plan at any time.
+
+--------------------------------------------------------------------------------
+ (https://m.media-amazon.com/images/G/02/sell/images/261014-FBA-Rate-Card-ES.pdf)
+【turn899626730view6】 [wordlim: 200] Crawled: today; Content type: application/pdf; Number of pages: 33; Source: find({"ref_id":"https://m.media-amazon.com/images/G/02/sell/images/261014-FBA-Rate-Card-ES.pdf","pattern":"3,26"}); is_stale_for_shopping=false; Total lines: 2461
+L174@P4: ≤ 100 g 1,70 1,83 2,09 2,81 2,81 2,59 2,11 30,74 1,73 1,86
+L175@P4: Sobre estándar ≤ 210 g ≤ 33 x 23 x
+L176@P4: 2,5 cm
+L177@P4: 1,73 1,86 2,12 2,81 2,81 2,61 2,16 31,56 1,74 1,98
+L178@P4: ≤ 460 g 1,87 2,02 2,28 3,31 3,04 2,85 2,25 36,61 1,83 2,12
+L179@P4: Sobre grande ≤ 960 g ≤ 33 x 23 x
+L180@P4: 4 cm 2,42 2,39 2,65 3,96 3,35 3,00 2,91 37,79 1,89 2,66
+L181@P4: Sobre extragrande ≤ 960 g ≤ 33 x 23 x
+L182@P4: 6 cm 2,65 2,78 3,04 4,31 3,59 3,23 3,26 40,84 1,91 2,96
+L183@P4: Paquete pequeño ≤ 150 g ≤ 35 x 25 x
+L184@P4: 12 cm
+L185@P4: 2,67 2,78 3,04 4,31 3,59 3,23 3,13 41,23 1,81 2,64
+L224@P4-5: Tarifas — Fulfilment by Amazon (FBA) Página 5 de 33 En vigor a partir del 1 de julio de 2026Tarifa de gestión logística (por unidad, se vende en Amazon)
+L225@P5: Logística local y paneuropea 1,2
+L226@P5: Categoría de tamaño 3 Peso 4 UK (£) CEP (DE/
+L227@P5: PL/CZ) 5 (€) Solo DE (€) FR (€) IT (€) ES (€) NL (€) SE (SEK) PL (PLN) BE (€)
+L228@P5: Sobre ligero: ≤ 33 x 23 x 2,5 cm
+L229@P5: ≤ 20 g 1,83 2,07 2,33 2,75 3,23 2,77 2,31 33,35 3,04 2,26
+L230@P5: ≤ 40 g 1,87 2,11 2,37 2,76 3,26 2,84 2,35 33,52 3,05 2,31
+L231@P5: ≤ 60 g 1,89 2,13 2,39 2,78 3,28 2,87 2,35 33,70 3,06 2,31
+L232@P5: ≤ 80 g 2,07 2,26 2,52 3,30 3,39 3,21 2,45 35,08 3,13 2,41
+L233@P5: ≤ 100 g 2,08 2,28 2,54 3,32 3,41 3,23 2,47 35,20 3,14 2,43
+L234@P5: Sobre estándar: ≤ 33 x 23 x 2,5 cm ≤ 210 g 2,10 2,31 2,57 3,33 3,45 3,26 2,51 35,47 3,16 2,47
+L235@P5: ≤ 460 g 2,16 2,42 2,68 3,77 3,64 3,45 2,60 41,09 3,36 2,56
+L236@P5: Sobre grande: ≤ 33 x 23 x 4 cm ≤960 g 2,72 2,78 3,04 4,39 3,94 3,60 3,26 42,35 3,49 3,21
+L237@P5: Sobre extragrande: ≤ 33 x 23 x 6 cm ≤960 g 2,94 3,16 3,42 4,72 4,17 3,85 3,61 45,62 3,58 3,53
+L238@P5: Paquete pequeño 6:
+L239@P5: ≤ 35 x 25 x 12 cm; peso unitario ≤ 3,90 kg y
+L240@P5: peso dimensional ≤ 2,10 kg
+L241@P5:  ≤ 150 g 2,91 3,12 3,38 4,56 4,13 3,52 3,47 45,41 3,61 3,39
+L242@P5: ≤ 400 g 3,00 3,13 3,39 5,07 4,54 3,74 3,51 47,29 3,67 3,67
+L243@P5: ≤ 900 g 3,04 3,14 3,40 5,79 4,95 3,95 4,03 48,19 3,71 4,15
+L244@P5: ≤ 1,4 kg 3,05 3,15 3,41 5,87 5,11 4,21 4,50 52,68 3,76 4,63
+L245@P5: ≤ 1,9 kg 3,25 3,17 3,43 6,10 5,14 4,27 4,82 54,49 3,81 4,95
+L246@P5: ≤ 3,9 kg 3,27 4,28 4,54 7,80 5,16 5,50 5,90 64,10 3,93 6,38
+L247@P5: Paquete estándar:
+L248@P5: ≤ 45 x 34 x 26 cm, peso unitario ≤ 11,90 kg
+L249@P5: y peso dimensional ≤ 7,96 kg
+L250@P5:  ≤ 150 g 2,94 3,13 3,39 4,58 4,29 3,55 3,69 48,58 3,67 3,46
+L251@P5: ≤ 400 g 3,01 3,16 3,42 5,22 4,70 3,77 4,04 51,70 3,73 3,85
+L252@P5: ≤900 g 3,06 3,18 3,44 6,01 5,15 3,99 4,39 52,04 3,80 4,39
+L253@P5: ≤1,4 kg 3,26 3,67 3,93 6,41 5,26 4,85 4,72 58,46 3,89 4,99
+L254@P5: ≤1,9 kg 3,48 3,69 3,95 6,44 5,29 4,94 4,76 61,53 3,97 5,41
+L362@P6: ≤ 45 x 34 x 26 cm, peso unitario ≤ 11,90 kg
+L363@P6: y peso dimensional ≤ 7,96 kg
+L364@P6:  ≤ 150 g 2,94 3,13 3,39 3,05 3,34 3,60
+L365@P6: ≤ 400 g 3,01 3,16 3,42 3,12 3,38 3,64
+L366@P6: ≤900 g 3,06 3,18 3,44 3,18 3,40 3,66
+L367@P6: ≤1,4 kg 3,26 3,67 3,93 3,38 3,92 4,18
+L368@P6: ≤1,9 kg 3,48 3,69 3,95 3,61 3,94 4,20
+L369@P6: ≤ 2,9 kg 3,49 4,29 4,55 3,62 4,58 4,84
+L370@P6: ≤ 3,9 kg 3,54 4,83 5,09 3,67 5,16 5,42
+L371@P6: ≤ 5,9 kg 3,56 4,96 5,22 3,69 5,30 5,56
+L372@P6: ≤ 8,9 kg 3,57 5,77 6,03 3,70 6,16 6,42
+L373@P6: ≤ 11,9 kg 3,58 6,39 6,65 3,71 6,83 7,09
+L374@P6: Tamaño grande (pequeño):
+L1053@P15: ≤ 35 x 25 x 12 cm, peso unitario ≤ 3,90 kg
+L1054@P15: y peso dimensional ≤ 2,10 kg
+L1442@P20: Recargo por inventario antiguo almacenado (días)
+L1443@P20: 241-270 1 271-300 301-330 331-365 365-455 Más de 455
+L1444@P20: UK (£/ft3/mes) 1,18 3,14 3,26 3,41
+L1445@P20: 5,71 por pie cúbico
+L1446@P20: o 0,20 por unidad,
+L1447@P20: lo que sea mayor
+L1448@P20: 6,14 por pie cúbico
+L1449@P20: o 0,25 por unidad, lo
+L1450@P20: que sea mayor
+L1451@P20: DE/FR/IT/ES/IE (€/m3/mes) 47,99 125,16 129,92 135,98
+L1452@P20: 227,63 por metro cúbico
+L1453@P20: o 0,20 por unidad,
+L1454@P20: lo que sea mayor
+L1455@P20: 261,97 por metro cúbico
+L1456@P20: o 0,25 por unidad,
+L1457@P20: lo que sea mayor
+L1479@P22: 1,001 kg + 2,32 + 0,87/kg 2,03 + 0,80/kg 25,90 + 9,67/kg
+L1480@P22: Eliminación
+L1481@P22: 0 g-200 g 0,74 0,74 8,32
+L1482@P22: 201 g-500 g 1,19 1,15 13,29
+L1483@P22: 501 g - 1 kg 2,73 2,28 30,54
+L1484@P22: 1,001 kg + 3,74 + 1,41/kg 2,73 + 0,88/kg 41,69 + 15,73/kg
+L1485@P22: Zona 1 Zona 2 Zona 1 Zona 2 Zona 1 Zona 2
+L1486@P22: Devolución transfronteriza
+L1487@P22: al vendedor 3,4
+L1488@P22: 0-200 g 0,60 0,74 6,70 8,24
+L1489@P22: 201 g - 500 g 1,04 1,81 11,64 20,21
+L1490@P22: 501 g - 1 kg 2,18 3,26 24,38 36,48
+L1491@P22: 1,001 kg + 2,80 + 1,43/kg 3,91 + 4,75/kg 31,28 + 15,93/kg 43,73 + 53,04/kg
+L1492@P22: Tamaño grande
+L1574@P24: Para productos de alta tasa de devolución de todas las categorías, excepto ropa, accesorios y calzado
+L1575@P24: Categoría de tamaño Peso de
+L1576@P24: envío 2 UK (£) DE (€) FR (€) IT (€) ES (€)
+L1577@P24: Sobre ligero: ≤33 x 23 x 2,5 cm
+L1578@P24: ≤ 20 g 1,70 2,22 2,60 3,09 2,65
+L1579@P24: ≤40 g 1,74 2,27 2,63 3,13 2,72
+L1580@P24: ≤ 60 g 1,75 2,28 2,63 3,13 2,73
+L1581@P24: ≤ 80 g 1,92 2,41 3,12 3,26 3,07
+L1582@P24: ≤ 100 g 1,93 2,42 3,15 3,27 3,08
+L1583@P24: Sobre estándar: ≤33 x 23 x 2,5 cm
+L1584@P24: ≤ 210 g 1,87 2,42 3,24 3,27 3,09
+L1585@P24: ≤ 460 g 1,99 2,57 3,71 3,49 3,29
+

@@ -1,0 +1,23 @@
+site:interactivebrokers.com reverse split round up restrictions reverse stock split round up traders
+site:degiro.es contrasplit fracciones redondeo efectivo
+site:trading212.com reverse stock split fractional rounding up shares
+site:sec.gov "reverse stock split" "rounding" "DTC" "2026" participant reverse split aggregation Nasdaq
+site:sec.gov "reverse stock split" "rounding" "2026" "abuse" reverse split
+site:nasdaqtrader.com IPDN 2026 reverse split
+site:sec.gov IPDN "reverse stock split" September 2026 rounding fractional shares per beneficial
+site:sec.gov "reverse stock split" "cash in lieu" Nasdaq September 2026
+site:helpcentre.trading212.com Spain supported countries Spain entity
+site:helpcentre.trading212.com FX fee invest 0.15 withdrawal money
+site:sec.gov "cash in lieu" "reverse stock split" 2026 Nasdaq September fractional shares
+site:sec.gov "reverse stock splits" 2026 Nasdaq number 2026 data 2025 2026 counts round up
+site:nasdaq.com 2026 Nasdaq "reverse splits" count first half 2026 number issuers
+site:helpcentre.trading212.com "withdraw" settlement funds invest US T+1
+https://stockanalysis.com/actions/splits/2026/ · HTML solo 50 filas visibles del cierre de 2026, insuficiente para el periodo. No usado.
+https://www.nasdaqtrader.com/Trader.aspx?id=archiveheadlines&cat_id=105 · HTML estático sin titulares de agrupación. Sin censo.
+site:nasdaqtrader.com "WHLR" September 22 2026 reverse split
+site:nasdaqtrader.com "August 26, 2026" "one-for-ten" class A reverse split
+site:sec.gov "1721484" 2026 class A ticker
+"1721484" CIK company ticker names 2026
+site:nasdaqtrader.com "LGVN" reverse split August 2026
+site:sec.gov "Longeveron" "DTC" reverse stock split august 26 2026 rounding
+site:trading212.com "rounded up" reverse stock splits "IBKR" round up split round-up fractional shares Invest

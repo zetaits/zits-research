@@ -1,0 +1,31 @@
+# Banco de hipótesis
+[[Panel de investigación]] · [[00 Inicio]]
+
+Pistas para explorar. Ninguna acredita ingresos. Al promover una pista enlaza su ficha y conserva la razón. La prioridad vigente está en [[Ranking de candidatas]].
+
+| ID | Idea | Primera prueba y motivo para parar | Estado |
+|---|---|---|---|
+| H01 | Mayorista → operador logístico → comprador del marketplace | Probar acceso y circuito de devolución desde España antes de comparar lotes | [[Comercio con logística delegada]] |
+| H02 | Catálogos B2B con oferta firme de recompra | Emparejar referencias, condición, cantidad, vigencia y coste del transporte. Parar si la contraparte solo da una tasación orientativa | [[Recompra por catálogo]] · CeX descartada para lotes al precio unitario, buscar otro comprador |
+| H03 | Fabricación bajo demanda en catálogos con tráfico propio | Comprobar descubrimiento orgánico, derechos y quién asume incidencias. Parar si requiere captar audiencia | [[Impresión bajo demanda]] |
+| H04 | Concursos con puntuación automática | Calcular premios de doce meses, concentración, horas e intervalos sin ingreso. Parar si el riesgo depende de pocas victorias | [[Concursos de optimización]] · dos series descartadas |
+| H05 | Detectores comerciales de cambios en listas de compra | Buscar demostraciones públicas con salidas verificables. Descartar afirmaciones que solo muestren precios de oferta | Nueva |
+| H06 | Licenciar ilustraciones técnicas propias en Adobe Stock | Comprobar licencias por activo y remuneración real sin audiencia, parar si solo hay mínimos de retirada | [[Licencias de ilustraciones]] |
+| H07 | Modelos originales de impresión 3D | Verificar si el programa permite retirar euros en España y si requiere pruebas físicas | Pista sin fuente concluyente |
+| H08 | Subasta y reventa en custodia | Emparejar certificado y restar incremento de puja y giro | [[Cartas en custodia]] |
+| H09 | Herramientas descargables 3D | Medir ventas orgánicas, paquetes y soporte | [[Generadores para Blender]] |
+| H10 | Scripts de catálogo en CodeCanyon | Verificar reapertura de solicitudes de nuevos autores | [Envato en pausa](https://help.author.envato.com/hc/en-us/articles/53981083605913-Author-applications-are-paused) |
+| H11 | Reventa de zapatillas sin entrega | Comprobar admisión del almacén | [Store at StockX](https://stockx.com/help/articles/what-is-store-at-stockx) limitado a usuarios seleccionados en EE. UU. |
+| H12 | Distribución de tipografías originales | Contrastar regalías por licencia y ventas recurrentes sin comunidad propia | [[Licencias tipográficas]] |
+| H13 | Utilidades locales vendidas dentro del IDE | Medir suscripciones, renovaciones y soporte | [[Complementos de JetBrains]] |
+| H14 | Reparto publicitario por uso de contenido gratuito | Contrastar puntos remunerados con cobros por autor | [[Recompensas de Modrinth]] |
+| H15 | Excedentes de automatización industrial con comprador por referencia | Variante H02. Exigir orden de compra vigente por revisión, grado y cantidad antes de estudiar proveedor y tercero que inspeccione. Parar ante tasación sin compromiso | [[Excedentes de automatización]] |
+| H16 | Recompensas públicas por resolver incidencias de software abierto | Exigir historial de pagos y reglas de aceptación verificables para errores ordinarios de compatibilidad. Excluir seguridad, encargos y necesidad de negociar cada entrega | [[Recompensas de software abierto]] |
+| H17 | Encargos de interfaz con precio público | Separar adjudicación, revisión y repetición de pago | [[Encargos de interfaz en Expensify]] |
+| H18 | Reventa de botellas en depósito | Cruzar remates tras costes y exigir reventa interna | [[Subastas de botellas en depósito]] |
+| H19 | Retirada de entradas MTGO | Verificar permiso del operador | [[Economías virtuales]] · variante excluida |
+| H20 | Compra de pequeños catálogos digitales con ventas previas | Comprobar cesión de derechos y continuidad de ventas en el canal, doce meses liquidados y pérdida al retirarse el catálogo | Nueva |
+| H21 | Recompra de objetivos fotográficos usados por estado | Exigir precio vinculante por grado y tercero que gestione inspección, rechazo y devolución | Nueva |
+| H22 | Filtro de compras FBA con límites propios de caja y caída | Validar primero un lote y comparar con herramienta comercial sobre los mismos catálogos y costes | [[Amazon FBA mayorista]] |
+
+Las referencias FBA y WFS aportadas por el usuario inspiran H01. Sin acceso personal ni rendimiento verificado. AHC074 de AtCoder exige residencia japonesa para la final presencial. Buscar otras convocatorias H04. Ver [[ConsultasCanales.txt]]. Las posibilidades condicionadas a una futura residencia no integran la caja actual.

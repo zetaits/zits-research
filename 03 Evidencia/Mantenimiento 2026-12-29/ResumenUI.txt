@@ -1,0 +1,6 @@
+Premios 1001 mediana 20 usuarios Counter({'ShiboSoftwareDev': 278, 'MustafaMulla29': 263, 'Abse2001': 263, 'techmannih': 65, 'anas-sarkez': 45, 'AnasSarkiz': 25, 'DrSensor': 20, 'oldbear26': 20, 'Ayushjhawar8': 15, 'mrudulpatil18': 5, 'Anshgrover23': 2}) horas calendario mediana 54.10638888888889
+Octubre anuncios 250 pagados registrados 175 [0, 0, 60, 0, 75, 0, 40]
+1250 100 6 max minutos por acierto incl. fallos con 60 horas 600.0
+1250 800 45 max minutos por acierto incl. fallos con 60 horas 80.0
+2000 100 6 max minutos por acierto incl. fallos con 60 horas 600.0
+2000 800 45 max minutos por acierto incl. fallos con 60 horas 80.0

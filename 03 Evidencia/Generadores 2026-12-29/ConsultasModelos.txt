@@ -1,0 +1,41 @@
+0 site:superhivemarket.com/products/ "cable generator" "Sales" "Published" geometry nodes
+1 site:superhivemarket.com/products/ "bridge generator" "Sales" "Published" geometry nodes
+2 site:superhivemarket.com/products/ "book generator" "Sales" "Published" geometry nodes
+3 site:superhivemarket.com/products/ "stair generator" "Sales" "Published" geometry nodes
+4 site:superhivemarket.com/products/ "pipe generator" "Sales" "Published" geometry nodes
+5 site:superhivemarket.com/products/ "fence generator" "Sales" "Published" geometry nodes
+6 site:superhivemarket.com/products/ "building generator" "Sales" "Published" geometry nodes
+7 site:superhivemarket.com/products/ "road generator" "Sales" "Published" geometry nodes
+8 site:superhivemarket.com/products/ "roof generator" "Sales" "Published" geometry nodes
+9 site:superhivemarket.com/products/ "city generator" "Sales" "Published" geometry nodes
+10 site:superhivemarket.com/products/ "railway generator" "Sales" "Published" geometry nodes
+11 site:superhivemarket.com/products/ "window generator" "Sales" "Published" geometry nodes
+12 site:superhivemarket.com/products/ "wall generator" "Sales" "Published" geometry nodes
+13 site:superhivemarket.com/products/ "screw generator" "Sales" "Published" geometry nodes
+14 site:superhivemarket.com/products/ "chain generator" "Sales" "Published" geometry nodes
+15 site:superhivemarket.com/products/ "forest generator" "Sales" "Published" geometry nodes
+16 site:superhivemarket.com/products/ "terrain generator" "Sales" "Published" geometry nodes
+17 site:superhivemarket.com/products/ "cloud generator" "Sales" "Published" geometry nodes
+18 site:superhivemarket.com/products/ "river generator" "Sales" "Published" geometry nodes
+19 site:superhivemarket.com/products/ "tree generator" "Sales" "Published" geometry nodes
+20 site:superhivemarket.com/products/ "rock generator" "Sales" "Published" geometry nodes
+21 site:superhivemarket.com/products/ "floor generator" "Sales" "Published" geometry nodes
+22 site:superhivemarket.com/products/ "brick generator" "Sales" "Published" geometry nodes
+23 site:superhivemarket.com/products/ "gear generator" "Sales" "Published" geometry nodes
+site:superhivemarket.com creator sales payout fees Blender market support sellers | How and When Creators Are Paid - Superhive Documentation (https://support.superhivemarket.com/article/46-how-and-when-creators-get-paid)
+site:superhivemarket.com/products/ blender procedural generators geometry nodes "Sales" published sales count | Using Superhive Report Data to Make Decisions - Superhive Documentation (https://support.superhivemarket.com/article/177-using-blender-market-report-data-to-make-decisions)
+site:support.superhivemarket.com creators customer support response time required support 48 hours creators | Support Period FAQs For Creators - Superhive Documentation (https://support.superhivemarket.com/article/331-support-period-faqs-creators)
+site:superhivemarket.com best selling products sales creators public stats total sales stats blender market 2025 | Market Statistics - Superhive (formerly Blender Market) (https://superhivemarket.com/market-stats)
+site:support.superhivemarket.com commission free 70% 4% 0.30 transaction fee creator basic net | How Merchant and Transaction Fees Are Calculated - Superhive Documentation (https://support.superhivemarket.com/article/185-how-merchant-and-transaction-fees-are-calculated)
+site:support.superhivemarket.com creator payout 30 days first minimum amount monthly Stripe PayPal payout threshold | How and When Creators Are Paid - Superhive Documentation (https://support.superhivemarket.com/article/46-how-and-when-creators-get-paid)
+site:support.superhivemarket.com creator "business days" respond support messages LTS 3 days | Support Periods Overview - Superhive Documentation (https://support.superhivemarket.com/article/340-support-periods-overview)
+site:support.superhivemarket.com "Spain" stripe PayPal creators supported countries creator payout | Empty search results
+site:support.superhivemarket.com sellers "refund" creator fees deductions balance refunded order | Creator Product Refund FAQs - Superhive Documentation (https://support.superhivemarket.com/article/248-creator-product-refund-faqs)
+site:support.superhivemarket.com product sales counts included bundle individual products sales count free license sales number counted | How Your Commission Earnings Are Calculated - Superhive Documentation (https://support.superhivemarket.com/article/32-how-commission-earnings-are-calculated)
+site:support.superhivemarket.com "bundle" commission split price products sales individual items | Creating and Selling Your Own Bundles - Superhive Documentation (https://support.superhivemarket.com/article/403-creating-bundles)
+site:support.superhivemarket.com free orders discount sales count on product page sales numbers | How Superhive Purchases Work - Superhive Documentation (https://support.superhivemarket.com/article/200-how-superhive-purchases-work)
+site:stripe.com/global Spain stripe supported countries Spain | Stripe global availability (https://stripe.com/global)
+site:makerworld.com "cash" exclusive points gift cards 3D model prints photos requirements | Empty search results
+site:fanaticscollect.com eligible countries "Spain" create account international Fanatics Collect outside US European residents auction | 2026 Leaf World Wonders Pedri Blue /49 Spain on Fanatics Collect (https://www.fanaticscollect.com/buy-now/0a201a50-50bb-4f25-85b4-7688a725ea4e/2026-leaf-world-wonders-pedri-blue-49-spain)
+site:support.fanaticscollect.com "international" "register" seller approved bidding ID auction international phone | Terms of Use (https://support.fanaticscollect.com/en_us/terms-of-use-r11C70QTge)
+site:support.fanaticscollect.com membership vault fee items purchased directly Fanatics Collect archival fees 2026 less $50 | Selling on Fanatics Collect (https://support.fanaticscollect.com/en_us/selling-on-fanatics-collect-Byq2QAQpel)

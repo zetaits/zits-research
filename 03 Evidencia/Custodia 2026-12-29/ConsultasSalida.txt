@@ -1,0 +1,66 @@
+48 site:fanaticscollect.com/weekly/ "1990 Fleer" "Michael Jordan" "26 PSA 10" "Sold: Dec" "2026"
+49 site:fanaticscollect.com/weekly/ "1990 Fleer" "Michael Jordan" "26 PSA 10" "evening of December" "2026"
+50 site:fanaticscollect.com/weekly/ "1990 Fleer" "Michael Jordan" "26 PSA 10" "Sold: Nov" "2026"
+51 site:fanaticscollect.com/weekly/ "1990 Fleer" "Michael Jordan" "26 PSA 9" "Sold: Dec" "2025"
+52 site:fanaticscollect.com/weekly/ "1990 Fleer" "Michael Jordan" "26 PSA 9" "Sold: Jan" "2026"
+53 site:fanaticscollect.com/weekly/ "1990 Fleer" "Michael Jordan" "26 PSA 9" "Sold: Feb" "2026"
+54 site:fanaticscollect.com/weekly/ "1990 Fleer" "Michael Jordan" "26 PSA 9" "Sold: Mar" "2026"
+55 site:fanaticscollect.com/weekly/ "1990 Fleer" "Michael Jordan" "26 PSA 9" "Sold: Apr" "2026"
+56 site:fanaticscollect.com/weekly/ "1990 Fleer" "Michael Jordan" "26 PSA 9" "Sold: May" "2026"
+57 site:fanaticscollect.com/weekly/ "1990 Fleer" "Michael Jordan" "26 PSA 9" "Sold: Jun" "2026"
+58 site:fanaticscollect.com/weekly/ "1990 Fleer" "Michael Jordan" "26 PSA 9" "Sold: Jul" "2026"
+59 site:fanaticscollect.com/weekly/ "1990 Fleer" "Michael Jordan" "26 PSA 9" "Sold: Aug" "2026"
+60 site:fanaticscollect.com/weekly/ "1990 Fleer" "Michael Jordan" "26 PSA 9" "Sold: Sep" "2026"
+61 site:fanaticscollect.com/weekly/ "1990 Fleer" "Michael Jordan" "26 PSA 9" "Sold: Oct" "2026"
+62 site:fanaticscollect.com/weekly/ "1990 Fleer" "Michael Jordan" "26 PSA 9" "Sold: Nov" "2026"
+63 site:fanaticscollect.com/weekly/ "1990 Fleer" "Michael Jordan" "26 PSA 9" "Sold: Dec" "2026"
+64 site:fanaticscollect.com/buy-now/ "1989 Upper Deck" "Griffey" "1 PSA 9" "SOLD: Jan" "2026"
+65 site:fanaticscollect.com/buy-now/ "1989 Upper Deck" "Griffey" "1 PSA 9" "SOLD: Feb" "2026"
+66 site:fanaticscollect.com/buy-now/ "1989 Upper Deck" "Griffey" "1 PSA 9" "SOLD: Mar" "2026"
+67 site:fanaticscollect.com/buy-now/ "1989 Upper Deck" "Griffey" "1 PSA 9" "SOLD: Apr" "2026"
+68 site:fanaticscollect.com/buy-now/ "1989 Upper Deck" "Griffey" "1 PSA 9" "SOLD: May" "2026"
+69 site:fanaticscollect.com/buy-now/ "1989 Upper Deck" "Griffey" "1 PSA 9" "SOLD: Jun" "2026"
+70 site:fanaticscollect.com/buy-now/ "1989 Upper Deck" "Griffey" "1 PSA 9" "SOLD: Jul" "2026"
+71 site:fanaticscollect.com/buy-now/ "1989 Upper Deck" "Griffey" "1 PSA 9" "SOLD: Aug" "2026"
+72 site:fanaticscollect.com/buy-now/ "1989 Upper Deck" "Griffey" "1 PSA 9" "SOLD: Sep" "2026"
+73 site:fanaticscollect.com/buy-now/ "1989 Upper Deck" "Griffey" "1 PSA 9" "SOLD: Oct" "2026"
+74 site:fanaticscollect.com/buy-now/ "1989 Upper Deck" "Griffey" "1 PSA 9" "SOLD: Nov" "2026"
+75 site:fanaticscollect.com/buy-now/ "1989 Upper Deck" "Griffey" "1 PSA 9" "SOLD: Dec" "2026"
+76 site:fanaticscollect.com/buy-now/ "1990 Fleer" "Michael Jordan" "26 PSA 10" "SOLD: Jan" "2026"
+77 site:fanaticscollect.com/buy-now/ "1990 Fleer" "Michael Jordan" "26 PSA 10" "SOLD: Feb" "2026"
+78 site:fanaticscollect.com/buy-now/ "1990 Fleer" "Michael Jordan" "26 PSA 10" "SOLD: Mar" "2026"
+79 site:fanaticscollect.com/buy-now/ "1990 Fleer" "Michael Jordan" "26 PSA 10" "SOLD: Apr" "2026"
+80 site:fanaticscollect.com/buy-now/ "1990 Fleer" "Michael Jordan" "26 PSA 10" "SOLD: May" "2026"
+81 site:fanaticscollect.com/buy-now/ "1990 Fleer" "Michael Jordan" "26 PSA 10" "SOLD: Jun" "2026"
+82 site:fanaticscollect.com/buy-now/ "1990 Fleer" "Michael Jordan" "26 PSA 10" "SOLD: Jul" "2026"
+83 site:fanaticscollect.com/buy-now/ "1990 Fleer" "Michael Jordan" "26 PSA 10" "SOLD: Aug" "2026"
+84 site:fanaticscollect.com/buy-now/ "1990 Fleer" "Michael Jordan" "26 PSA 10" "SOLD: Sep" "2026"
+85 site:fanaticscollect.com/buy-now/ "1990 Fleer" "Michael Jordan" "26 PSA 10" "SOLD: Oct" "2026"
+86 site:fanaticscollect.com/buy-now/ "1990 Fleer" "Michael Jordan" "26 PSA 10" "SOLD: Nov" "2026"
+87 site:fanaticscollect.com/buy-now/ "1990 Fleer" "Michael Jordan" "26 PSA 10" "SOLD: Dec" "2026"
+88 site:fanaticscollect.com/buy-now/ "1990 Fleer" "Michael Jordan" "26 PSA 9" "SOLD: Jan" "2026"
+89 site:fanaticscollect.com/buy-now/ "1990 Fleer" "Michael Jordan" "26 PSA 9" "SOLD: Feb" "2026"
+90 site:fanaticscollect.com/buy-now/ "1990 Fleer" "Michael Jordan" "26 PSA 9" "SOLD: Mar" "2026"
+91 site:fanaticscollect.com/buy-now/ "1990 Fleer" "Michael Jordan" "26 PSA 9" "SOLD: Apr" "2026"
+92 site:fanaticscollect.com/buy-now/ "1990 Fleer" "Michael Jordan" "26 PSA 9" "SOLD: May" "2026"
+93 site:fanaticscollect.com/buy-now/ "1990 Fleer" "Michael Jordan" "26 PSA 9" "SOLD: Jun" "2026"
+94 site:fanaticscollect.com/buy-now/ "1990 Fleer" "Michael Jordan" "26 PSA 9" "SOLD: Jul" "2026"
+95 site:fanaticscollect.com/buy-now/ "1990 Fleer" "Michael Jordan" "26 PSA 9" "SOLD: Aug" "2026"
+96 site:fanaticscollect.com/buy-now/ "1990 Fleer" "Michael Jordan" "26 PSA 9" "SOLD: Sep" "2026"
+97 site:fanaticscollect.com/buy-now/ "1990 Fleer" "Michael Jordan" "26 PSA 9" "SOLD: Oct" "2026"
+98 site:fanaticscollect.com/buy-now/ "1990 Fleer" "Michael Jordan" "26 PSA 9" "SOLD: Nov" "2026"
+99 site:fanaticscollect.com/buy-now/ "1990 Fleer" "Michael Jordan" "26 PSA 9" "SOLD: Dec" "2026"
+"1990 Fleer" "Michael Jordan" #26 "PSA 10" sold December 2026 auction sale prices ebay Dec 2026 | 1990 Fleer Basketball Michael Jordan #26 PSA 10 GEM MINT on Fanatics Collect (https://www.fanaticscollect.com/buy-now/d093e87f-fc8a-4d21-b526-84c936bebd7f)
+site:fanaticscollect.com/weekly "1990 Fleer" "Jordan" "PSA 10" "WA257" OR "WA258" OR "WA256" | Empty search results
+site:sportscardspro.com 1990 fleer Jordan 26 PSA 10 2026-12- sales | Michael Jordan #26 Prices | 1990 Fleer | Basketball Cards (https://www.sportscardspro.com/game/basketball-cards-1990-fleer/michael-jordan-26)
+site:fanaticscollect.com "71908430" "Jordan" 2026 625 | 1990 Fleer Basketball Michael Jordan #26 PSA 10 GEM MINT on Fanatics Collect (https://www.fanaticscollect.com/buy-now/711678c3-948d-444a-8875-f6efd9753cbc)
+site:fanaticscollect.com/buy-now/ "1990 Fleer Basketball Michael Jordan #26 PSA 10" "SOLD: Dec" 2026 | 1990 Fleer Basketball Michael Jordan #26 PSA 10 GEM MINT on Fanatics Collect (https://www.fanaticscollect.com/buy-now/d093e87f-fc8a-4d21-b526-84c936bebd7f)
+site:fanaticscollect.com "66422195" OR "62220593" OR "55143753" "Jordan" 2026 Buy now | 1990 Fleer Basketball Michael Jordan #26 PSA 10 GEM MINT on Fanatics Collect (https://www.fanaticscollect.com/weekly/f2c586d2-e5f1-11f1-9366-0a58a9feac02)
+site:help.author.envato.com applications new authors 2026 CodeCanyon open categories November | Author applications are paused – Envato Author Support | Help Center (https://help.author.envato.com/hc/en-us/articles/53981083605913-Author-applications-are-paused)
+site:codecanyon.net popular weekly best sellers scripts sales week best sellers PHP | PHP Scripts - Premium PHP Scripts | CodeCanyon (https://codecanyon.net/category/php-scripts)
+site:superhivemarket.com creator sales payout fees Blender market support sellers | How and When Creators Are Paid - Superhive Documentation (https://support.superhivemarket.com/article/46-how-and-when-creators-get-paid)
+site:support.fanaticscollect.com bid increments $400 $500 auction Fanatics Collect 10 25 | Bidding in an auction (https://support.fanaticscollect.com/en_us/bidding-in-an-auction-rye3QCmaex)
+site:fanaticscollect.com "Bid Increments" "$250" $499 $500 increments weekly auction $10 | Bidding in an auction (https://support.fanaticscollect.com/en_us/bidding-in-an-auction-rye3QCmaex)
+site:ebay.es vendido "LEGO" "5702017583494" vendido diciembre 2026 precio | Empty search results
+site:ebay.com sellercenter product research actual sold prices UPC login seller hub product identifiers | Product research | eBay (https://www.ebay.com/help/selling/selling-tools/research?id=4853)
+site:support.fanaticscollect.com fanatics collect "vault" purchased "free" storage fees Buy Now purchases auction fees sell monthly archival | Buy Now fees (https://support.fanaticscollect.com/en_us/buy-now-fees-ry33QCXaxe)

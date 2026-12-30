@@ -1,0 +1,28 @@
+# Ofertas industriales bajo inspección
+[[Excedentes de automatización]] · [[Catálogo de evidencia]] · 29-12-2026
+
+## Prueba de salida
+Consulta pública sin cuentas, envío de formularios ni peticiones de precio. H15 exige que un vendedor en España pueda fijar antes de adquirir el importe cobrable por una cantidad de una referencia con revisión y grado determinados, durante una vigencia conocida. La inspección debería estar definida y existir una salida para los rechazos mediante terceros. [[CompraPLC.csv]] conserva fragmentos primarios y estado de las lecturas. Muestra dirigida de siete programas comerciales, con fuentes de España, Finlandia y Alemania y dos contrastes adicionales. No es un censo. Fechas de consulta comunes, sin presumir la fecha de edición ni la aceptación individual.
+
+| Programa | Hecho y bloqueo al 29-12-2026 |
+|---|---|
+| [Lumo Automation](https://lumoautomation.eu/) | Se presenta como empresa con base en España. Considera desde una unidad hasta inventarios. Hay que enviar la lista y esperar propuesta. La respuesta en 24 h para solicitar una pieza no documenta el pago por excedentes. |
+| [Nordic Trading Partners](https://thenordicpartners.com/es/vendanos-su-stock-excedente/) | Finlandia, solo B2B. Prefiere material nuevo y precintado. Evaluación y oferta en 48 h, organización de recogida y pago en EUR. Sin promesa de abono en 48 h ni regla de devolución al vendedor en esa página. El aviso de pausa de expediciones hasta enero no demuestra suspensión de compras. |
+| [UniqueParts](https://www.uniqueparts.de/ankauf.html) | Alemania, particulares y empresas en la UE. Precio fijo después de ver fotos de etiquetas, posible recogida concertada, transferencia tras recepción y comprobación. Pausa por exceso de oferta hasta final de año. Enero de 2027 es una previsión de reapertura. Ni siquiera al reabrir constaría una tabla vinculante por referencia. |
+| [REHA Industriekomponenten](https://ankauf-von-sps.de/ankaufsformular/) | Canal B2B alemán con trámite distinto para privados. La oferta inicial se declara no vinculante. En lotes pequeños envía el vendedor y para grandes organizan transporte. [Referencias Siemens](https://ankauf-von-sps.de/s7-ankauf/) como 6ES7 526-1BH00-0AB0 ejemplifican familias aceptables. |
+| [SPS4YOU](https://sps4you.de/Ankauf/index.php/) | Exige propiedad legítima, estado y si hubo prueba de funcionamiento. Cita como ejemplo 6ES7 521-1BL00-0AA0. Precio orientado a subasta eBay. Respuesta habitual en 24 h, envío asegurado y transferencia o PayPal. Falta compromiso previo por pieza y plazo de abono. |
+| [Components Surplus](https://components-surplus.com/Process.html) | Exige lista, precio propuesto por vendedor, modelo, cantidad, revisión o firmware y estado. Factura comercial o contrato para particular, cuenta o PayPal después de inspección. La [lista de interés](https://components-surplus.com/Wanted.html) solo enumera familias y fabricantes. País de contratación sin verificar. |
+| [Radwell](https://www.radwell.com/Policies/SellUsYourPartsTerms) | Contraste del programa estadounidense, sin extrapolarlo a España. Apartados 2, 4, 5, 6 y 7. Debe ser vendedor profesional y propietario antes de presentar las piezas. Puede llegar una oferta parcial por escrito, revocable antes de aceptarla dentro de siete días. La aceptación vincula bajo condiciones que incluyen inspección y permiten recorte, exclusión o retirada tras revisión. Pago tras inspección según fecha de la oferta, por cheque, ACH, PayPal o crédito. El crédito interno queda fuera. Cubre porte de aceptados y en la variante sin inventario organiza recogida pero descarta los no adquiridos sin devolverlos. |
+
+La [página en español de Radwell](https://www.radwell.com/es-ES/Services/Sellyours) anuncia envío cubierto. Su traducción no acredita admisión ni las condiciones de una entidad europea. La página global de condiciones pudo consultarse desde el buscador web pero respondió 404 en el contraste directo. Ningún programa mostró simultáneamente orden pública vigente, precio, revisión, cantidad y grado. Por regla de parada no se estudió el proveedor ni se identificó un inspector independiente. No hay constancia de gestión de rechazos delegada en España.
+
+## Consultas
+- venta excedentes automatización compramos Siemens autómatas usados España recogida transferencia bancaria excedentes PLC
+- Ankauf SPS Siemens Ankaufspreise S7 6ES7 Auszahlung Prüfung Angebot Festpreis Ankauf EU
+- sell surplus Siemens PLC automation Spain buy sell surplus parts purchase order after inspection shipping EU
+- "6ES7521-1BL00-0AA0" Ankauf "Wir zahlen" ankaufsliste Ankaufspreis
+- "6ES7521-1BL00-0AA0" PLC "we buy" price sell to us instant quote
+- site:radwell.com sell us surplus inspection offer accepted terms Spain Radwell Europe conditions payment after receiving goods purchase order
+
+## Cálculo de sensibilidad
+Ejecutar python RiesgoPLC.py en esta carpeta. [[RiesgoPLC.py]] cuenta programas y genera [[RiesgoPLC.csv]]. Se simula rechazo o impago con valor de recuperación cero. El máximo desembolso agregado expuesto al mismo fallo es entonces la décima parte de la banca inicial suponiendo que no existen responsabilidades adicionales. Una vuelta transforma toda esa cantidad en cobro disponible. Resultado hipotético = vueltas completas × desembolso × margen sobre desembolso. Redondear al entero superior las vueltas por objetivo. Fijos nulos, sin pérdidas en vueltas ganadoras ni reinversión de beneficios. El margen presupone ya pagados inspección, compra, preparación, transporte, seguro, comisiones y demás costes variables. Ninguno está observado. Es sensibilidad al tamaño, sin tasas de aceptación ni estimación de rendimiento.

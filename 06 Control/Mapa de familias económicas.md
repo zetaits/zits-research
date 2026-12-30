@@ -1,0 +1,27 @@
+# Mapa de familias económicas
+[[Panel de investigación]] · [[00 Inicio]]
+
+## Cobertura y vías de entrada
+| Familia | Situación | Pregunta útil |
+|---|---|---|
+| Comercio con operadores logísticos | [[Comercio con logística delegada]] · [[Amazon FBA mayorista]] · [[Lote de papelería y recompra]] · [[Ventas registradas de bloques]] | ¿Quién recibe la compra y las devoluciones sin intervención física? |
+| Abastecimiento B2B y recompra | [[Recompra por catálogo]] · CeX sin precio firme por volumen · [[Excedentes de automatización]] | ¿Hay precios firmes de compra y salida para el mismo lote? |
+| Producción bajo demanda | [[Impresión bajo demanda]] · demanda pendiente | ¿Hay catálogo con compradores existentes y demanda verificable sin crear audiencia? |
+| Licencias y activos transferibles | [[Economías virtuales]] y [[Tarjetas regalo]] son ramas próximas | ¿El emisor permite la transferencia y hay efectivo retirable? |
+| Concursos de optimización | [[Concursos de optimización]] · dos series descartadas | ¿Hay premios recurrentes con criterio automático y baja concentración? |
+| Recursos informáticos | [[Storj]], [[Pawns.app]], [[Alquiler de GPU]] | Reabrir solo con un cambio económico medible |
+| Operaciones corporativas | [[ZitsRecompras]] simulada, [[Contrasplits]] y [[Derechos de suscripción]] pendientes | Verificar elegibilidad y tratamiento del intermediario |
+| Diferencias de precio y provisión de liquidez | [[Kraken y Bitstamp]], [[Market making]] | ¿Qué margen sobrevive a fallos y latencia? |
+| Ejecución en protocolos | [[Cartera de ZitsKeepers]] en pausa | Respetar los criterios de reapertura |
+| Servicios y microtareas | [[Microtareas y evaluación]], [[Software por suscripción]] | Mantener fuera si dependen de clientes propios o juicio diario |
+| Reventa sin movimiento de inventario | [[Cartas en custodia]] · [[Subastas de botellas en depósito]] | ¿Hay series económicas con reventa demostrada del mismo ejemplar? |
+| Licencias de contenido original | [[Licencias de ilustraciones]] y [[Licencias tipográficas]] | ¿Cuántas licencias genera un catálogo nuevo? |
+| Herramientas descargables | [[Generadores para Blender]] y [[Complementos de JetBrains]] | ¿Hay demanda sin cupones ni audiencia previa? |
+| Reparto publicitario del catálogo | [[Recompensas de Modrinth]] | ¿Qué cuota liberada llega a autores recientes? |
+| Mantenimiento de software abierto remunerado | [[Recompensas de software abierto]] · [[Encargos de interfaz en Expensify]] | ¿Qué parte del pago depende de aprobación discrecional y competencia? |
+
+## Métodos independientes
+- Sigue pagos a terceros cuando existan registros, midiendo concentración, tamaño del participante pequeño y meses sin premio. La ausencia de pagos públicos no elimina una idea.
+- Examina repositorios, también abandonados, documentación de API, historiales de cambios, foros internacionales y demostraciones públicas de herramientas comerciales. La cuota de suscripción es una pista, no una ganancia demostrada.
+- Combina adquisición, ventaja operativa y canal de salida. Busca fricciones de información y mercados pequeños donde el software reduzca trabajo. Una regla nueva no recibe puntos extra por ser reciente.
+- Construye hipótesis originales además de analogías con surebetting o comercio delegado. Combina reconstrucción de operadores, ideas propias y mercados emergentes sin cuotas rígidas. Actualiza esta tabla al investigar una familia.

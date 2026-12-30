@@ -1,0 +1,64 @@
+# Inventario de oportunidades
+[[Panel de investigación]] · [[Método de selección]] · [[Mapa de estrategias]]
+
+> Índice automático de [[actualizar.py]]. Edita las fichas o el diario para actualizarlo.
+
+55 fichas. Para pistas sin ficha consulta [[Banco de hipótesis]].
+
+| Estrategia | Estado de la ficha | Alias | Revisión |
+| --- | --- | --- | --- |
+| [[Aave V3]] | Simulado | — | 2026-12-28 |
+| [[Alquiler de GPU]] | Descartado para el objetivo | — | 2026-12-28 |
+| [[Amazon FBA mayorista]] | En validación | FBA Wholesale, Amazon Wholesale, Reventa mayorista en Amazon | 2026-12-29 |
+| [[Arbitraje CEX y DEX]] | Pendiente | — | 2026-12-28 |
+| [[Aura Finance]] | Pausado | — | 2026-12-28 |
+| [[Betfair Exchange]] | Excluido por usuario | — | 2026-12-28 |
+| [[Cartas en custodia]] | Descartado para el objetivo | Fanatics Collect, Reventa en Vault, Cartas PSA | 2026-12-29 |
+| [[Cash and carry]] | Descartado para el objetivo | — | 2026-12-28 |
+| [[Comercio con logística delegada]] | Pendiente | Logística externalizada, Amazon FBA, Walmart WFS, Fulfillment | 2026-12-29 |
+| [[Complementos de JetBrains]] | Pendiente | JetBrains Marketplace, Plugins IntelliJ, IntelliJ IDEA Marketplace | 2026-12-29 |
+| [[Compound III]] | Simulado | — | 2026-12-28 |
+| [[Concursos de optimización]] | Descartado para el objetivo | Kaggle Santa, AtCoder Heuristic Contest, AHC | 2026-12-29 |
+| [[Contrasplits]] | Pendiente | Reverse split, Redondeo de fracciones, Round-up | 2026-12-29 |
+| [[Convertibles]] | Pendiente | — | 2026-12-28 |
+| [[Convex Finance]] | Simulado | — | 2026-12-28 |
+| [[Curve PegKeepers]] | Pausado | — | 2026-12-28 |
+| [[Derechos de suscripción]] | Pendiente | DSP, Derechos preferentes, Rights issue | 2026-12-29 |
+| [[Economías virtuales]] | Pendiente | MTGO, Magic Online | 2026-12-29 |
+| [[Encargos de interfaz en Expensify]] | Fuera de foco | Expensify App, MelvinBot, Expensify Help Wanted | 2026-12-29 |
+| [[Excedentes de automatización]] | Descartado para el objetivo | Excedentes PLC, Recompra de autómatas, SPS Ankauf | 2026-12-29 |
+| [[Financiación de perpetuos]] | Descartado para el objetivo | — | 2026-12-28 |
+| [[Fondos con descuento]] | Pendiente | — | 2026-12-28 |
+| [[Fusiones]] | Baja prioridad | — | 2026-12-28 |
+| [[Generadores para Blender]] | En validación | Superhive, Blender Market, Generadores procedurales | 2026-12-29 |
+| [[Impresión bajo demanda]] | Pendiente | Amazon KDP, Kindle Direct Publishing, Pasatiempos impresos | 2026-12-29 |
+| [[Kraken y Bitstamp]] | Pausado | — | 2026-12-28 |
+| [[Licencias de ilustraciones]] | Pendiente | Adobe Stock, Microstock vectorial, Diagramas técnicos | 2026-12-29 |
+| [[Licencias tipográficas]] | Pendiente | MyFonts, Monotype, Fundición tipográfica digital | 2026-12-29 |
+| [[Liquity V1]] | Complemento | — | 2026-12-28 |
+| [[Liquity V2]] | Pagos verificados | — | 2026-12-28 |
+| [[Market making]] | Pendiente | — | 2026-12-28 |
+| [[Metales multidivisa]] | Pausado | — | 2026-12-28 |
+| [[Microtareas y evaluación]] | Fuera de foco | — | 2026-12-28 |
+| [[Morpho Blue]] | Simulado | — | 2026-12-28 |
+| [[Pawns.app]] | Descartado para el objetivo | IPRoyal Pawns, tráfico residencial, compartir ancho de banda | 2026-12-29 |
+| [[Polymarket]] | Excluido por usuario | — | 2026-12-28 |
+| [[PoolTogether en Base]] | Pausado | — | 2026-12-28 |
+| [[Promociones con cobertura]] | Baja prioridad | — | 2026-12-28 |
+| [[Pruebas de software remuneradas]] | Fuera de foco | — | 2026-12-28 |
+| [[Recompensas de Modrinth]] | Pendiente | Modrinth Rewards, Reparto publicitario de mods | 2026-12-29 |
+| [[Recompensas de software abierto]] | Descartado para el objetivo | Algora, Opire, Recompensas por mantenimiento | 2026-12-29 |
+| [[Recompra por catálogo]] | Descartado para el objetivo | CeX por volumen, WeBuy España | 2026-12-29 |
+| [[Reventa física]] | Fuera de foco | — | 2026-12-28 |
+| [[Rocket Pool rETH]] | Pausado | — | 2026-12-28 |
+| [[Skins de CS2]] | Revisado por usuario | — | 2026-12-28 |
+| [[Sky - Subastas]] | Pausado | — | 2026-12-28 |
+| [[Software por suscripción]] | Fuera de foco | — | 2026-12-28 |
+| [[SPAC y reembolsos]] | Pendiente | — | 2026-12-28 |
+| [[SparkLend]] | Simulado | — | 2026-12-28 |
+| [[Storj]] | Descartado para el objetivo | SNO, Storj DCS, nodo de almacenamiento | 2026-12-29 |
+| [[Subastas de botellas en depósito]] | Descartado para el objetivo | Whisky Hammer, Whisky Auctioneer, Reventa de botellas | 2026-12-29 |
+| [[Tarjetas regalo]] | Baja prioridad | — | 2026-12-28 |
+| [[Triangular en Kraken]] | Pausado | — | 2026-12-28 |
+| [[ZitsArbitrage]] | En uso | — | 2026-12-28 |
+| [[ZitsRecompras]] | Simulado | — | 2026-12-28 |

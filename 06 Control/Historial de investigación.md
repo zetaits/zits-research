@@ -1,0 +1,17 @@
+# Historial de investigación
+[[Panel de investigación]] · [[Método de selección]] · [[Mapa de estrategias]]
+
+> Índice automático de [[actualizar.py]]. Edita las fichas o el diario para actualizarlo.
+
+| Fecha | Sesión | Tipo | Resultado |
+| --- | --- | --- | --- |
+| 2026-12-29 | [[Amazon FBA y ventaja competitiva]] | investigación | FBA mayorista pendiente en ambas bancas. Se añade contraste competitivo previo al desarrollo. |
+| 2026-12-29 | [[Selección y salidas verificables]] | investigación | Superhive sigue en observación. Tres descartes y un canal fuera de foco. Sin cobros propios nuevos. |
+| 2026-12-29 | [[Repartos y licencias de catálogo]] | investigación | Reparto diario de Modrinth medido, sin cuota individual demostrada. Dos canales de licencias pendientes |
+| 2026-12-29 | [[Licencias concursos y custodia]] | investigación | Validar generadores 3D y archivar dos series de concursos y la reventa de cartas al tamaño probado |
+| 2026-12-29 | [[Canales de venta y fracciones]] | investigación | La caja BIC falla bajo rebaja, CeX no fija el lote y tres vías quedan sin validar |
+| 2026-12-29 | [[Nuevo método de investigación]] | método | Se admite comercio delegado y se separa prioridad de evidencia |
+| 2026-12-29 | [[Redes de recursos domésticos]] | investigación | Dos vías descartadas para el objetivo individual |
+| 2026-12-28 | [[Cartera de ZitsKeepers]] | investigación | Ocho protocolos simulados con banca común. Pausa |
+| 2026-12-28 | [[Repetición de ZitsKeepers]] | investigación | Medición de elegibilidad. Pausa como vía principal |
+| 2026-12-28 | [[Sesión inicial]] | investigación | Inventario inicial y auditoría de Liquity |

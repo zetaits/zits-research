@@ -1,0 +1,75 @@
+0 site:fanaticscollect.com/weekly/ "1989 Upper Deck" "Griffey" "PSA 9" "1" "Sold: Dec" "2025"
+1 site:fanaticscollect.com/weekly/ "1989 Upper Deck" "Griffey" "PSA 9" "1" "Sold: Jan" "2026"
+2 site:fanaticscollect.com/weekly/ "1989 Upper Deck" "Griffey" "PSA 9" "1" "Sold: Feb" "2026"
+3 site:fanaticscollect.com/weekly/ "1989 Upper Deck" "Griffey" "PSA 9" "1" "Sold: Mar" "2026"
+4 site:fanaticscollect.com/weekly/ "1989 Upper Deck" "Griffey" "PSA 9" "1" "Sold: Apr" "2026"
+5 site:fanaticscollect.com/weekly/ "1989 Upper Deck" "Griffey" "PSA 9" "1" "Sold: May" "2026"
+6 site:fanaticscollect.com/weekly/ "1989 Upper Deck" "Griffey" "PSA 9" "1" "Sold: Jun" "2026"
+7 site:fanaticscollect.com/weekly/ "1989 Upper Deck" "Griffey" "PSA 9" "1" "Sold: Jul" "2026"
+8 site:fanaticscollect.com/weekly/ "1989 Upper Deck" "Griffey" "PSA 9" "1" "Sold: Aug" "2026"
+9 site:fanaticscollect.com/weekly/ "1989 Upper Deck" "Griffey" "PSA 9" "1" "Sold: Sep" "2026"
+10 site:fanaticscollect.com/weekly/ "1989 Upper Deck" "Griffey" "PSA 9" "1" "Sold: Oct" "2026"
+11 site:fanaticscollect.com/weekly/ "1989 Upper Deck" "Griffey" "PSA 9" "1" "Sold: Nov" "2026"
+12 site:fanaticscollect.com/weekly/ "1990 Fleer" "Michael Jordan" "PSA 10" "26" "Sold: Dec" "2025"
+13 site:fanaticscollect.com/weekly/ "1990 Fleer" "Michael Jordan" "PSA 10" "26" "Sold: Jan" "2026"
+14 site:fanaticscollect.com/weekly/ "1990 Fleer" "Michael Jordan" "PSA 10" "26" "Sold: Feb" "2026"
+15 site:fanaticscollect.com/weekly/ "1990 Fleer" "Michael Jordan" "PSA 10" "26" "Sold: Mar" "2026"
+16 site:fanaticscollect.com/weekly/ "1990 Fleer" "Michael Jordan" "PSA 10" "26" "Sold: Apr" "2026"
+17 site:fanaticscollect.com/weekly/ "1990 Fleer" "Michael Jordan" "PSA 10" "26" "Sold: May" "2026"
+18 site:fanaticscollect.com/weekly/ "1990 Fleer" "Michael Jordan" "PSA 10" "26" "Sold: Jun" "2026"
+19 site:fanaticscollect.com/weekly/ "1990 Fleer" "Michael Jordan" "PSA 10" "26" "Sold: Jul" "2026"
+20 site:fanaticscollect.com/weekly/ "1990 Fleer" "Michael Jordan" "PSA 10" "26" "Sold: Aug" "2026"
+21 site:fanaticscollect.com/weekly/ "1990 Fleer" "Michael Jordan" "PSA 10" "26" "Sold: Sep" "2026"
+22 site:fanaticscollect.com/weekly/ "1990 Fleer" "Michael Jordan" "PSA 10" "26" "Sold: Oct" "2026"
+23 site:fanaticscollect.com/weekly/ "1990 Fleer" "Michael Jordan" "PSA 10" "26" "Sold: Nov" "2026"
+24 site:fanaticscollect.com/weekly/ "1989 Upper Deck" "Griffey" "1 PSA 9 MINT" -auto "evening of December" "2025" sold
+25 site:fanaticscollect.com/weekly/ "1989 Upper Deck" "Griffey" "1 PSA 9 MINT" -auto "evening of January" "2026" sold
+26 site:fanaticscollect.com/weekly/ "1989 Upper Deck" "Griffey" "1 PSA 9 MINT" -auto "evening of February" "2026" sold
+27 site:fanaticscollect.com/weekly/ "1989 Upper Deck" "Griffey" "1 PSA 9 MINT" -auto "evening of March" "2026" sold
+28 site:fanaticscollect.com/weekly/ "1989 Upper Deck" "Griffey" "1 PSA 9 MINT" -auto "evening of April" "2026" sold
+29 site:fanaticscollect.com/weekly/ "1989 Upper Deck" "Griffey" "1 PSA 9 MINT" -auto "evening of May" "2026" sold
+30 site:fanaticscollect.com/weekly/ "1989 Upper Deck" "Griffey" "1 PSA 9 MINT" -auto "evening of June" "2026" sold
+31 site:fanaticscollect.com/weekly/ "1989 Upper Deck" "Griffey" "1 PSA 9 MINT" -auto "evening of July" "2026" sold
+32 site:fanaticscollect.com/weekly/ "1989 Upper Deck" "Griffey" "1 PSA 9 MINT" -auto "evening of August" "2026" sold
+33 site:fanaticscollect.com/weekly/ "1989 Upper Deck" "Griffey" "1 PSA 9 MINT" -auto "evening of September" "2026" sold
+34 site:fanaticscollect.com/weekly/ "1989 Upper Deck" "Griffey" "1 PSA 9 MINT" -auto "evening of October" "2026" sold
+35 site:fanaticscollect.com/weekly/ "1989 Upper Deck" "Griffey" "1 PSA 9 MINT" -auto "evening of November" "2026" sold
+36 site:fanaticscollect.com/weekly/ "1990 Fleer Basketball Michael Jordan" "26 PSA 10" "evening of December" "2025" sold
+37 site:fanaticscollect.com/weekly/ "1990 Fleer Basketball Michael Jordan" "26 PSA 10" "evening of January" "2026" sold
+38 site:fanaticscollect.com/weekly/ "1990 Fleer Basketball Michael Jordan" "26 PSA 10" "evening of February" "2026" sold
+39 site:fanaticscollect.com/weekly/ "1990 Fleer Basketball Michael Jordan" "26 PSA 10" "evening of March" "2026" sold
+40 site:fanaticscollect.com/weekly/ "1990 Fleer Basketball Michael Jordan" "26 PSA 10" "evening of April" "2026" sold
+41 site:fanaticscollect.com/weekly/ "1990 Fleer Basketball Michael Jordan" "26 PSA 10" "evening of May" "2026" sold
+42 site:fanaticscollect.com/weekly/ "1990 Fleer Basketball Michael Jordan" "26 PSA 10" "evening of June" "2026" sold
+43 site:fanaticscollect.com/weekly/ "1990 Fleer Basketball Michael Jordan" "26 PSA 10" "evening of July" "2026" sold
+44 site:fanaticscollect.com/weekly/ "1990 Fleer Basketball Michael Jordan" "26 PSA 10" "evening of August" "2026" sold
+45 site:fanaticscollect.com/weekly/ "1990 Fleer Basketball Michael Jordan" "26 PSA 10" "evening of September" "2026" sold
+46 site:fanaticscollect.com/weekly/ "1990 Fleer Basketball Michael Jordan" "26 PSA 10" "evening of October" "2026" sold
+47 site:fanaticscollect.com/weekly/ "1990 Fleer Basketball Michael Jordan" "26 PSA 10" "evening of November" "2026" sold
+eb site:ebay.es investigación productos ventas realizadas EAN Terapeak iniciar sesión vendedores | Nuevas funcionalidades de Terapeak | Centro para vendedores (https://www.ebay.es/centroparavendedores/noticias-vendedores-profesionales/febrero-2020/terapeak-novedades)
+ret2 España prep center retiradas de Amazon devoluciones inspección recepción tarifas España FBA | Servicios de Amazon Prep SpainBOX - Mailboxes, envio paquetes y pallets, transporte urgente internacional con UPS, DHL, Fedex y TNT Exportacion Importacion (https://spainbox.com/servicios-de-amazon-prep/)
+sp site:spainbox.com Amazon FBA retirada inventario devolución amazon inspeccionar reenvío | Amazon Returns SpainBOX - Mailboxes, envio paquetes y pallets, transporte urgente internacional con UPS, DHL, Fedex y TNT Exportacion Importacion (https://spainbox.com/amazon-returns/)
+eb2 site:developer.ebay.com Marketplace Insights API restricted sold items GTIN access approval | Buy API Field Filters | eBay Developers Program (https://www.developer.ebay.com/api-docs/buy/ref-buy-browse-filters.html)
+ct site:cardtrader.com zero warehouse resell cards relist from warehouse fees seller withdrawal Spain | Hazte vendedor de CardTrader Zero (https://www.cardtrader.com/es-ES/zero-seller/requirements)
+ct2 "resell" "warehouse" Cardtrader Zero can I sell cards without shipping vault | How card vaults work: from deposit to delivery | RipCompass (https://www.ripcompass.com/guides/how-card-vaults-work/)
+cm site:help.cardmarket.com price guide 30 days sold volume sales quantity API Cardmarket Spanish | Cardmarket API | Cardmarket (https://help.cardmarket.com/es/cardmarket-api)
+br site:bricklink.com price guide last 6 months sold sets API quantity | BrickLink Help Center (https://www.bricklink.com/help.asp?helpID=31&q=1520%21)
+comc site:comc.com flipping cards cash out fees international sellers paypal storage fee COMC | Getting Started at COMC (https://start.comc.com/)
+comc2 site:comc.com cash out 10% fees 5% store credit fees storage flipping | October 2025 Update: New COMC eBay Auction Options - COMC Blog (https://blog.comc.com/2025/10/01/understanding-comcs-new-ebay-auction-options/)
+stockx site:stockx.com vault Spain sell from storage fees eligibility country | What are StockX's fees for Sellers? (https://stockx.com/help/en-gb/articles/What-are-StockXs-fees-for-Sellers)
+st2 site:stockx.com "Store at StockX" only available US based shipping eligible buyers | What is Store at StockX? (https://stockx.com/help/articles/what-is-store-at-stockx)
+fan site:fanaticscollect.com vault sales fees international seller cash out marketplace buy now sales history | Buy Now fees (https://support.fanaticscollect.com/en_us/buy-now-fees-ry33QCXaxe)
+fan2 site:support.fanaticscollect.com international wire payout fees outside USA bank account seller international restrictions | Request a payout (https://support.fanaticscollect.com/en_us/request-a-payout-rkTQCmpxx)
+fan3 site:fanaticscollect.com weekly auction sold results 2026 auction sale price 1989 upper deck griffey PSA 9 weekly auction | 1989 Upper Deck Ken Griffey Jr. ROOKIE #1 PSA 9 MINT on Fanatics Collect (https://www.fanaticscollect.com/weekly/07829b76-a305-11f1-81d2-0653eebc028d/1989-upper-deck-ken-griffey-jr-rookie-1-psa-9-mint)
+pw site:psacard.com vault ebay selling international users Spain US bank fees | PSA Consignment (https://www.psacard.com/info/consignment-rates)
+fees site:support.fanaticscollect.com weekly auction seller commission buyer premium fees 2026 $50 minimum weekly | How Fanatics Collect works (https://support.fanaticscollect.com/en_us/how-fanatics-collect-works-S1BsmAX6ee)
+time site:support.fanaticscollect.com relist auction purchased paid vault submit weekly auction timeline buyer payment default | Frequently Asked Questions (https://support.fanaticscollect.com/frequently-asked-questions-r1I0QA7plg)
+terms site:fanaticscollect.com terms auction default automatic bidding fee scraping use platform | Bidding in an auction (https://support.fanaticscollect.com/en_us/bidding-in-an-auction-rye3QCmaex)
+stor site:support.fanaticscollect.com vault storage fees fees minimum 2026 vaulted won auction | Frequently Asked Questions (https://support.fanaticscollect.com/frequently-asked-questions-r1I0QA7plg)
+country site:support.fanaticscollect.com Spain eligible international countries identity tax forms W8BEN requirements fanatics collect | Submitting Your Tax Information on Fanatics Collect (https://support.fanaticscollect.com/en_us/submitting-your-tax-information-on-fanatics-collect-r1OhQAQTeg)
+bonus "Fanatics Collect" seller "hammer" $100 $500  bonus commission 2026 105% 110% weekly auction fee | Selling on Fanatics Collect (https://support.fanaticscollect.com/en_us/selling-on-fanatics-collect-Byq2QAQpel)
+bp site:support.fanaticscollect.com "buyer’s premium" 20% weekly auction | Frequently Asked Questions (https://support.fanaticscollect.com/frequently-asked-questions-r1I0QA7plg)
+fc1 site:support.fanaticscollect.com seller balance funds available "Buy Now" payout days vault accepted offer payment fees | Buy Now fees (https://support.fanaticscollect.com/en_us/buy-now-fees-ry33QCXaxe)
+fc2 site:support.fanaticscollect.com "international" credit cards account verification Fanatics Collect phone number international register | Terms of Use (https://support.fanaticscollect.com/en_us/terms-of-use-r11C70QTge)
+fc3 site:support.fanaticscollect.com "2.9%" international card vault payments purchases auction fee account balance | How Fanatics Collect works (https://support.fanaticscollect.com/en_us/how-fanatics-collect-works-S1BsmAX6ee)
+fc4 site:support.fanaticscollect.com terms of use returns vault bots automated scraping purchasing resale seller | Terms of Use (https://support.fanaticscollect.com/en_us/terms-of-use-r11C70QTge)
