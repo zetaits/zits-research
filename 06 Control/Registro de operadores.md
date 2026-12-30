@@ -3,6 +3,11 @@
 
 | Caso | Periodo y hecho verificable | Límite | Evidencia |
 |---|---|---|---|
+| Going Stellar y LeanZero | Octubre 2026 · cuatro apps públicas cada uno, sin instalaciones externas declaradas en el primero y con pruebas propias en el segundo | Sin remesas verificadas | [[Instalaciones y ventas en Jira]] |
+| O-mega | Diciembre 2026 · ofrece un mes por 490 USD y venta directa paralela | Precio sin clientes observados | [[Cobros y continuidad en AWS]] |
+| Zayid Hasan | 28-11-2026 · 94,96 € declarados en 84.616 partidas | Sin comprobante bancario | [[CortesJuegos.csv]] |
+| Daniel Haag | Hasta 01-12-2026 · 16 canjes por 1.756,58 USD declarados | Sin fechas de devengo ni extractos | [[Canjes3D.csv]] |
+| ぼり助 | 13-12-2026 · declara 55–60 USD por simulacro al estreno y casi nada después | Sin desglose del origen de ventas | [[CriteriosCanales.txt]] |
 | automation-lab · extractor PDF | 30-12-2026 · 191 usuarios de 30 días y 10.828 ejecuciones acumuladas | Sin volumen pagado ni ingresos | [[Uso y facturación de utilidades]] |
 | Scratch The Date | 30-12-2026 · 199 USD pedidos y 5 USD de beneficio mensual declarado | Sin precio de cierre ni informes de pago | [[Compra de aplicaciones Android]] |
 | danlopes18-ctrl | 21-12-2026 · 250 USD declarados pagados vía Upwork | Sin segundo mes verificado | [[SeguimientoEncargos.json]] |

@@ -1,0 +1,83 @@
+H25 · 30-12-2026 · EUR para el objetivo y USD para ofertas públicas
+Fuentes públicas sin cuenta. Muestreo dirigido de importes de un mes, no exhaustivo. Solo una oferta del canal nuevo. No se midió demanda por precio, margen propio, abonos por proveedor, horas, meses vacíos ni recuperación. No se publicó ni se contactó a terceros.
+
+Snowflake
+https://docs.snowflake.com/en/collaboration/provider-becoming
+Apartado Who can provide paid listings. Entre los 20 países de facturación aptos no figura España. Perfil aprobado y Stripe Express. No inferir elegibilidad a partir de poder comprar. No explorar ventas externas negociadas como sustituto del autoservicio.
+https://docs.snowflake.com/en/collaboration/provider-transactions-invoicing-collections
+El vendedor es responsable último del impago. Stripe sin coste de cuenta adicional. Snowflake cobra comisión consultable en Snowsight, importe no verificado. Paga 30 días después del cobro completo, con condiciones específicas para créditos.
+https://www.snowflake.com/en/blog/snowflake-marketplace-agentic-ai-growth/
+30-06-2026. Más de 100 millones USD brutos entre 01-01 y 16-06-2026 según nota 1. Más de 1700 transacciones entre enero y junio según nota 2. Mezcla de datos, aplicaciones y agentes. No consta reparto por vendedor pequeño, ni separar ofertas privadas y públicas. No dividir por transacciones de otro periodo.
+https://docs.snowflake.com/en/collaboration/views/marketplace_listing_invoice_status
+La vista de facturas y liquidaciones permite distinguir factura, cobro y desembolso, solo para el propio proveedor.
+
+AWS Data Exchange (ADX)
+https://aws.amazon.com/data-exchange/
+AWS anuncia que después del 15-01-2027 ya no aceptará proveedores ni suscriptores nuevos. Fin de soporte 28-02-2028.
+https://docs.aws.amazon.com/data-exchange/latest/userguide/data-exchange-end-of-support.html
+Para conservar acceso describe publicación o suscripción anterior al 15-01-2027. No suponer que se puede tramitar el propio día 15. Migración recomendada a DaaS.
+https://docs.aws.amazon.com/data-exchange/latest/userguide/provider-getting-started.html
+Elegibilidad de Estados UE, alta de vendedor, evaluación por equipo ADX, W-8 para no estadounidenses, registro IVA y cuenta de EEUU o virtual indicada en guía ADX. No extrapolar esta última exigencia a DaaS, que sigue las instrucciones generales de AWS Marketplace.
+https://techmap.io/blog/post/pr-techmap-publishes-monthly-job-posting-data-feeds-on-aws-data-exchange
+01-07-2023. El proveedor anunció en ADX cobertura de más de 80 países. No aporta liquidación por operador que pueda atribuirse al canal.
+https://aws.amazon.com/data-exchange/faqs/
+Se exige que el proveedor tenga derecho a distribuir los datos publicados.
+
+AWS Marketplace DaaS
+https://aws.amazon.com/about-aws/whats-new/2026/11/aws-marketplace-data-as-a-service/
+19-11-2026. Disponibilidad general. Admite ofertas públicas o privadas y contratos o cobro por uso. AWS factura y el proveedor entrega. Han pasado 41 días desde el lanzamiento general, insuficientes para observar seis meses completos de renovaciones en el nuevo canal.
+https://docs.aws.amazon.com/marketplace/latest/userguide/seller-eligibility.html
+Ciudadanía, residencia permanente o entidad en jurisdicción elegible, incluye UE. W-8 para no estadounidenses, información fiscal y bancaria, verificación bancaria y KYC para vender en EMEA. No se confirma alta personal ni IVA. Soporte y mantenimiento requieren proceso definido.
+https://docs.aws.amazon.com/marketplace/latest/userguide/provide-bank-information.html
+https://docs.aws.amazon.com/marketplace/latest/userguide/set-disbursement-preferences.html
+Cuenta elegible del titular fiscal con SWIFT para recibir USD si está fuera de EE. UU. y opera desde España. Oferta pública en USD.
+https://docs.aws.amazon.com/marketplace/latest/userguide/daas-getting-started.html
+https://docs.aws.amazon.com/marketplace/latest/userguide/daas-make-public.html
+Desarrollar URL de entrega, integrar ResolveCustomer y servicio de permisos, probar y pasar revisión. El operador conserva entrega, actualización y soporte. Sin datos de horas.
+https://docs.aws.amazon.com/marketplace/latest/userguide/daas-publishing-requirements.html
+Prohibida infracción de derechos. Documentar tratamiento de datos. Agregados de personas no deben poder reidentificarse ni combinando fuentes. Exigir licencia de redistribución comercial para cada insumo y preferir mediciones originales sin personas. Ninguna autorización de una fuente concreta acreditada.
+https://docs.aws.amazon.com/marketplace/latest/userguide/listing-fees.html
+Ofertas públicas DaaS y ADX, 3 % estándar. Recargos regionales posibles aparte.
+https://docs.aws.amazon.com/marketplace/latest/userguide/managing-disbursements.html
+AWS solo desembolsa después del cobro al cliente. Calendario diario con saldo positivo, mensual o cada 2–14 días. Tránsito bancario aproximado 1–2 días laborables tras desembolso. Plazo hasta que el cliente paga desconocido.
+https://rightmark.ai/deal-tracker/?rows=all
+Alternativa de consulta pública. 107 operaciones sobre datos de IA con fuentes fechadas entre enero de 2023 y octubre de 2026. Sustituto parcial para localizar acuerdos. No da permiso de redistribución por el mero acceso público. Comparar contra la licencia de O-mega, que también ofrece API, actualización, tablas adicionales y exportación.
+
+Sensibilidad de PreciosDatos.csv
+Ambas bancas sin compra de inventario. Hipótesis de 0,90 EUR/USD, 30 EUR mensuales para costes fijos ilustrativos y 3 % de comisión general. Número de licencias de un mes pagadas = techo((objetivo + 30)/(precio_USD × 0,90 × 0,97)). No incluir en cartera. Faltan gasto real de producción, mantenimiento, licencias, empresa, soporte, cambio bancario, reembolsos, recargos y riesgo de impago. Dos licencias de 490 USD dejarían 825,54 EUR después de esos supuestos, solo 25,54 de holgura. Una dejaría 397,77. Los dos precios ADX ilustran sensibilidad, no oferta DaaS ni precios adoptables.
+Seis meses sin ventas al coste fijo hipotético consumen 180 EUR (14,4 % de 1250 y 9 % de 2000). En 1250 se sobrepasan 125 al quinto mes. Con 2000 se sobrepasan 200 al séptimo. Si el dinero solo está retenido no es pérdida. No se mide la pérdida por operación ni la exposición simultánea con devoluciones. Una reclamación de 490 USD equivale a 441 EUR brutos al cambio supuesto, reversión de ingreso no necesariamente pérdida de principal. No asumir riesgo acotado.
+Parar sin evidencia de compradores autónomos recurrentes. Reabrir con dos operadores pequeños y extractos anonimizados que distingan venta pública de negociación, renovación, abono, costes, meses sin ventas y soporte. Exigir ventaja específica sobre alternativa gratuita, derechos y neto de 100 EUR por mes antes de ampliar desarrollo.
+
+Consultas efectuadas, con navegación posterior en documentación y fichas
+site:docs.snowflake.com provider marketplace Spain paid listing marketplace fee 2026 Stripe eligibility seller
+site:snowflake.com Marketplace provider fee percentage 2026 paid listings provider fees service
+site:docs.aws.amazon.com AWS Data Exchange listing fee 2026 seller qualifications Spain seller marketplace provider guidelines
+site:aws.amazon.com AWS Data exchange new providers 2026 seller fee enrollment seller channel
+site:aws.amazon.com/marketplace/pp/prodview business data monthly price AWS Data Exchange "month" foot traffic monthly priced dataset $
+site:app.snowflake.com marketplace "per month" datasets paid business price locations
+site:docs.aws.amazon.com marketplace DaaS data as a service provider public offer listing fees percentage 2026 seller SaaS DaaS
+site:aws.amazon.com marketplace data as a service seller fee "DaaS" 3% AWS Data Exchange pricing
+site:docs.aws.amazon.com aws marketplace seller data exchange listing fee public 3% disbursements terms schedule
+site:docs.aws.amazon.com aws marketplace seller Spain VAT bank disbursements EUR DaaS provider qualifying criteria
+"AWS Data Exchange" "revenue" small data provider first paid customers subscriber first sale founder data sales AWS Marketplace Snowflake data sales revenue providers organic subscribers case study
+AWS Data Exchange indie solo selling data report made sales AWS Marketplace dataset small provider income monthly revenue sales organic sellers
+site:docs.aws.amazon.com/marketplace/latest/userguide/ DaaS guidelines "DaaS" products integration public offer dataset seller customer support
+site:docs.aws.amazon.com/marketplace/latest/userguide/ DaaS provider data delivery guidelines sell Data as a Service listing restrictions legal
+site:docs.aws.amazon.com/marketplace/latest/userguide/ seller eligibility requirements "Spain" "DaaS"
+site:docs.aws.amazon.com/marketplace/latest/userguide payments funds collected customers disbursement after funds schedule bank minimum
+site:aws.amazon.com/marketplace/pp/prodview- commercial data business registry business signals dataset AWS "Data as a Service" "1-month contract" price
+site:aws.amazon.com/marketplace/pp/prodview- "Data as a Service" cost one-month contract Dataset API business insights AWS price AI benchmark training data
+site:docs.aws.amazon.com AWS Marketplace seller requirements eligible jurisdictions paid products European Union list seller qualifications
+"AI licensing deals" tracker free database licensing deals AI training data licensing free list content data prices deals tracker media publishers
+site:aidata.broker deals licence data prices free AI licensing deals market data pricing benchmark prices free buyers disclosures
+site:aws.amazon.com/marketplace/pp/prodview- "data as a service" "monthly" "business" "Cost/month" data contracts pricing $99 "CSV" companies database
+site:aws.amazon.com/marketplace/pp/prodview- "AWS Data Exchange (ADX)" "1-month contract" historical data $99 datasets monthly state
+"AWS Data Exchange" "sales" Techmap commercial datasets blog customers revenue doing business selling "AWS" Techmap job postings data small company
+"AWS Data Exchange" "my first" sales product data seller revenue sold indie data paid subscribers site:reddit.com
+"AWS Data Exchange" "revenues" sales customers amount site:aws.amazon.com case study publishing data sales organic customer growth lead provider paid subscribers
+"Snowflake Marketplace" "revenue" paid listings startup provider count sales site:snowflake.com data marketplace sales sources paid provider small
+site:aws.amazon.com/marketplace/pp/prodview- "Data as a Service" "1-month contract" "dataset" health data "Cost/month" "financial" AI monthly "$" data providers reference data month AWS 2026
+site:aws.amazon.com/marketplace/pp/prodview- "data as a service" "monthly" "cost/month" dataset trades insights "CSV" commerce "Data as a Service" -ADx
+site:snowflake.com marketplace "transaction fee" "3%" marketplace provider fee percent transaction Snowflake Marketplace provider fees paid listings Stripe price 2026
+site:snowflake.com marketplace "transaction fee" paid listing Provider "fee" fee schedule Snowflake provider marketplace provider terms
+site:docs.snowflake.com "fee" marketplace disbursements listing provider fee Stripe percentage Snowflake Marketplace payouts charges fee schedule

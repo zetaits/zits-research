@@ -2,6 +2,9 @@
 **30 de diciembre de 2026** · Ingresos digitales · Banca de 1.250–2.000 €
 
 > [!summary] Última decisión
+> [[Canales con demanda propia]] · Seguir explorando H28 y H29. Reservar [[Control de licencias DaaS]] para comprobar ventas y renovaciones en AWS. Sin desarrollo ni capital comprometido. Ninguna de 63 fichas supera aún todos los filtros.
+
+> [!info] Decisión anterior del 30 de diciembre
 > [[Explorar o profundizar]] · Seguir explorando sin comprometer capital. Ninguna de 58 fichas acredita todos los filtros. Siguiente paso, H24 en [[Banco de hipótesis]]. Buscar liquidaciones recurrentes por operador. [[Lotes pequeños y salida en FBA]] cierra la muestra actual.
 
 > [!info] Revisión anterior de FBA
@@ -51,6 +54,7 @@ Gestión desde el ordenador, sin captar clientes ni manipular mercancía. Se adm
 - [[ZitsKeepers - Cartera de protocolos]] · [[Liquity V2]], [[Compound III]] y seis protocolos adicionales. En pausa.
 
 ## Historial de decisiones
+- 30-12-2026 · [[Canales con demanda propia]]
 - 30-12-2026 · [[Explorar o profundizar]]
 - 29-12-2026 · [[Amazon FBA y ventaja competitiva]]
 - 29-12-2026 · [[Selección y salidas verificables]] · Tres descartes y un canal fuera de foco.

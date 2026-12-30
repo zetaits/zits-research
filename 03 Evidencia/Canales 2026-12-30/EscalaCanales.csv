@@ -1,0 +1,23 @@
+id;caso;unidad;ingreso_unitario_eur;fijo_eur_mes;para_100;para_800
+H24;10 USD al 100 por ciento;sitios de 100 usuarios;9.000000000;0;12;89
+H24;10 USD al 100 por ciento;sitios de 100 usuarios;9.000000000;30;15;93
+H24;10 USD al 83.00 por ciento;sitios de 100 usuarios;7.470000000;0;14;108
+H24;10 USD al 83.00 por ciento;sitios de 100 usuarios;7.470000000;30;18;112
+H25;O-mega Enterprise Inc.;contratos de un mes;427.770000000;0;1;2
+H25;O-mega Enterprise Inc.;contratos de un mes;427.770000000;30;1;2
+H25;Techmap;contratos de un mes;86.427000000;0;2;10
+H25;Techmap;contratos de un mes;86.427000000;30;2;10
+H25;RefDB;contratos de un mes;109.125000000;0;1;8
+H25;RefDB;contratos de un mes;109.125000000;30;2;8
+H26;2026-11-02;partidas;0.000594309;0;168263;1346102
+H26;2026-11-02;partidas;0.000594309;30;218742;1396580
+H26;2026-11-28;partidas;0.001122246;0;89107;712856
+H26;2026-11-28;partidas;0.001122246;30;115840;739589
+H07;0.066 USD por punto;puntos exclusivos enteros;0.059400000;0;1684;13469
+H07;0.066 USD por punto;puntos exclusivos enteros;0.059400000;30;2189;13974
+H27;base repartible 6 EUR;ventas tras devoluciones;2.220000000;0;46;361
+H27;base repartible 6 EUR;ventas tras devoluciones;2.220000000;30;59;374
+H27;base repartible 10 EUR;ventas tras devoluciones;3.700000000;0;28;217
+H27;base repartible 10 EUR;ventas tras devoluciones;3.700000000;30;36;225
+H27;base repartible 15 EUR;ventas tras devoluciones;5.550000000;0;19;145
+H27;base repartible 15 EUR;ventas tras devoluciones;5.550000000;30;24;150

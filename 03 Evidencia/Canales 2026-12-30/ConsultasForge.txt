@@ -1,0 +1,66 @@
+H24 · Utilidades para Jira en Atlassian Marketplace · Revisión pública del 30-12-2026
+Sin registro ni contacto. Se buscó evidencia de pagos recurrentes y soporte por autor. Las fechas sin año explícito en esta nota son de 2026.
+
+Consultas representativas
+"my first" "Atlassian Marketplace" MRR Jira "Forge" revenue indie solo developer customers
+"Atlassian Marketplace" "first paying customer" Forge app revenue customers paid solo
+"paid customers" "Forge apps" Atlassian Marketplace individual developer side hustle six months paid subscribers
+"Atlassian Marketplace" "paying customers" launched "Forge" 2026 app independent partner plugin developer Jira subscription $ monthly side project
+site:community.developer.atlassian.com "first payment" $500 marketplace partner bank remittance
+site:developer.atlassian.com marketplace pricing payment reports remit $500 October 2026 forge revenue share bank fees
+site:developer.atlassian.com Forge pricing compute costs free allowance 2026 apps thresholds
+site:atlassian.com marketplace partner agreement paid via atlassian support issue customer 24h paid apps eligibility bank accounts
+site:marketplace.atlassian.com/vendors Spain Madrid Forge app small partner Jira support Spanish SL
+"Narrowforge" Madrid Jira price app Daniel Aparicio Spain
+site:leanzero.net CogniRunner Marketplace price $ per user pricing Atlassian Jira paid first ten users 2026
+site:developer.atlassian.com 2026 Marketplace cloud billing free 10 users requirement new Marketplace apps trials 30 days
+site:developer.atlassian.com 2026 2027 new changes Forge marketplace revenue share 83% trial period 30 days terms changes December 2026 $500 remittance
+
+Contraste de operadores
+https://goingstellar.ro/research/marketplaces-dont-bring-customers/
+Going Stellar. Seguimiento propio de agosto al 11-10-2026 sin lista, comunidad ni presupuesto publicitario. En Atlassian presentaron 25 Forge y 4 estaban públicas en la fecha de corte. Primera aprobada el 08-09. El estudio dice no haber visto instalaciones externas ni reseñas ni clientes de pago allí. Ventana de un mes como máximo aproximado para la primera. No extrapolar al año ni confundir los 39 productos de varios canales con el subconjunto de Atlassian. Sin importes ni extractos ni horas. Riesgo de selección por categorías y nombres de las utilidades.
+
+https://leanzero.net/blog/leanzero-first-year-forge-apps-atlassian-marketplace
+LeanZero, informe del 19-10-2026 con corte al 17-10. Dos personas, divididas entre código, pruebas, documentación y comunidad. Publicaron 130 de sus 138 versiones en dos meses. Datos del operador en orden instalaciones / reseñas / versiones públicas en cuatro Forge
+CogniRunner 29 / 9 / 34. Al menos una instalación de prueba propia. Siete reseñas concentradas el 08-09, unos días después de un taller.
+Sentinel Vault 5 / 1 / 31.
+LeanZero Management 7 / 1 / 70. Gratuita.
+Cost Slasher 1 / 0 / 3. Pública desde el 15-10.
+Sin constancia de pagos mensuales por aplicación, renovaciones, origen de cada venta o horas. El número de versiones incluye desarrollo y no mide soporte.
+https://leanzero.net/blog/cognirunner-commercial
+El operador ofrece también configuración y entrega a medida. No atribuir consultoría al descubrimiento orgánico.
+
+https://community.developer.atlassian.com/t/share-your-marketplace-success-story-how-did-you-get-from-0-installs-to-your-first-customer/105197
+Dos autodeclaraciones adicionales. MidoMathari el 25-12 seguía a cero tras dos meses con tres apps. RustamIuldashovCartn el 29-12 declaró cero instalaciones en cuatro apps públicas desde el 28 y 29. La segunda observación es prácticamente de lanzamiento. Sin conciliaciones ni evidencia estadística.
+https://community.atlassian.com/forums/discussion/1150982/live-ama-with-vitalii-zurian-on-his-marketplace-app-success-story
+Contraste favorable histórico. Vitalii Zurian (Lizard Brain) en 2019 declara que al pasar a dedicación completa en 2016 tenía aproximadamente 10.000 USD de ingreso mensual recurrente después de la parte de Atlassian. En 2019 declara unas diez apps, dedicación de tres cuartas partes de su tiempo a mantener productos, corregir y añadir funciones, y otro desarrollador desde enero. No equivale a horas de soporte, pago bancario, ingreso por una sola utilidad o entrada actual con Forge.
+
+Canal y requisitos
+https://developer.atlassian.com/platform/marketplace/become-a-partner/
+Admite perfil a nombre del desarrollador individual.
+https://developer.atlassian.com/platform/marketplace/partner-due-diligence/
+Desde el 02-06-2025 verificación de identidad, información empresarial y cuestionario de seguridad. Verificar el caso propio antes de contar con la publicación.
+https://marketplace.atlassian.com/vendors/715914691/narrowforge
+Ejemplo local en ficha indexada de Marketplace, NarrowForge en Portugalete (España), License Radar for Jira. La consulta de la URL alternativa acabada en daniel-aparicio-apps no permitió apertura directa. El perfil acredita precedente de publicación, no alta propia ni cobro español.
+https://developer.atlassian.com/platform/marketplace/app-approval-guidelines/
+Publicar requiere aprobación. No simular fecha de salida cierta.
+
+https://www.atlassian.com/licensing/marketplace/partneragreement
+Apartados 4.2 a 4.5 y 4.9. Paid via Atlassian devenga participación solo con pago definitivo. Precio y liquidación ordinarios en USD por transferencia electrónica a cuenta propia, unos 30 días tras cierre del mes. El contrato permite acumular sin intereses hasta alcanzar 500 USD después de retenciones. Posibles devoluciones, compensaciones y exigencia de reintegro incluso después de pagar al autor. Descuento de reventa de hasta el 20 % del precio de lista si aplica. Apartado 6.3, el autor atiende consultas y responde en 24 horas cuando Atlassian las clasifica como críticas y cinco días hábiles en los otros casos.
+https://developer.atlassian.com/platform/marketplace/cloud-app-operations-guide/
+Mantener durante el periodo pagado. Si la ampliación de permisos exige aprobación de administrador se mantiene la versión anterior hasta migrar clientes.
+https://developer.atlassian.com/platform/marketplace/pricing-payment-and-billing/
+Desde el 01-01-2026, 100 % del primer millón USD de ingresos Forge acumulados por partner sumando sus apps y valor previo. Después 83 % para Jira Forge desde el 01-10-2026. Condiciones de Forge, sin módulos o permisos de Connect, OAuth, interfaz Forge UI Kit o Custom UI. La guía describe los 500 USD acumulados para giro. Aunque un párrafo limita reembolsos a 30 días, otro admite discrecionales entre 31 y 60 y el acuerdo permite reversión. No tomar 30 días como garantía.
+https://developer.atlassian.com/platform/marketplace/sales-and-evaluations-reports/
+Documento de 17-06-2025. Evaluación Cloud de 30 a 60 días en función del ciclo del cliente. No contarla como venta. Distinguir licencia de evaluación, transacción, informe de remesa y abono bancario.
+https://developer.atlassian.com/platform/forge/forge-platform-pricing/
+Tarifa actualizada el 17-11-2026. Consumo facturado desde enero de 2026. Por aplicación y mes se incluyen 200.000 GB-segundo de funciones, exceso a 0,000025 USD por GB-segundo. KVS incluye 0,1 GB de lectura y 0,1 de escritura. Exceso a 0,055 y 1,090 USD/GB respectivamente. Escritura de logs incluye 1 GB y excedente a 1,005 USD/GB. Hay otras partidas como SQL, contenedores y modelos. No se midió consumo.
+
+Referencia de precio y sensibilidad
+https://leanzero.net/portfolio/cost-slasher
+El proveedor publica tarifa mensual permanente de 0 USD hasta diez usuarios, a partir de once cobra a todos 0,10 USD por usuario. Ejemplo anunciado de 100 usuarios por 10 USD al mes. El propio proveedor dice que la tarifa está cerca de su coste de AWS, Forge y Marketplace. Un artículo previo sobre cifras de octubre indexaba otras tarifas y no fue accesible al abrirlo (https://leanzero.net/blog/find-inactive-users-jira-cost-slasher). Se utiliza únicamente la página del producto como referencia de precio publicado. No hay cotización en cuenta ni evidencia de margen real.
+
+Para una utilidad distinta, escenario hipotético a 10 USD por sitio de 100 usuarios cada mes, 0,90 EUR por USD, sin descuentos, costes variables adicionales, devoluciones ni retenciones, reparto inicial 100 %. Redondeo al entero superior de (objetivo + fijos) / (10 × 0,90 × reparto). Resultados idénticos para ambas bancas.
+100 y 800 EUR requieren respectivamente 12 y 89 sitios antes de fijos. Con 30 EUR de fijos supuestos se requieren 15 y 93, con remanentes de 105 y 807 EUR. Con reparto 83 % y esos fijos serían 18 y 112. No son resultados observados ni presuponen que Cost Slasher incurra solo en esos gastos.
+Con 15 sitios mensuales al 100 % se acumulan 150 USD por mes de venta y se alcanza el umbral ordinario en el cuarto mes (600 USD), más el plazo de giro. Con 93 se alcanzaría en el primer mes de venta. Las pruebas y la demora inicial van aparte. Un mes sin giro no es por sí mismo pérdida económica.
+Con 30 EUR de fijos sin ventas, el quinto mes sumaría 150 EUR, por encima de 125 EUR sobre 1.250, y el séptimo sumaría 210 EUR, por encima de 200 EUR sobre 2.000. Cada reversión íntegra del mes de un sitio restaría 9 EUR antes de otros costes. En estrés simultáneo, 14 y 23 reversiones son 126 y 207 EUR, respectivamente. Sin demanda, coste variable, horas ni abonos conciliados en dos operadores recientes, detener el desarrollo.

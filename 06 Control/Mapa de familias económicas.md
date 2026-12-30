@@ -22,6 +22,11 @@
 | Compra de catálogos digitales | [[Compra de aplicaciones Android]] | ¿Sobreviven distribución y cobros al traspaso dentro del riesgo admisible? |
 | Software alojado por uso | [[Utilidades por uso en Apify]] | ¿Cuántas ejecuciones de pago y documentos por lote se liquidan realmente? |
 | Recompra sujeta a inspección | [[Recompra de objetivos fotográficos]] | ¿Puede asegurarse la salida antes de comprometer caja? |
+| Catálogos de datos empresariales | [[Licencias de datos empresariales]] | ¿Qué licencias públicas se renuevan sin venta consultiva? |
+| Extensiones de aplicaciones empresariales | [[Aplicaciones Forge para Jira]] | ¿Qué parte de la instalación se convierte en pagos tras la prueba? |
+| Publicidad integrada en juegos de navegador | [[Juegos web con reparto publicitario]] | ¿Qué retención e ingreso quedan fuera de portada? |
+| Recompensas por impresión de diseños | [[Modelos exclusivos en MakerWorld]] | ¿Se pueden delegar pruebas y fotos manteniendo canjes en efectivo? |
+| Formación con corrección automática | [[Simulacros de certificación en Udemy]] | ¿Se venden cursos sin promoción propia tras el estreno? |
 
 ## Métodos independientes
 - Sigue pagos a terceros cuando existan registros, midiendo concentración, tamaño del participante pequeño y meses sin premio. La ausencia de pagos públicos no elimina una idea.

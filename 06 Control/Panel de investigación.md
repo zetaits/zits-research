@@ -2,7 +2,7 @@
 [[Panel de investigación]] · [[00 Inicio]]
 
 ## Para continuar
-[[Explorar o profundizar]] · H24 y, si falta evidencia de pagos, H25. La cola de fichas existentes solo se reactiva con los datos indicados en cada prueba.
+[[Canales con demanda propia]] · Probar H28 y H29. [[Control de licencias DaaS]] es la siguiente prueba condicionada de una ficha existente. No hay observaciones automáticas.
 
 1. [[Como continuar]] da la última decisión y la siguiente prueba.
 2. [[Mapa de familias económicas]] y [[Banco de hipótesis]] guían el descubrimiento.

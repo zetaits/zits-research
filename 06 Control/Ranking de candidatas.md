@@ -8,6 +8,7 @@ Este orden refleja qué conviene comprobar primero. No estima beneficios.
 
 | Orden | Ficha | Prueba decisiva |
 | --- | --- | --- |
+| 1 | [[Licencias de datos empresariales]] | A partir del 01-03-2027 o ante datos nuevos, verificar tres meses de abonos públicos DaaS de dos proveedores pequeños y el coste de actualización |
 | 3 | [[Contrasplits]] | Verificar abono por beneficiario en un intermediario español o europeo antes del censo anual |
 | 4 | [[Derechos de suscripción]] | Exigir préstamo confirmado, hora límite de ejercicio y precios cruzables por lote completo |
 

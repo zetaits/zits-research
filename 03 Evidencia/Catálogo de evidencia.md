@@ -1,6 +1,14 @@
 # Catálogo de evidencia
 [[00 Inicio]] · [[Liquity - Auditoria del operador]]
 
+## Canales con demanda propia · 30-12-2026
+[[Canales con demanda propia]] · Desde `Canales 2026-12-30` ejecutar `python ContrasteCanales.py` sin red. [[ContrasteCanales.py]] genera [[EscalaCanales.csv]] y [[CajaDatos.csv]] con hipótesis separadas por canal. [[CriteriosCanales.txt]] guarda consultas adicionales, fuentes y limitaciones.
+
+- [[Instalaciones y ventas en Jira]] · [[ConsultasForge.txt]] · [[ListaJira.txt]] · [[Jira-20261230141440.csv]]. [[CapturaJira.ps1]] es opcional, con red y PowerShell 7, crea otro corte sin sobrescribir el original.
+- [[Cobros y continuidad en AWS]] · [[ConsultasDatos.txt]] · [[PreciosDatos.csv]] · [[Control de licencias DaaS]].
+- [[Juegos web con reparto publicitario]] · [[ConsultasPortales.txt]] · [[CortesJuegos.csv]].
+- [[Modelos exclusivos en MakerWorld]] · [[Canjes3D.csv]] · [[Simulacros de certificación en Udemy]] · [[CriteriosCanales.txt]].
+
 ## Decisión de cartera · 30-12-2026
 [[Explorar o profundizar]] · Carpeta `Decision 2026-12-30`. Desde ella ejecutar `python PruebasDecision.py` y `python FiltroAndroid.py` sin red. Las capturas PowerShell son opcionales, de lectura pública y guardan nuevos cortes, sin programación.
 

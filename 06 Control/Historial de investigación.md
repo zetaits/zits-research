@@ -5,6 +5,7 @@
 
 | Fecha | Sesión | Tipo | Resultado |
 | --- | --- | --- | --- |
+| 2026-12-30 | [[Canales con demanda propia]] | investigación | AWS DaaS queda primero para contrastar cobros. Cinco fichas nuevas y ningún ingreso sostenible acreditado. |
 | 2026-12-30 | [[Explorar o profundizar]] | investigación | Seguir explorando. Se cierra la muestra FBA, la recompra óptica queda descartada y falta evidencia de pagos en software. |
 | 2026-12-29 | [[Amazon FBA y ventaja competitiva]] | investigación | FBA mayorista pendiente en ambas bancas. Se añade contraste competitivo previo al desarrollo. |
 | 2026-12-29 | [[Selección y salidas verificables]] | investigación | Superhive sigue en observación. Tres descartes y un canal fuera de foco. Sin cobros propios nuevos. |

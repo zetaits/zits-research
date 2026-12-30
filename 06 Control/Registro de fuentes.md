@@ -3,6 +3,11 @@
 
 | Fuente y corte | Utilidad | Límite y enlace local |
 |---|---|---|
+| [Acuerdo Atlassian](https://www.atlassian.com/licensing/marketplace/partneragreement) · 30-12-2026 | Pagos y soporte | [[Instalaciones y ventas en Jira]] · separar sitios y licencias |
+| [DaaS público](https://docs.aws.amazon.com/marketplace/latest/userguide/daas-create-product.html) · 30-12-2026 | Compra autónoma y ofertas privadas | [[Cobros y continuidad en AWS]] · sin demanda atribuida |
+| [CrazyGames](https://docs.crazygames.com/payouts/) · 30-12-2026 | Umbrales de pago | [[Juegos web con reparto publicitario]] · plazo bancario sin medir |
+| [MakerWorld](https://makerworld.com/en/exclusive-model-policy) · 30-12-2026 | Puntos exclusivos y efectivo | [[Modelos exclusivos en MakerWorld]] · fragmentos indexados |
+| [Udemy](https://support.udemy.com/hc/en-us/articles/229605008-Instructor-revenue-share) · 30-12-2026 | Reparto por origen | [[Simulacros de certificación en Udemy]] · separar promoción del autor |
 | [PixelQuality](https://pixelquality.pt/condicoes-gerais-de-venda-b2b.html) y [Territorio FBA](https://territoriofba.com/logistica/) · 30-12-2026 | Preparación, coste y plazos | [[Lotes pequeños y salida en FBA]] · sin recompra ni demanda confirmadas |
 | [Google Play](https://support.google.com/googleplay/android-developer/answer/6230247?hl=en) · 30-12-2026 | Continuidad del canal | [[Compra de aplicaciones Android]] · informes anteriores en origen |
 | [MPB](https://www.mpb.com/es-es/ayuda/terminos-y-condiciones-generales) · 30-12-2026 | Alcance de la tasación | [[Recompra de objetivos fotográficos]] · revisión posible |

@@ -15,6 +15,9 @@ El vault debe estar disponible para el asistente. En otra sesión se puede indic
 Lee [[AGENTS]] y abre [[Panel de investigación]]. Revisa [[Experimentos activos]], [[Ranking de candidatas]], [[Registro de descartes]] y [[Historial de investigación]]. Aplica [[Método de selección]]. Usa las plantillas y ejecuta [[actualizar.py]] según las instrucciones del panel. Conserva los archivos previos y documenta cada cambio de criterio.
 
 ## Última revisión
+[[Canales con demanda propia]] · 30-12-2026. H24 y H25 estudiadas. Explorar H28 y, si falta evidencia de pagos, H29 de [[Banco de hipótesis]]. La prueba de una ficha existente con mayor interés es [[Control de licencias DaaS]], manual propuesta 01-03-2027 salvo datos anteriores. Exigir dos proveedores con renovaciones, costes, horas y abonos atribuibles a venta pública. [[Seguimiento de generadores]] propuesto 28-01 y 27-02 de 2027. Nada programado. Sin compras ni desarrollo.
+
+## Decisión anterior sobre el rumbo
 [[Explorar o profundizar]] · 30-12-2026. Seguir explorando. H24 en [[Banco de hipótesis]], buscar dos utilidades de empresa con ingresos recurrentes atribuibles al canal y horas comprobables. Si solo hay instalaciones, pasar a H25. Evitar desarrollo hasta acreditar al menos 100 €/mes después de costes en una prueba comparable. [[Lotes pequeños y salida en FBA]] solo se reabre con oferta materialmente distinta, cuota vendible y salida o pérdida íntegra admisible. Las prioridades bursátiles son condicionales. [[Seguimiento de generadores]] propuesto el 28-01 y 27-02 de 2027, sin proceso activo.
 
 ## Revisión anterior de FBA

@@ -54,11 +54,14 @@ Cada ficha indica el nivel de evidencia y cuándo cambiar la decisión. Las menc
 - [[Skins de CS2]]
 
 ## En validación
+- [[Licencias de datos empresariales]] · [[Control de licencias DaaS]]
 - [[Utilidades por uso en Apify]] · Conversor genérico archivado
 - [[Amazon FBA mayorista]]
 - [[Generadores para Blender]]
 
 ## Pendiente
+- [[Aplicaciones Forge para Jira]]
+- [[Juegos web con reparto publicitario]]
 - [[Recompensas de Modrinth]]
 - [[Licencias tipográficas]]
 - [[Complementos de JetBrains]]
@@ -75,6 +78,8 @@ Cada ficha indica el nivel de evidencia y cuándo cambiar la decisión. Las menc
 - [[Economías virtuales]]
 
 ## Baja prioridad
+- [[Modelos exclusivos en MakerWorld]]
+- [[Simulacros de certificación en Udemy]]
 - [[Compra de aplicaciones Android]]
 - [[Fusiones]]
 - [[Promociones con cobertura]]

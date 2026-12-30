@@ -1,10 +1,12 @@
 # Experimentos activos
 [[Panel de investigación]] · [[00 Inicio]]
 
-**Corte del 30 de diciembre de 2026** · [[Explorar o profundizar]]. Sin mediciones en ejecución ni controles vencidos. Las capturas son puntuales y terminaron.
+**Corte del 30 de diciembre de 2026** · [[Canales con demanda propia]]. Sin mediciones en ejecución ni controles vencidos. Las capturas son puntuales y terminaron.
 
 | Prueba | Estado | Inicio y próximo control | Dato decisivo |
 |---|---|---|---|
+| [[Control de licencias DaaS]] | Propuesta sin iniciar | Manual el 01-03-2027 salvo datos anteriores | Dos proveedores con tres meses de ventas públicas y abonos |
+| [[Instalaciones y ventas en Jira]] | Captura cerrada | Sin control programado | 16 fichas, 14 contadores, sin liquidaciones verificables |
 | [[Seguimiento de generadores]] | Corte inicial cerrado, seguimiento propuesto | 29-12-2026 · revisión manual propuesta 28-01-2027 | [[Autores y atribución]] · exigir origen, precio y horas, sin inferir por ausencia de afiliados |
 | [[Comercio con logística delegada]] | Criba inicial cerrada | Sin control programado | [[Lote de papelería y recompra]] · [[Ventas registradas de bloques]] · margen negativo, falta aceptación del almacén |
 | [[Amazon FBA mayorista]] | Muestra cerrada, sin lote aprobado | Sin control programado | [[Lotes pequeños y salida en FBA]] · Otra oferta, salida y demanda por ASIN |

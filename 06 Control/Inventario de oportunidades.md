@@ -3,13 +3,14 @@
 
 > Índice automático de [[actualizar.py]]. Edita las fichas o el diario para actualizarlo.
 
-58 fichas. Para pistas sin ficha consulta [[Banco de hipótesis]].
+63 fichas. Para pistas sin ficha consulta [[Banco de hipótesis]].
 
 | Estrategia | Estado de la ficha | Alias | Revisión |
 | --- | --- | --- | --- |
 | [[Aave V3]] | Simulado | — | 2026-12-28 |
 | [[Alquiler de GPU]] | Descartado para el objetivo | — | 2026-12-28 |
 | [[Amazon FBA mayorista]] | En validación | FBA Wholesale, Amazon Wholesale, Reventa mayorista en Amazon | 2026-12-30 |
+| [[Aplicaciones Forge para Jira]] | Pendiente | Atlassian Marketplace, Forge Cloud, Listas de tareas en Jira | 2026-12-30 |
 | [[Arbitraje CEX y DEX]] | Pendiente | — | 2026-12-28 |
 | [[Aura Finance]] | Pausado | — | 2026-12-28 |
 | [[Betfair Exchange]] | Excluido por usuario | — | 2026-12-28 |
@@ -33,7 +34,9 @@
 | [[Fusiones]] | Baja prioridad | — | 2026-12-28 |
 | [[Generadores para Blender]] | En validación | Superhive, Blender Market, Generadores procedurales | 2026-12-29 |
 | [[Impresión bajo demanda]] | Pendiente | Amazon KDP, Kindle Direct Publishing, Pasatiempos impresos | 2026-12-29 |
+| [[Juegos web con reparto publicitario]] | Pendiente | CrazyGames, Poki, Portales HTML5 | 2026-12-30 |
 | [[Kraken y Bitstamp]] | Pausado | — | 2026-12-28 |
+| [[Licencias de datos empresariales]] | En validación | AWS Marketplace DaaS, Snowflake Marketplace, AWS Data Exchange, Datos por suscripción | 2026-12-30 |
 | [[Licencias de ilustraciones]] | Pendiente | Adobe Stock, Microstock vectorial, Diagramas técnicos | 2026-12-29 |
 | [[Licencias tipográficas]] | Pendiente | MyFonts, Monotype, Fundición tipográfica digital | 2026-12-29 |
 | [[Liquity V1]] | Complemento | — | 2026-12-28 |
@@ -41,6 +44,7 @@
 | [[Market making]] | Pendiente | — | 2026-12-28 |
 | [[Metales multidivisa]] | Pausado | — | 2026-12-28 |
 | [[Microtareas y evaluación]] | Fuera de foco | — | 2026-12-28 |
+| [[Modelos exclusivos en MakerWorld]] | Baja prioridad | MakerWorld, Puntos exclusivos, Modelos STL gratuitos | 2026-12-30 |
 | [[Morpho Blue]] | Simulado | — | 2026-12-28 |
 | [[Pawns.app]] | Descartado para el objetivo | IPRoyal Pawns, tráfico residencial, compartir ancho de banda | 2026-12-29 |
 | [[Polymarket]] | Excluido por usuario | — | 2026-12-28 |
@@ -53,6 +57,7 @@
 | [[Recompra por catálogo]] | Descartado para el objetivo | CeX por volumen, WeBuy España | 2026-12-29 |
 | [[Reventa física]] | Fuera de foco | — | 2026-12-28 |
 | [[Rocket Pool rETH]] | Pausado | — | 2026-12-28 |
+| [[Simulacros de certificación en Udemy]] | Baja prioridad | Cursos de práctica sin vídeo, Udemy Practice Tests, Simulacros MO-210 | 2026-12-30 |
 | [[Skins de CS2]] | Revisado por usuario | — | 2026-12-28 |
 | [[Sky - Subastas]] | Pausado | — | 2026-12-28 |
 | [[Software por suscripción]] | Fuera de foco | — | 2026-12-28 |

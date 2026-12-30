@@ -1,0 +1,64 @@
+H26 · Portales de juegos HTML5 originales · 30-12-2026
+España. Consulta puntual de documentación primaria pública y declaraciones directas de autores. Sin altas, solicitudes, gastos, desarrollo, publicaciones, partidas de prueba, contactos ni procesos activos. EUR salvo indicación distinta. Muestra dirigida de tres autores, cuatro títulos. No estima la tasa de aceptación del canal.
+
+DATOS DE AUTORES
+https://www.youtube.com/watch?v=WvQWTR_dy8Y
+Zayid Hasan, 28-11-2026. Thousand Strikes, primer mes según el autor. 84.616 partidas, 66.787 jugadores, 94,96 EUR de publicidad, 1,12 EUR por mil partidas redondeado, 9,5/10 con 1.600 votos. Retención al día 1 del 7,3 % y al día 7 del 1,5 %. No hay extracto de abono, horas, gastos ni desglose del origen. No consta si el ingreso incluye la prima de exclusividad. Este total por sí solo no alcanza el umbral normal de pago. Si ya hay saldo u otros juegos, el resultado puede cambiar.
+https://www.youtube.com/watch?v=dk1JntRZGNs
+Mismo autor y juego, 02-11-2026. El informe de la primera semana tras lanzamiento completo abarca en su panel del 09-10 al 01-11, incluida la fase sin anuncios. Envío 09-10, prueba 10–17/10, aprobado el 19, lanzamiento el 25, portada el 26 con 8.500 partidas ese día. Totales de panel 28.958 partidas, 23.008 jugadores, 16 mil impresiones de anuncios, 17,21 EUR, 0,59 EUR por mil partidas redondeado, dos actualizaciones rechazadas y siete mensajes. El día de portada representa 29,35 % de las partidas del corte. Los cortes se solapan y no se suman.
+https://www.crazygames.com/es/game/thousand-strikes
+Ficha pública del juego. Figura Zayid, HTML5, publicado en octubre de 2026 y actualizado el 23-12-2026 en la versión española consultada. Demuestra distribución, no importe. Los datos monetarios proceden de las descripciones completas de los vídeos indexadas por el buscador. El visor directo mostró un contenedor o error, sin revisión audiovisual ni verificación del panel. La búsqueda específica de un segundo mes no devolvió otro informe utilizable. Un mes sin datos no implica ingreso cero.
+
+https://medium.com/@froessell/my-claude-code-game-got-664-plays-and-earned-0-fewer-than-2-in-100-players-came-back-the-next-day-4997c2e825ec
+Frederik Roessell, 19-10-2026. Bolt Pit del 15 al 18 de octubre en prueba. 40.000 impresiones de portada/miniatura, 664 partidas, 628 jugadores, 3 min medios, conversión 31,41 %, retención día 1 en escritorio 1,85 % y móvil 1,23 % (15 y 16). 0 USD declarados en prueba sin anuncios. Cambio de versión el día 17. No inferir el resultado posterior.
+https://medium.com/@froessell/crazygames-rejected-drift-lane-the-game-claude-code-built-from-a-7-line-prd-97fabe3591a5
+Mismo autor, 22-10-2026. Drift Lane, rechazo tras primera revisión. Motivo concreto desconocido. Prototipo en unos 30 minutos y varias horas de cambios, sin horas de un título rentable.
+https://www.linkedin.com/posts/jelle-van-der-zwaard-b221b0b5_i-released-my-first-game-weapon-toss-on-activity-7446825285565599744-9tLe
+Jelle van der Zwaard, publicación sin fecha absoluta visible consultada el 30-12-2026. Weapon Toss, primeras semanas en CrazyGames, 65 mil partidas, 45 mil jugadores, 15 min de media, 125 mil anuncios, D1 8 %, D7 2,5 %, CTR inferior al 1 %. Dice que el resultado económico no compensa seguir actualizando. Importe y gastos desconocidos. No asignar cero.
+
+ACCESO, SOPORTE Y COBRO
+https://docs.crazygames.com/faq/
+https://docs.crazygames.com/resources/basic-launch-metrics/
+https://docs.crazygames.com/requirements/ads/
+Aceptan candidaturas internacionales con derechos, inglés y revisión de calidad. La prueba básica no monetiza. Termina con al menos 7 días y 500 partidas, o a los 21 días. Se miden duración, conversión y retorno. Acabar la prueba no garantiza acceso a monetización.
+https://files.crazygames.com/documents/developer_terms_20250818.pdf
+PDF de condiciones enlazado desde la FAQ. §§ 3.1, 4.6 y 5.1–5.6. Licencia normalmente no exclusiva. El autor mantiene compatibilidad, entrega versiones, resuelve errores relevantes y responde al portal con prontitud. El reparto exige lanzamiento completo, creación distinguible, SDK al día, anuncios solo del portal y sin marcas de otros portales. La cuantía varía con audiencia y publicidad. Opción de +50 % en compensación durante dos meses bajo exclusividad web y alojamiento del portal. No se aplica como supuesto base. Vencimiento a 30 días de factura, acumulación por debajo de 100 EUR salvo excepción, compensación posible por impagos de anunciantes. IVA incluido si corresponde, fiscalidad individual pendiente.
+https://docs.crazygames.com/payouts/
+https://help.tipalti.com/hc/en-us/articles/28760048894359-Which-countries-support-SEPA-payments
+La ayuda cita NET 60 y objetivo de pago más rápido con autofactura el 15 del mes siguiente (mínimo 10 EUR para facturar, distinto del umbral de pago de 100 EUR). No sumar plazos ni garantizar cobro el 15. Tipalti admite España en SEPA en general. CrazyGames ofrece métodos según país, con posibles validaciones, gastos y mínimos. Sin verificación personal de cuenta, fecha bancaria o comisión.
+https://developers.poki.com/guide/revenue-deal-types
+https://developers.poki.com/guide/payouts-billing
+Alternativa Poki, bajo acuerdo. Reparto por usuarios captados por el portal con exclusividad web habitual de cinco años negociable, o posible licencia plana única sin reparto si no hay exclusiva. Transferencia o PayPal. No sumar simultáneamente las dos exclusivas ni trasladar el rendimiento de CrazyGames.
+
+CÁLCULOS Y DECISIÓN
+Simulación en ambas bancas. Partidas = techo((objetivo + fijos) x partidas declaradas / ingresos declarados), sin redondear el cociente intermedio. Supone la misma mezcla de tráfico y monetización sin costes variables, impuestos, comisiones o impagos adicionales. Los 30 EUR mensuales son una sensibilidad del estudio, no una tarifa de los portales. No cotizar horas del autor como gasto efectivo.
+Corte                EUR/1.000 partidas   100 sin fijo   800 sin fijo   100 con 30   800 con 30
+28-11, primer mes     1,122246              89.107        712.856        115.840      739.589
+02-11, prueba y salida 0,594309             168.263      1.346.102        218.742    1.396.580
+El primer mes declarado aportaría 64,96 EUR tras el fijo supuesto antes de otros gastos y sin demostrar cobro. La fase de prueba ofrece riesgo de gasto y tiempo con devengo cero. Con 30 EUR/mes sin ingresos ni desembolso inicial, la pérdida real de 150 EUR en cinco meses rebasa 125 EUR sobre 1.250. Para 2.000 la pérdida de 210 EUR en siete meses rebasa 200. Un saldo pendiente de pago no equivale por sí solo a pérdida. No se conoce caída histórica, duración de soporte, adquisición orgánica, compensaciones futuras, recuperación, neto ni meses completos sin abonos. No hay cobro propio ni evidencia de que invertir más compre tráfico rentable.
+Parar antes de construir. Reabrir al obtener dos autores independientes con seis meses de partidas, origen del tráfico, anuncios, exclusividad, adjudicaciones o rechazos, retiradas y horas conciliables, con al menos 100 EUR mensuales netos recurrentes por operador sin promoción propia. Para 800 comprobar una cartera conjunta con gastos compartidos y pruebas fuera de portada o prima temporal.
+
+CONSULTAS DE BÚSQUEDA
+CrazyGames developer "sessions" "revenue" "earned" income HTML5 game postmortem RPM blog
+Poki earnings indie game revenue per 1000 plays sessions "my game" web platform revenue postmortem browser games game developer reddit
+CrazyGames "revenue" "my game" 2026 failed basic launch game earnings money web game devlog
+"CrazyGames" "I made" "plays" "revenue" earnings after 1 month web games "$" revenue reports site:reddit.com
+"Crazygames" "plays" game developer "earned" dollars CPM site:forum.gamemaker.io OR site:forum.godotengine.org OR site:construct.net OR site:medium.com OR site:forum.defold.com
+how much money earned CrazyGames game "RPM" developer gamedev crazygames revenue 1000 plays stats income earnings HTML5
+"Thousand Strikes" "17.21" plays developer revenue Crazygames sessions games dashboard
+"Thousand Strikes" "revenue" plays game developer "CrazyGames" "month" developer devlog gameplays sessions figures
+site:docs.crazygames.com basic launch revenue maintenance rules developer terms 2026 share QA
+site:developers.poki.com web exclusive revenue share 5 years organic games
+site:youtube.com/watch "WvQWTR_dy8Y" revenue € first month Thousand Strikes "per 1,000 plays"
+"84,616" "Thousand Strikes" "€" players month earned income earnings ad impressions developer games "66,787"
+"How Much Money Does a Free Browser Game Make? Month 1 Report"
+site:youtube.com "Thousand Strikes" "84,616" Crazygames first month numbers ad revenue monetization total earnings eRPM impressions euro earnings ad rewarded
+site:youtube.com "Thousand Strikes" "month 2" ad revenue Zayid Hasan December Crazygames € 2026 2 months December gaming revenue
+site:youtube.com "Thousand Strikes" "€17.21" plays Zayid Hasan 2026 week
+site:crazygames.com "Thousand Strikes" creator release updated controls ratings
+site:youtube.com "Thousand Strikes" "€17.21" "plays" Crazygames 1 week dashboard 23,008 players
+site:tipalti.com Spain EUR payment coverage local bank transfer Spain Spain payment methods worldwide euro SEPA
+site:youtube.com "Thousand Strikes" "month two" Zayid revenue earnings December two months Crazygames "month 2"
+site:youtube.com "CrazyGames" "per 1,000 plays" earnings "revenue" € ad monetization game Crazygames -thousand
+site:youtube.com "crazygames" "plays" "earnings" euro developer game earnings "€" revenue breakdown my game -thousand -strikes
+site:youtube.com "Thousand Strikes" "Zayid Hasan" "month" game earnings December after:2026-12-01
